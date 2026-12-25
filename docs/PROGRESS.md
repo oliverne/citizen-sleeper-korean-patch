@@ -1,0 +1,14 @@
+# Citizen Sleeper 한글 패치 — 진행 현황
+
+- **현재 상태**: Phase 1 완료 (macOS 원본 에셋 호환성 실측 및 이식 전략 확정)
+- **다음 작업**: Phase 2 — macOS 패치 빌드 파이프라인 구현 (`patched/macos/`)
+
+## Phase별 요약
+
+| Phase | 상태 | 요약 | 문서 |
+|---|---|---|---|
+| Phase 0 | ✅ 완료 | 초기 세팅(`README.md`, `AGENTS.md`, `.gitignore`), `scripts/extract_win_patch.py` 추출·검증 (`27/27`), 초기 커밋(`b11473d`) | — |
+| Phase 1 | ✅ 완료 | `original/macos/` 백업 및 SHA256SUMS 검증, Python 3.13 + `UnityPy==1.25.4` 구성, macOS 호환성 전수 실측 완료 | [phase-1-analysis.md](phases/phase-1-analysis.md) |
+| Phase 2 | ⏳ 예정 | `sharedassets0.assets` (Ink/TextTable/폰트 27개 재조립) + `level0`/`level1` macOS 패치 빌드 및 검증 | — |
+| Phase 3 | ⏳ 예정 | `scripts/install.sh` / `scripts/uninstall.sh` 작성, `codesign --force --sign -` 및 실게임 검증 | — |
+| Phase 4 | ⏳ 예정 | 배포 zip 패키징 및 README/릴리스 문서 정비 | — |

@@ -6,6 +6,7 @@
 
 - **Conventional Commits** 형식 사용: `type(scope): 설명`
 - 메시지는 **한국어**로 작성
+- Phase 완료 또는 검증된 논리적 작업 단위마다 별도 확인을 묻지 않고 적절한 시점에 자율적으로 커밋한다.
 - 예: `feat(scripts): Windows v1.0 패치 추출 스크립트 추가`, `docs: 초기 README 및 AGENTS 지침 작성`
 
 ## Phase 반복 프로세스
