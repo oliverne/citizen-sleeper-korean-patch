@@ -17,7 +17,7 @@ static HTML/CSS
 
 ## Product Purpose
 
-*Citizen Sleeper* macOS 비공식 한국어 패치(`citizen-sleeper-kr`)의 배포·안내 웹 페이지입니다. 사용자가 지원 버전과 패치 범위를 빠르게 확인하고, 릴리스 아카이브를 다운로드해 게임 파일 손상이나 코드 서명 오류 없이 설치·제거를 완료할 수 있도록 돕습니다.
+*Citizen Sleeper* macOS 비공식 한국어 패치(`citizen-sleeper-korean-patch`)의 배포·안내 웹 페이지입니다. 사용자가 지원 버전과 패치 범위를 빠르게 확인하고, 릴리스 아카이브를 다운로드해 게임 파일 손상이나 코드 서명 오류 없이 설치·제거를 완료할 수 있도록 돕습니다.
 
 ## Positioning
 
@@ -48,7 +48,7 @@ static HTML/CSS
 
 ## Brand Commitments
 
-- **프로젝트명**: 시티즌 슬리퍼 한국어 패치 (macOS) / `citizen-sleeper-kr`
+- **프로젝트명**: 시티즌 슬리퍼 한국어 패치 (macOS) / `citizen-sleeper-korean-patch`
 - **출처 표기**: 기존 커뮤니티 Windows용 `시티즌 슬리퍼(Citizen Sleeper) 한글패치 v1.0` 제작자에 대한 출처 및 감사 표기를 유지
 - **어조**: 한국어, 사실적이고 차분한 기술 안내 어조 (비공식 패치임을 명확히 밝힘)
 

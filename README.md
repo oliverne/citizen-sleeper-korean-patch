@@ -16,7 +16,7 @@ Steam 게임 **Citizen Sleeper**의 기존 Windows용 한글 패치(`v1.0`)를 *
 ## 설치 방법 (macOS)
 
 1. Steam에 **Citizen Sleeper**가 설치되었는지 확인하고, 게임이 실행 중이면 완전히 종료합니다.
-2. [Releases 페이지](https://github.com/oliverne/citizen-sleeper-kr/releases)에서 릴리스 zip 파일(`citizen-sleeper-kr-<버전>-macos.zip`)을 내려받아 압축을 풉니다.
+2. [Releases 페이지](https://github.com/oliverne/citizen-sleeper-korean-patch/releases)에서 릴리스 zip 파일(`citizen-sleeper-kr-<버전>-macos.zip`)을 내려받아 압축을 풉니다.
 3. 터미널에서 압축을 푼 폴더로 이동해(필요하면 `shasum -a 256 -c SHA256SUMS`로 파일 무결성을 확인한 뒤) 설치 스크립트를 실행합니다.
 
 ```bash
