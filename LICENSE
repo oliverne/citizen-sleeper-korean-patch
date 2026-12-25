@@ -1,0 +1,81 @@
+CITIZEN SLEEPER 한국어 패치 (macOS) - LICENSE
+=============================================
+
+이 프로젝트는 비공식 팬 이식 프로젝트입니다.
+본 파일은 (1) 프로젝트 자체 소스 코드의 라이선스, (2) 재사용한 번역문 및
+폰트 아틀라스의 출처와 권리, (3) 원저작권자 권리 존중 및 면책 조항을 정리합니다.
+
+
+[1] 프로젝트 소스 코드 - MIT License
+------------------------------------
+
+이 저장소에서 직접 작성한 소스 코드(scripts/), 문서(docs/, README.md 등) 및
+빌드·검증 파이프라인은 아래 MIT License를 따릅니다.
+
+  MIT License
+
+  Copyright (c) 2026 Citizen Sleeper 한국어 패치 (macOS) 프로젝트
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  SOFTWARE.
+
+주의: 아래 2~3항의 대상(번역문·폰트 아틀라스·게임 에셋·저작권 있는 자료)에는
+위 MIT 라이선스가 적용되지 않습니다.
+
+
+[2] 번역문 및 폰트 아틀라스 - 기존 커뮤니티 Windows 패치 기반
+-------------------------------------------------------------
+
+이 패치의 번역문과 폰트 글리프/아틀라스 데이터는 처음부터 새로 작성한 것이
+아니라, 기존 커뮤니티 Windows용 `시티즌 슬리퍼(Citizen Sleeper) 한글패치 v1.0`
+의 번역 데이터 및 경기천년제목(GyeonggiTitleOTF) 기반 SDF 폰트 아틀라스를
+macOS Unity 2021.3.33f1 환경에 맞게 변환·재조립하여 사용했습니다.
+
+번역문의 저작권과 사용 조건은 원저작자의 정책을 따르며, 본 프로젝트의 MIT
+라이선스는 번역문 및 폰트 데이터에 적용되지 않습니다. 경기천년제목 서체의
+권리는 경기도에 있습니다.
+
+
+[3] 원저작권자 권리 존중
+------------------------
+
+이 프로젝트는 아래 원저작권자와 무관한 비공식 팬 프로젝트이며, 아래 권리자들의
+승인·후원·보증을 받지 않았습니다.
+
+  - 게임 개발: Jump Over The Age
+  - 퍼블리셔: Fellow Traveller
+  - 디지털 게임 유통: Steam / Valve (App ID 1578650)
+    https://store.steampowered.com/app/1578650/Citizen_Sleeper/
+
+게임 타이틀, 로고, 에셋, 텍스트, 아트워크 등 일체의 지적 재산권·상표권은 각
+권리자에게 있습니다. 원저작권자가 요청할 경우, 이 프로젝트의 배포는 즉시
+중단·삭제될 수 있습니다.
+
+
+[4] 면책 조항 (Disclaimer)
+--------------------------
+
+- 본 패치는 비공식 팬 패치입니다. 상업적 목적이 없으며, 유료 판매·광고 수익
+  등을 목적으로 하지 않습니다.
+- 패치는 "있는 그대로"(AS-IS) 제공됩니다. 게임 데이터 손상, 저장 파일 손실 등
+  어떠한 손해에 대해서도 제작자는 책임을 지지 않습니다.
+- 게임 업데이트로 패치가 동작하지 않거나 오류가 발생할 수 있으며, 이에 대한
+  지속적 유지보수 의무는 없습니다.
+- 설치 스크립트(`scripts/install.sh`)는 원본 파일을 `.bak`으로 백업합니다.
+  문제가 발생하면 `scripts/uninstall.sh` 또는 Steam "파일 무결성 확인"으로
+  원상 복구하세요.

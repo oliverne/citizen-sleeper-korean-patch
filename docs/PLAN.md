@@ -10,7 +10,7 @@ Steam `Citizen Sleeper` (App ID `1578650`, Build ID `24320660`, 게임 버전 `1
 | Phase 1 | 로컬 분석 환경 구성 및 macOS 원본 에셋 호환성 실측 | ✅ 완료 |
 | Phase 2 | macOS 패치 빌드 파이프라인 구현 (`sharedassets0.assets`, `level0`, `level1`) | ✅ 완료 |
 | Phase 3 | macOS 설치/제거 스크립트 작성 및 실게임 검증 (`codesign` 포함) | ✅ 완료 |
-| Phase 4 | 배포 패키징 및 문서 최종 정비 | ⏳ 예정 |
+| Phase 4 | 배포 패키징 및 문서 최종 정비 | ✅ 완료 |
 
 ## Phase 2 핵심 설계 방향 (Phase 1 실측 기반)
 
