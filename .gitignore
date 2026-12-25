@@ -1,0 +1,24 @@
+# 원본 패치 및 추출된 바이너리 소스 (대용량/저작권)
+sources/
+
+# 게임 원본 백업 (로컬 전용)
+original/
+
+# 패치 결과물 중 대형 에셋 (재생성 가능, GitHub 100MB 제한 초과)
+patched/*/*.assets
+patched/*/level*
+
+# 배포 zip 산출물
+dist/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# OS / 개인 에디터·에이전트 설정
+.DS_Store
+.zvec-grep/
+_workspace/
+.codex/
+.vscode/
