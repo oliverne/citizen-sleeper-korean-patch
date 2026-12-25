@@ -14,7 +14,7 @@
 
 | 항목 | 결과 | 비고 |
 |---|---|---|
-| `./scripts/package-release.sh v0.1.0` | ✅ 통과 | `dist/citizen-sleeper-kr-v0.1.0-macos.zip` (`475M`) + `dist/SHA256SUMS` 생성 |
+| `./scripts/package-release.sh v0.1.0` | ✅ 통과 | `dist/citizen-sleeper-kr-v0.1.0-macos.zip` (`95.7 MB` / `du -h` `107M`, Deflate 81% 압축) + `dist/SHA256SUMS` 생성 |
 | `dist/SHA256SUMS` 검증 | ✅ 통과 | `citizen-sleeper-kr-v0.1.0-macos.zip: OK` |
 | 압축 해제 내부 `SHA256SUMS` 검증 | ✅ 통과 | `LICENSE.txt`, `README.md`, `patched/macos/{level0,level1,sharedassets0.assets}`, `scripts/{install.sh,uninstall.sh}` 전 항목 `OK` |
 | 스크립트 실행 권한 보존 | ✅ 통과 | `install.sh`, `uninstall.sh` 모두 `-rwxr-xr-x` (`0755`) 유지 |

@@ -75,7 +75,8 @@ with zipfile.ZipFile(dst, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=6
             full = Path(dirpath) / fname
             arcname = f"{root_name}/{full.relative_to(src).as_posix()}"
             info = zipfile.ZipInfo.from_file(full, arcname)
-            zf.writestr(info, full.read_bytes())
+            info.compress_type = zipfile.ZIP_DEFLATED
+            zf.writestr(info, full.read_bytes(), compress_type=zipfile.ZIP_DEFLATED, compresslevel=6)
 PY
 
 (

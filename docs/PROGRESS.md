@@ -11,4 +11,4 @@
 | Phase 1 | ✅ 완료 | `original/macos/` 백업 및 SHA256SUMS 검증, Python 3.13 + `UnityPy==1.25.4` 구성, macOS 호환성 전수 실측 완료 (`c428c44`) | [phase-1-analysis.md](phases/phase-1-analysis.md) |
 | Phase 2 | ✅ 완료 | `sharedassets0.assets` (Ink/TextTable/폰트 27개 재조립) + `level0`/`level1` macOS 패치 빌드 및 재파싱 전수 검증 통과 (`ec232a0`) | [phase-2-build-pipeline.md](phases/phase-2-build-pipeline.md) |
 | Phase 3 | ✅ 완료 | `scripts/install.sh` / `scripts/uninstall.sh` 작성, 왕복·`codesign` 검증 및 macOS 실게임 초반 플레이 확인 완료 | [phase-3-install-verify.md](phases/phase-3-install-verify.md) |
-| Phase 4 | ✅ 완료 | `LICENSE`, `README.md` 정비 및 `scripts/package-release.sh` (`v0.1.0` zip 475M) 빌드·무결성 검증 완료 | [phase-4-packaging.md](phases/phase-4-packaging.md) |
+| Phase 4 | ✅ 완료 | `LICENSE`, `README.md` 정비 및 `scripts/package-release.sh` (`v0.1.0` zip `95.7 MB`, Deflate 81% 압축) 빌드·무결성 검증 완료 | [phase-4-packaging.md](phases/phase-4-packaging.md) |
