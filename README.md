@@ -3,6 +3,8 @@
 Steam 게임 **Citizen Sleeper**의 기존 Windows용 한글 패치(`v1.0`)를 **macOS**에 맞게 이식한 비공식 한국어 패치입니다.
 파이프라인과 저장소 운영 구조는 [twilight-struggle-kr-patch](https://github.com/oliverne/twilight-struggle-kr-patch)를 참고했습니다.
 
+- **안내 페이지**: https://oliverne.github.io/citizen-sleeper-korean-patch/
+
 ## 대상 버전
 
 | 항목 | 값 |
