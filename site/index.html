@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Citizen Sleeper — macOS 한국어 패치</title>
+  <meta name="description" content="Steam Citizen Sleeper macOS 비공식 한국어 패치 다운로드 및 설치 안내">
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <main class="sheet">
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title" class="hero-title">
+        <span>CITIZEN</span>
+        <span>SLEEPER</span>
+      </h1>
+
+      <div class="dice-bar" aria-hidden="true">
+        <span class="die">
+          <span class="pip pip--c"></span>
+        </span>
+        <span class="die">
+          <span class="pip pip--tr"></span>
+          <span class="pip pip--bl"></span>
+        </span>
+        <span class="die">
+          <span class="pip pip--tr"></span>
+          <span class="pip pip--c"></span>
+          <span class="pip pip--bl"></span>
+        </span>
+        <span class="die">
+          <span class="pip pip--tl"></span>
+          <span class="pip pip--tr"></span>
+          <span class="pip pip--bl"></span>
+          <span class="pip pip--br"></span>
+        </span>
+        <span class="die">
+          <span class="pip pip--tl"></span>
+          <span class="pip pip--tr"></span>
+          <span class="pip pip--c"></span>
+          <span class="pip pip--bl"></span>
+          <span class="pip pip--br"></span>
+        </span>
+        <span class="die">
+          <span class="pip pip--tl"></span>
+          <span class="pip pip--tr"></span>
+          <span class="pip pip--ml"></span>
+          <span class="pip pip--mr"></span>
+          <span class="pip pip--bl"></span>
+          <span class="pip pip--br"></span>
+        </span>
+      </div>
+
+      <p class="subtitle">// MACOS 한국어 패치 · 게임 버전 v1.4.14</p>
+
+      <div class="cta-wrap">
+        <a
+          class="cta-releases"
+          href="https://github.com/oliverne/citizen-sleeper-kr/releases"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span>맥용 한글 패치 v1.0 다운로드</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="lower" aria-label="설치 및 버전 안내">
+      <hr class="install-divider">
+
+      <ol class="install-steps">
+        <li class="step">
+          <span class="step-num">01</span>
+          <span>zip 압축 해제</span>
+        </li>
+
+        <li class="step step--cmd">
+          <span class="step-num">02</span>
+          <code id="install-cmd" class="cmd-text">chmod +x scripts/install.sh scripts/uninstall.sh && ./scripts/install.sh</code>
+          <span class="copy">
+            <button
+              type="button"
+              class="copy-btn"
+              command="--copy"
+              commandfor="install-cmd"
+              aria-label="설치 명령어 복사"
+            >복사</button>
+            <span class="copy-status" role="status"></span>
+          </span>
+        </li>
+
+        <li class="step">
+          <span class="step-num">03</span>
+          <span>Steam 실행</span>
+        </li>
+      </ol>
+
+      <hr class="footer-divider">
+
+      <footer>
+        <p class="footer-meta">
+          비공식 팬 패치 (Thanks to 윈도우용 패치)
+        </p>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
