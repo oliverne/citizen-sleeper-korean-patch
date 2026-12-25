@@ -92,7 +92,12 @@ def extract_patch(exe_path: Path, out_dir: Path) -> None:
     zip_out = out_dir / "citizen_sleeper_patch_data.zip"
     zip_out.write_bytes(zip_bytes)
 
+    data_root = data_dir.resolve()
     with zipfile.ZipFile(zip_out, "r") as zf:
+        for member in zf.infolist():
+            dest = (data_root / member.filename).resolve()
+            if not dest.is_relative_to(data_root):
+                raise ValueError(f"Unsafe path in archive: {member.filename}")
         zf.extractall(data_dir)
 
     # 2. Extract Citizen_Sleeper_Installer_v1 as .pyc using PYZ.pyz magic header

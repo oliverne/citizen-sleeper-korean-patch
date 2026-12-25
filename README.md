@@ -1,7 +1,7 @@
 # 시티즌 슬리퍼 한국어 패치 (macOS)
 
 Steam 게임 **Citizen Sleeper**의 기존 Windows용 한글 패치(`v1.0`)를 **macOS**용으로 변환·이식한 비공식 한국어 패치입니다.
-파이프라인 및 저장소 운영 구조는 [twilight-struggle-kr-patch](../twilight-struggle-kr-patch)를 참고했습니다.
+파이프라인 및 저장소 운영 구조는 [twilight-struggle-kr-patch](https://github.com/oliverne/twilight-struggle-kr-patch)를 참고했습니다.
 
 ## 대상 버전
 
@@ -16,7 +16,7 @@ Steam 게임 **Citizen Sleeper**의 기존 Windows용 한글 패치(`v1.0`)를 *
 ## 설치 방법 (macOS)
 
 1. Steam에 **Citizen Sleeper**가 설치되어 있는지 확인하고, 게임이 실행 중이면 완전히 종료합니다.
-2. 릴리스 zip 파일(`citizen-sleeper-kr-<버전>-macos.zip`)의 압축을 풉니다.
+2. [Releases 페이지](https://github.com/oliverne/citizen-sleeper-kr/releases)에서 릴리스 zip 파일(`citizen-sleeper-kr-<버전>-macos.zip`)을 내려받아 압축을 풉니다.
 3. 터미널에서 압축을 푼 폴더로 이동해 설치 스크립트를 실행합니다.
 
 ```bash
