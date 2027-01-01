@@ -1,0 +1,244 @@
+{
+  "batch_id": "tables-029",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T14:37:19Z",
+  "items": [
+    {
+      "uid": "table:CS-TextTable:SELLSHIPMIND_DESC",
+      "en": "Paz says she has a contract who'll take shipminds, but she reminds you any shipmind from the eye fetches a lower price. 150 Cryo.",
+      "ko_orig": "쉽마인드 수요가 있긴 하지만, 눈에서 난 것은 평가가 절하된다고 파즈가 미리 일러둡니다. 150 크리오밖에 못 준다고요.",
+      "proposed": "쉽마인드 수요가 있긴 하지만, 아이에서 나온 것은 평가가 절하된다고 파즈가 미리 일러둡니다. 150 크리오밖에 못 준다고요.",
+      "alternatives": [
+        "파즈는 쉽마인드를 살 거래처가 있지만, 아이에서 나온 것은 값이 낮게 쳐진다고 미리 일러둡니다. 150 크리오입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "용어집 기준 'the Eye'는 '아이'로 통일(기존 '눈' 혼용)."
+    },
+    {
+      "uid": "table:CS-TextTable:EXPORTMATSUTAKE_NEU",
+      "en": "Paz hands you the chits, cheerful as always, and you wonder what kind of margin she is making on this deal.",
+      "ko_orig": "파즈가 당신에게 반갑기 짝이 없는 칫들을 건넵니다. 갑자기 생각났는데, 그녀는 여기서 어떻게 마진을 챙기는 거죠?",
+      "proposed": "파즈가 여느 때처럼 쾌활하게 칫을 건넵니다. 이 거래에서 대체 얼마나 마진을 남기는 건지 궁금해집니다.",
+      "alternatives": [
+        "파즈가 여느 때처럼 쾌활한 모습으로 칫을 건넵니다. 이 거래에서 대체 얼마나 마진을 남기는 건지 궁금해집니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'cheerful as always'는 칫(chits)이 아니라 파즈를 수식하는 표현인데 '반갑기 짝이 없는 칫들'로 오역되었으며, 'what kind of margin'도 '얼마나 마진을 남기는지'가 자연스럽습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:EXPORTMATSUTAKE_COMPLETE",
+      "en": "Apparently the Starward Belt is flooded with Matsutake right now. No exports possible.",
+      "ko_orig": "당장은 송이버섯을 더 사갈 생각이 없다네요.",
+      "proposed": "요즘 스타워드 벨트에 송이버섯이 넘쳐난다고 합니다. 수출은 불가능하다네요.",
+      "alternatives": [
+        "스타워드 벨트에 송이버섯이 넘쳐나는 모양입니다. 당장은 수출할 수 없다네요."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "첫 문장('스타워드 벨트에 송이버섯이 넘쳐난다')의 정보가 누락되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:GIROLLEFRICASSEE_NAME",
+      "en": "GIROLLE FRICASSEE",
+      "ko_orig": "버섯 프리카세",
+      "proposed": "꾀꼬리버섯 프리카세",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "확정 용어 기준 'Girolle'는 '꾀꼬리버섯'으로 통일해야 합니다(같은 항목 설명 및 결과에도 '꾀꼬리버섯' 사용)."
+    },
+    {
+      "uid": "table:CS-TextTable:SLOTRIPPERWORMF_NEU_OUTCOME1",
+      "en": "+ FENG'S PROGRESS",
+      "ko_orig": "+ 진행 상황",
+      "proposed": "+ 펑의 진행 상황",
+      "alternatives": [
+        "+ 펑의 진행도"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "원문의 소유격 'FENG'S'가 누락되어 대상이 불분명합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:ACCESSMAINFRAME_DESC",
+      "en": "The Æ1 Mainframe is now mostly disused, Havenage having set up their own master controllers. Navigator thinks Killer is hiding there.",
+      "ko_orig": "해븐에이지가 관리자 권한을 뺏어가면서, AE1 메인프레임은 거의 버려진 상태입니다. 내비게이터는 킬러가 이 곳에 숨어 있을 거라고 생각합니다.",
+      "proposed": "해븐에이지가 자체 마스터 컨트롤러를 구축하면서, AE1 메인프레임은 거의 버려진 상태입니다. 내비게이터는 킬러가 이곳에 숨어 있을 거라고 생각합니다.",
+      "alternatives": [
+        "해븐에이지가 자체 마스터 컨트롤러를 구축하면서 AE1 메인프레임은 거의 버려진 상태입니다. 내비게이터는 킬러가 이곳에 숨어 있을 거라고 생각합니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'having set up their own master controllers'를 '관리자 권한을 뺏어가면서'로 의역·오역했고, '이 곳에'는 '이곳에'가 올바른 띄어쓰기입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:UNLOCKBRANCH2_NEU",
+      "en": "You unlock the controller and disable the branch from the terminal inside. Almost there Navigator.",
+      "ko_orig": "이 브랜치는 이제 열려 있습니다.",
+      "proposed": "컨트롤러의 잠금을 해제하고 내부 터미널에서 브랜치를 비활성화합니다. 거의 다 왔습니다, 내비게이터.",
+      "alternatives": [
+        "컨트롤러의 잠금을 해제하고 내부 터미널에서 브랜치를 비활성화합니다. 거의 다 왔어요, 내비게이터."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "원문과 무관하게 COMPLETE 문구('이 브랜치는 이제 열려 있습니다.')가 그대로 복사되어 있습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:UNLOCKBRANCH3_NEU",
+      "en": "You unlock the controller and disable the branch from the terminal inside. Stick with it Navigator.",
+      "ko_orig": "이 브랜치는 이제 열려 있습니다.",
+      "proposed": "컨트롤러의 잠금을 해제하고 내부 터미널에서 브랜치를 비활성화합니다. 조금만 더 버텨요, 내비게이터.",
+      "alternatives": [
+        "컨트롤러의 잠금을 해제하고 내부 터미널에서 브랜치를 비활성화합니다. 조금만 더 힘내요, 내비게이터."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "원문과 무관하게 COMPLETE 문구('이 브랜치는 이제 열려 있습니다.')가 그대로 복사되어 있습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:UNLOCKBRANCH_NEU",
+      "en": "You unlock the controller and disable the branch from the terminal inside. Hold on Navigator.",
+      "ko_orig": "이 브랜치는 이제 열려 있습니다.",
+      "proposed": "컨트롤러의 잠금을 해제하고 내부 터미널에서 브랜치를 비활성화합니다. 잠시만 기다려요, 내비게이터.",
+      "alternatives": [
+        "컨트롤러의 잠금을 해제하고 내부 터미널에서 브랜치를 비활성화합니다. 버티세요, 내비게이터."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "원문과 무관하게 COMPLETE 문구('이 브랜치는 이제 열려 있습니다.')가 그대로 복사되어 있습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SHIPMINDSUPPLY_DESC",
+      "en": "Sophisticated tech is rare on the Eye, so the Shipyard is happy to pay for shipmind fragments they can dismantle and reuse.",
+      "ko_orig": "고도의 기계는 눈에서 찾기 힘든 물건이죠. 조선소는 쉽마인드 조각을 살 수 있다면 얼마든지 대가를 지불할 겁니다.",
+      "proposed": "고도의 기술은 아이에서 찾기 힘든 물건이죠. 조선소는 해체해서 재사용할 수 있는 쉽마인드 조각이라면 기꺼이 대가를 지불할 겁니다.",
+      "alternatives": [
+        "고도의 기계는 아이에서 찾기 힘든 물건이죠. 조선소는 쉽마인드 조각을 살 수 있다면 얼마든지 대가를 지불할 겁니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "용어집 기준 'the Eye'를 '아이'로 통일하고, 누락된 'dismantle and reuse'의 의미를 복원했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:TRACKINGYATAGAN_DESC",
+      "en": "A slate in the office advertises that Havenage are looking for informants on gang activity in the Eye. They'll pay.",
+      "ko_orig": "사무실에 있는 슬레이트는 해븐에이지가 눈에 있는 갱의 활동을 추적할 수 있는 정보를 수집한다고, 무엇이든 보상한다고 광고하고 있네요.",
+      "proposed": "사무실에 있는 슬레이트에는 해븐에이지가 아이 내 갱단 활동에 관한 제보자를 찾고 있으며, 보상을 지급한다고 적혀 있습니다.",
+      "alternatives": [
+        "사무실에 있는 슬레이트는 해븐에이지가 아이 내 갱단의 활동을 추적할 정보를 수집하며, 보상도 지급한다고 광고하고 있습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "consistency",
+        "awkward"
+      ],
+      "reason": "용어집 기준 'the Eye'를 '아이'로 통일하고, 중복 연결된 문장을 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:TRACKINGYATAGAN_NEU",
+      "en": "The acquisitions officer eyes you suspiciously as you download the data to her terminal. This is more than she was expecting.",
+      "ko_orig": "사무관이 그녀의 터미널에 데이터를 업로드하는 당신을 의심스러운 눈으로 쳐다봅니다. 그녀가 기대하는 것보다 더 좋을 건데요.",
+      "proposed": "사무관이 자신의 터미널에 데이터를 내려받는 당신을 의심스러운 눈으로 쳐다봅니다. 그녀가 예상한 것보다 훨씬 많은 양입니다.",
+      "alternatives": [
+        "사무관이 자신의 터미널에 데이터를 내려받는 당신을 의심스러운 눈으로 쳐다봅니다. 그녀의 예상을 뛰어넘는 정보입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'This is more than she was expecting.'을 '기대하는 것보다 더 좋을 건데요'로 번역해 어색하며 의미가 어긋납니다."
+    },
+    {
+      "uid": "table:CS-TextTable:TRACKINGHAVENAGE_DESC",
+      "en": "You've heard that the Yatagan enforcer based here has been paying Lowend residents for information on Havenage movements.",
+      "ko_orig": "해븐에이지의 동향에 대한 정보를 야타간의 집행자들이 사 들인다고 하는군요.",
+      "proposed": "이곳에 거점을 둔 야타간 집행자가 로우엔드 주민들에게 돈을 주고 해븐에이지의 동향 정보를 사들인다는 이야기를 들었습니다.",
+      "alternatives": [
+        "해븐에이지의 동향에 대한 정보를 야타간 집행자가 로우엔드 주민들에게서 사들인다는 이야기를 들었습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'사 들인다고'는 '사들인다고'로 붙여 써야 하며, 누락된 'Lowend residents' 정보를 복원했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:TRACKINGHAVENAGE_NEU",
+      "en": "The teahouse's enforcer signals for a hacker to come out for the upload. Their eyes widen as the data streams onto their system.",
+      "ko_orig": "찻집의 경비가, 해커에게 당신이 건넨 자료를 업로드하라고 손가락을 까딱거립니다. 시스템이 업로드되자 그들이 눈을 동그랗게 뜹니다.",
+      "proposed": "찻집의 경비가 해커에게 나와서 업로드를 진행하라고 손짓합니다. 시스템으로 데이터가 흘러들어가자 그들은 눈을 동그랗게 뜹니다.",
+      "alternatives": [
+        "찻집의 경비가 해커에게 나와서 업로드를 받으라고 손짓합니다. 시스템에 데이터가 흘러들어가자 그들이 눈을 동그랗게 뜹니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'as the data streams onto their system'을 '시스템이 업로드되자'로 오역(주어 혼동)했으며, 불필요한 쉼표가 있었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:TRACKINGHAVENAGE_NEU_OUTCOME2",
+      "en": "- 1 HAVENAGE DATA",
+      "ko_orig": "- 해븐에이지 데이터",
+      "proposed": "- 1 해븐에이지 데이터",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "consistency"
+      ],
+      "reason": "원문의 수량 '1'이 누락되었습니다(대응 항목 TRACKINGYATAGAN_NEU_OUTCOME2는 '- 1 야타간 데이터')."
+    },
+    {
+      "uid": "table:CS-TextTable:GATHERMATERIALS_DESC",
+      "en": "This half-built unit looks long forgotten, a project that never made it. With enough scrap you might be able to seal it up. ",
+      "ko_orig": "이 반쯤 짓다 만 아파트는 기억 속에서 잊혀진 것 같습니다. 누구도 마무리지으려 하지 않겠죠. 스크랩만 충분히 있다면 당신이 할 수 있을지도 모릅니다.",
+      "proposed": "이 반쯤 짓다 만 아파트는 오랫동안 잊힌 듯합니다. 끝내 완성되지 못한 프로젝트죠. 고철만 충분히 있다면 밀폐할 수 있을지도 모릅니다.",
+      "alternatives": [
+        "이 반쯤 짓다 만 아파트는 기억 속에서 잊힌 것 같습니다. 누구도 마무리 지으려 하지 않겠죠. 고철만 충분히 있다면 밀폐할 수 있을지도 모릅니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "consistency",
+        "awkward"
+      ],
+      "reason": "'잊혀진'(이중 피동) 및 '마무리지으려'(띄어쓰기) 오류를 교정하고, 뒤 문장·결과와 일관되도록 '스크랩'을 '고철'로 통일했습니다."
+    }
+  ]
+}

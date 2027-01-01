@@ -1,0 +1,252 @@
+{
+  "batch_id": "tables-007",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T14:35:42Z",
+  "items": [
+    {
+      "uid": "table:CS-TextTable:C_MINASTRUST_DESC",
+      "en": "Unless Lem gets time in the Shipyard he won't qualify for the Sidereal crew lottery. Watching Mina gives him that chance.",
+      "ko_orig": "렘이 조선소에 갈 시간을 내지 못하면 사이디어리얼 선원 추첨은 물건너가는 겁니다. 당신이 미나를 돌봐 준다면 그에게도 기회가 있겠네요.",
+      "proposed": "렘이 조선소에 갈 시간을 내지 못하면 사이디어리얼 선원 추첨은 물 건너가는 겁니다. 당신이 미나를 돌봐 준다면 그에게도 기회가 있겠네요.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "consistency"
+      ],
+      "reason": "관용 표현 '물 건너가다' 띄어쓰기 오류 교정(C_THIEF_DESC의 '물 건너가겠죠'와 표기 통일)."
+    },
+    {
+      "uid": "table:CS-TextTable:C_MAKESHIFTAPARTMENT_NAME",
+      "en": "MAKESHIFT APARTMENT",
+      "ko_orig": "임시 수리",
+      "proposed": "임시 아파트",
+      "alternatives": [
+        "임시 거처",
+        "급조한 아파트"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "consistency"
+      ],
+      "reason": "원문 MAKESHIFT APARTMENT의 의미를 반영하고, 이어지는 COMFY APARTMENT(편안한 아파트)와 대칭되도록 조정."
+    },
+    {
+      "uid": "table:CS-TextTable:C_COMFYAPARTMENT_DESC",
+      "en": "Improving filtration, fixing utility cabinets, bunk repairs. A long list of precise work stands between you and comfort.",
+      "ko_orig": "여과기 개조에, 다용도 캐비넷들 고정, 침대 수리까지. 길고 긴 정교한 작업이 당신과 편안함 사이를 가로막고 있습니다.",
+      "proposed": "여과기 개조에, 다용도 캐비닛들 고정, 침대 수리까지. 길고 긴 정교한 작업이 당신과 편안함 사이를 가로막고 있습니다.",
+      "alternatives": [
+        "여과기 개조에, 다용도 캐비닛 고정, 침대 수리까지. 길고 긴 정교한 작업이 당신과 편안함 사이를 가로막고 있습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "외래어 표기법 오류 교정('캐비넷' -> '캐비닛')."
+    },
+    {
+      "uid": "table:CS-TextTable:C_EXAMPLECYCLECLOCK_DESC",
+      "en": "This is a 6 step, negative CYCLE CLOCK, it will tick-up each cycle, and on completion will trigger negative effects.",
+      "ko_orig": "여섯 칸을 가진 부정 사이클 시계입니다. 매 사이클마다 한 칸씩 차서, 꽉 차면 부정적인 효과를 초래할 겁니다.",
+      "proposed": "여섯 칸을 가진 부정 사이클 시계입니다. 사이클마다 한 칸씩 차서, 꽉 차면 부정적인 효과를 초래할 겁니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'매 사이클마다'의 중복 표현('매'+'마다')을 정리."
+    },
+    {
+      "uid": "table:CS-TextTable:C_GOINGGREEN_DESC",
+      "en": "Exploring the Greenway is unlike any other place on the Eye, its overgrown chambers defy mapping.",
+      "ko_orig": "그린웨이는 눈의 다른 장소와는 달리 만만치 않습니다. 하늘 높이 솟아버린 식물들이 지도를 만드는 것조차 순순히 허락하지 않거든요.",
+      "proposed": "그린웨이는 아이의 다른 장소와는 달리 만만치 않습니다. 무성하게 뒤덮인 구획들은 지도를 만드는 것조차 순순히 허락하지 않거든요.",
+      "alternatives": [
+        "그린웨이는 엘린의 눈의 다른 장소와는 달리 만만치 않습니다. 무성하게 뒤덮인 구획들은 지도를 만드는 것조차 순순히 허락하지 않거든요."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "awkward"
+      ],
+      "reason": "'the Eye'의 단독 표기('눈' -> '아이')를 용어집 기준에 맞추고, 원문 'overgrown chambers'의 의미를 자연스럽게 반영."
+    },
+    {
+      "uid": "table:CS-TextTable:C_STACKWORKER_DESC",
+      "en": "A cross section of Eye residents work in the stacks, working with them is a chance to learn about more than just stack work.",
+      "ko_orig": "스택에서 일하는 사람들과 함께 하면, 무언가 더 많은 걸 배울 수 있는 기회가 될지도 모릅니다.",
+      "proposed": "스택에서 일하는 사람들과 함께하면, 무언가 더 많은 걸 배울 수 있는 기회가 될지도 모릅니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "단일 동사 '함께하다'의 띄어쓰기 오류 교정('함께 하면' -> '함께하면')."
+    },
+    {
+      "uid": "table:CS-TextTable:C_GREENWAYFORAGER_NAME",
+      "en": "GREENWAY FORAGER",
+      "ko_orig": "그린웨이 약탈자",
+      "proposed": "그린웨이 채집가",
+      "alternatives": [
+        "그린웨이 채집자",
+        "그린웨이 수확자"
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'FORAGER'는 버섯 등을 채집·탐색하는 사람을 뜻하며 '약탈자'는 오역."
+    },
+    {
+      "uid": "table:CS-TextTable:C_SUNLITREFUGE_NAME",
+      "en": "SUNLIT REFUGE",
+      "ko_orig": "정원 가꾸기",
+      "proposed": "햇살 드는 안식처",
+      "alternatives": [
+        "햇살 드는 안식처",
+        "정원 복원"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'SUNLIT REFUGE'의 의미를 살림. 기존 '정원 가꾸기'는 원문 제목과 거리가 멂."
+    },
+    {
+      "uid": "table:CS-TextTable:C_MATSUMEMBER_DESC",
+      "en": "The only way to become part of the commune is to work your way in, through long service. It isn't for everyone.",
+      "ko_orig": "하이파의 일원이 되는 방법은 공동체를 위해 계속, 오래 봉사하는 것 뿐입니다. 누구나 할 수 있는 건 아니죠.",
+      "proposed": "하이파의 일원이 되는 방법은 공동체를 위해 계속, 오래 봉사하는 것뿐입니다. 누구나 할 수 있는 건 아니죠.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "보조사 '뿐' 띄어쓰기 오류 교정('것 뿐입니다' -> '것뿐입니다')."
+    },
+    {
+      "uid": "table:CS-TextTable:C_SPORESTUDY_DESC",
+      "en": "Riko needs spores to study the strangely resilient biosphere that has formed around the Greenway. How is this place thriving?",
+      "ko_orig": "이곳의 이상하고 조용한 생태계를 연구하기 위해서, 리코가 포자들을 필요로 합니다. 대체 어떻게 그린웨이를 뒤덮을 만큼 자라난 걸까요?",
+      "proposed": "이곳의 이상하리만치 강인한 생태계를 연구하기 위해서, 리코가 포자들을 필요로 합니다. 대체 어떻게 그린웨이를 뒤덮을 만큼 자라난 걸까요?",
+      "alternatives": [
+        "그린웨이 일대에 형성된 기이할 정도로 강인한 생태계를 연구하기 위해 리코가 포자를 필요로 합니다. 이곳은 대체 어떻게 번성하고 있는 걸까요?"
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'strangely resilient'(이상하리만치 강인한/회복력이 강한)를 '이상하고 조용한'으로 오역."
+    },
+    {
+      "uid": "table:CS-TextTable:C_FUNGALYIELD_NAME",
+      "en": "FUNGAL YIELD",
+      "ko_orig": "버섯 재배",
+      "proposed": "버섯 수확",
+      "alternatives": [
+        "버섯 수확량"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "원문 'YIELD'는 재배가 아니라 수확/수확량을 뜻함."
+    },
+    {
+      "uid": "table:CS-TextTable:C_FUNGALYIELD_DESC",
+      "en": "The crop of fruiting bodies has broken the surface of the mulch, once harvested you'll have to grow more.",
+      "ko_orig": "버섯 과실체가 짚더미를 뚫고 솟아 올랐습니다. 한 번 수확하고 나면 또 재배해야 할 겁니다.",
+      "proposed": "버섯 자실체가 짚더미를 뚫고 솟아올랐습니다. 한 번 수확하고 나면 또 재배해야 할 겁니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "terminology"
+      ],
+      "reason": "균류의 'fruiting body'는 표준 용어 '자실체'이며, '솟아오르다'는 한 단어이므로 붙여 씀."
+    },
+    {
+      "uid": "table:CS-TextTable:C_FUNGALGROWTH_DESC",
+      "en": "The spores need time to germinate and spread in the Aviary. The indirect sun of a few cycles should help them along.",
+      "ko_orig": "새장에서 포자가 퍼지고 자라나려면 시간이 필요합니다. 몇 사이클 간의 부드러운 햇빛을 쬐면서요.",
+      "proposed": "새장에서 포자가 싹트고 퍼지려면 시간이 필요합니다. 몇 사이클 동안 은은한 햇빛을 쬐면 도움이 될 겁니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "어색한 조각 문장('몇 사이클 간의 부드러운 햇빛을 쬐면서요.')을 자연스럽게 다듬고 'germinate' 및 'should help them along'의 의미를 반영."
+    },
+    {
+      "uid": "table:CS-TextTable:C_WASTELANDER_DESC",
+      "en": "Few residents of the Eye stray out this far, into the decompressed chambers of the Wastes. It's never comfortable, but it can be useful.",
+      "ko_orig": "눈에서 여기, 폐허의 감압된 격실들까지 나와본 사람은 거의 없을 겁니다. 거니는 것만도 힘든 장소지만, 유용한 것들이 많을 겁니다.",
+      "proposed": "아이에서 여기, 폐허의 감압된 격실들까지 나와 본 사람은 거의 없을 겁니다. 거니는 것만도 힘든 장소지만, 유용한 것들이 많을 겁니다.",
+      "alternatives": [
+        "엘린의 눈에서 여기, 폐허의 감압된 격실들까지 나와 본 사람은 거의 없을 겁니다. 거니는 것만도 힘든 장소지만, 유용한 것들이 많을 겁니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "typo"
+      ],
+      "reason": "'the Eye'의 단독 표기('눈' -> '아이')를 용어집 기준에 맞추고 '나와본' -> '나와 본' 띄어쓰기 교정."
+    },
+    {
+      "uid": "table:CS-TextTable:C_HUNTERKILLER_DESC",
+      "en": "You feel something watching you as you navigate the Cloud. With each node you access the feeling grows.",
+      "ko_orig": "클라우드에서 돌아다니는 동안, 당신은 감시당하는 기분을 느낍니다. 노드를 돌아다니면 돌아다닐 수록 점점 더 느낌은 짙어집니다.",
+      "proposed": "클라우드에서 돌아다니는 동안, 당신은 감시당하는 기분을 느낍니다. 노드를 돌아다니면 돌아다닐수록 점점 더 느낌은 짙어집니다.",
+      "alternatives": [
+        "클라우드에서 돌아다니는 동안, 당신은 감시당하는 기분을 느낍니다. 노드에 접근할수록 점점 더 느낌은 짙어집니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "어미 '-(으)ㄹ수록' 띄어쓰기 오류 교정('돌아다닐 수록' -> '돌아다닐수록')."
+    },
+    {
+      "uid": "table:CS-TextTable:C_ETHANSTAB2_DESC",
+      "en": "Ethan is back at the bar, still drinking. How much longer can this go on for?",
+      "ko_orig": "에단이 다시 바로 돌아가 있네요, 또 술을 퍼마시고 있습니다. 언제까지 이래야 하는 거죠?",
+      "proposed": "에단이 다시 바에 돌아가 또 술을 퍼마시고 있습니다. 언제까지 이래야 하는 거죠?",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'바로 돌아가'가 부사 '바로(즉시)'와 중의적으로 읽혀 '바에 돌아가'로 명확히 수정."
+    },
+    {
+      "uid": "table:CS-TextTable:C_ETHANSDEADLINE_DESC",
+      "en": "Ethan says you have 2 cycles to pay the tab. He calls it being \"Fair minded.\"",
+      "ko_orig": "에단이 자기가 마신 걸 다 지불할 때까지, \"공정하게\" 두 사이클을 주겠답니다.",
+      "proposed": "에단이 술값을 다 치를 기한으로, \"공정하게\" 두 사이클을 주겠답니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "기존 '자기가 마신 걸 다 지불할 때까지'는 지불 주체가 불명확하고 어색하므로 의미를 명확히 정리."
+    },
+    {
+      "uid": "table:CS-TextTable:C_ETHANSVENDETTA_NAME",
+      "en": "ETHAN'S VENDETTA",
+      "ko_orig": "에단의 증오",
+      "proposed": "에단의 원한",
+      "alternatives": [
+        "에단의 복수심"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'VENDETTA'는 단순한 '증오'보다 '원한' 또는 '복수심'이 원문 뉘앙스에 더 부합."
+    }
+  ]
+}

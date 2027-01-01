@@ -1,0 +1,415 @@
+{
+  "batch_id": "tables-019",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T14:36:48Z",
+  "items": [
+    {
+      "uid": "table:CS-TextTable:LOOPBRANCHES_NEU",
+      "en": "The branches are brittle, hard to control, but you manage to shift them closer to a looped formation.",
+      "ko_orig": "불안정하고 조작하기 쉽지 않지만, 당신은 거의 루프 형태를 만들어내는 데 성공합니다.",
+      "proposed": "브랜치는 부서지기 쉽고 다루기 어렵지만, 당신은 루프 형태에 가깝게 옮기는 데 성공합니다.",
+      "alternatives": [
+        "브랜치는 부서지기 쉽고 다루기 어렵지만, 루프 형태에 가깝게 옮기는 데 성공합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "원문의 'branches(브랜치)'와 'brittle(부서지기 쉬운)'이 누락되거나 '불안정하고'로 느슨하게 번역되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:LOOPBRANCHES_NEG",
+      "en": "As you are working you feel a presence, then the blade-like head of Killer slides through your hand, you jump back clutching it to your chest.",
+      "ko_orig": "갑자기 등뒤에 무언가 느껴집니다. 킬러가 나타나 당신의 손을 슥 베고 지나갑니다. 당신은 손을 가슴 쪽으로 끌어당기며 화들짝 놀라 물러납니다.",
+      "proposed": "작업하던 중 어떤 기척이 느껴집니다. 이내 킬러의 칼날 같은 머리가 당신의 손을 스쳐 베고 지나갑니다. 당신은 손을 가슴에 끌어안은 채 화들짝 물러납니다.",
+      "alternatives": [
+        "작업 중 어떤 기척이 느껴집니다. 이어서 킬러의 칼날 같은 머리가 손을 스쳐 베고 지나갑니다. 당신은 손을 가슴에 끌어안고 화들짝 물러납니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "'등뒤에' 띄어쓰기 오류와 원문의 'blade-like head(칼날 같은 머리)', 'As you are working' 묘사 누락을 보완했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:LOOPBRANCHES_COMPLETE",
+      "en": "Killer's fate has been sealed.",
+      "ko_orig": "완전히 배배 꼬인 루프가 만들어졌습니다. 제대로 되는지 한 번 봅시다.",
+      "proposed": "킬러의 운명이 결정되었습니다.",
+      "alternatives": [
+        "킬러의 운명이 정해졌습니다.",
+        "킬러의 운명은 결정되었습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "원문(\"Killer's fate has been sealed.\")과 전혀 다른 문장으로 번역되어 있습니다. 기존 v1.0 의역/구버전 문장을 유지할지 원문에 맞출지 검토가 필요합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SLICEHARDWARE_NAME",
+      "en": "SLICE HARDWARE",
+      "ko_orig": "직접적인 파괴",
+      "proposed": "하드웨어 절단",
+      "alternatives": [
+        "하드웨어 끊기"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "원문 'SLICE HARDWARE'의 의미를 살려 더 직관적인 명사형 UI 라벨로 조정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SLICEHARDWARE_POS",
+      "en": "You isolate a clump of thick wires, and run your torch through them all. The mainframe shudders. Take that Killer.",
+      "ko_orig": "당신은 굵다란 와이어 묶음을 냅다 뽑아버리고, 토치로 사방을 불태웁니다. 메인프레임이 덜덜 떨리는 게 느껴집니다. 얌전히 기다려라, 킬러.",
+      "proposed": "당신은 굵은 와이어 묶음을 따로 떼어낸 뒤 토치로 한꺼번에 절단합니다. 메인프레임이 덜덜 떨립니다. 이거나 먹어라, 킬러.",
+      "alternatives": [
+        "당신은 굵은 와이어 묶음을 분리한 뒤 토치로 전부 지져 끊어냅니다. 메인프레임이 덜덜 떨립니다. 이거나 먹어라, 킬러."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'isolate ... run your torch through them all'을 '냅다 뽑아버리고 사방을 불태웁니다'로, 'Take that Killer.'를 '얌전히 기다려라, 킬러.'로 오역했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SLICEHARDWARE_COMPLETE",
+      "en": "Killer's fate has been sealed.",
+      "ko_orig": "우우웅, 하는 소리를 내면서 몇십 년간 작동하던 메인프레임이 마침내 꺼집니다. 이제 뭐가 어떻게 될지 봅시다.",
+      "proposed": "킬러의 운명이 결정되었습니다.",
+      "alternatives": [
+        "킬러의 운명이 정해졌습니다.",
+        "킬러의 운명은 결정되었습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "원문(\"Killer's fate has been sealed.\")과 전혀 다른 문장으로 번역되어 있습니다. 기존 v1.0 의역/구버전 문장을 유지할지 원문에 맞출지 검토가 필요합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SLICEHARDWARE_POS_OUTCOME1",
+      "en": "++ KILLER IS DEAD",
+      "ko_orig": "++ 킬러 죽이기",
+      "proposed": "++ 킬러 사망",
+      "alternatives": [
+        "++ 킬러 제거됨",
+        "++ 킬러 처치됨"
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'KILLER IS DEAD'는 상태 표기이므로 동작형 '킬러 죽이기'는 오역입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SLICEHARDWARE_NEU_OUTCOME1",
+      "en": "+ KILLER IS DEAD",
+      "ko_orig": "+ 킬러 죽이기",
+      "proposed": "+ 킬러 사망",
+      "alternatives": [
+        "+ 킬러 제거됨",
+        "+ 킬러 처치됨"
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "원문 'KILLER IS DEAD'는 상태 표기이므로 동작형 '킬러 죽이기'는 오역입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:PATROLTHEWARD_DESC",
+      "en": "Yatagan perform many roles, from protection to logistics and everything in between. You never know what you may have to face on a patrol.",
+      "ko_orig": "야타간은 많은 역할을 수행합니다. 운송 화물 보호에서 시작해서 그 밖에 무엇이든요. 순찰 중에 무슨 일이 생길지 당신은 아무 것도 알 수 있는 게 없습니다.",
+      "proposed": "야타간은 경호부터 물류까지 그 사이의 온갖 역할을 수행합니다. 순찰 중에 무슨 일을 마주할지 아무것도 알 수 없습니다.",
+      "alternatives": [
+        "야타간은 보호와 물류를 비롯해 온갖 역할을 수행합니다. 순찰 중에 무엇을 마주치게 될지는 아무도 모릅니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward",
+        "typo"
+      ],
+      "reason": "'from protection to logistics'를 '운송 화물 보호'로 합쳐 오역했고, '아무 것도 알 수 있는 게 없습니다'는 어색하며 띄어쓰기 오류('아무것도')가 있습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:PATROLTHEWARD_NEU",
+      "en": "You help a destitute man to the Tambour's kitchens where they feed him freely. You stay behind with the chefs and sample the dishes.",
+      "ko_orig": "당신은 거지 하나를 탬버로 데리고 가 공짜로 밥을 먹입니다. 당신은 요리사 뒤에서 음식을 조금 집어먹습니다.",
+      "proposed": "당신은 빈곤한 남자를 탬버의 무료 급식소로 데려갑니다. 그곳에 남아 요리사들과 함께 음식을 맛봅니다.",
+      "alternatives": [
+        "당신은 오갈 데 없는 남자를 탬버의 급식소로 데려가 공짜로 밥을 먹이게 합니다. 그 뒤 요리사들과 남아 음식을 맛봅니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'stay behind with the chefs'를 '요리사 뒤에서 몰래 집어먹는' 뉘앙스로 오역했으며, '거지 하나를' 표현을 다듬었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:PATROLTHEWARD_NEG",
+      "en": "You chase off a group of kids throwing stones at a woman's unit, but lose them in the tangle of corridors. You give up exhausted.",
+      "ko_orig": "당신은 한 여자의 아파트에 돌을 던지는 아이들 한 무리를 쫓아 달립니다. 하지만 복잡하게 얽힌 통로 사이에서 길을 잃고, 당신은 지친 채 포기를 선언합니다.",
+      "proposed": "당신은 한 여자의 집에 돌을 던지는 아이들 무리를 쫓아내지만, 복잡하게 얽힌 통로에서 놓치고 맙니다. 당신은 지쳐서 포기합니다.",
+      "alternatives": [
+        "당신은 한 여자의 아파트에 돌을 던지는 아이들을 쫓아내지만, 복잡하게 얽힌 통로에서 놓치고 맙니다. 지친 채 포기합니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'lose them(아이들을 놓치다)'을 '길을 잃다'로 오역했고, '포기를 선언합니다'는 부자연스럽습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:PATROLTHEWARD_POS_OUTCOME2",
+      "en": "+ YATAGAN INSIDER",
+      "ko_orig": "+ 야타간의 안으로",
+      "proposed": "+ 야타간 내부자",
+      "alternatives": [
+        "+ 야타간 내부인"
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward",
+        "consistency"
+      ],
+      "reason": "상태 라벨 'YATAGAN INSIDER'의 직역('야타간의 안으로')이 부자연스럽습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:PATROLTHEWARD_NEU_OUTCOME2",
+      "en": "+ YATAGAN INSIDER",
+      "ko_orig": "+ 야타간의 안으로",
+      "proposed": "+ 야타간 내부자",
+      "alternatives": [
+        "+ 야타간 내부인"
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward",
+        "consistency"
+      ],
+      "reason": "상태 라벨 'YATAGAN INSIDER'의 직역('야타간의 안으로')이 부자연스럽습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:PATROLTHEWARD_NEG_OUTCOME2",
+      "en": "+ YATAGAN INSIDER",
+      "ko_orig": "+ 야타간의 안으로",
+      "proposed": "+ 야타간 내부자",
+      "alternatives": [
+        "+ 야타간 내부인"
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward",
+        "consistency"
+      ],
+      "reason": "상태 라벨 'YATAGAN INSIDER'의 직역('야타간의 안으로')이 부자연스럽습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:PATROLTHEBLOCK_POS",
+      "en": "Factories, restaurants, surgeries, schools, the layers of the block are rich with stories and problems to solve. You are starting to learn them all.",
+      "ko_orig": "공장, 레스토랑, 수술실, 학교. 모든 층들은 매혹적인 이야기와 해결해야 할 문제들로 가득합니다. 당신은 모든 걸 제대로 해나갑니다.",
+      "proposed": "공장, 레스토랑, 진료소, 학교. 빌딩의 각 층은 수많은 이야기와 해결해야 할 문제들로 가득합니다. 당신은 그 모두를 익혀가기 시작합니다.",
+      "alternatives": [
+        "공장, 식당, 진료소, 학교까지, 빌딩의 각 층은 수많은 이야기와 해결해야 할 문제로 가득합니다. 당신은 그것들을 하나씩 익혀가고 있습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "'starting to learn them all(모두 익혀가기 시작하다)'이 '모든 걸 제대로 해나갑니다'로 잘못 옮겨졌습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:PATROLTHEBLOCK_NEU",
+      "en": "A brokered peace between two merchants. A theft between neighbors. A broken promise. The block is exhausting.",
+      "ko_orig": "두 상인 사이의 기싸움. 이웃 사이의 도둑. 허다한 날 어겨지는 약속. 참 피곤한 동네군요.",
+      "proposed": "두 상인 사이의 화해 중재. 이웃 간의 도난. 어겨진 약속. 빌딩은 사람을 지치게 합니다.",
+      "alternatives": [
+        "두 상인 사이의 중재된 평화. 이웃 간의 절도. 어겨진 약속. 이 빌딩은 사람을 지치게 만듭니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'A brokered peace(중재된 평화)'를 반대 의미인 '기싸움'으로 오역했고, '허다한 날'은 부자연스럽습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:PATROLTHEBLOCK_NEG",
+      "en": "A rival gang jumps you when you aren't looking, and delivers retribution for some unknown slight. You limp back to safe territory.",
+      "ko_orig": "당신이 한눈을 파는 사이 라이벌 갱이 뛰어와서, 당신에게 자그마한 보복을 가합니다. 당신은 안전한 구역으로 절뚝거리며 돌아옵니다.",
+      "proposed": "한눈을 판 사이 라이벌 갱이 당신을 기습해, 알 수 없는 이유로 보복을 가합니다. 당신은 안전한 구역으로 절뚝거리며 돌아옵니다.",
+      "alternatives": [
+        "한눈을 판 사이 라이벌 갱이 덮쳐, 알 수 없는 원한에 대한 보복을 가합니다. 당신은 안전한 구역으로 절뚝거리며 돌아옵니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'some unknown slight(알 수 없는 모욕/무례)'를 '자그마한'으로 오역했고, 'jumps you(기습하다)'의 의미를 살렸습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:PATROLTHEBLOCK_COMPLETE",
+      "en": "What's that, taped to the corridor wall?",
+      "ko_orig": "통로 벽에, 붙은 이게 뭐죠?",
+      "proposed": "통로 벽에 붙은 저건 뭐죠?",
+      "alternatives": [
+        "통로 벽에 붙어 있는 저건 뭐죠?"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "기존 번역의 쉼표 위치('통로 벽에, 붙은')와 어순을 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SEARCHTHEOFFICE_DESC",
+      "en": "Yannick has asked you to collect his medicine from his office, now is the only chance to find that Essen-Arp relay.",
+      "ko_orig": "야닉이 당신에게 사무실에서 약을 좀 가져다 달라고 그러네요. 중계기를 찾아낼 절호의 찬스입니다.",
+      "proposed": "야닉이 사무실에서 약을 가져다 달라고 부탁했습니다. 에센 아르프 중계기를 찾을 유일한 기회입니다.",
+      "alternatives": [
+        "야닉이 사무실에서 약을 가져다 달라고 부탁했네요. 에센 아르프 중계기를 찾을 유일한 기회입니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "mistranslation",
+        "style"
+      ],
+      "reason": "확정 용어 '에센 아르프(Essen-Arp)'가 누락되었으며, 'only chance'를 '유일한 기회'로 정확히 옮겼습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SEARCHTHEOFFICE_POS",
+      "en": "You spot the countermeasure on the drawer moments before you touch it. This has to be it, but you can't rush it.",
+      "ko_orig": "손을 대기 직전에, 당신은 거기에 보안 장치가 되어 있단 걸 알아챕니다. 여기에 있는 게 확실하지만, 서둘러서는 안됩니다.",
+      "proposed": "손을 대기 직전에, 당신은 서랍에 보안 장치가 되어 있단 걸 알아챕니다. 여기가 확실하지만, 서둘러서는 안 됩니다.",
+      "alternatives": [
+        "손을 대기 직전에, 당신은 거기에 보안 장치가 되어 있단 걸 알아챕니다. 여기가 확실하지만, 서둘러서는 안 됩니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'안됩니다' -> '안 됩니다' 띄어쓰기 오류를 교정하고 'drawer(서랍)'를 명시했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SEARCHTHEOFFICE_COMPLETE",
+      "en": "You had your chance...",
+      "ko_orig": "상황을 볼까요...",
+      "proposed": "기회는 있었는데...",
+      "alternatives": [
+        "기회는 끝났습니다...",
+        "당신의 기회는 지나갔습니다..."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'You had your chance...'와 의미가 다른 '상황을 볼까요...'를 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:WORKTHEFRONT_NEU",
+      "en": "The drink order comes in minutes after you do, and you spend the time lifting huge boxes into the back. Exhausting.",
+      "ko_orig": "술 주문이 끝도 없이 밀려 오는 와중에 뒤쪽에서 상자들을 끌고 오느라 정신이 없습니다. 지치네요.",
+      "proposed": "출근하자마자 술 배송이 도착해, 커다란 상자들을 뒤쪽으로 옮기는 데 시간을 다 보냅니다. 지치네요.",
+      "alternatives": [
+        "당신이 온 지 몇 분 만에 술 배송이 들어와, 커다란 상자들을 뒤로 옮기느라 시간을 다 씁니다. 지치네요."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'The drink order comes in minutes after you do'는 손님 주문이 밀린 게 아니라 출근 직후 술 납품/배송이 온 상황입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:WORKTHEFRONT_NEG",
+      "en": "You get put on the door, despite your protests, and end up in the middle of a fight between two drunk spacers. Ethan drags you out.",
+      "ko_orig": "당신을 사이에 두고 고성이 오가고, 말리려고 노력해보지만, 만취한 스페이서 둘의 싸움판 한가운데에 휘말리고 맙니다. 에단이 당신을 질질 끌어 빼냅니다.",
+      "proposed": "당신의 항의에도 불구하고 문지기 일을 맡게 되고, 결국 만취한 스페이서 둘의 싸움 한가운데에 휘말립니다. 에단이 당신을 끌어내 줍니다.",
+      "alternatives": [
+        "항의했지만 결국 문지기 일을 맡게 되었고, 만취한 스페이서 둘의 싸움판 한가운데에 휘말립니다. 에단이 당신을 끌어냅니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'get put on the door, despite your protests'가 전혀 다른 내용('당신을 사이에 두고 고성이 오가고, 말리려고 노력해보지만')으로 오역되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:WORKTHEFRONT_COMPLETE",
+      "en": "Ethan just got in and he's eager to talk. He pulls you into the locker room.",
+      "ko_orig": "에단이 당신을 라커 룸으로 데리고 갑니다.",
+      "proposed": "에단이 방금 들어왔고, 할 말이 많은 듯합니다. 그는 당신을 라커룸으로 데려갑니다.",
+      "alternatives": [
+        "에단이 방금 들어와 할 말이 있는 모양입니다. 그는 당신을 라커룸으로 데리고 갑니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "원문 앞 문장(\"Ethan just got in and he's eager to talk.\")이 누락되었고, '라커 룸' 띄어쓰기를 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:WORKTHEBACK_NEG",
+      "en": "An endless shift of washing up in the bleach-stinking back rooms leaves you feeling sick and exhausted. You throw up outside.",
+      "ko_orig": "희끗희끗하고 악취가 풍기는 곳에서 끝도 없이 설거지를 하다 보니, 완전히 지치고 병든 기분입니다. 당신은 밖으로 뛰쳐나옵니다.",
+      "proposed": "표백제 냄새가 진동하는 뒷방에서 끝없이 설거지를 하다 보니 속이 메스껍고 지쳐버립니다. 결국 밖에 나가 토하고 맙니다.",
+      "alternatives": [
+        "표백제 악취가 진동하는 뒷방에서 끝도 없이 설거지를 하다 보니 속이 안 좋고 지쳐버립니다. 당신은 밖으로 나가 구토합니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'bleach-stinking(표백제 냄새가 나는)'을 '희끗희끗하고'로, 'throw up outside(밖에서 토하다)'를 '밖으로 뛰쳐나옵니다'로 오역했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:WORKTHEBACK_COMPLETE",
+      "en": "Ethan just got in and he's eager to talk. He pulls you into the locker room.",
+      "ko_orig": "에단이 당신을 라커 룸으로 데리고 갑니다.",
+      "proposed": "에단이 방금 들어왔고, 할 말이 많은 듯합니다. 그는 당신을 라커룸으로 데려갑니다.",
+      "alternatives": [
+        "에단이 방금 들어와 할 말이 있는 모양입니다. 그는 당신을 라커룸으로 데리고 갑니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "typo",
+        "consistency"
+      ],
+      "reason": "원문 앞 문장(\"Ethan just got in and he's eager to talk.\")이 누락되었고, '라커 룸' 띄어쓰기를 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:GRABTHEGUN_POS",
+      "en": "When you reach the lock up there is no one there, you guess the distraction worked. You grab the gun.",
+      "ko_orig": "당신이 창고에 다다르자 거기엔 아무도 없습니다. 아마 에단이 일으킨 소동 덕이지 않을까요.",
+      "proposed": "당신이 창고에 다다르자 아무도 없습니다. 에단이 일으킨 소동 덕인 모양입니다. 당신은 총을 챙깁니다.",
+      "alternatives": [
+        "창고에 도착하자 아무도 없습니다. 소동 작전이 통한 모양입니다. 당신은 총을 챙깁니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "원문 마지막 문장('You grab the gun.')이 누락되어 보완했습니다."
+    }
+  ]
+}

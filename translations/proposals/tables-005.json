@@ -1,0 +1,222 @@
+{
+  "batch_id": "tables-005",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T14:35:30Z",
+  "items": [
+    {
+      "uid": "table:CS-TextTable:DRONEBAY_DESC",
+      "en": "Sealed Hunter nest",
+      "ko_orig": "잠겨있는 헌터 둥지",
+      "proposed": "봉쇄된 헌터 둥지",
+      "alternatives": [
+        "잠겨 있는 헌터 둥지",
+        "폐쇄된 헌터 둥지"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'잠겨있는'의 띄어쓰기 오류('잠겨 있는')가 있으며, 격리·폐쇄 맥락의 'Sealed'는 '봉쇄된'이 더 자연스럽습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:ATRIUM_DESC",
+      "en": "Sealed Hunter nest",
+      "ko_orig": "잠겨있는 헌터 둥지",
+      "proposed": "봉쇄된 헌터 둥지",
+      "alternatives": [
+        "잠겨 있는 헌터 둥지",
+        "폐쇄된 헌터 둥지"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'잠겨있는'의 띄어쓰기 오류('잠겨 있는')가 있으며, DRONEBAY_DESC와 동일하게 '봉쇄된'으로 통일합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:THEWARRENS_DESC",
+      "en": "Inside the megastructure",
+      "ko_orig": "거대 빌딩 내부",
+      "proposed": "거대 구조물 내부",
+      "alternatives": [
+        "초거대 구조물 내부"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "우주 정거장의 'megastructure'는 일반적인 '거대 빌딩'이 아니라 '거대 구조물'이 정확합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:CELISSHIP_DESC",
+      "en": "Celis Foundation administration ship",
+      "ko_orig": "셀리스 제단의 행정선",
+      "proposed": "셀리스 재단의 행정선",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "'Foundation'의 오탈자입니다. '제단'(altar)이 아니라 '재단'이 맞습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:CELISSERVERS_DESC",
+      "en": "Secure Celis data servers",
+      "ko_orig": "보안된 셀리스 데이터 서버",
+      "proposed": "보안 처리된 셀리스 데이터 서버",
+      "alternatives": [
+        "보안이 적용된 셀리스 데이터 서버",
+        "보호된 셀리스 데이터 서버"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'보안된'은 부자연스러운 표현이므로 '보안 처리된'으로 다듬었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:STARWARDVECTOR_DESC",
+      "en": "Tangled solar yacht",
+      "ko_orig": "망가진 태양열 범선",
+      "proposed": "뒤엉킨 태양열 범선",
+      "alternatives": [
+        "얽혀 있는 태양열 범선",
+        "뒤엉킨 태양광 요트"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'Tangled'는 단순히 '망가진'이 아니라 얽히고 '뒤엉킨' 뉘앙스가 원문에 더 가깝습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:WILDMARGINS_DESC",
+      "en": "Artificial wilderness",
+      "ko_orig": "거대한 미개척지",
+      "proposed": "인공 야생지",
+      "alternatives": [
+        "인공 야생 구역",
+        "인위적 야생지"
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'Artificial wilderness'를 '거대한 미개척지'로 옮긴 명백한 오역입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:AE1MAINFRAME_DESC",
+      "en": "Station's central mainframe",
+      "ko_orig": "정거장의 중앙 처리 장치",
+      "proposed": "정거장의 중앙 메인프레임",
+      "alternatives": [
+        "정거장 중앙 메인프레임"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "이름(AE1 MAINFRAME) 및 하위 항목(AEBRANCH01~03)에서 '메인프레임'을 사용하므로, CPU를 연상시키는 '중앙 처리 장치' 대신 통일합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:RIKOSGROWBEDS_DESC",
+      "en": "Secure plant nursery",
+      "ko_orig": "안전한 묘목원",
+      "proposed": "보호된 묘목원",
+      "alternatives": [
+        "보안 묘목원",
+        "안전하게 보호된 묘목원"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "이 맥락의 'Secure'는 '안전한'보다 보안/통제하에 '보호된' 의미에 가깝습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:YANNICKSWARD_DESC",
+      "en": "Lowend main block",
+      "ko_orig": "로우엔드의 메인 빌딩",
+      "proposed": "로우엔드의 중심 블록",
+      "alternatives": [
+        "로우엔드의 주요 블록",
+        "로우엔드 중심 구역"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "원문 'main block'의 구역 의미를 살리기 위해 '메인 빌딩' 대신 '중심 블록'으로 수정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:RESERVOIRS3_DESC",
+      "en": "Water storage and processing",
+      "ko_orig": "청수를 저장하고 공급하는 곳",
+      "proposed": "용수 저장 및 처리 시설",
+      "alternatives": [
+        "물을 저장하고 처리하는 곳",
+        "식수 저장 및 정수 시설"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "'processing'은 '공급'이 아니라 '처리(정수)'의 의미이며, 'Water'에 대응하는 간결한 시설 설명으로 다듬었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:CORDONOPERATIONS_DESC",
+      "en": "Quarantine administration",
+      "ko_orig": "격리 및 통제 담당",
+      "proposed": "격리 행정 본부",
+      "alternatives": [
+        "격리 관리 구역",
+        "격리 행정 시설"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "장소 설명에 '담당'(역할/인물 표현)은 어색하므로 'administration'에 맞는 장소 명칭으로 다듬었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:BRIARBASECAMP_DESC",
+      "en": "Spacer staging ground",
+      "ko_orig": "임시 거처",
+      "proposed": "스페이서들의 대기 구역",
+      "alternatives": [
+        "스페이서 집결지",
+        "스페이서들의 임시 거점"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문의 'Spacer'가 누락되었으며, 'staging ground'는 '임시 거처'보다 '대기 구역/집결지'가 정확합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:THE FLOTILLA_DESC_LONG",
+      "en": "Chaotic refugee fleet.",
+      "ko_orig": "어지러이 모인 난민선들",
+      "proposed": "어지러이 모인 난민선들.",
+      "alternatives": [
+        "무질서하게 모인 난민선들.",
+        "혼잡한 난민선단."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "consistency"
+      ],
+      "reason": "원문 및 다른 *_DESC_LONG 항목들과의 일관성을 위해 누락된 마침표를 추가했습니다."
+    }
+  ]
+}

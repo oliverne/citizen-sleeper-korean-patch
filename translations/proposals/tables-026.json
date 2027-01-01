@@ -1,0 +1,206 @@
+{
+  "batch_id": "tables-026",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T14:37:17Z",
+  "items": [
+    {
+      "uid": "table:CS-TextTable:MATSUTAKESAMPLES_DESC",
+      "en": "The rich and pungent matsutake caps are Riko's preferred subject of study, something about their \"environmental sensitivity\".",
+      "ko_orig": "감칠맛과 후추향이 나는 송이버섯은 리코의 연구에 딱 알맞은 소재입니다. '환경 민감도'가 어떻다나요?",
+      "proposed": "감칠맛과 알싸한 향이 나는 송이버섯은 리코가 가장 선호하는 연구 대상입니다. '환경 민감도'가 어떻다나요?",
+      "alternatives": [
+        "감칠맛과 진한 향이 나는 송이버섯은 리코가 가장 선호하는 연구 대상입니다. '환경 민감도'가 어떻다나요?"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 pungent(알싸한/강한 향)가 '후추향'으로 임의 번역되어 있습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:MATSUTAKESAMPLES_NEU",
+      "en": "You hand over the caps and Riko looks pleased. \"My amateur mycologist, thank you\".",
+      "ko_orig": "버섯을 건네자 리코가 상당히 기뻐하면서 농담합니다. \"고마워요. 언제 제자로 들어오지 않을래요?\"",
+      "proposed": "버섯을 건네자 리코가 기뻐합니다. \"우리 아마추어 균학자님, 고마워요.\"",
+      "alternatives": [
+        "버섯을 건네자 리코가 기뻐합니다. \"나의 아마추어 균학자님, 고마워요.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "원문 'My amateur mycologist, thank you'의 핵심 표현이 생략되고 임의의 대사('언제 제자로 들어오지 않을래요?')로 대체되어 있습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SUPPLYGIROLLES_DESC",
+      "en": "Eshe asked you to bring supplies, and fragrant, Eye-grown girolle caps seem like the perfect thing to impress her.",
+      "ko_orig": "에쉬가 보급품이든 뭐든 들고 오라고 했으니, 마땅히 생각나는 건 딱 버섯이군요. 마음에 들어하지 않을까요?",
+      "proposed": "에쉬가 보급품을 가져오라고 했으니, 엘린의 눈에서 자란 향긋한 꾀꼬리버섯이야말로 그녀에게 깊은 인상을 주기에 딱 알맞겠군요.",
+      "alternatives": [
+        "에쉬가 보급품을 가져오라고 했으니, 향긋한 아이산 꾀꼬리버섯이야말로 그녀의 마음을 사로잡기에 딱 알맞겠군요."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "mistranslation"
+      ],
+      "reason": "확정 용어 꾀꼬리버섯(girolle)이 일반 '버섯'으로 축약되었고, Eye-grown과 impress her의 뉘앙스가 생략되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:GIROLLESAMPLES_DESC",
+      "en": "The pale and delicate girolle mushrooms are more abundant than the matsutake, but Riko says they still help the process.",
+      "ko_orig": "창백한 색의 맛있는 꾀꼬리버섯은 송이버섯보다야 흔하긴 하지만, 리코의 연구에 여전히 도움이 될 겁니다.",
+      "proposed": "창백한 색의 여린 꾀꼬리버섯은 송이버섯보다 흔하지만, 리코의 말로는 여전히 연구에 도움이 된다고 합니다.",
+      "alternatives": [
+        "창백한 색의 섬세한 꾀꼬리버섯은 송이버섯보다 흔하지만, 리코는 여전히 연구에 도움이 된다고 말합니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "delicate가 '맛있는'으로 오역되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:GIROLLESAMPLES_NEU",
+      "en": "\"Beautiful!\" Riko gushes as you hand over the golden caps. You've never seen anyone so excited about mushrooms.",
+      "ko_orig": "\"좋아요!\" 당신이 건넨 귀중한 버섯에 리코가 활짝 웃어줍니다. 버섯에 이렇게 진심인 사람을 또 언제 볼까요.",
+      "proposed": "\"아름다워요!\" 당신이 황금빛 버섯을 건네자 리코가 들뜬 목소리로 말합니다. 버섯에 이렇게 신나 하는 사람은 처음 봅니다.",
+      "alternatives": [
+        "\"아름다워요!\" 당신이 황금빛 버섯을 건네자 리코가 활짝 웃습니다. 버섯에 이렇게 신나 하는 사람은 처음 봅니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'Beautiful!'과 'golden caps'가 각각 '좋아요!', '귀중한 버섯'으로 느슨하게 의역되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:INSERTSHIPMIND_DESC",
+      "en": "NEOVEND wants to be smuggled out of the dock, and to do that you'll need to provide a full shipmind ready for imprinting.",
+      "ko_orig": "네오벤드가 이제 좀 도크에서 나오고 싶어합니다. 그러려면 네오벤드가 전이할 완벽한 쉽마인드를 구해와야 하고요.",
+      "proposed": "네오벤드가 도크에서 몰래 빠져나가고 싶어합니다. 그러려면 전이할 준비가 된 완전한 쉽마인드를 구해와야 합니다.",
+      "alternatives": [
+        "네오벤드가 도크 밖으로 몰래 나가고 싶어합니다. 그러려면 전이할 준비가 된 완전한 쉽마인드를 구해와야 합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "원문 smuggled out(몰래 빠져나감)의 의미가 빠지고 '이제 좀 나오고 싶어합니다'로 완화되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:INSERTSHIPMIND_NEU",
+      "en": "You slide open the upper compartment and slot the shipmind in. The servos whirr in approval.",
+      "ko_orig": "상부 측에 쉽마인드를 꽂아넣자, 그걸 확인하고 모터가 휭 돌아가면서 소리를 냅니다.",
+      "proposed": "상부 칸을 밀어 열고 쉽마인드를 꽂아넣자, 서보 모터가 긍정하듯 윙 소리를 냅니다.",
+      "alternatives": [
+        "상부 칸을 밀어 열고 쉽마인드를 꽂아넣자, 서보가 긍정하듯 윙 돌아갑니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'상부 측에' 표현이 어색하고, slide open과 in approval의 뉘앙스가 생략되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:HACKISOLATEDNEST_DESC",
+      "en": "In the bay a whirring drone lies on its side, like a beached whale. It must be the nest, time to find an open port.",
+      "ko_orig": "해수면으로 떠밀려온 고래처럼, 구역 바닥에 드론이 윙 소리를 내며 떨어져 있습니다. 분명히 여기가 둥지입니다. 빈 포트를 찾아낼 때입니다.",
+      "proposed": "해변으로 떠밀려온 고래처럼, 구역 바닥에 드론이 윙 소리를 내며 옆으로 누워 있습니다. 분명히 여기가 둥지입니다. 빈 포트를 찾을 때입니다.",
+      "alternatives": [
+        "해변으로 떠밀려온 고래처럼, 구역 바닥에 드론이 윙 소리를 내며 옆으로 쓰러져 있습니다. 분명히 여기가 둥지입니다. 빈 포트를 찾아낼 때입니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "beached whale(해변으로 떠밀려온 고래)이 '해수면으로 떠밀려온'으로 오역되었고, lies on its side의 의미도 누락되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:HACKISOLATEDNEST_COMPLETE",
+      "en": "The drone is quiet, its belly full of cables spilled out across the floor. The nest is empty.",
+      "ko_orig": "드론은 조용합니다. 옆구리에서 흘러나온 케이블이 바닥에 흩어져 있습니다. 둥지는 텅 비워졌습니다.",
+      "proposed": "드론은 조용합니다. 옆구리에서 흘러나온 케이블이 바닥에 흩어져 있습니다. 둥지는 텅 비었습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "'텅 비워졌습니다'는 어색한 이중 피동 표현입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:HACKGLOWINGNEST_COMPLETE",
+      "en": "The atrium is only lit with the warm glow of the Bright Market now. There is nothing for you here.",
+      "ko_orig": "이제 아트리움을 미추는 건 브라이트 시장에서 새어나오는 빛뿐입니다. 여기에 당신이 할 일은 이제 아무 것도 없습니다.",
+      "proposed": "이제 아트리움을 비추는 건 브라이트 시장에서 새어 나오는 따뜻한 빛뿐입니다. 이곳에 당신이 할 일은 아무것도 없습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'미추는'은 '비추는'의 오타이며, '아무 것도' 띄어쓰기 오류와 '이제' 중복이 있습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:HACKCORENEST_DESC",
+      "en": "A huge stack of servers thrums in the dark, LEDs glittering like hundreds of eyes. Time to deal with the Hunter.",
+      "ko_orig": "방대한 서버 스택이 어둠 속에서 틱틱거리는 소리를 내고 있습니다. LED가 수백개의 눈처럼 빛납니다. 헌터와 맞설 때입니다.",
+      "proposed": "방대한 서버 스택이 어둠 속에서 웅웅거리는 소리를 내고 있습니다. LED가 수백 개의 눈처럼 빛납니다. 헌터와 맞설 때입니다.",
+      "alternatives": [
+        "거대한 서버 스택이 어둠 속에서 웅웅거리고 있습니다. LED가 수백 개의 눈처럼 빛납니다. 헌터와 맞설 때입니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "'수백개의' 띄어쓰기 오류('수백 개의')가 있으며, thrums(낮게 웅웅거림)가 '틱틱거리는'으로 부정확하게 번역되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:HACKCORENEST_NEU",
+      "en": "You slot the shipmind and wait. And wait. Nothing changes... has something gone wrong?",
+      "ko_orig": "당신은 쉽마인드를 꽂고 기다립니다. 기다립니다. 기다립니다. 어… 뭔가 잘못된 걸까요?",
+      "proposed": "당신은 쉽마인드를 꽂고 기다립니다. 또 기다립니다. 아무것도 변하지 않습니다... 뭔가 잘못된 걸까요?",
+      "alternatives": [
+        "당신은 쉽마인드를 꽂고 기다립니다. 그리고 또 기다립니다. 아무것도 변하지 않습니다... 뭔가 잘못된 걸까요?"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "원문 'Nothing changes...'가 누락되고 '어…'로 대체되어 있습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:HACKCORENEST_COMPLETE",
+      "en": "Nothing has changed... has something gone wrong?",
+      "ko_orig": "아무 것도 변한 게 없습니다… 뭔가 잘못된 걸까요?",
+      "proposed": "아무것도 변한 게 없습니다... 뭔가 잘못된 걸까요?",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'아무 것도' 띄어쓰기 오류를 '아무것도'로 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:YATAGANBUSINESS_NEU",
+      "en": "\"It seems things have got complicated for Yatagan. Here's your drug, as promised, Sleeper.\" ",
+      "ko_orig": "\"일이 참 복잡하게 흘러가는군, 그래. 여기 약속한 약일세.\"",
+      "proposed": "\"야타간 쪽 일이 참 복잡하게 흘러가는군, 그래. 여기 약속한 약일세, 슬리퍼.\"",
+      "alternatives": [
+        "\"야타간을 둘러싼 일이 복잡해진 모양이군. 여기 약속한 약일세, 슬리퍼.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문의 'Yatagan'과 호칭 'Sleeper'가 누락되었습니다."
+    }
+  ]
+}

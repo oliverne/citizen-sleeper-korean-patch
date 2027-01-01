@@ -1,0 +1,443 @@
+{
+  "batch_id": "tables-032",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T14:37:24Z",
+  "items": [
+    {
+      "uid": "table:CS-TextTable:NEST005_DESC",
+      "en": "You recognise some of the data tangled into this nest. Is this a partial log of your recent movements?",
+      "ko_orig": "무언가 데이터가 얽혀 있는데요. 당신이 이동하면서 남긴 최근 로그들입니다...",
+      "proposed": "이 둥지에 얽힌 데이터 중 일부가 낯익습니다. 당신의 최근 이동 기록 일부일까요?",
+      "alternatives": [
+        "이 둥지에 얽힌 데이터 중 일부가 낯익습니다. 최근 당신의 이동 기록 중 일부일까요?"
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 '일부가 낯익다(recognise some of the data)'가 누락되었고, 의문문('Is this a partial log...?')이 평서문으로 바뀌어 오역되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:NODE0021_DESC",
+      "en": "This personal terminal is empty apart from a single high-level encryption, locked behind access protocols.",
+      "ko_orig": "이 개인 터미널은 접근 프로토콜 너머, 단일 고차원 암호화되어 있습니다.",
+      "proposed": "이 개인 터미널은 접근 프로토콜로 잠긴 고수준 암호화 데이터 하나를 제외하면 비어 있습니다.",
+      "alternatives": [
+        "이 개인 터미널은 접근 프로토콜로 잠겨 있으며, 고수준 암호화 하나만 빼면 비어 있습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'empty apart from'의 의미가 누락되었고 '단일 고차원 암호화되어 있습니다'는 문법적으로 부자연스럽습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:NODE0102_DESC",
+      "en": "The data here is part of a cache, tucked away during the collapse. Who hid this and for what purpose?",
+      "ko_orig": "이 데이터는 붕괴 도중에 마구잡이로 쑤셔넣어 숨긴 캐시들의 일부입니다. 누가, 무슨 이유로 그랬던 걸까요?",
+      "proposed": "이 데이터는 붕괴 당시 숨겨 둔 캐시의 일부입니다. 누가, 무슨 목적으로 숨긴 걸까요?",
+      "alternatives": [
+        "이 데이터는 붕괴 당시 숨겨 둔 은닉 데이터의 일부입니다. 누가, 무슨 목적으로 숨긴 걸까요?"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'tucked away'를 '마구잡이로 쑤셔넣어 숨긴'으로 과역했고, 단수 'a cache'가 복수('캐시들')로 옮겨졌습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:CTERMINAL1_NAME",
+      "en": "COUNCILOR'S TERMINAL 01",
+      "ko_orig": "한 의원의 01 터미널",
+      "proposed": "의원의 터미널 01",
+      "alternatives": [
+        "의원 터미널 01"
+      ],
+      "confidence": "high",
+      "categories": [
+        "awkward",
+        "consistency"
+      ],
+      "reason": "'한 의원의 01 터미널'은 어순이 부자연스럽고 바로 앞 항목인 COUNCILLORSTERMINAL_NAME('의원의 터미널')과 표기가 불일치합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:CTERMINAL1_DESC",
+      "en": "This personal terminal belongs to one of the Havenage councilors debating the flotilla quarantine.",
+      "ko_orig": "여기에, 격리 조치의 합당성을 두고 토론 중인 해븐에이지 의원의 개인 터미널이 있네요.",
+      "proposed": "선단 격리를 두고 논의 중인 해븐에이지 의원 중 한 명의 개인 터미널입니다.",
+      "alternatives": [
+        "선단 격리 문제를 두고 논의 중인 해븐에이지 의원 중 한 명의 개인 터미널입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 'flotilla(선단)'가 누락되었으며 '여기에, ... 있네요.'는 테이블 설명 문체로 어색합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:FLUXNODE1_NAME",
+      "en": "FLUXED NODE",
+      "ko_orig": "흘러내린 노드",
+      "proposed": "플럭스 노드",
+      "alternatives": [
+        "플럭스화된 노드",
+        "플럭스 변이 노드"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "용어집 확정 표기(Low Flux = 플럭스 부족)에 따라 'Flux'는 '흘러내린/흐름'이 아닌 '플럭스'로 통일하는 것이 일관적입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:FLUXNODE1_NEU_OUTCOME1",
+      "en": "+ 1 FLUX DATA",
+      "ko_orig": "+ 1 흐름 데이터",
+      "proposed": "+ 1 플럭스 데이터",
+      "alternatives": [
+        "+ 1 플럭스 데이터"
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "용어집 확정 표기(Low Flux = 플럭스 부족)에 따라 '흐름'을 '플럭스'로 통일했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:FLUXNODE2_NAME",
+      "en": "FLUXED NODE",
+      "ko_orig": "흘러내린 노드",
+      "proposed": "플럭스 노드",
+      "alternatives": [
+        "플럭스화된 노드",
+        "플럭스 변이 노드"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "용어집 확정 표기(Low Flux = 플럭스 부족)에 따라 '흘러내린'을 '플럭스'로 통일했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:FLUXNODE2_DESC",
+      "en": "This node is turned inside out, its skin writhing with distorted data.",
+      "ko_orig": "이 노드는 겉과 속이 뒤틀린 채, 데이터들로 칭칭 싸여 있습니다.",
+      "proposed": "이 노드는 안팎이 뒤집힌 채, 표면에서 왜곡된 데이터가 꿈틀거리고 있습니다.",
+      "alternatives": [
+        "이 노드는 안팎이 뒤집힌 채, 왜곡된 데이터가 표면에서 꿈틀거립니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "'writhing with distorted data'에서 '왜곡된(distorted)'과 '꿈틀거리는(writhing)'의 뉘앙스가 누락되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:FLUXNODE2_NEU_OUTCOME1",
+      "en": "+ 1 FLUX DATA",
+      "ko_orig": "+ 1 흐름 데이터",
+      "proposed": "+ 1 플럭스 데이터",
+      "alternatives": [
+        "+ 1 플럭스 데이터"
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "용어집 확정 표기(Low Flux = 플럭스 부족)에 따라 '흐름'을 '플럭스'로 통일했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:FLUXNODE3_NAME",
+      "en": "FLUXED NODE",
+      "ko_orig": "흘러내린 노드",
+      "proposed": "플럭스 노드",
+      "alternatives": [
+        "플럭스화된 노드",
+        "플럭스 변이 노드"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "용어집 확정 표기(Low Flux = 플럭스 부족)에 따라 '흘러내린'을 '플럭스'로 통일했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:FLUXNODE3_DESC",
+      "en": "This node is in two places at once. It is there each time you turn.",
+      "ko_orig": "이 노드는 당신이 바라보는 곳 어디에든 존재하려는 듯 여러 위치에 동시에 나타납니다.",
+      "proposed": "이 노드는 동시에 두 곳에 존재합니다. 고개를 돌릴 때마다 그곳에 있습니다.",
+      "alternatives": [
+        "이 노드는 동시에 두 곳에 있습니다. 뒤를 돌아볼 때마다 그곳에 있습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "원문('in two places at once. It is there each time you turn.')의 간결하고 기묘한 표현에서 벗어나 '어디에든 존재하려는 듯 여러 위치에'로 과역되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:FLUXNODE3_NEU_OUTCOME1",
+      "en": "+ 1 FLUX DATA",
+      "ko_orig": "+ 1 흐름 데이터",
+      "proposed": "+ 1 플럭스 데이터",
+      "alternatives": [
+        "+ 1 플럭스 데이터"
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "용어집 확정 표기(Low Flux = 플럭스 부족)에 따라 '흐름'을 '플럭스'로 통일했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:FLUXNODE4_NAME",
+      "en": "FLUXED NODE",
+      "ko_orig": "흘러내린 노드",
+      "proposed": "플럭스 노드",
+      "alternatives": [
+        "플럭스화된 노드",
+        "플럭스 변이 노드"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "용어집 확정 표기(Low Flux = 플럭스 부족)에 따라 '흘러내린'을 '플럭스'로 통일했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:FLUXNODE4_DESC",
+      "en": "This node beats like a heart, the effect is unsettling.",
+      "ko_orig": "이 노드는 심장이 뛰듯, 불안정하게 고동칩니다.",
+      "proposed": "이 노드는 심장처럼 고동칩니다. 불길한 느낌입니다.",
+      "alternatives": [
+        "이 노드는 심장처럼 고동치며, 그 움직임은 불길합니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'unsettling(불길한, 불안감을 주는)'을 '불안정하게(unstable)'로 오역했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:FLUXNODE4_NEU_OUTCOME1",
+      "en": "+ 1 FLUX DATA",
+      "ko_orig": "+ 1 흐름 데이터",
+      "proposed": "+ 1 플럭스 데이터",
+      "alternatives": [
+        "+ 1 플럭스 데이터"
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "용어집 확정 표기(Low Flux = 플럭스 부족)에 따라 '흐름'을 '플럭스'로 통일했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:C_BACKINBUSINESS_DESC",
+      "en": "Every salvager knows they are always just one lucky haul away from their next payday.",
+      "ko_orig": "모든 인양꾼들은 한탕 거하게 잡을 만한 것들이 눈만 크게 뜨면 어디든 숨어 있단 걸 알고 있습니다.",
+      "proposed": "모든 인양꾼은 운 좋은 한탕 한 번이면 곧 다음 보수를 손에 넣을 수 있다는 걸 압니다.",
+      "alternatives": [
+        "모든 인양꾼은 다음 보수날이 언제든 운 좋은 수확 한 번 차이임을 알고 있습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'always just one lucky haul away from their next payday'의 의미(운 좋은 수확 한 번이면 곧 다음 보수를 받는다)를 '눈만 크게 뜨면 어디든 숨어 있다'로 오역했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:C_ADEBTCALLEDIN_NAME",
+      "en": "A DEBT CALLED IN",
+      "ko_orig": "채무 불이행",
+      "proposed": "빚 독촉",
+      "alternatives": [
+        "상환 요구",
+        "돌아온 빚"
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'A debt called in'은 채무 상환을 요구받는 상황을 뜻하며, '채무 불이행(default)'은 오역입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:C_ADEBTCALLEDIN_DESC",
+      "en": "Dragos is tied-up in something ugly, and if he misses a payment or two things could get nasty.",
+      "ko_orig": "드라고스는 무언가 고약한 일에 얽매여 있는 듯합니다. 그가 제 때 돈을 내지 못하면 영 좋지 않은 일이 일어날 것 같습니다.",
+      "proposed": "드라고스는 무언가 고약한 일에 얽혀 있는 듯합니다. 그가 제때 돈을 내지 못하면 영 좋지 않은 일이 일어날 것 같습니다.",
+      "alternatives": [
+        "드라고스는 무언가 고약한 일에 얽매여 있는 듯합니다. 그가 제때 돈을 내지 못하면 영 좋지 않은 일이 일어날 것 같습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'제 때'는 붙여 쓰는 '제때'가 맞으며, 'tied-up'도 '얽혀'가 더 자연스럽습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:C_FLUXDECODING2_NAME",
+      "en": "FLUX DECODING",
+      "ko_orig": "흐름 해독",
+      "proposed": "플럭스 해독",
+      "alternatives": [
+        "플럭스 복호화"
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "용어집 확정 표기(Low Flux = 플럭스 부족)에 따라 '흐름'을 '플럭스'로 통일했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:C_FLUXDECODING2_DESC",
+      "en": "This chunk of data seems to be tracking all intrusions, meaning Peake has to be very careful when trying to access it.",
+      "ko_orig": "이 데이터들은 외부에서의 간섭에 아주 민감하게 반응하는 것처럼 보입니다. 피크가 한층 더 신중하게 작업해야 하겠죠.",
+      "proposed": "이 데이터 덩어리는 모든 침입을 추적하는 듯합니다. 피크가 접근할 때 매우 신중해야 할 겁니다.",
+      "alternatives": [
+        "이 데이터는 모든 침입을 추적하고 있는 듯합니다. 피크가 접근할 때 매우 조심해야 할 겁니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'tracking all intrusions(모든 침입을 추적)'의 구체적인 의미가 '외부에서의 간섭에 민감하게 반응'으로 뭉개졌습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:C_FLUXDECODING3_NAME",
+      "en": "FLUX DECODING",
+      "ko_orig": "흐름 해독",
+      "proposed": "플럭스 해독",
+      "alternatives": [
+        "플럭스 복호화"
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "용어집 확정 표기(Low Flux = 플럭스 부족)에 따라 '흐름'을 '플럭스'로 통일했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:C_FLUXDECODING3_DESC",
+      "en": "Peake picks at this data as if it was a tangle of knotted string, each layer uncovering another beneath it.",
+      "ko_orig": "배배 꼬인 덩굴을 풀듯이 피크가 데이터를 하나씩 들어냅니다. 그 아래 숨은 것이 점점 보이기 시작합니다.",
+      "proposed": "피크가 매듭지어 엉킨 실타래를 풀듯 이 데이터를 파헤칩니다. 한 겹을 벗겨 낼 때마다 그 아래 또 다른 층이 드러납니다.",
+      "alternatives": [
+        "피크가 매듭지어 엉킨 실타래를 풀듯 이 데이터를 들춰냅니다. 한 겹마다 그 아래 또 다른 층이 드러납니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'tangle of knotted string(매듭진 실타래)'을 '덩굴'로 바꾸었고 '들어냅니다(통째로 들어 옮기다)'는 문맥상 어색합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DELIVERFLUXDATA3_NAME",
+      "en": "DELIVER FLUX DATA",
+      "ko_orig": "흐름 데이터 전달",
+      "proposed": "플럭스 데이터 전달",
+      "alternatives": [
+        "플럭스 데이터 배당"
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "용어집 확정 표기(Low Flux = 플럭스 부족)에 따라 '흐름'을 '플럭스'로 통일했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DELIVERFLUXDATA3_DESC",
+      "en": "Peake has identified another flux node, this time in the Hub. Extract the data and deliver it.",
+      "ko_orig": "피크가 또 다른 흘러내린 노드를 찾아냈습니다. 이번엔 허브군요. 데이터를 추출해서 가져다줍시다.",
+      "proposed": "피크가 또 다른 플럭스 노드를 찾아냈습니다. 이번엔 허브군요. 데이터를 추출해서 가져다줍시다.",
+      "alternatives": [
+        "피크가 또 다른 플럭스 노드를 찾아냈습니다. 이번엔 허브군요. 데이터를 추출해서 가져다주세요."
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "용어집 확정 표기(Low Flux = 플럭스 부족)에 따라 '흘러내린'을 '플럭스'로 통일했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DELIVERFLUXDATA3_NEU",
+      "en": "Peake receives the data on his slate and begins work decoding it immmediately.",
+      "ko_orig": "피크가 데이터를 받아 그걸 태블릿으로 전송하고 바로 해독하기 시작합니다.",
+      "proposed": "피크가 태블릿으로 데이터를 받자마자 해독 작업을 시작합니다.",
+      "alternatives": [
+        "피크가 태블릿으로 데이터를 받아 즉시 해독 작업을 시작합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문은 태블릿으로 데이터를 직접 받는 것이므로 '받아 그걸 태블릿으로 전송하고'는 불필요한 중복이자 어색한 표현입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DELIVERFLUXDATA3_COMPLETE",
+      "en": "Peake receives the data on his slate and begins work decoding it immmediately.",
+      "ko_orig": "피크가 데이터를 받아 그걸 태블릿으로 전송하고 바로 해독하기 시작합니다.",
+      "proposed": "피크가 태블릿으로 데이터를 받자마자 해독 작업을 시작합니다.",
+      "alternatives": [
+        "피크가 태블릿으로 데이터를 받아 즉시 해독 작업을 시작합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문은 태블릿으로 데이터를 직접 받는 것이므로 '받아 그걸 태블릿으로 전송하고'는 불필요한 중복이자 어색한 표현입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DELIVERFLUXDATA3_NEU_OUTCOME1",
+      "en": "FLUX DATA DELIVERED",
+      "ko_orig": "흐름 데이터 전달됨",
+      "proposed": "플럭스 데이터 전달됨",
+      "alternatives": [
+        "플럭스 데이터 전달 완료"
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "용어집 확정 표기(Low Flux = 플럭스 부족)에 따라 '흐름'을 '플럭스'로 통일했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DELIVERFLUXDATA3_NEU_OUTCOME2",
+      "en": "- 1 FLUX DATA",
+      "ko_orig": "- 1 흐름 데이터",
+      "proposed": "- 1 플럭스 데이터",
+      "alternatives": [
+        "- 1 플럭스 데이터"
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "용어집 확정 표기(Low Flux = 플럭스 부족)에 따라 '흐름'을 '플럭스'로 통일했습니다."
+    }
+  ]
+}

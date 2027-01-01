@@ -1,0 +1,249 @@
+{
+  "batch_id": "tables-016",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T14:36:11Z",
+  "items": [
+    {
+      "uid": "table:CS-TextTable:FORAGEFORFUNGUS_POS",
+      "en": "Deep in a vent core you find the amber caps of girolles. In this micro-ecosystem they are protected from other, stranger growths.",
+      "ko_orig": "메인 환기구 깊은 곳에서 당신은 호박색의 꾀꼬리버섯을 찾아냅니다. 외부로부터 보호된 이 작은 생태계라.",
+      "proposed": "메인 환기구 깊은 곳에서 당신은 호박색 꾀꼬리버섯 갓을 찾아냅니다. 이 작은 생태계 덕분에 다른 기이한 버섯들로부터 보호받고 있군요.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 'protected from other, stranger growths' 의미가 누락되었고, 기존 문장 끝('작은 생태계라.')이 어색하게 끊어져 있음."
+    },
+    {
+      "uid": "table:CS-TextTable:CLEAROVERGROWTH_POS",
+      "en": "Layers and layers of rotten mulch come away from the corroded metal, and among it, pale and delicate, you find a bird's skull.",
+      "ko_orig": "녹슨 바닥 위로 수도 없이 겹겹이 깔린 뿌리덮개가 계속 나옵니다. 당신은 그 중에서 가냘픈, 작디 작은 새의 유골을 발견합니다.",
+      "proposed": "녹슨 금속 위에서 썩어 버린 멀치 층이 겹겹이 벗겨지고, 그 안에서 창백하고 가냘픈 새의 두개골을 발견합니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'bird's skull'을 '유골'로 옮긴 표현과 'corroded metal'→'바닥' 의역을 원문에 가깝게 바로잡고, '작디 작은'의 띄어쓰기 오류를 정리함. 아래 항목과 일관되게 '멀치'로 통일함."
+    },
+    {
+      "uid": "table:CS-TextTable:CLEAROVERGROWTH_NEU",
+      "en": "You struggle with dried vines and creepers, entwined around the structure of the dome, threatening to vent the garden into space.",
+      "ko_orig": "건물의 벽면을 끝도 없이 타고 오르는 덩굴들이 환기구를 막을 지경입니다. 당신은 있는 힘을 다해 그것들을 떼어냅니다.",
+      "proposed": "돔 구조물을 휘감아 정원을 우주로 노출시킬 듯한 마른 덩굴과 씨름합니다. 당신은 있는 힘을 다해 그것들을 떼어냅니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'threatening to vent the garden into space'(정원의 공기를 우주로 빠져나가게 만들 위험이 있음)를 '환기구를 막을 지경'으로 반대로 오역함."
+    },
+    {
+      "uid": "table:CS-TextTable:CLEAROVERGROWTH_NEG",
+      "en": "The layers of growth are overwhelming, and the stench of the rot distressing. You do what you can for now.",
+      "ko_orig": "하늘 높은 줄 모르고 자란 식물들, 뿌리가 풍기는 악취에 너무나도 괴롭습니다. 하다 보면 끝나긴 하는 거겠죠...",
+      "proposed": "무성하게 자란 식물들이 압도적이고, 썩어가는 악취에 괴롭습니다. 당장은 할 수 있는 만큼만 해 둡니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'the stench of the rot'(부패 악취)를 '뿌리가 풍기는 악취'로 오역했고, 'You do what you can for now.'의 의미도 원문과 다르게 의역됨."
+    },
+    {
+      "uid": "table:CS-TextTable:WORKTHECANTEEN_NEG",
+      "en": "You struggle to keep up with the demand, but another newcomer helps you along, and you both make it to the end of service.",
+      "ko_orig": "당신은 주문을 따라가려고 최대한 애를 쓰지만, 결국 다른 신입이 당신을 도와줘야 했습니다. 그래도 함께 어찌저찌 마무리짓는 데에는 성공합니다.",
+      "proposed": "당신은 주문을 따라가려고 최대한 애를 쓰지만, 결국 다른 신입이 당신을 도와줘야 했습니다. 그래도 함께 어찌저찌 마무리 짓는 데에는 성공합니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'마무리짓는' → '마무리 짓는' 띄어쓰기 교정."
+    },
+    {
+      "uid": "table:CS-TextTable:WORKTHECANTEEN_COMPLETE",
+      "en": "It seems that someone from Hypha wants to speak with you.",
+      "ko_orig": "하이파의 누군가가 당신과 대화하고 싶어하는 듯 합니다.",
+      "proposed": "하이파의 누군가가 당신과 대화하고 싶어 하는 듯합니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'싶어하는 듯 합니다.' → '싶어 하는 듯합니다.' 띄어쓰기 교정."
+    },
+    {
+      "uid": "table:CS-TextTable:WORKTHEGROWBEDS_COMPLETE",
+      "en": "It seems that someone from Hypha wants to speak with you.",
+      "ko_orig": "하이파의 누군가가 당신과 대화하고 싶어하는 듯 합니다.",
+      "proposed": "하이파의 누군가가 당신과 대화하고 싶어 하는 듯합니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'싶어하는 듯 합니다.' → '싶어 하는 듯합니다.' 띄어쓰기 교정."
+    },
+    {
+      "uid": "table:CS-TextTable:WORKASSIGNMENT_DESC",
+      "en": "Commune members are expected to turn up for work assignment, and in return their needs will be met. All are treated equally.",
+      "ko_orig": "하이파는 작업을 배정하는 시간을 가지려 합니다. 모두의 희망 사항은 공정하고 균등하게 대우될 것입니다.",
+      "proposed": "공동체 구성원들은 작업 배정에 참여해야 하며, 그 대가로 필요한 것들을 제공받습니다. 모두 공정하고 균등하게 대우받습니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'in return their needs will be met'(그 대가로 필요한 것들이 충족된다)를 '모두의 희망 사항은'으로 부정확하게 옮긴 부분을 수정함."
+    },
+    {
+      "uid": "table:CS-TextTable:WORKASSIGNMENT_NEU",
+      "en": "You are assigned work in the canteen, feeding others, the work is hard but you enjoy sharing the effort with the other members.",
+      "ko_orig": "당신은 식당에 배정되었습니다. 일은 좀 힘들지만, 그래도 모두와 함께 땀흘려 노력하는 건 제법 즐거우니까요.",
+      "proposed": "당신은 식당에 배정되었습니다. 일은 좀 힘들지만, 그래도 모두와 함께 땀 흘려 노력하는 건 제법 즐거우니까요.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'땀흘려' → '땀 흘려' 띄어쓰기 교정."
+    },
+    {
+      "uid": "table:CS-TextTable:WORKASSIGNMENT_COMPLETE",
+      "en": "The work assignment sheets are full, you'll have to come back another time.",
+      "ko_orig": "이제 작업 배정은 끝났습니다. 다음 번에 다시 와야겠습니다.",
+      "proposed": "이제 작업 배정은 끝났습니다. 다음번에 다시 와야겠습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'다음 번' → '다음번' 붙여쓰기 교정."
+    },
+    {
+      "uid": "table:CS-TextTable:HARVESTMUSHROOMS_POS",
+      "en": "You carefully pick out the best developed caps from the mulch, especially fascinated by the aroma of the clublike bodies you discover.",
+      "ko_orig": "당신은 특히 잘 자란 것들을 신중하게 골라 뽑습니다. 그 중에 몽둥이 모양 버섯의 향이 특히 환상적이네요.",
+      "proposed": "당신은 잘 자란 버섯 갓들을 신중하게 골라 뽑습니다. 그중에서도 몽둥이 모양 버섯의 향이 특히 환상적이네요.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'그 중에' 띄어쓰기 교정 및 '특히' 중복 표현을 자연스럽게 다듬음."
+    },
+    {
+      "uid": "table:CS-TextTable:HARVESTMUSHROOMS_NEU",
+      "en": "You select a set of healthy, large caps. The smell is rich and complex, and it reminds you of some of the best meals you've consumed on the Eye.",
+      "ko_orig": "당신은 크고 잘 자란 버섯들을 고릅니다. 풍부하고 다채로운 향이 여태껏 당신이 눈에서 먹었던 최고의 식사들을 떠오르게 합니다.",
+      "proposed": "당신은 크고 잘 자란 버섯들을 고릅니다. 풍부하고 다채로운 향이 여태껏 당신이 아이에서 먹었던 최고의 식사들을 떠오르게 합니다.",
+      "alternatives": [
+        "당신은 크고 잘 자란 버섯들을 고릅니다. 풍부하고 다채로운 향이 여태껏 당신이 엘린의 눈에서 먹었던 최고의 식사들을 떠오르게 합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "용어집 기준('Erlin's Eye / The Eye' → '엘린의 눈 / 아이')에 맞춰 '눈에서'를 '아이에서'로 통일함."
+    },
+    {
+      "uid": "table:CS-TextTable:HARVESTMUSHROOMS_NEG",
+      "en": "You stumble and crush a cluster of mushrooms into the dirt. You salvage some of the pale caps, but curse your own clumsiness.",
+      "ko_orig": "당신은 그만 넘어져 진창에 구르고 맙니다. 스스로에게 비난을 퍼부으며, 당신은 겨우 파리한 버섯 몇 개만 주워 나옵니다.",
+      "proposed": "당신은 그만 발이 걸려 버섯 무리를 흙바닥에 짓뭉개고 맙니다. 스스로를 탓하며, 겨우 창백한 버섯 갓 몇 개만 건져 냅니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'crush a cluster of mushrooms into the dirt'(버섯 무리를 흙에 짓뭉개다)를 '진창에 구르고'로 오역함."
+    },
+    {
+      "uid": "table:CS-TextTable:HARVESTMUSHROOMS_POS_OUTCOME1",
+      "en": "+ 2 RANDOM RARE MUSHROOMS",
+      "ko_orig": "+ 2 무작위 희귀한 버섯",
+      "proposed": "+ 2 무작위 희귀 버섯",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "ui_length",
+        "style"
+      ],
+      "reason": "UI 라벨 간결화를 위해 '희귀한'을 '희귀'로 축약함."
+    },
+    {
+      "uid": "table:CS-TextTable:COLLECTSPORES_NEG",
+      "en": "The mushrooms lead you deep into the rim, beyond sunlight, where moist dells glitter with strange growths. You barely make it back out.",
+      "ko_orig": "버섯을 따라 빙빙 돌다보니, 더 이상 빛도 안 들고, 습기가 가득한 데다 이상한 관목들이 반짝이는 골짜기에 다다릅니다. 당신은 가까스로 빠져나옵니다.",
+      "proposed": "버섯을 따라 빙빙 돌다 보니, 더 이상 빛도 안 들고, 습기가 가득한 데다 이상한 관목들이 반짝이는 골짜기에 다다릅니다. 당신은 가까스로 빠져나옵니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'돌다보니' → '돌다 보니' 띄어쓰기 교정."
+    },
+    {
+      "uid": "table:CS-TextTable:COLLECTSPORES_COMPLETE",
+      "en": "Something has changed, passages closed, lights shorted-out. The groves scare you on cycles like this.",
+      "ko_orig": "뭔가 바뀌었습니다, 통로는 닫히고, 불빛은 꺼졌습니다. 이번 사이클은 안되겠군요.",
+      "proposed": "뭔가 바뀌었습니다. 통로는 닫히고 불빛은 꺼졌습니다. 이런 사이클에는 배양실이 두렵습니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'The groves scare you on cycles like this.'의 의미가 누락되어 있었고, '안되겠군요'의 띄어쓰기 오류를 교정함."
+    },
+    {
+      "uid": "table:CS-TextTable:GATHERSCRAP_DESC",
+      "en": "Out here, at the edge of the habitable parts of the Eye, everything is scrap. The trick is finding components that are still usable, and staying safe.",
+      "ko_orig": "눈에서도 거주 구역에서 완전히 벗어난 이곳은 사방이 고철 천지입니다. 안전하게, 그러면서도 쓸만한 걸 찾는 게 관건입니다.",
+      "proposed": "아이의 거주 구역 끝자락인 이곳은 사방이 고철 천지입니다. 안전을 지키면서도 쓸 만한 부품을 찾는 게 관건입니다.",
+      "alternatives": [
+        "아이에서도 거주 구역에서 완전히 벗어난 이곳은 사방이 고철 천지입니다. 안전하게, 그러면서도 쓸 만한 걸 찾는 게 관건입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "typo"
+      ],
+      "reason": "용어집 기준('The Eye' → '아이')에 맞춰 '눈에서도'를 수정하고, '쓸만한' → '쓸 만한' 띄어쓰기 및 원문의 'edge of the habitable parts', 'components' 의미를 반영함."
+    },
+    {
+      "uid": "table:CS-TextTable:GATHERSCRAP_POS",
+      "en": "In an old docking bay you find a locker corroded shut. You crack it open, and the components inside are in perfect condition. ",
+      "ko_orig": "낡은 도크에서 당신은 녹슬어 잠긴 라커를 찾아냅니다. 문을 부수자, 상태가 괜찮은 부품들이 들어 있습니다.",
+      "proposed": "낡은 도크에서 당신은 녹슬어 잠긴 라커를 찾아냅니다. 문을 부수자, 안에 완벽한 상태의 부품들이 들어 있습니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'in perfect condition'을 '상태가 괜찮은'으로 약하게 옮긴 부분을 원문에 맞게 교정함."
+    },
+    {
+      "uid": "table:CS-TextTable:GATHERSCRAP_NEG",
+      "en": "You crack open a door and are greeted by the expanse of stars and the cold of space. You just about manage to cling onto the Eye.",
+      "ko_orig": "문을 부수자, 무수한 별과 싸늘한 우주가 당신을 반깁니다. 당신은 간신히 다시 안전한 곳으로 돌아옵니다.",
+      "proposed": "문을 부수자, 무수한 별과 싸늘한 우주가 당신을 반깁니다. 당신은 간신히 아이에 매달려 버팁니다.",
+      "alternatives": [
+        "문을 부수자, 무수한 별과 싸늘한 우주가 당신을 반깁니다. 당신은 간신히 아이를 붙잡고 버팁니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "'cling onto the Eye'(아이에 간신히 매달리다)를 '안전한 곳으로 돌아옵니다'로 의역한 부분을 바로잡고, 용어집에 맞춰 '아이'로 표기함."
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "batch_id": "tables-017",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T14:36:49Z",
+  "items": [
+    {
+      "uid": "table:CS-TextTable:FREIGHTOPERATOR_NAME",
+      "en": "FREIGHT OPERATOR",
+      "ko_orig": "화물 조종사",
+      "proposed": "화물 오퍼레이터",
+      "alternatives": [
+        "화물 관리자",
+        "화물 운송 오퍼레이터"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "자동화된 화물 운송 시스템을 운영하는 업무이므로 '조종사'는 부정확하며, 확정 용어 '오퍼레이터'로 통일하는 것이 적절함."
+    },
+    {
+      "uid": "table:CS-TextTable:FREIGHTOPERATOR_DESC",
+      "en": "Midline runs automated freight down from the Free Spoke. They need skilled operators, and you don't have to lift a single crate.",
+      "ko_orig": "미드라인은 자유의 첨탑 아래로 향하는 자동화된 화물 운송 시스템을 운영합니다. 그래서 숙련된 관리자가 필요하다는데요, 이거라면 당신 손으로는 상자 하나조차 들어올릴 필요가 없는 일이군요?",
+      "proposed": "미드라인은 자유의 첨탑에서 내려오는 자동화된 화물 운송 시스템을 운영합니다. 숙련된 오퍼레이터가 필요하다는데, 상자 하나 들어 올릴 필요가 없는 일이군요.",
+      "alternatives": [
+        "미드라인은 자유의 첨탑에서 내려오는 자동화된 화물 운송 시스템을 운영합니다. 숙련된 오퍼레이터가 필요하다는데, 상자 하나 직접 들어 올릴 필요가 없는 일이군요."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward",
+        "consistency"
+      ],
+      "reason": "'down from the Free Spoke'는 첨탑 아래로 향하는 것이 아니라 첨탑에서 내려오는 방향이며, 'operators'를 항목명과 맞춰 '오퍼레이터'로 통일하고 '들어 올릴' 띄어쓰기를 교정함."
+    },
+    {
+      "uid": "table:CS-TextTable:FREIGHTOPERATOR_NEU",
+      "en": "Midline's freight systems are a nightmare of stats, raw code and manifests. You just about manage to meet your quota.",
+      "ko_orig": "악몽이나 다름없군요. 통계 자료, 미가공 코드와 매니페스트들에 파묻혀, 당신은 겨우 제 몫만 해냅니다.",
+      "proposed": "미드라인의 화물 시스템은 통계 자료와 미가공 코드, 화물 목록이 뒤엉킨 악몽이나 다름없습니다. 당신은 겨우 할당량을 채우는 데 그칩니다.",
+      "alternatives": [
+        "미드라인의 화물 시스템은 통계와 미가공 코드, 매니페스트가 뒤엉킨 악몽이나 다름없습니다. 당신은 겨우 할당량을 채웁니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "원문의 주어('Midline's freight systems')가 누락되어 문맥이 흐리고, 'quota'는 '제 몫'보다 '할당량'이 명확하며, '매니페스트들'은 '화물 목록'이 자연스러움."
+    },
+    {
+      "uid": "table:CS-TextTable:FREIGHTOPERATOR_NEG",
+      "en": "You get lost in the tangled systems, clogging up supply chains as you do. The payout is barely worth the effort.",
+      "ko_orig": "당신은 복잡한 시스템 사이에서 씨름하다가 공급망을 틀어막고 맙니다. 보수는 눈꼽만하겠네요.",
+      "proposed": "당신은 복잡한 시스템 사이에서 씨름하다가 공급망을 틀어막고 맙니다. 보수는 눈곱만하겠네요.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "맞춤법 오타('눈꼽' -> '눈곱') 교정."
+    },
+    {
+      "uid": "table:CS-TextTable:FREIGHTOPERATOR_COMPLETE",
+      "en": "Midline aren't looking for any operators right now. Not until they've tightened security.",
+      "ko_orig": "지금은 관리자가 필요하지 않다는군요. 보안을 강화하는 게 우선이라고요.",
+      "proposed": "지금은 오퍼레이터가 필요하지 않다는군요. 보안을 강화하기 전까지는요.",
+      "alternatives": [
+        "지금은 미드라인에서 오퍼레이터를 구하지 않는다는군요. 보안을 강화하기 전까지는요."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "FREIGHTOPERATOR_NAME/DESC의 '오퍼레이터' 표기와 일관성 유지 및 'Not until they've tightened security'의 뉘앙스 보존."
+    },
+    {
+      "uid": "table:CS-TextTable:STEALASHIPMENT_NEG",
+      "en": "As you rewrite the package destination you trigger an alarm. Security catches you before you are out of the control booth. You won't be back.",
+      "ko_orig": "배송지를 다시 설정하다가 당신은 알람을 작동시키고 맙니다. 컨트롤 부스에서 도망치려던 당신의 덜미를 경비가 낚아챕니다. 당신은 쫓겨나고 맙니다.",
+      "proposed": "배송지를 다시 설정하다가 알람을 작동시키고 맙니다. 컨트롤 부스에서 빠져나가기도 전에 경비가 당신의 덜미를 낚아챕니다. 이제 다시는 돌아올 수 없겠군요.",
+      "alternatives": [
+        "배송지를 다시 설정하다가 알람을 작동시키고 맙니다. 제어 부스에서 빠져나가기도 전에 경비에게 붙잡혔습니다. 이제 다시는 돌아올 수 없을 겁니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "awkward"
+      ],
+      "reason": "원 번역의 '~고 맙니다' 중복을 해소하고 'You won't be back'의 의미를 더 정확히 전달함."
+    },
+    {
+      "uid": "table:CS-TextTable:WARRENHUNT_NEU",
+      "en": "The dark of the Warrens is exhausting, with little sense of direction. It is like crawling through a sleeping creature's veins.",
+      "ko_orig": "미궁의 어둠은 지치고, 방향감을 상실시킵니다. 잠자는 용의 끝없는 정맥 안을 기어다니는 기분입니다.",
+      "proposed": "미궁의 어둠은 사람을 지치게 하고, 방향감마저 잃게 만듭니다. 마치 잠든 생물의 혈관 속을 기어다니는 기분입니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'a sleeping creature's veins'를 '잠자는 용의 끝없는 정맥'으로 오역(없는 단어 추가)했으며, '어둠은 지치고'도 비문에 가까움."
+    },
+    {
+      "uid": "table:CS-TextTable:WARRENHUNT_NEG",
+      "en": "You tumble down a short shaft into a stinking puddle, your shouts of frustration bouncing off the metal walls.",
+      "ko_orig": "당신은 짧은 샤프트에 걸려 냄새나는 진창에 넘어지고 맙니다. 좌절에 빠져 소리쳐 보지만, 강철 벽만이 비웃듯 그 소리를 되돌려줍니다.",
+      "proposed": "당신은 짧은 샤프트 아래로 굴러떨어져 악취 나는 웅덩이에 처박히고 맙니다. 좌절감에 소리쳐 보지만, 금속 벽에 부딪혀 메아리칠 뿐입니다.",
+      "alternatives": [
+        "당신은 짧은 샤프트 아래로 굴러떨어져 냄새나는 진창에 처박히고 맙니다. 좌절감에 소리쳐 보지만, 강철 벽에 부딪혀 메아리칠 뿐입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "'tumble down a short shaft'는 샤프트에 걸려 넘어진 것이 아니라 샤프트 아래로 굴러떨어진 것이며, 'stinking puddle'은 '악취 나는 웅덩이'가 정확함."
+    },
+    {
+      "uid": "table:CS-TextTable:WARRENTRACKING_POS",
+      "en": "You see it, a starburst of data, segments and strings haphazardly angled, emanating from below. Now to find the path down.",
+      "ko_orig": "당신은 아래쪽에서, 무수한 각도로 파편을 내뿜는, 데이터가 폭발하는 모습을 발견합니다. 내려갈 길을 찾을 때입니다.",
+      "proposed": "아래쪽에서 데이터가 폭발하듯 뿜어져 나오는 것이 보입니다. 파편과 문자열이 제멋대로 꺾여 뻗어 나갑니다. 이제 내려갈 길을 찾을 때입니다.",
+      "alternatives": [
+        "아래쪽에서 제멋대로 각도를 이룬 파편과 문자열이 데이터 폭발처럼 뿜어져 나옵니다. 이제 내려갈 길을 찾을 때입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "원 번역의 쉼표 나열과 어색한 수식 구조를 자연스러운 한국어 문장으로 분리·정리함."
+    },
+    {
+      "uid": "table:CS-TextTable:WARRENTRACKING_NEG",
+      "en": "The moment you close your eyes Hunter is there. You fight your way through its threads, and only just escape. Never again.",
+      "ko_orig": "눈을 감자 헌터가 코앞에 있었습니다. 당신은 달려드는 스레드들을 헤치고, 간신히 탈출하는 데에만 급급합니다. 다시는 하지 말죠.",
+      "proposed": "눈을 감는 순간 헌터가 코앞에 나타납니다. 당신은 얽혀 드는 스레드를 헤치고 간신히 빠져나옵니다. 다시는 하지 말죠.",
+      "alternatives": [
+        "눈을 감자마자 헌터가 코앞에 있었습니다. 얽혀 드는 스레드를 헤치고 간신히 빠져나왔습니다. 다시는 하지 말죠."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "'only just escape'를 '탈출하는 데에만 급급합니다'로 옮겨 의미가 어색함. 간신히 빠져나왔음을 자연스럽게 표현함."
+    },
+    {
+      "uid": "table:CS-TextTable:HAGGLEOVERPRICES_POS",
+      "en": "You are firm but friendly, and eventually the merchants relent. They'll lower the price but only for you.",
+      "ko_orig": "당신은 협조적이면서도 확고한 자세를 이어나가고, 상인들은 결국 뜻을 굽히고 맙니다. 그들은 당신에게만 가격을 낮춰주겠답니다.",
+      "proposed": "당신은 친근하면서도 확고한 자세를 유지했고, 결국 상인들도 누그러집니다. 당신에게만 가격을 낮춰 주겠다고 합니다.",
+      "alternatives": [
+        "당신은 친근하면서도 확고한 태도를 보였고, 상인들은 결국 한발 물러섭니다. 당신에게만 가격을 낮춰 주겠다고 합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "긍정적 결과인데 부정적 뉘앙스의 '~고 맙니다'('굽히고 맙니다')를 사용했고, 'friendly'는 '협조적인'보다 '친근한'이 자연스러움."
+    },
+    {
+      "uid": "table:CS-TextTable:HAGGLEOVERPRICES_NEG",
+      "en": "You call out the merchants and they react angrily. They won't be selling you anything this visit.",
+      "ko_orig": "당신은 그냥 넌지시 물어봤을 뿐인데, 상인들이 길길이 날뜁니다. 이번 동안은 아무 것도 팔지 않겠다고 엄포를 놓습니다.",
+      "proposed": "당신이 상인들을 따지고 들자 그들은 발끈합니다. 이번 방문 동안은 아무것도 팔지 않겠다고 합니다.",
+      "alternatives": [
+        "당신이 상인들에게 따지자 그들은 화를 냅니다. 이번 방문 동안은 아무것도 팔지 않겠다고 합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "typo",
+        "awkward"
+      ],
+      "reason": "'call out the merchants'를 '넌지시 물어봤을 뿐인데'로 약화·오역했으며, '아무 것도' 띄어쓰기 오류('아무것도') 및 '이번 동안은' 어색한 표현을 수정함."
+    },
+    {
+      "uid": "table:CS-TextTable:EXTRACTCELISDATA_NEG",
+      "en": "You grab the data but the alarms sound, you fight your way free, and take a few hits on the way.",
+      "ko_orig": "당신은 데이터를 찾아내지만 알람이 울리기 시작합니다. 빠져나가는 데는 성공했지만, 여기저기를 좀 두들겨맞고 맙니다.",
+      "proposed": "당신은 데이터를 챙기지만 알람이 울리기 시작합니다. 빠져나가는 데는 성공했지만, 여기저기를 좀 두들겨 맞고 맙니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류('두들겨맞고' -> '두들겨 맞고') 교정 및 'grab' 뉘앙스 자연화."
+    },
+    {
+      "uid": "table:CS-TextTable:REINFORCEBULKHEADS_POS",
+      "en": "With Bliss at your side you work neatly. It is impossible to cause no damage but you limit it as best you can.",
+      "ko_orig": "당신은 블리스와 함께 깔끔하게 일을 해냅니다. 그래도 손상이 가는 건 막을 수 없지만, 최소한 최소화는 했다는 거죠.",
+      "proposed": "당신은 블리스와 함께 깔끔하게 일을 해냅니다. 피해를 완전히 막을 수는 없지만, 최대한 줄이는 데 성공했습니다.",
+      "alternatives": [
+        "당신은 블리스와 함께 깔끔하게 일을 해냅니다. 손상을 전혀 입히지 않을 수는 없었지만, 최대한 줄였습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'최소한 최소화는'의 어색한 동어반복을 자연스러운 표현으로 정리함."
+    },
+    {
+      "uid": "table:CS-TextTable:REINFORCEBULKHEADS_NEU",
+      "en": "Working in the wet and the heat is a trial. You make progress but the plants near the bulkhead look half-dead.",
+      "ko_orig": "축축하고도 뜨거운 곳에서 일하는 건 당신을 시험에 들게 하는군요. 노력했음에도 격벽 근처의 작물들은 거의 절반이나 죽어버렸습니다.",
+      "proposed": "축축하고 뜨거운 곳에서 일하는 건 쉽지 않습니다. 작업은 진전됐지만 격벽 근처의 작물들은 반쯤 죽어 보입니다.",
+      "alternatives": [
+        "축축하고 뜨거운 곳에서 일하는 건 쉽지 않습니다. 진전은 있었지만 격벽 근처의 작물들은 시들시들해 보입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'look half-dead'는 '절반이나 죽어버렸다'가 아니라 '반쯤 죽어 보인다'는 의미이며, '당신을 시험에 들게 하는군요'는 과도한 직역투임."
+    },
+    {
+      "uid": "table:CS-TextTable:REINFORCEBULKHEADS_NEG",
+      "en": "The oxygen rich mix causes your torch to ignite a patch of crops. This isn't going to save this place.",
+      "ko_orig": "과다한 산소가 당신의 토치에 들어가는 바람에 작물 한 무리에 불이 붙고 맙니다. 잘 안 되네요...",
+      "proposed": "산소 농도가 높은 공기 때문에 토치 불꽃이 작물 한 무리에 옮겨붙고 맙니다. 이래서는 이곳을 구할 수 없습니다.",
+      "alternatives": [
+        "산소가 풍부한 공기 때문에 토치에서 불꽃이 튀어 작물 한 무리에 불이 붙고 맙니다. 이래서는 이곳을 구할 수 없습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "'This isn't going to save this place'의 비관적 뉘앙스를 '잘 안 되네요...'로 지나치게 축소·완화했으며, 산소가 토치에 들어간다는 표현을 자연스럽게 수정함."
+    }
+  ]
+}

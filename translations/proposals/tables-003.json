@@ -1,0 +1,275 @@
+{
+  "batch_id": "tables-003",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T14:35:32Z",
+  "items": [
+    {
+      "uid": "table:CS-TextTable:BRIGHTMARKET_DESC_LONG",
+      "en": "Bustling open market.",
+      "ko_orig": "부산스러운 자유 시장.",
+      "proposed": "분주한 자유 시장.",
+      "alternatives": [
+        "활기찬 자유 시장."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "awkward"
+      ],
+      "reason": "동일 장소 설명인 BRIGHTMARKET_DESC(\"분주한 자유 시장\")와 용어를 통일. \"부산스러운\"은 산만하고 부정적인 뉘앙스가 강해 \"bustling\"에는 \"분주한\"이 더 자연스러움."
+    },
+    {
+      "uid": "table:CS-TextTable:HELENE_DESC_LONG",
+      "en": "Frustrated Havenage councilor.",
+      "ko_orig": "해븐에이지의 난감한 의원.",
+      "proposed": "답답해하는 해븐에이지 의원.",
+      "alternatives": [
+        "좌절한 해븐에이지 의원.",
+        "초조한 해븐에이지 의원."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "\"Frustrated\"는 \"난감한\"(당혹·곤란)보다는 답답함·좌절감을 느끼는 상태이므로 문맥상 \"답답해하는\" 또는 \"좌절한\"이 더 정확함."
+    },
+    {
+      "uid": "table:CS-TextTable:SOL_DESC",
+      "en": "Pragmatic captain",
+      "ko_orig": "굳센 선장",
+      "proposed": "현실적인 선장",
+      "alternatives": [
+        "실용적인 선장",
+        "실리적인 선장"
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "\"Pragmatic\"은 \"굳센\"(강인·굳건한)이 아니라 현실적·실용적인 태도를 뜻하는 명백한 오역."
+    },
+    {
+      "uid": "table:CS-TextTable:SOL_DESC_LONG",
+      "en": "Pragmatic refugee leader.",
+      "ko_orig": "난민들의 굳센 지도자",
+      "proposed": "현실적인 난민 지도자.",
+      "alternatives": [
+        "실용적인 난민 지도자.",
+        "난민들의 현실적인 지도자."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "\"Pragmatic\"을 \"굳센\"으로 오역했고 원문의 마침표도 누락됨."
+    },
+    {
+      "uid": "table:CS-TextTable:HELENE?_NAME",
+      "en": "???",
+      "ko_orig": "렘",
+      "proposed": "???",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문은 정체를 숨긴 \"???\"인데 \"렘\"으로 잘못 매핑·번역되어 있음."
+    },
+    {
+      "uid": "table:CS-TextTable:HELENE?_DESC",
+      "en": "Unknown",
+      "ko_orig": "알 수 없는 곳",
+      "proposed": "알 수 없음",
+      "alternatives": [
+        "불명",
+        "정체불명"
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "인물(HELENE?)에 대한 설명인데 \"알 수 없는 곳\"(장소)으로 오역됨."
+    },
+    {
+      "uid": "table:CS-TextTable:AKI_DESC",
+      "en": "Ember's Step refugee",
+      "ko_orig": "걸음의 난민",
+      "proposed": "엠버의 걸음 난민",
+      "alternatives": [
+        "걸음의 난민",
+        "불씨의 걸음 난민"
+      ],
+      "confidence": "low",
+      "categories": [
+        "terminology",
+        "awkward"
+      ],
+      "reason": "원문 고유명사 \"Ember's Step\"이 \"걸음\"으로만 축약되어 단독 표기 시 의미가 불분명함. 다만 본문(CS-Main)에서 이미 \"걸음\"으로 통일되어 있다면 기존 표기 유지를 검토해야 함."
+    },
+    {
+      "uid": "table:CS-TextTable:AKI_DESC_LONG",
+      "en": "Guarded Ember's Step refugee.",
+      "ko_orig": "걸음의 방어적인 난민.",
+      "proposed": "경계심 많은 엠버의 걸음 난민.",
+      "alternatives": [
+        "걸음의 경계심 많은 난민.",
+        "걸음의 방어적인 난민."
+      ],
+      "confidence": "low",
+      "categories": [
+        "terminology",
+        "awkward"
+      ],
+      "reason": "\"Ember's Step\" 축약 표기 검토가 필요하며, \"Guarded\"도 \"방어적인\"보다 \"경계심 많은\"이 인물 묘사로 자연스러움. 본문 표기와 일치 여부 확인 필요."
+    },
+    {
+      "uid": "table:CS-TextTable:PETR_DESC",
+      "en": "Ember's Song refugee",
+      "ko_orig": "노래의 난민",
+      "proposed": "엠버의 노래 난민",
+      "alternatives": [
+        "노래의 난민",
+        "불씨의 노래 난민"
+      ],
+      "confidence": "low",
+      "categories": [
+        "terminology",
+        "awkward"
+      ],
+      "reason": "원문 고유명사 \"Ember's Song\"이 \"노래\"로만 축약되어 단독 표기 시 의미가 불분명함. 본문(CS-Main) 표기와 일치 여부 확인 필요."
+    },
+    {
+      "uid": "table:CS-TextTable:PETR_DESC_LONG",
+      "en": "Steely Ember's Song refugee.",
+      "ko_orig": "노래의 차가운 난민.",
+      "proposed": "노래의 냉철한 난민.",
+      "alternatives": [
+        "노래의 단호한 난민.",
+        "냉철한 엠버의 노래 난민."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "\"Steely\"는 단순히 \"차가운\"보다 강인하고 냉철한·단호한 뉘앙스임. (\"노래\" 고유명사 표기는 본문 기준에 맞춰 유지 가능)"
+    },
+    {
+      "uid": "table:CS-TextTable:KEMP_DESC_LONG",
+      "en": "Hardline Havenage councilor.",
+      "ko_orig": "의회의 강경파.",
+      "proposed": "해븐에이지의 강경파 의원.",
+      "alternatives": [
+        "해븐에이지 의회의 강경파."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "style"
+      ],
+      "reason": "HELENE_DESC_LONG과 형식을 맞추고 원문의 \"Havenage councilor\" 정보를 누락 없이 반영함."
+    },
+    {
+      "uid": "table:CS-TextTable:SCUTTLEDSHIP_NAME",
+      "en": "SCUTTLED SHIP",
+      "ko_orig": "도망친 우주선",
+      "proposed": "자침한 우주선",
+      "alternatives": [
+        "폐기된 우주선",
+        "침몰한 우주선"
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "\"Scuttled\"는 고의로 침몰·폐기시킨 상태를 뜻하며 \"도망친\"은 명백한 오역."
+    },
+    {
+      "uid": "table:CS-TextTable:THE EYE_NAME",
+      "en": "THE EYE",
+      "ko_orig": "눈",
+      "proposed": "아이",
+      "alternatives": [
+        "더 아이"
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "용어집 확정 표기(\"Erlin's Eye / The Eye\" -> \"엘린의 눈 / 아이\")와 불일치함."
+    },
+    {
+      "uid": "table:CS-TextTable:DRAGOSSYARD_DESC",
+      "en": "Decaying scrapyard",
+      "ko_orig": "퇴락 중인 고철 처리장",
+      "proposed": "낡아 가는 고철 처리장",
+      "alternatives": [
+        "쇠락한 고철 처리장",
+        "황폐한 고철 처리장"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "\"퇴락 중인\"은 어색한 문어체 표현이므로 UI 장소 설명에 맞게 자연스럽게 윤문."
+    },
+    {
+      "uid": "table:CS-TextTable:EMPTYCONTAINER_DESC",
+      "en": "Your home, for now",
+      "ko_orig": "당장은, 당신의 집인 것",
+      "proposed": "당장은, 당신의 집",
+      "alternatives": [
+        "당분간의 보금자리",
+        "당장은 당신의 집"
+      ],
+      "confidence": "high",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "\"~인 것\"은 불필요한 번역투 종결이며 UI 장소 설명으로도 어색함."
+    },
+    {
+      "uid": "table:CS-TextTable:THEAMBERGRIS_DESC",
+      "en": "Damaged cutter",
+      "ko_orig": "고장난 쾌속정",
+      "proposed": "고장 난 쾌속정",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "표준 띄어쓰기 교정(\"고장난\" -> \"고장 난\")."
+    },
+    {
+      "uid": "table:CS-TextTable:ROTUNDA_DESC",
+      "en": "Old dock terminal",
+      "ko_orig": "오래 된 도킹 터미널",
+      "proposed": "오래된 도킹 터미널",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "표준 띄어쓰기 교정(\"오래 된\" -> \"오래된\")."
+    },
+    {
+      "uid": "table:CS-TextTable:ORTEXCHANGE_DESC",
+      "en": "Hardware exchange",
+      "ko_orig": "고철을 팔기에 적당한 곳",
+      "proposed": "하드웨어 거래소",
+      "alternatives": [
+        "부품 거래소",
+        "고철 거래소"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "ui_length"
+      ],
+      "reason": "\"Hardware exchange\"라는 간결한 장소 설명을 \"고철을 팔기에 적당한 곳\"으로 과도하게 풀어 써서 UI 설명으로서 길고 이질적임."
+    }
+  ]
+}

@@ -1,0 +1,433 @@
+{
+  "batch_id": "tables-030",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T14:37:27Z",
+  "items": [
+    {
+      "uid": "table:CS-TextTable:GERMINATESPORES_NEU",
+      "en": "You extract the spores from the sample print and mix with water, then inject them into the prepared mulch. It is precise work.",
+      "ko_orig": "당신은 포자를 물과 잘 섞어서 짚더미 속에 주입합니다. 잘 되었군요.",
+      "proposed": "당신은 샘플에서 포자를 추출해 물과 섞은 뒤, 준비해 둔 짚더미 속에 주입합니다. 정교한 작업입니다.",
+      "alternatives": [
+        "당신은 샘플에서 포자를 추출해 물과 섞은 뒤, 준비해 둔 짚더미 속에 주입합니다. 정밀한 작업입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "'sample print'와 'prepared mulch'가 누락되었고, 'It is precise work.'를 '잘 되었군요.'로 의역해 원문의 뉘앙스가 달라졌습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:GERMINATESPORES_NEU_OUTCOME2",
+      "en": "- GROVE SPORES",
+      "ko_orig": "- 배양실의 포자",
+      "proposed": "- 숲의 포자",
+      "alternatives": [
+        "- 숲 포자",
+        "- 배양실의 포자"
+      ],
+      "confidence": "low",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "본문(GERMINATESPORES_DESC, DELIVERSPORES_DESC)에서는 'grove'를 '숲'으로 번역했으나 아이템명은 '배양실의 포자'로 불일치합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:FABRICATESHIPMIND_DESC",
+      "en": "Shipminds cannot be built from scratch. But, if you have enough, salvaged fragments can be reassembled with a fabricator.",
+      "ko_orig": "쉽마인드가 그리 쉽게 만들 수 있는 물건이라곤 못 하겠지만, 조각만 충분히 있다면 여기 있는 조립기가 제 역할을 해줄 것 같은데요?",
+      "proposed": "쉽마인드는 처음부터 새로 만들 수 없습니다. 하지만 회수한 조각이 충분하다면 조립기로 다시 조립할 수 있습니다.",
+      "alternatives": [
+        "쉽마인드는 처음부터 새로 만들 수 없습니다. 하지만 충분한 양의 회수 조각이 있다면 조립기로 다시 조립할 수 있습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "'cannot be built from scratch'를 '그리 쉽게 만들 수 없다'로 의역했고, 설명문 톤에 비해 지나치게 구어체입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:FABRICATESHIPMIND_NEU",
+      "en": "The fabricator whirrs and crackles as it assembles the shipmind. It opens to reveal a completed, but heavily dented, unit.",
+      "ko_orig": "제작기가 윙 소리를 내며 기계음을 냅니다. 그러다 마침내 완성된, 제법 무거운 쉽마인드가 슥 나옵니다.",
+      "proposed": "조립기가 윙 소리와 파지직거리는 소리를 내며 쉽마인드를 조립합니다. 문이 열리자 완성되었지만 심하게 찌그러진 기체가 모습을 드러냅니다.",
+      "alternatives": [
+        "조립기가 윙 소리와 파지직거리는 소리를 내며 쉽마인드를 조립합니다. 열려 보니 완성되었지만 심하게 찌그러진 기체가 들어 있습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "'heavily dented'(심하게 찌그러진)를 '제법 무거운'으로 오역했고, 바로 앞 설명문(조립기)과 달리 '제작기'로 표기가 혼용되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:FABRICATESHIPMIND_COMPLETE",
+      "en": "The fabricator is malfunctioning this cycle. you'll have to wait.",
+      "ko_orig": "제작기가 고장났네요. 나중에 다시 오죠.",
+      "proposed": "이번 사이클에는 조립기가 오작동 중입니다. 기다릴 수밖에 없습니다.",
+      "alternatives": [
+        "이번 사이클에 조립기가 고장 났습니다. 기다려야 합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "consistency",
+        "terminology"
+      ],
+      "reason": "'this cycle'(이번 사이클)이 누락되었고 '제작기'가 앞의 '조립기'와 불일치합니다. '고장났네요' 띄어쓰기 오류도 함께 교정합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:INVESTINBLISS_NEU",
+      "en": "Bliss is incredibly grateful. \"I'll pay back every chit, I promise you.\" You guess you two are partners now.",
+      "ko_orig": "블리스가 놀라리만치 감사를 표합니다. \"전부 다 갚을게, 진짜로. 약속이야.\" 이제 당신 둘은 서로 파트너라고 간주해도 될 것 같군요.",
+      "proposed": "블리스가 무척 고마워합니다. \"한 칫도 빠짐없이 갚을게, 약속해.\" 이제 두 사람은 파트너인 모양입니다.",
+      "alternatives": [
+        "블리스가 무척 고마워합니다. \"전부 다 갚을게, 약속해.\" 이제 둘은 파트너인 모양입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'놀라리만치 감사를 표합니다', '서로 파트너라고 간주해도' 등의 번역투를 자연스럽게 다듬고 원문의 'every chit' 뉘앙스를 살렸습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:INVESTINBLISS_COMPLETE",
+      "en": "Bliss is incredibly grateful. \"I'll pay back every chit, I promise you.\" You guess you two are partners now.",
+      "ko_orig": "블리스가 놀라리만치 감사를 표합니다. \"전부 다 갚을게, 진짜로. 약속이야.\" 이제 당신 둘은 서로 파트너라고 간주해도 될 것 같군요.",
+      "proposed": "블리스가 무척 고마워합니다. \"한 칫도 빠짐없이 갚을게, 약속해.\" 이제 두 사람은 파트너인 모양입니다.",
+      "alternatives": [
+        "블리스가 무척 고마워합니다. \"전부 다 갚을게, 약속해.\" 이제 둘은 파트너인 모양입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "INVESTINBLISS_NEU와 동일 문장으로, 번역투를 자연스럽게 다듬고 원문의 'every chit' 뉘앙스를 살렸습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:INVESTINBLISS_NEU_OUTCOME1",
+      "en": "PARTNERED WITH BLISS!",
+      "ko_orig": "새로운 파트너가 생김!",
+      "proposed": "블리스와 파트너가 됨!",
+      "alternatives": [
+        "블리스와 파트너 체결!",
+        "새로운 파트너가 생김!"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "원문에 명시된 인물명 'BLISS'가 기존 번역에서 생략되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DELIVERSPORES_NEU",
+      "en": "Riko is grateful for the contribution. \"Sleeper, you warm my heart with each delivery. Thank you.\"",
+      "ko_orig": "리코가 굉장히 기뻐하며 말합니다. \"마음이 다 따뜻해지는군요, 고마워요.\"",
+      "proposed": "리코가 기뻐하며 고마워합니다. \"슬리퍼, 가져다줄 때마다 마음이 따뜻해지는군요. 고마워요.\"",
+      "alternatives": [
+        "리코가 기뻐하며 말합니다. \"슬리퍼, 올 때마다 마음이 따뜻해지는군요. 고마워요.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "원문의 호칭 'Sleeper'와 'with each delivery'가 생략되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DELIVERSPORES_NEU_OUTCOME2",
+      "en": "- GROVE SPORES",
+      "ko_orig": "- 배양실의 포자",
+      "proposed": "- 숲의 포자",
+      "alternatives": [
+        "- 숲 포자",
+        "- 배양실의 포자"
+      ],
+      "confidence": "low",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "본문에서 'grove'를 '숲'으로 번역했으나 아이템명은 '배양실의 포자'로 불일치합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:BARTERFORFOOD_DESC",
+      "en": "The farming collective who control the stacks don't like to sell their food piecemeal, but for the right price they'll let it go.",
+      "ko_orig": "스택을 관리하는 농부는 음식을 깨작깨작 팔기 싫어하는 눈치이지만, 적절한 가격만 제시한다면 결국 그는 팔게 될 것입니다.",
+      "proposed": "스택을 관리하는 농장 공동체는 음식을 조금씩 나눠 파는 걸 꺼리지만, 적절한 가격만 제시하면 내어줄 것입니다.",
+      "alternatives": [
+        "스택을 관리하는 농부들은 음식을 조금씩 파는 걸 좋아하지 않지만, 적절한 가격을 제시하면 내어줄 것입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'farming collective'(농장 공동체)를 단수 '농부'로 축약했고, '결국 그는 팔게 될 것입니다'가 번역투입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SHIPMINDREPLACEMENT_DESC",
+      "en": "One of the Singer crews is looking for a shipmind to replace their flux damaged core. Maybe you can help them acquire one?",
+      "ko_orig": "노래꾼 선원 중 하나가 오염된 쉽마인드랑 교체할 새 걸 찾아 헤매고 있습니다. 당신이 구해다주는 게 어떨까요?",
+      "proposed": "노래꾼 승무원단 중 한 팀이 플럭스로 손상된 코어를 교체할 쉽마인드를 찾고 있습니다. 구해다 줄 수 있을까요?",
+      "alternatives": [
+        "노래꾼 선단 중 하나가 플럭스로 손상된 코어를 교체할 쉽마인드를 찾고 있습니다. 구해다 줄 수 있을까요?",
+        "노래꾼 선원 중 하나가 오염된 쉽마인드와 교체할 새 것을 찾고 있습니다. 당신이 구해다 주는 게 어떨까요?"
+      ],
+      "confidence": "low",
+      "categories": [
+        "terminology",
+        "style"
+      ],
+      "reason": "'flux damaged core'를 '오염된 쉽마인드'로 의역했으며, 'Singer crews'는 복수형 선단/승무원단 의미입니다. '플럭스' 표기 통일 여부 확인이 필요합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SUPPLYSPORES_NEU_OUTCOME2",
+      "en": "- 3 GROVE SPORES",
+      "ko_orig": "- 3 배양실의 포자",
+      "proposed": "- 3 숲의 포자",
+      "alternatives": [
+        "- 3 숲 포자",
+        "- 3 배양실의 포자"
+      ],
+      "confidence": "low",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "본문에서 'grove'를 '숲'으로 번역했으나 아이템명은 '배양실의 포자'로 불일치합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DELIVERFLUXDATA1_NAME",
+      "en": "DELIVER FLUX DATA",
+      "ko_orig": "흐름 데이터 전달",
+      "proposed": "플럭스 데이터 전달",
+      "alternatives": [
+        "흐름 데이터 전달"
+      ],
+      "confidence": "low",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "확정 용어 'Low Flux -> 플럭스 부족'과 일관성을 맞추기 위해 'Flux'를 '플럭스'로 통일하는 안을 제안합니다. 전역 표기(흐름 vs 플럭스) 결정이 필요합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DELIVERFLUXDATA1_DESC",
+      "en": "Peake asked you to help them extract data from a node in the Wastes, one that appeared after the recent flux event.",
+      "ko_orig": "흐름이 발생한 후 나타난 폐허에 있는 노드에서, 피크가 데이터를 추출해달라고 부탁했습니다.",
+      "proposed": "피크가 최근 플럭스 사태 이후 폐허에 나타난 노드에서 데이터를 추출해 달라고 부탁했습니다.",
+      "alternatives": [
+        "피크가 최근 흐름 사태 이후 폐허에 나타난 노드에서 데이터를 추출해 달라고 부탁했습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "기존 어순이 '흐름이 발생한 후 나타난 폐허'로 잘못 수식되어 읽히며 어색합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DELIVERFLUXDATA1_NEU",
+      "en": "Peake receives the data on their slate and begins work decoding it immediately.",
+      "ko_orig": "피크가 데이터를 슬레이트로 전송하고는 즉시 해독을 시작합니다.",
+      "proposed": "피크가 슬레이트로 데이터를 받아 즉시 해독하기 시작합니다.",
+      "alternatives": [
+        "피크가 슬레이트로 데이터를 받아 즉시 해독 작업을 시작합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "'receives the data on their slate'(슬레이트로 데이터를 받아)를 '슬레이트로 전송하고는'으로 번역해 의미가 부자연스럽습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DELIVERFLUXDATA1_COMPLETE",
+      "en": "Peake receives the data on their slate and begins work decoding it immediately.",
+      "ko_orig": "피크가 데이터를 슬레이트로 전송하고는 즉시 해독을 시작합니다.",
+      "proposed": "피크가 슬레이트로 데이터를 받아 즉시 해독하기 시작합니다.",
+      "alternatives": [
+        "피크가 슬레이트로 데이터를 받아 즉시 해독 작업을 시작합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "DELIVERFLUXDATA1_NEU와 동일 문장으로, 'receives'의 의미를 정확하게 교정합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DELIVERFLUXDATA1_NEU_OUTCOME1",
+      "en": "FLUX DATA DELIVERED",
+      "ko_orig": "흐름 데이터 전달됨",
+      "proposed": "플럭스 데이터 전달됨",
+      "alternatives": [
+        "흐름 데이터 전달됨"
+      ],
+      "confidence": "low",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "확정 용어 'Low Flux -> 플럭스 부족'과 일관성을 맞추기 위한 전역 표기 통일 제안입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DELIVERFLUXDATA1_NEU_OUTCOME2",
+      "en": "- 1 FLUX DATA",
+      "ko_orig": "- 1 흐름 데이터",
+      "proposed": "- 1 플럭스 데이터",
+      "alternatives": [
+        "- 1 흐름 데이터"
+      ],
+      "confidence": "low",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "확정 용어 'Low Flux -> 플럭스 부족'과 일관성을 맞추기 위한 전역 표기 통일 제안입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DELIVERFLUXDATA2_NAME",
+      "en": "DELIVER FLUX DATA",
+      "ko_orig": "흐름 데이터 전달",
+      "proposed": "플럭스 데이터 전달",
+      "alternatives": [
+        "흐름 데이터 전달"
+      ],
+      "confidence": "low",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "확정 용어 'Low Flux -> 플럭스 부족'과 일관성을 맞추기 위한 전역 표기 통일 제안입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DELIVERFLUXDATA2_DESC",
+      "en": "Peake has tracked fluxed nodes in the Lowend, Hub and Shipyard. They want the data extracted from all three.",
+      "ko_orig": "피크는 자기가 추적한 흘러내린 노드 세 개를 가져다달라고 합니다. 조선소, 로우엔드, 그리고 허브에서요.",
+      "proposed": "피크가 로우엔드, 허브, 조선소에서 플럭스화된 노드를 추적했습니다. 세 곳 모두에서 데이터를 추출해 주길 원합니다.",
+      "alternatives": [
+        "피크가 로우엔드, 허브, 조선소에서 흐름에 물든 노드를 추적했습니다. 세 곳 모두에서 데이터를 추출해 주길 원합니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward",
+        "terminology"
+      ],
+      "reason": "'fluxed nodes'를 '흘러내린 노드'로 어색하게 번역했고, 'data extracted from all three'(세 곳의 데이터 추출)를 '노드 세 개를 가져다달라'로 오역했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DELIVERFLUXDATA2_NEU",
+      "en": "Peake loads the data into their decoding set-up. “I'll just be a moment, don't leave Sleeper.”",
+      "ko_orig": "피크가 노드들을 해독기에 업로드합니다. “금방 될 거야, 슬리퍼. 여기서 조금만 기다려.”",
+      "proposed": "피크가 데이터를 해독기에 불러옵니다. \"금방 될 거야, 슬리퍼. 가지 말고 기다려.\"",
+      "alternatives": [
+        "피크가 데이터를 해독 장치에 불러옵니다. \"금방 될 거야, 슬리퍼. 가지 말고 기다려.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'loads the data'를 앞 문장 오역의 연장선에서 '노드들을'로 잘못 번역했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DELIVERFLUXDATA2_COMPLETE",
+      "en": "Peake loads the data into their decoding set-up. “I'll just be a moment, don't leave Sleeper.”",
+      "ko_orig": "피크가 노드들을 해독기에 업로드합니다. “금방 될 거야, 슬리퍼. 여기서 조금만 기다려.”",
+      "proposed": "피크가 데이터를 해독기에 불러옵니다. \"금방 될 거야, 슬리퍼. 가지 말고 기다려.\"",
+      "alternatives": [
+        "피크가 데이터를 해독 장치에 불러옵니다. \"금방 될 거야, 슬리퍼. 가지 말고 기다려.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "DELIVERFLUXDATA2_NEU와 동일 문장으로, 'loads the data' 오역을 교정합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DELIVERFLUXDATA2_NEU_OUTCOME1",
+      "en": "FLUX DATA DELIVERED",
+      "ko_orig": "흐름 데이터 전달됨",
+      "proposed": "플럭스 데이터 전달됨",
+      "alternatives": [
+        "흐름 데이터 전달됨"
+      ],
+      "confidence": "low",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "확정 용어 'Low Flux -> 플럭스 부족'과 일관성을 맞추기 위한 전역 표기 통일 제안입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DELIVERFLUXDATA2_NEU_OUTCOME2",
+      "en": "- 3 FLUX DATA",
+      "ko_orig": "- 3 흐름 데이터",
+      "proposed": "- 3 플럭스 데이터",
+      "alternatives": [
+        "- 3 흐름 데이터"
+      ],
+      "confidence": "low",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "확정 용어 'Low Flux -> 플럭스 부족'과 일관성을 맞추기 위한 전역 표기 통일 제안입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:PILGRIMSEEDSUPPLY_NEU",
+      "en": "You hand over the Matsutake to those working the canteen. They are very grateful.",
+      "ko_orig": "당신은 식당에서 일하는 종업원들에게 송이버섯을 가져다줍니다. 그들이 전하는 감사가 달군요.",
+      "proposed": "당신은 식당에서 일하는 사람들에게 송이버섯을 건네줍니다. 그들이 무척 고마워합니다.",
+      "alternatives": [
+        "당신은 식당에서 일하는 종업원들에게 송이버섯을 건네줍니다. 그들이 무척 고마워합니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'그들이 전하는 감사가 달군요.'는 한국어로 매우 어색하고 오타처럼 읽히는 표현입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SENDTHEDATA_NAME",
+      "en": "SEND FLUX DATA",
+      "ko_orig": "흐름 데이터 송신",
+      "proposed": "플럭스 데이터 송신",
+      "alternatives": [
+        "흐름 데이터 송신"
+      ],
+      "confidence": "low",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "확정 용어 'Low Flux -> 플럭스 부족'과 일관성을 맞추기 위한 전역 표기 통일 제안입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SENDTHEDATA_DESC",
+      "en": "Peake's relay lies ready. This is it. This data is a ticking time bomb. Once it is sent there is no going back.",
+      "ko_orig": "피크의 중계기가 여기 있습니다. 이 데이터는 폭탄이나 마찬가지입니다. 이걸 보내고 나면 다시는 되돌릴 수 없는 이야기가 펼쳐질 겁니다.",
+      "proposed": "피크의 중계기가 준비되어 있습니다. 이제 때가 됐습니다. 이 데이터는 시한폭탄입니다. 한 번 보내면 다시는 되돌릴 수 없습니다.",
+      "alternatives": [
+        "피크의 중계기가 준비되어 있습니다. 이제 때가 왔습니다. 이 데이터는 시한폭탄입니다. 한 번 전송하면 되돌릴 수 없습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'다시는 되돌릴 수 없는 이야기가 펼쳐질 겁니다'가 과하고 어색하며, 원문의 간결하고 긴박한 SF 톤을 살렸습니다."
+    }
+  ]
+}

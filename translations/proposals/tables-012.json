@@ -1,0 +1,248 @@
+{
+  "batch_id": "tables-012",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T14:36:07Z",
+  "items": [
+    {
+      "uid": "table:CS-TextTable:CUTTERSALVAGE_DESC",
+      "en": "Ship breaking is tougher than slicing up loose salvage, but Dragos is happy to pay you a fixed wage if you are up to it.",
+      "ko_orig": "우주선을 부수는 건 적당한 다른 고철들을 절단하는 것보다 훨씬 힘듭니다. 그래도 당신이 해내 준다면, 드라고스는 얼마든지 보수를 줄 겁니다.",
+      "proposed": "우주선을 부수는 건 적당한 다른 고철들을 절단하는 것보다 훨씬 힘듭니다. 그래도 당신이 해내 준다면, 드라고스는 기꺼이 고정 보수를 줄 겁니다.",
+      "alternatives": [
+        "우주선을 해체하는 일은 흩어진 고철을 자르는 것보다 훨씬 힘듭니다. 그래도 해낼 자신만 있다면, 드라고스는 기꺼이 고정 보수를 줄 겁니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'happy to pay you a fixed wage'를 '얼마든지 보수를 줄 겁니다'로 옮겨 '고정 보수' 의미가 왜곡되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:CUTTERSALVAGE_POS",
+      "en": "You work your way into the ship, systematically separating and cutting. Piece by piece the ship starts to come apart.",
+      "ko_orig": "우주선 안으로 들어간 당신은 체계적으로 모든 것을 자르고 뜯어냅니다. 차츰차츰, 조각과 조각으로 우주선이 분해되기 시작합니다.",
+      "proposed": "우주선 안으로 들어간 당신은 체계적으로 모든 것을 분리하고 자릅니다. 우주선이 한 조각씩 분해되기 시작합니다.",
+      "alternatives": [
+        "우주선 안으로 파고든 당신은 체계적으로 부품을 분리하고 절단합니다. 우주선이 한 조각씩 분해되기 시작합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'조각과 조각으로'는 부자연스러운 번역투이므로 '한 조각씩'으로 다듬었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:CUTTERSALVAGE_NEU",
+      "en": "The hull puts up some resistance, but you manage to push through just before your shift is up.",
+      "ko_orig": "좀 고되긴 하지만, 당신은 근무 시간이 끝나기 전까지 최대한 일을 밀어 붙입니다.",
+      "proposed": "선체가 꽤 버티지만, 당신은 근무 시간이 끝나기 전까지 최대한 일을 밀어붙입니다.",
+      "alternatives": [
+        "선체가 꽤 버티지만, 당신은 근무 시간이 끝나기 전까지 간신히 작업을 마칩니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "'밀어 붙입니다' 띄어쓰기 오류('밀어붙입니다')를 교정하고 원문의 'hull puts up some resistance' 뉘앙스를 반영했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:NEGOTIATETHEDEBT_NEU",
+      "en": "He laughs off your plea. But after mocking you for a while he says he'll reduce the payment out of \"pity\".",
+      "ko_orig": "그가 당신의 선의를 비웃고 조롱하다가, 볼썽사납기 짝이 없다면서 빚을 좀 줄여줍니다.",
+      "proposed": "그가 당신의 간청을 비웃고 조롱하다가, 불쌍해서라도 빚을 좀 줄여주겠다고 합니다.",
+      "alternatives": [
+        "그가 당신의 애원을 비웃고 한참 조롱하더니, '불쌍해서' 빚을 좀 줄여주겠다고 합니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'plea'를 '선의'로 옮긴 명백한 오역입니다. 직전 설명문(DESC)과 맞게 '간청'으로 수정하고 'out of \"pity\"'의 의미도 살렸습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:OBSERVEANDEXPLORE_NEG",
+      "en": "You are spotted idling by the ship, but manage to sprint away. You are breathless and shaking when you stop.",
+      "ko_orig": "당신은 우주선 근처에서 두리번거리다 수상쩍게 관찰당하는 끝에 쫓기고 맙니다. 도망치긴 했지만, 숨이 가득 차고 머리는 어지럽습니다.",
+      "proposed": "우주선 근처에서 서성이다 발각되어 쫓기고 맙니다. 겨우 도망쳐 멈춰 섰을 때는 숨이 차고 몸이 떨립니다.",
+      "alternatives": [
+        "우주선 근처에서 서성이다 발각된 당신은 가까스로 전력 질주해 도망칩니다. 멈춰 섰을 때는 숨이 가쁘고 몸이 떨립니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "'수상쩍게 관찰당하는 끝에'는 매우 부자연스러운 표현이며, 원문의 'shaking'을 '머리는 어지럽습니다'로 옮긴 부분도 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:OBSERVEANDEXPLORE_COMPLETE",
+      "en": "Celis have locked down the ship. You are stuck for the next few cycles.",
+      "ko_orig": "셀리스가 우주선을 봉쇄했습니다.",
+      "proposed": "셀리스가 우주선을 봉쇄했습니다. 앞으로 몇 사이클 동안은 발이 묶이게 됩니다.",
+      "alternatives": [
+        "셀리스가 우주선을 봉쇄했습니다. 앞으로 몇 사이클 동안은 꼼짝 못 하게 생겼습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문의 두 번째 문장 'You are stuck for the next few cycles.'가 통째로 누락되었습니다. 확정 용어 '사이클'을 사용해 복원했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:BLUFFPASTSECURITY_DESC",
+      "en": "The fastest way to get to know the ship is by pretending to work there. A plan so bold it might even work...",
+      "ko_orig": "여기서 일하는 체 하고 안으로 들어간다면 어떨까요. 상당히 진부한 방법이지만 먹힐지도요...",
+      "proposed": "여기서 일하는 체하고 안으로 들어간다면 어떨까요. 상당히 대담한 계획이지만 먹힐지도요...",
+      "alternatives": [
+        "여기서 일하는 척하며 안으로 들어가는 게 가장 빠른 방법입니다. 꽤 대담한 계획이지만 먹힐지도요..."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'bold'를 반대 의미에 가까운 '진부한'으로 오역했습니다. '대담한'으로 바로잡고 '체 하고' 띄어쓰기를 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:BLUFFPASTSECURITY_NEG",
+      "en": "You are caught inside the ship, and only a bruising encounter with a guard allows you to escape.",
+      "ko_orig": "당신은 선내에서 잡히고 난 다음, 한참을 두들겨맞고 난 다음에야 겨우 빠져나옵니다.",
+      "proposed": "당신은 선내에서 잡혔고, 한참을 두들겨 맞은 끝에야 겨우 빠져나옵니다.",
+      "alternatives": [
+        "당신은 선내에서 발각되었고, 경비와 거친 몸싸움을 벌인 끝에야 겨우 빠져나옵니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'두들겨맞고' 띄어쓰기 오류를 교정하고 '난 다음... 난 다음에야'의 중복 표현을 다듬었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SUNBATHE_DESC",
+      "en": "Your frame's photosynthetic skin allows you to gather energy through sunlight, the longer you stay the better.",
+      "ko_orig": "당신의 광합적 피부는 햇빛을 쬐는 것만으로 에너지를 얻을 수 있습니다. 오래 쬘 수록 더 많이요.",
+      "proposed": "당신의 광합성 피부는 햇빛을 쬐는 것만으로 에너지를 얻을 수 있습니다. 오래 쬘수록 더 많이요.",
+      "alternatives": [
+        "당신 프레임의 광합성 피부는 햇빛만으로 에너지를 모을 수 있습니다. 오래 쬘수록 더 많이요."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'광합적' 오탈자('광합성')와 '쬘 수록' 띄어쓰기 오류('쬘수록')를 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:HAULMATERIALS_NEU",
+      "en": "The materials are heavy and you barely understand where you are going, but you keep your head down and haul your fair share.",
+      "ko_orig": "생각보다 좀 많이 무거운데요, 거기다 어디로 가라는 지도 솔직히 못 알아 들었습니다. 어쨌든 당신은 고개를 숙인 채 열심히 당신의 몫을 옮깁니다.",
+      "proposed": "생각보다 좀 많이 무거운데요, 거기다 어디로 가라는지도 솔직히 못 알아들었습니다. 어쨌든 당신은 고개를 숙인 채 열심히 당신의 몫을 옮깁니다.",
+      "alternatives": [
+        "자재가 무겁고 어디로 가야 할지도 거의 알아듣지 못했지만, 당신은 고개를 숙인 채 자기 몫을 옮깁니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'가라는 지도'와 '알아 들었습니다'의 띄어쓰기 오류를 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:HAULMATERIALS_NEG",
+      "en": "You buckle under the weight, dropping a set of hull plates and blocking a walkway. You limp away while the yard hands shout.",
+      "ko_orig": "당신은 완전히 깔릴 뻔하다가, 견디지 못하고 강판들을 바닥에다 집어던져 길을 막아 버립니다. 잡역부가 당신에게 고래고래 소리치지만 당신은 절름거리며 도망칩니다.",
+      "proposed": "당신은 무게를 견디지 못하고 강판들을 바닥에 떨어뜨려 길을 막아 버립니다. 잡역부가 당신에게 고래고래 소리치지만 당신은 절름거리며 도망칩니다.",
+      "alternatives": [
+        "무게를 버티지 못한 당신은 선체 강판을 떨어뜨려 통로를 막아 버립니다. 잡역부들이 고래고래 소리치는 동안 절름거리며 물러납니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'dropping'은 실수로 떨어뜨리는 의미인데 '집어던져'로 옮겨져 고의로 던진 듯한 뉘앙스가 되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:HAULMATERIALS_NEU_OUTCOME2",
+      "en": "- ENERGY",
+      "ko_orig": " - 에너지",
+      "proposed": "- 에너지",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "문자열 앞의 불필요한 선행 공백을 제거했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:ASSISTASHIPBUILDER_DESC",
+      "en": "You don't have connections but you do have skills. If you can get a shipbuilder to notice them, you might be in...",
+      "ko_orig": "당신은 딱히 연줄 같은 건 없지만 기술은 꽤 괜찮은 편이라고 생각합니다. 조선공들의 관심을 끈다면, 당신도 한 자리 찰 수 있지 않을까요?",
+      "proposed": "당신은 딱히 연줄 같은 건 없지만 기술은 꽤 괜찮은 편이라고 생각합니다. 조선공들의 관심을 끈다면, 당신도 한자리 차지할 수 있지 않을까요?",
+      "alternatives": [
+        "연줄은 없지만 기술은 있습니다. 조선공들이 그 실력을 눈여겨봐 준다면, 한자리 차지할 수 있을지도 모릅니다..."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "직위/자리를 뜻하는 '한자리' 띄어쓰기 오류를 교정하고 어색한 '한 자리 찰 수'를 '한자리 차지할 수'로 다듬었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:ASSISTASHIPBUILDER_POS",
+      "en": "You shadow a shipbuilder who is impressed when you know how to double-seal a hull plate. He slips you a tip at the end of the shift.",
+      "ko_orig": "당신이 선체를 이중으로 덧대는 방법을 알고 있음에 감탄한 조선공 하나가 당신을 따라다니게 해 줍니다. 교대할 시간이 되자 그는 당신에게 팁을 건네 줍니다.",
+      "proposed": "당신이 선체 강판을 이중 밀봉하는 방법을 알고 있음에 감탄한 조선공 하나가 당신을 따라다니게 해 줍니다. 교대 시간이 되자 그는 당신에게 팁을 건네줍니다.",
+      "alternatives": [
+        "선체 강판을 이중 밀봉할 줄 안다는 사실에 감탄한 조선공이 당신의 견습을 허락합니다. 교대 시간이 되자 그는 팁을 슬쩍 건네줍니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'double-seal a hull plate'는 '선체 강판 이중 밀봉'을 뜻하며, '건네 줍니다' 띄어쓰기도 '건네줍니다'로 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:ASSISTASHIPBUILDER_NEU",
+      "en": "You observe the shipbuilders, and try to make yourself useful, carrying tools and crates. You begin to notice how they work.",
+      "ko_orig": "당신은 조선공을 관찰하고, 공구 상자와 재료들를 날라 주며 자신의 유용성을 입증합니다. 어떤 식으로 일하는지 대충 눈에 보이기 시작하네요.",
+      "proposed": "당신은 조선공을 관찰하고, 공구 상자와 재료들을 날라 주며 자신의 유용성을 입증합니다. 어떤 식으로 일하는지 대충 눈에 보이기 시작하네요.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "조사 오탈자 '재료들를'을 '재료들을'로 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:ASSISTASHIPBUILDER_NEG",
+      "en": "The shipbuilders want nothing to do with you, and you are laughed away after you trip over a toolbox and crash into a crate.",
+      "ko_orig": "조선공들은 당신이 아무 것도 만지지 못하게 합니다. 당신은 급기야 공구 상자에 걸려 넘어져 상자와 세게 부딪히는 바람에 웃음거리가 됩니다.",
+      "proposed": "조선공들은 당신을 상대하려 하지 않습니다. 급기야 공구 상자에 걸려 넘어져 상자와 세게 부딪히는 바람에 웃음거리가 됩니다.",
+      "alternatives": [
+        "조선공들은 당신을 전혀 상대하려 하지 않습니다. 공구 상자에 걸려 넘어져 상자에 세게 부딪힌 뒤 웃음거리만 되어 쫓겨납니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "'want nothing to do with you'를 '아무 것도 만지지 못하게 합니다'로 옮긴 의미를 바로잡고 '아무 것도' 띄어쓰기 오류도 해소했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:ASSISTASHIPBUILDER_COMPLETE",
+      "en": "It seems your efforts have been noticed, there's a chance for you to be recruited into one of the shipbuilding teams.",
+      "ko_orig": "당신의 노력이 결실을 맺는 듯합니다. 조선 팀의 일원으로 채용될 기회가 찾아 옵니다.",
+      "proposed": "당신의 노력이 결실을 맺는 듯합니다. 조선 팀의 일원으로 채용될 기회가 찾아옵니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'찾아 옵니다' 띄어쓰기 오류를 '찾아옵니다'로 교정했습니다."
+    }
+  ]
+}

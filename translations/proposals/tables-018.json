@@ -1,0 +1,286 @@
+{
+  "batch_id": "tables-018",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T14:36:40Z",
+  "items": [
+    {
+      "uid": "table:CS-TextTable:SACRIFICESECTION_DESC",
+      "en": "Vent a section and you have a better chance of saving the remaining crops, but you will lose some in the process. The question is, how many?",
+      "ko_orig": "구역 중 일부를 포기하고 개방하면 그 외의 남아 있는 작물을 살릴 확률은 더 올릴 수 있습니다만, 그러니까 문제는 이겁니다. 어디까지가 적정선인 걸까요?",
+      "proposed": "구역 중 일부를 개방하면 남은 작물을 살릴 확률은 높아지지만, 그 과정에서 일부를 잃게 됩니다. 문제는 얼마나 잃을 것인가입니다.",
+      "alternatives": [
+        "구역 일부를 개방하면 남은 작물을 살릴 확률은 높아지지만, 그 과정에서 일부를 잃게 됩니다. 문제는, 얼마나 잃을 것인가입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "원문에 없는 구어적 군더더기('그러니까 문제는 이겁니다.')를 정리하고, 'you will lose some in the process. The question is, how many?'의 의미를 정확하게 살렸습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SACRIFICESECTION_NEG",
+      "en": "The venting is catastrophic. You lose a bulkhead and vent 2 sections instead, smashing yourself against a dividing wall in the process.",
+      "ko_orig": "난리가 났군요. 개방 절차는 격벽 하나를 통째로 박살내고, 두 개 구역이 추가로 개방되고 맙니다. 쪼개지는 파편이 당신을 강타합니다.",
+      "proposed": "개방 작업이 대참사로 이어집니다. 격벽 하나가 무너지며 두 개 구역이 개방되고, 그 과정에서 당신은 격벽에 강하게 부딪힙니다.",
+      "alternatives": [
+        "개방 작업이 참사로 이어집니다. 격벽 하나가 날아가 두 개 구역이 한꺼번에 개방되고, 그 과정에서 당신은 칸막이 벽에 내동댕이쳐집니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'smashing yourself against a dividing wall'을 '쪼개지는 파편이 당신을 강타합니다'로 의역·오역한 부분과 'vent 2 sections instead'를 '추가로'로 옮긴 부분을 바로잡고 어순을 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DEBUGSPURCONTROL_DESC",
+      "en": "The spurs need resetting and the system rebooting. But if you are careful you can safely untangle some of the sail while you do this.",
+      "ko_orig": "돛대도 원위치를 시켜야 하고, 시스템은 재부팅이 필요합니다. 그걸 하면서 돛대를 정말 조금씩 신중하게 조작하면, 말려버린 돛을 좀 풀어낼 수 있지 않을까 싶은데요...",
+      "proposed": "돛대도 원위치로 되돌려야 하고, 시스템도 재부팅이 필요합니다. 하지만 신중하게 작업하면 이 과정에서 말려버린 돛을 일부 안전하게 풀어낼 수 있습니다.",
+      "alternatives": [
+        "돛대도 원위치로 되돌려야 하고, 시스템도 재부팅이 필요합니다. 하지만 신중하게 작업하면 그 과정에서 엉킨 돛 일부를 안전하게 풀어낼 수 있습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'원위치를 시켜야'의 부자연스러운 피동/사동 표현과 불필요한 말줄임표, 장황한 추측 어미를 정리했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DEBUGSPURCONTROL_NEG",
+      "en": "Red lights flash across the console as a spur tears through a sail. That's a cycle's work undone in a second. Shit.",
+      "ko_orig": "붉은 경고등이 번쩍거립니다. 한순간에 돛이 와르르 찢겨나갑니다. 한 사이클은 넘게 작업한 게 한순간에 무용지물이 되었군요. 젠장...",
+      "proposed": "콘솔에 붉은 경고등이 번쩍이는 가운데 돛대가 돛을 찢어버립니다. 한 사이클 분량의 작업이 순식간에 물거품이 되었습니다. 젠장.",
+      "alternatives": [
+        "콘솔 전체에 붉은 경고등이 번쩍이는 가운데 돛대가 돛을 찢어버립니다. 한 사이클 분량의 작업이 순식간에 물거품이 되었습니다. 젠장."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'a cycle's work'가 '한 사이클은 넘게 작업한 게'로 과장 번역되었고, '한순간에'가 두 문장에 연속 반복되며 '와르르 찢겨나갑니다'가 부자연스럽습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:PATCHSOLARSAILS_DESC",
+      "en": "An exhausting task, patching solar sails means maintaining a laser focus for long periods of time. And time is something you don't have.",
+      "ko_orig": "그러니까, 태양열 돛을 기우는 건 아주 날카로운 집중을 장시간동안 빈틈없이 유지해야만 하는 작업입니다. 장시간이라, 하지만 당신에겐 시간이 없습니다...",
+      "proposed": "태양열 돛을 기우는 건 장시간 동안 날카로운 집중력을 유지해야 하는 고된 작업입니다. 하지만 당신에겐 시간이 없습니다.",
+      "alternatives": [
+        "태양열 돛을 기우는 건 오랜 시간 날카로운 집중력을 유지해야 하는 고된 작업입니다. 하지만 당신에겐 시간이 없습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'장시간동안'의 띄어쓰기 오류('장시간 동안')를 교정하고, 원문에 없는 추임새('그러니까,', '장시간이라,')와 어색한 말줄임표를 정리했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:COMPONENTREPAIR_POS",
+      "en": "You manage an M2 Converter rewire in record time, giving you and Moritz some spare time to chat about recent business.",
+      "ko_orig": "당신은 M2 변환기를 뜯어 재배열하면서, 모리츠랑 근황에 대하여 소소한 이야기를 나눕니다.",
+      "proposed": "당신은 기록적인 속도로 M2 변환기 배선을 다시 작업해 두고, 모리츠와 최근 사업에 대해 소소한 이야기를 나눕니다.",
+      "alternatives": [
+        "당신은 기록적인 속도로 M2 변환기 배선을 다시 연결한 뒤, 모리츠와 최근 일거리에 대해 소소한 이야기를 나눕니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 'rewire in record time'에서 시간 단축 뉘앙스가 누락되었고 '뜯어 재배열하면서'가 부정확합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:COMPONENTREPAIR_NEG",
+      "en": "You mess up a drive repair, and Moritz isn't happy. You both grumpily take-apart and rebuild the whole thing. Exhausting.",
+      "ko_orig": "당신이 추진 장치를 수리하다 조져놓은 탓에, 모리츠의 안색이 꽤 나빠지는군요. 언짢은 기분으로, 당신 둘은 당신이 저지른 실수를 처음부터 만회합니다. 힘드네요.",
+      "proposed": "당신이 추진 장치 수리를 망쳐 놓자 모리츠의 안색이 꽤 나빠집니다. 둘 다 언짢은 기분으로 장치를 통째로 분해하고 다시 조립합니다. 힘드네요.",
+      "alternatives": [
+        "당신이 추진 장치 수리를 망쳐 놓자 모리츠의 기분이 언짢아집니다. 둘 다 투덜거리며 장치를 통째로 분해하고 다시 조립합니다. 진이 빠지는군요."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "'mess up'에 비해 과격한 비속어('조져놓은')를 순화하고, 누락된 'take-apart and rebuild the whole thing'을 반영했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:LOOKFORTRACKS_NEU",
+      "en": "You follow tracks back and forth across the Greenway, but it is unclear how old they are. This will take time and hard effort.",
+      "ko_orig": "당신은 흔적을 따라 그린웨이를 앞뒤로 가로지릅니다. 하지만 얼마나 오래 된 건지 구분이 잘 가질 않는 탓에, 당신은 더 많은 시간과 노력을 기울입니다.",
+      "proposed": "당신은 흔적을 따라 그린웨이를 앞뒤로 가로지릅니다. 하지만 얼마나 오래된 건지 구분이 잘 가질 않는 탓에, 당신은 더 많은 시간과 노력을 기울입니다.",
+      "alternatives": [
+        "당신은 흔적을 따라 그린웨이를 이리저리 오갑니다. 하지만 얼마나 오래된 건지 분간이 잘 안 돼서, 더 많은 시간과 노력을 기울여야 합니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'오래 된'의 띄어쓰기 오류('오래된')를 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:LOOKFORTRACKS_COMPLETE",
+      "en": "All the signs point to one place. Time to see if Ashton is there, or if this was all for nothing.",
+      "ko_orig": "모든 흔적이 한 곳을 가리킵니다. 거기에 애쉬턴이 있는지, 아니면 아무 것도 없는지 확인해볼 때입니다.",
+      "proposed": "모든 흔적이 한 곳을 가리킵니다. 거기에 애쉬턴이 있는지, 아니면 아무것도 없는지 확인해볼 때입니다.",
+      "alternatives": [
+        "모든 흔적이 한 곳을 가리킵니다. 거기에 애쉬턴이 있는지, 아니면 모두 헛수고였는지 확인할 때입니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'아무 것도'의 띄어쓰기 오류('아무것도')를 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:COLLECTTITHES_POS",
+      "en": "One mechanic tithes a new filtration system for the block's atrium, and after you help install it he offers you some of the remaining scrap.",
+      "ko_orig": "한 기계공이 조세로 아트리움에 여과 시스템을 설치하겠다고 해서, 당신은 그 그를 도와줍니다. 작업이 끝난 뒤 그가 당신에게 남은 고철 부품을 좀 가져가지 않겠냐면서 건네주네요.",
+      "proposed": "한 기계공이 조세로 아트리움에 여과 시스템을 설치하겠다고 해서, 당신은 그를 도와줍니다. 작업이 끝난 뒤 그가 당신에게 남은 고철 부품을 좀 가져가지 않겠냐면서 건네주네요.",
+      "alternatives": [
+        "한 정비공이 조세로 구역 아트리움의 새 여과 시스템을 내놓았고, 설치를 도와준 당신에게 남은 고철 부품을 좀 건네줍니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'당신은 그 그를 도와줍니다.'에서 '그'가 중복 입력된 오타를 수정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:COLLECTTITHES_NEG",
+      "en": "One merchant throws you out onto the street, shouting about 'parasites.' You look to the other enforcers, but it is unclear if she will face retribution.",
+      "ko_orig": "상인 하나가 당신을 냅다 거리로 내팽개칩니다. '기생충'이라고 소리치면서요. 다른 집행자들을 바라보지만, 당신의 복수를 해줄 것 같진 않습니다.",
+      "proposed": "상인 하나가 당신을 냅다 거리로 내팽개칩니다. '기생충'이라고 소리치면서요. 다른 집행자들을 바라보지만, 저 상인이 대가를 치르게 될지는 불분명합니다.",
+      "alternatives": [
+        "상인 하나가 '기생충'이라고 소리치며 당신을 거리로 내팽개칩니다. 다른 집행자들을 돌아보지만, 그 상인이 보복을 당할지는 불분명합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'if she will face retribution'은 상인이 처벌·보복을 당할지 불분명하다는 의미이지, 당신의 복수를 해줄 것 같지 않다는 뜻이 아닙니다."
+    },
+    {
+      "uid": "table:CS-TextTable:COLLECTTITHES_POS_OUTCOME2",
+      "en": "+ YATAGAN INSIDER",
+      "ko_orig": "+ 야타간의 안으로",
+      "proposed": "+ 야타간 내부자",
+      "alternatives": [
+        "+ 야타간 내부인",
+        "+ 야타간 내부 정보원"
+      ],
+      "confidence": "low",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "'YATAGAN INSIDER'는 야타간 내부자를 뜻하는 진행도/태그 라벨입니다. 다른 씬·UI에서 '야타간의 안으로'를 이미 쓰고 있는지 확인이 필요합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:COLLECTTITHES_NEU_OUTCOME2",
+      "en": "+ YATAGAN INSIDER",
+      "ko_orig": "+ 야타간의 안으로",
+      "proposed": "+ 야타간 내부자",
+      "alternatives": [
+        "+ 야타간 내부인",
+        "+ 야타간 내부 정보원"
+      ],
+      "confidence": "low",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "'YATAGAN INSIDER'는 야타간 내부자를 뜻하는 진행도/태그 라벨입니다. 다른 씬·UI에서 '야타간의 안으로'를 이미 쓰고 있는지 확인이 필요합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:COLLECTTITHES_NEG_OUTCOME2",
+      "en": "+ YATAGAN INSIDER",
+      "ko_orig": "+ 야타간의 안으로",
+      "proposed": "+ 야타간 내부자",
+      "alternatives": [
+        "+ 야타간 내부인",
+        "+ 야타간 내부 정보원"
+      ],
+      "confidence": "low",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "'YATAGAN INSIDER'는 야타간 내부자를 뜻하는 진행도/태그 라벨입니다. 다른 씬·UI에서 '야타간의 안으로'를 이미 쓰고 있는지 확인이 필요합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SEARCHFORSIGNALS_POS",
+      "en": "You notice a spike of activity. A vast transfer of information taking place. What is happening out there?",
+      "ko_orig": "어디선가, 활동량이 치솟더니 방대한 양의 정보가 그 쪽으로 흘러 들어갑니다. 저기서 뭘 하고 있는 거죠?",
+      "proposed": "어디선가, 활동량이 치솟더니 방대한 양의 정보가 그쪽으로 흘러 들어갑니다. 저기서 뭘 하고 있는 거죠?",
+      "alternatives": [
+        "활동량이 급증하는 게 포착됩니다. 방대한 정보가 그쪽으로 흘러들어가고 있습니다. 저기서 무슨 일이 벌어지는 걸까요?"
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'그 쪽으로'의 띄어쓰기 오류('그쪽으로')를 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SEARCHFORSIGNALS_NEU",
+      "en": "You track scattered, weak, moving signals, as if someone is transporting equipment through the margins.",
+      "ko_orig": "당신은 미약하고 이리저리 움직이는 신호의 파편들을 추적합니다. 여기 안에서 누가 장비를 옮기고 있는 듯합니다.",
+      "proposed": "당신은 미약하고 이리저리 움직이는 신호의 파편들을 추적합니다. 변두리를 통해 누군가 장비를 옮기고 있는 듯합니다.",
+      "alternatives": [
+        "당신은 흩어지고 미약하며 계속 움직이는 신호들을 추적합니다. 마치 누군가 외곽을 통해 장비를 옮기고 있는 듯합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'through the margins'를 '여기 안에서'로 옮겨 공간적 의미가 어긋납니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SEARCHFORSIGNALS_NEG",
+      "en": "The moment you tap into the cloud you are locked into a trance. You wake hours later, images of growing things etched in your mind.",
+      "ko_orig": "클라우드에 접속하자마자 당신은 혼수 상태에 빠집니다. 당신은 몇 시간이 지난 뒤에야 깨어납니다. 무성히 자라나던 무언가의 모습이 여전히 선명히 떠오릅니다.",
+      "proposed": "클라우드에 접속하자마자 당신은 혼수상태에 빠집니다. 당신은 몇 시간이 지난 뒤에야 깨어납니다. 무성히 자라나던 무언가의 모습이 여전히 선명히 떠오릅니다.",
+      "alternatives": [
+        "클라우드에 접속하자마자 당신은 혼수상태에 빠집니다. 몇 시간이 지나서야 깨어났지만, 무성히 자라나던 무언가의 모습이 여전히 머릿속에 새겨져 있습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'혼수 상태'의 띄어쓰기 오류('혼수상태')를 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SEARCHFORSIGNALS_COMPLETE",
+      "en": "All the signs point to one place. Time to see if Ashton is there, or if this was all for nothing.",
+      "ko_orig": "모든 흔적이 한 곳을 가리킵니다. 거기에 애쉬턴이 있는지, 아니면 아무 것도 없는지 확인해볼 때입니다.",
+      "proposed": "모든 흔적이 한 곳을 가리킵니다. 거기에 애쉬턴이 있는지, 아니면 아무것도 없는지 확인해볼 때입니다.",
+      "alternatives": [
+        "모든 흔적이 한 곳을 가리킵니다. 거기에 애쉬턴이 있는지, 아니면 모두 헛수고였는지 확인할 때입니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'아무 것도'의 띄어쓰기 오류('아무것도')를 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:LOOPBRANCHES_DESC",
+      "en": "With access to the branches, you could redirect them to form a loop, isolating the mainframe with Killer inside, but freeing Navigator. In theory.",
+      "ko_orig": "브랜치들을 제어할 수 있으니, 그것들이 루프를 형성하도록 만들 수도 있습니다. 킬러를 메인프레임 안에 가둬버리고 내비게이터만 풀려나게 할 수 있을 겁니다. 이론 상으로는요.",
+      "proposed": "브랜치들을 제어할 수 있으니, 그것들이 루프를 형성하도록 만들 수도 있습니다. 킬러를 메인프레임 안에 가둬버리고 내비게이터만 풀려나게 할 수 있을 겁니다. 이론상으로는요.",
+      "alternatives": [
+        "브랜치에 접근할 수 있으니, 방향을 틀어 루프를 형성하게 만들 수 있습니다. 킬러를 메인프레임 안에 가두고 내비게이터만 풀어주는 셈이죠. 이론상으로는요."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'이론 상으로는요.'의 띄어쓰기 오류('이론상으로는요.')를 교정했습니다."
+    }
+  ]
+}

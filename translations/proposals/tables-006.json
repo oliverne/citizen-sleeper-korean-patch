@@ -1,0 +1,299 @@
+{
+  "batch_id": "tables-006",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T14:35:40Z",
+  "items": [
+    {
+      "uid": "table:CS-TextTable:CONTROLFACILITY_DESC",
+      "en": "Erlin's Eye control center",
+      "ko_orig": "눈을 통제하는 시설",
+      "proposed": "엘린의 눈 통제 센터",
+      "alternatives": [
+        "엘린의 눈 중앙 통제 시설"
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "원문 'Erlin's Eye' 확정 용어('엘린의 눈') 미준수. 'control center'도 '통제 센터'로 반영."
+    },
+    {
+      "uid": "table:CS-TextTable:C_LOCALKNOWLEDGE_DESC",
+      "en": "The Bright Market is the busiest part of the Eye's lower rim, you can find anything and everything here.",
+      "ko_orig": "브라이트 시장은 눈 하부 테두리의 거래 구역입니다. 여기엔 정말 무엇이든지 다 있다고 하네요.",
+      "proposed": "브라이트 시장은 아이 하부 테두리에서 가장 붐비는 구역입니다. 여기엔 정말 무엇이든 다 있다고 하네요.",
+      "alternatives": [
+        "브라이트 시장은 아이 하부 림에서 가장 붐비는 구역입니다. 여기엔 정말 무엇이든 다 있다고 하네요."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "'the busiest part'가 '거래 구역'으로 의역/누락되었고, 'the Eye'를 용어집 기준('아이')으로 통일."
+    },
+    {
+      "uid": "table:CS-TextTable:C_OVERLOOKREGULAR_DESC",
+      "en": "The Overlook isn't exactly a restaurant, meaning the only way you'll gain trust around here is with a stiff drink.",
+      "ko_orig": "오버룩은 사실 식당이라고 하기엔 무리가 있는데요, 그러니까 여기서 신뢰를 얻는 유일한 방법은 독한 술뿐이라는 것입니다.",
+      "proposed": "오버룩은 사실 식당이라고 하기엔 무리가 있습니다. 여기서 신뢰를 얻는 유일한 방법은 독한 술뿐이죠.",
+      "alternatives": [
+        "오버룩은 사실 식당이라고 하긴 어렵습니다. 여기서 신뢰를 얻으려면 독한 술뿐이죠."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "awkward"
+      ],
+      "reason": "'~있는데요, 그러니까 ... ~라는 것입니다'의 어색한 번역투를 자연스럽게 정리."
+    },
+    {
+      "uid": "table:CS-TextTable:C_HAVENAGEWATCHLIST_NAME",
+      "en": "HAVENAGE WATCHLIST",
+      "ko_orig": "해븐에이지 요주의인물",
+      "proposed": "해븐에이지 요주의 인물",
+      "alternatives": [
+        "해븐에이지 감시 명단"
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'요주의인물' 띄어쓰기 오류 교정('요주의 인물')."
+    },
+    {
+      "uid": "table:CS-TextTable:C_HAVENAGEWATCHLIST_DESC",
+      "en": "Havenage run the Rotunda, and their security watches the docks. Better to avoid attracting their attention.",
+      "ko_orig": " 로툰다를 운영하는 건 해븐에이지입니다. 경비들이 도크들을 감시 중이죠. 주목을 끄는 행동은 하지 않는 게 좋겠네요.",
+      "proposed": "로툰다를 운영하는 건 해븐에이지입니다. 경비들이 도크를 감시 중이죠. 주목을 끄는 행동은 하지 않는 게 좋겠네요.",
+      "alternatives": [
+        "로툰다를 운영하는 건 해븐에이지입니다. 경비들이 도크들을 감시 중이죠. 주목을 끄는 행동은 하지 않는 게 좋겠네요."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "문장 앞 불필요한 공백(' 로툰다를') 제거 및 불필요한 복수형 '도크들을' 정리."
+    },
+    {
+      "uid": "table:CS-TextTable:C_DOCKWATCHER_DESC",
+      "en": "Getting to know the Rotunda doesn't just mean new places to visit, it means keeping your eye on new arrivals too.",
+      "ko_orig": "어디가 어딘지 둘러보는 것도 좋지만, 이곳에서 떠나고 새롭게 들어오는 사람들도 한 번 눈여겨보자고요.",
+      "proposed": "로툰다의 구석구석을 둘러보는 것도 좋지만, 새롭게 들어오는 사람들도 한번 눈여겨보자고요.",
+      "alternatives": [
+        "로툰다를 알아간다는 건 새로 가볼 곳을 찾는 것뿐 아니라 새로 들어오는 사람들도 눈여겨본다는 뜻이죠."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 'Rotunda'가 누락되고 '떠나고'가 추가되었으며 '한 번' 부사 띄어쓰기 교정('한번')."
+    },
+    {
+      "uid": "table:CS-TextTable:C_SHIPSHAPE_DESC",
+      "en": "The Ambergris doesn't look good, but time and attention should see it returned to a functional state.",
+      "ko_orig": "앰버그리스의 상태는 영 좋지 않습니다. 하지만 시간과 노력이 그녀를 정상으로 되돌려 줄 겁니다.",
+      "proposed": "앰버그리스의 상태는 영 좋지 않습니다. 하지만 시간과 노력을 들이면 정상 상태로 되돌릴 수 있을 겁니다.",
+      "alternatives": [
+        "앰버그리스의 상태는 영 좋지 않습니다. 하지만 시간과 노력을 들이면 다시 제 기능을 하게 될 겁니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "배를 가리키는 'it'을 '그녀를'로 직역한 번역투를 자연스럽게 수정."
+    },
+    {
+      "uid": "table:CS-TextTable:C_FUNGUSFAN_NAME",
+      "en": "FUNGUS FAN",
+      "ko_orig": "버섯 매니아",
+      "proposed": "버섯 마니아",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "typo"
+      ],
+      "reason": "표준 외래어 표기법에 따라 '매니아'를 '마니아'로 교정."
+    },
+    {
+      "uid": "table:CS-TextTable:C_OFFLOADINGSCRAP_NAME",
+      "en": "OFFLOADING SCRAP",
+      "ko_orig": "고철 하륙",
+      "proposed": "고철 하역",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "화물을 내리는 작업은 '하륙'이 아니라 '하역'이 정확한 표기."
+    },
+    {
+      "uid": "table:CS-TextTable:C_PAINFULPATIENCE_DESC",
+      "en": "Waiting for Sabine to be ready makes you anxious. If Yatagan finds out what they are up to...",
+      "ko_orig": "사빈이 준비하기를 기다리는 게 얼마나 초조한지요. 야타간이 당신들이 벌이려 하는 일을 알아채기라도 하는 날엔...",
+      "proposed": "사빈이 준비되기를 기다리는 게 얼마나 초조한지요. 야타간이 사빈이 꾸미는 일을 알아채기라도 하는 날엔...",
+      "alternatives": [
+        "사빈이 준비되기를 기다리는 게 얼마나 초조한지요. 야타간이 그 일을 알아채기라도 하는 날엔..."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'what they are up to'의 'they'는 단수 대명사로 사빈을 가리키므로 '당신들이'는 어색함."
+    },
+    {
+      "uid": "table:CS-TextTable:C_SHIPYARDRIP_NAME",
+      "en": "SHIPYARD RIP",
+      "ko_orig": "조선소 철거",
+      "proposed": "조선소 데이터 추출",
+      "alternatives": [
+        "조선소 침투",
+        "조선소 해킹"
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "설명문에 따르면 리퍼웜으로 폐쇄 네트워크를 훑는 작업이므로 '철거'는 명백한 오역."
+    },
+    {
+      "uid": "table:CS-TextTable:C_SHIPYARDRIP_DESC",
+      "en": "Feng's ripperworm is installed but it'll take a few cycles to run through the closed network.",
+      "ko_orig": "펭의 리퍼웜을 삽입했지만 가까운 네트워크로 가는 데에만도 몇 사이클이 걸리겠습니다.",
+      "proposed": "펭의 리퍼웜을 설치했지만 폐쇄 네트워크를 훑는 데만 몇 사이클이 걸릴 겁니다.",
+      "alternatives": [
+        "펭의 리퍼웜을 설치했지만 폐쇄망을 훑는 데만 몇 사이클이 걸리겠습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'closed network'(폐쇄 네트워크)를 '가까운 네트워크'로, 'run through'(훑다)를 '가는'으로 오역."
+    },
+    {
+      "uid": "table:CS-TextTable:C_CELISLOCKDOWN_DESC",
+      "en": "If security get wise to the potential breach the Celis ship will go into lockdown for several cycles.",
+      "ko_orig": "보안 체제가 침입의 위험성을 느끼게 된다면, 셀리스선은 몇 사이클 안에 봉쇄 절차를 시행할 것입니다.",
+      "proposed": "보안 측이 침입 가능성을 눈치채면 셀리스선은 몇 사이클 동안 봉쇄될 것입니다.",
+      "alternatives": [
+        "보안 측이 침입 위험을 감지하면 셀리스선은 몇 사이클 동안 봉쇄 절차에 들어갈 것입니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'for several cycles'(몇 사이클 동안)를 '몇 사이클 안에'로 오역."
+    },
+    {
+      "uid": "table:CS-TextTable:C_WINTERLIGHT_DESC",
+      "en": "The wrecked cutter Dragos has brought in to salvage has a history to discover if you are curious.",
+      "ko_orig": "드라고스가 구해온 난파된 우주선은 당신이 밝혀내고 싶어할 만한 꽤 흥미로운 과거를 지니고 있습니다.",
+      "proposed": "드라고스가 인양해 온 난파된 우주선은 당신이 밝혀내고 싶어할 만한 흥미로운 과거를 지니고 있습니다.",
+      "alternatives": [
+        "드라고스가 인양해 온 난파선에는 원한다면 밝혀낼 수 있는 과거가 숨겨져 있습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'brought in to salvage'를 '구해온'으로 옮긴 표현을 문맥에 맞게 '인양해 온'으로 교정."
+    },
+    {
+      "uid": "table:CS-TextTable:C_YARDHAND_DESC",
+      "en": "The only way to get to know the Shipyard is to work there. No tourists here.",
+      "ko_orig": "조선소에 대해서 알려면 그 곳에서 일하는 방법 뿐입니다. 여기에 가이드가 어디 있어요?",
+      "proposed": "조선소에 대해서 알려면 그곳에서 일하는 방법뿐입니다. 여기에 가이드가 어디 있어요?",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'그 곳' -> '그곳', '방법 뿐입니다' -> '방법뿐입니다' 띄어쓰기 오류 교정."
+    },
+    {
+      "uid": "table:CS-TextTable:C_YATAGANPLANNING_DESC",
+      "en": "The more data Yatagan get on Havenage, the more they can push back against their security patrols.",
+      "ko_orig": "야타간이 해븐에이지에 대한 데이터를 더 모을 수록 그들의 보안 순찰에 더 저항할 수 있습니다.",
+      "proposed": "야타간이 해븐에이지에 대한 데이터를 더 모을수록 그들의 보안 순찰에 더 저항할 수 있습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'-을수록'은 하나의 어미이므로 '모을 수록' -> '모을수록'으로 붙여 써야 함."
+    },
+    {
+      "uid": "table:CS-TextTable:C_SIDEREALHORIZON_DESC",
+      "en": "The vast colony ship is coming together, block by block. Each cycle you see another piece slot in place. ",
+      "ko_orig": "거대한 개척선이 블록 단위로 속속들이 모이는군요. 매 사이클마다 하나씩 맞춰질 것입니다.",
+      "proposed": "거대한 개척선이 블록 단위로 하나씩 조립되는군요. 매 사이클마다 한 조각씩 맞춰질 것입니다.",
+      "alternatives": [
+        "거대한 개척선이 블록 단위로 하나씩 조립되고 있습니다. 매 사이클마다 또 다른 조각이 제자리에 들어맞을 것입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'속속들이 모이는군요'는 'coming together, block by block'의 부자연스러운 번역."
+    },
+    {
+      "uid": "table:CS-TextTable:C_SALVAGESORTIE_DESC",
+      "en": "It takes several cycles to reach the Starward Belt and return, loaded with scrap from the old wrecks.",
+      "ko_orig": "많은 인양선들이 수백 사이클은 가야 하는 스타워드 벨트에서, 난파선들을 인양해 돌아옵니다.",
+      "proposed": "스타워드 벨트까지 갔다가 옛 난파선에서 건진 고철을 싣고 돌아오는 데는 몇 사이클이 걸립니다.",
+      "alternatives": [
+        "스타워드 벨트까지 왕복하며 옛 난파선의 고철을 실어 오는 데는 몇 사이클이 걸립니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'several cycles'(몇 사이클)를 '수백 사이클'로 명백하게 오역."
+    },
+    {
+      "uid": "table:CS-TextTable:C_HELIONCROSSING_DESC",
+      "en": "Merchants willing to run the gauntlet of the Helion system are rare, but those that do always return. Eventually.",
+      "ko_orig": "기꺼이 여기 헬리온 시스템까지 건너오는 위험을 무릅쓰는 상선은 드뭅니다. 그러니까 다행히도 아예 없지는 않단 뜻이죠.",
+      "proposed": "헬리온 항성계를 횡단하는 위험을 기꺼이 감수하는 상인은 드뭅니다. 하지만 일단 오는 이들은 반드시 돌아옵니다. 언젠가는요.",
+      "alternatives": [
+        "헬리온 항성계의 시련을 감수하려는 상인은 드뭅니다. 하지만 일단 오는 이들은 반드시 돌아옵니다. 언젠가는요."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'those that do always return. Eventually.'의 의미를 '아예 없지는 않다'로 오역."
+    },
+    {
+      "uid": "table:CS-TextTable:C_OFFLOADINGGOODS_NAME",
+      "en": "OFFLOADING GOODS",
+      "ko_orig": "물품 하륙",
+      "proposed": "물품 하역",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "화물을 내리는 작업은 '하륙'이 아니라 '하역'이 정확한 표기."
+    },
+    {
+      "uid": "table:CS-TextTable:C_OFFLOADINGGOODS_DESC",
+      "en": "The merchants haggle with stevedores and pilots as they try to get their goods into the Bright Market.",
+      "ko_orig": "상인들은 그들의 물건을 브라이트 시장에 들여 놓으려 일꾼들과, 조종사들과 실랑이를 벌입니다.",
+      "proposed": "상인들은 물건을 브라이트 시장에 들여놓으려 일꾼들, 조종사들과 실랑이를 벌입니다.",
+      "alternatives": [
+        "상인들은 브라이트 시장에 물건을 들여놓으려 하역 인부 및 조종사들과 실랑이를 벌입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "합성어 띄어쓰기('들여 놓으려' -> '들여놓으려') 및 '일꾼들과, 조종사들과'의 어색한 병렬 조사 정리."
+    }
+  ]
+}

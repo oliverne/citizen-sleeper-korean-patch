@@ -1,0 +1,166 @@
+{
+  "batch_id": "tables-027",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T14:37:16Z",
+  "items": [
+    {
+      "uid": "table:CS-TextTable:PAYETHANSTAB_DESC",
+      "en": "How can someone drink this much in six cycles? Ethan hasn't held back while he has been at the Kompressor.",
+      "ko_orig": "이게 인간이 할 수 있는 일인가요? 여섯 사이클 안에 도대체 얼마나 퍼마신 겁니까? 진짜 쉬지도 않았나봅니다...",
+      "proposed": "여섯 사이클 안에 어떻게 이렇게 퍼마실 수 있는 거죠? 에단은 컴프레서에 있는 동안 조금도 자제하지 않았나 봅니다...",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "원문에 있는 고유명사 '에단(Ethan)'과 '컴프레서(Kompressor)'가 누락되었고, '않았나봅니다' 띄어쓰기 오류도 있어 보완했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DELIVERSHIPMIND_NEU",
+      "en": "You drop the huge cylinder onto the mess room table. Ankhita can't hide her excitement.",
+      "ko_orig": "당신은 식당의 테이블 위에 거대한 실린더를 쿵 내려 놓습니다. 안키타가 흥분을 감추지 못합니다.",
+      "proposed": "당신은 식당의 테이블 위에 거대한 실린더를 쿵 내려놓습니다. 안키타가 흥분을 감추지 못합니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'내려놓다'는 한 단어이므로 '내려 놓습니다'를 '내려놓습니다'로 붙여 써야 합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DELIVERSHIPMIND_COMPLETE",
+      "en": "You drop the huge cylinder onto the mess room table. Ankhita can't hide her excitement.",
+      "ko_orig": "당신은 식당의 테이블 위에 거대한 실린더를 쿵 내려 놓습니다. 안키타가 흥분을 감추지 못합니다.",
+      "proposed": "당신은 식당의 테이블 위에 거대한 실린더를 쿵 내려놓습니다. 안키타가 흥분을 감추지 못합니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'내려놓다'는 한 단어이므로 '내려 놓습니다'를 '내려놓습니다'로 붙여 써야 합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:BUYSHIPMINDFRAGMENT_NEU",
+      "en": "You reluctantly hand over the chits. You know they are fleecing you but you need this.",
+      "ko_orig": "당신은 마지못해 크리오를 건네줍니다. 사기나 다름없다는 건 알지만, 필요한 걸 어떡하겠습니까.",
+      "proposed": "당신은 마지못해 칫을 건네줍니다. 사기나 다름없다는 건 알지만, 필요한 걸 어떡하겠습니까.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "원문의 'chits'를 용어집 확정 표기인 '칫'이 아닌 '크리오'로 잘못 표기했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:PAYFORPASSAGE2_NEU",
+      "en": "A heavily tattooed spacer takes your chits and tells you to prepare. She'll be waiting at the edge for your arrival.",
+      "ko_orig": "온몸에 문신을 두른 스페이서가 당신의 칫을 채간 뒤 준비되면 말해달라고 합니다. 페리가 당신을 기다리고 있을 겁니다.",
+      "proposed": "온몸에 문신을 두른 스페이서가 당신의 칫을 채간 뒤 준비하라고 합니다. 그녀는 가장자리에서 당신이 오기를 기다리고 있을 겁니다.",
+      "alternatives": [
+        "온몸에 문신을 두른 스페이서가 당신의 칫을 받고 준비하라고 합니다. 가장자리에서 당신이 오기를 기다리고 있을 겁니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'tells you to prepare'는 '준비하라고 합니다'이며, 'She'll be waiting at the edge'의 주어인 스페이서(그녀)가 '페리'로 바뀌고 위치('가장자리')가 누락되어 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:PAYFORPASSAGE2_COMPLETE",
+      "en": "A heavily tattooed spacer takes your chits and tells you to prepare. She'll be waiting at the edge for your arrival.",
+      "ko_orig": "온몸에 문신을 두른 스페이서가 당신의 칫을 채간 뒤 준비되면 말해달라고 합니다. 페리가 당신을 기다리고 있을 겁니다.",
+      "proposed": "온몸에 문신을 두른 스페이서가 당신의 칫을 채간 뒤 준비하라고 합니다. 그녀는 가장자리에서 당신이 오기를 기다리고 있을 겁니다.",
+      "alternatives": [
+        "온몸에 문신을 두른 스페이서가 당신의 칫을 받고 준비하라고 합니다. 가장자리에서 당신이 오기를 기다리고 있을 겁니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'tells you to prepare'는 '준비하라고 합니다'이며, 'She'll be waiting at the edge'의 주어인 스페이서(그녀)가 '페리'로 바뀌고 위치('가장자리')가 누락되어 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SELFREPAIR_NAME",
+      "en": "PERK: SELF REPAIR",
+      "ko_orig": "특성 : 자가 수리",
+      "proposed": "특성: 자가 수리",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "style"
+      ],
+      "reason": "원문('PERK: SELF REPAIR')의 콜론 구분 기호 형식에 맞춰 콜론 앞 공백을 제거했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SELFREPAIR_NEU",
+      "en": "Working on your own body is an unsettling but necessary act. You can feel the new components under your skin.",
+      "ko_orig": "스스로의 몸을 수리하는 건 영 불편하지만 어쩌겠어요, 필요한걸요. 피부 아래 수리가 자연스럽게 된 게 느껴집니다.",
+      "proposed": "스스로의 몸을 수리하는 건 영 불편하지만 어쩌겠어요, 필요한걸요. 피부 아래에 새로운 부품들이 느껴집니다.",
+      "alternatives": [
+        "스스로의 몸을 수리하는 건 영 불편하지만 필요한 일입니다. 피부 아래로 새로 끼운 부품들이 느껴집니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'You can feel the new components under your skin.'(피부 아래에 새로운 부품들이 느껴집니다)이 '수리가 자연스럽게 된 게 느껴집니다'로 오역되어 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:RENTACAPSULE_DESC",
+      "en": "The only place to sleep on the Hub. Hacked off a colony ship and welded to the ring, they are surprisingly expensive to rent.",
+      "ko_orig": "허브에서 잘 곳은 여기뿐입니다. 이 캡슐을 운영 중인 스페이서는 개척선에서 쫓겨나서 캡슐 째로 여기에 눌러붙게 되었다는데, 고작 빌리는 건데도 진짜 놀랄 만큼 비싸군요.",
+      "proposed": "허브에서 잘 곳은 여기뿐입니다. 개척선에서 떼어내 링에 용접해 붙인 것이라, 빌리는 데 놀랄 만큼 비쌉니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'Hacked off a colony ship and welded to the ring'(개척선에서 떼어내 링에 용접해 붙인 것)이 원문에 없는 스페이서 추방 설정으로 창작/오역되어 원문 의미에 맞게 수정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:RENTACAPSULE_NEU",
+      "en": "You hand over the chits and get a passkey for Capsule 0451. Time to find which of the identical berths is yours.",
+      "ko_orig": "당신은 칫을 우르르 건네고 0451번 캡슐의 열쇠를 받습니다. 얼마나 좋은지 한 번 눈으로 좀 봅시다.",
+      "proposed": "당신은 칫을 우르르 건네고 0451번 캡슐의 열쇠를 받습니다. 똑같이 생긴 침대 중 어느 것이 당신 것인지 찾아볼 시간입니다.",
+      "alternatives": [
+        "당신은 칫을 건네고 0451번 캡슐의 열쇠를 받습니다. 똑같이 생긴 캡슐들 중 어느 게 당신 것인지 찾아볼 시간입니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'Time to find which of the identical berths is yours.'가 '얼마나 좋은지 한 번 눈으로 좀 봅시다'로 오역되어 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:RENTACAPSULE_COMPLETE",
+      "en": "You hand over the chits and get a passkey for Capsule 0451. Time to find which of the identical berths is yours.",
+      "ko_orig": "당신은 칫을 우르르 건네고 0451번 캡슐의 열쇠를 받습니다. 얼마나 좋은지 한 번 눈으로 좀 봅시다.",
+      "proposed": "당신은 칫을 우르르 건네고 0451번 캡슐의 열쇠를 받습니다. 똑같이 생긴 침대 중 어느 것이 당신 것인지 찾아볼 시간입니다.",
+      "alternatives": [
+        "당신은 칫을 건네고 0451번 캡슐의 열쇠를 받습니다. 똑같이 생긴 캡슐들 중 어느 게 당신 것인지 찾아볼 시간입니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'Time to find which of the identical berths is yours.'가 '얼마나 좋은지 한 번 눈으로 좀 봅시다'로 오역되어 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SLOTGREENWAYCIPHER_DESC",
+      "en": "The entire Greenway is locked down, shrouded in a dark cloud of shifting currents. What is happening here?",
+      "ko_orig": "둥둥 떠다니는 검은 형태들에 의해, 그린웨이는 통째로 잠기고 말았습니다. 무슨 일이 일어나고 있는 걸까요?",
+      "proposed": "그린웨이 전체가 일렁이는 기류의 어두운 구름에 휩싸여 봉쇄되었습니다. 이곳에서 무슨 일이 일어나고 있는 걸까요?",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'shrouded in a dark cloud of shifting currents'의 의미(일렁이는 기류의 어두운 구름에 휩싸여)를 '둥둥 떠다니는 검은 형태들에 의해'보다 원문에 충실하고 자연스럽게 다듬었습니다."
+    }
+  ]
+}

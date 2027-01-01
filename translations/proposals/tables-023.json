@@ -1,0 +1,240 @@
+{
+  "batch_id": "tables-023",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T14:36:47Z",
+  "items": [
+    {
+      "uid": "table:CS-TextTable:PERSUADESECURITY_NAME",
+      "en": "PERSUADE SECURITY",
+      "ko_orig": "진입 절차 준수",
+      "proposed": "보안요원 설득",
+      "alternatives": [
+        "보안 설득"
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'PERSUADE SECURITY'는 보안요원을 설득하거나 구슬려 통과한다는 의미입니다. 기존 '진입 절차 준수'는 정식 절차를 따르는 것처럼 오역되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:PERSUADESECURITY_NEG",
+      "en": "Some overzealous security officer shouts after you and you make a break for it, running yourself ragged in the process.",
+      "ko_orig": "편집적인 보안요원이 당신이 얼쩡거리는 걸 보자마자 거기 서라고 소리를 지르며 달려옵니다. 당신은 미친 듯이 도망치다 여기저기 상처를 입기까지 합니다.",
+      "proposed": "지나치게 열성적인 보안요원이 소리를 지르며 뒤쫓아옵니다. 당신은 무작정 달아나다 완전히 기진맥진하고 맙니다.",
+      "alternatives": [
+        "과잉 의욕적인 보안요원이 소리를 지르며 뒤쫓아옵니다. 당신은 무작정 도망치다 기진맥진하고 맙니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'overzealous'를 '편집적인'으로 잘못 옮겼고, 'running yourself ragged'(기진맥진하도록 달리다)를 '상처를 입기까지 합니다'로 오역했습니다(실제 결과도 - ENERGY)."
+    },
+    {
+      "uid": "table:CS-TextTable:PERSUADESECURITY_COMPLETE",
+      "en": "You have prepared a full set of forged paperwork, you should be able to walk right into the center.",
+      "ko_orig": "당신은 진입 허가를 받기 위해 필요한 서류 묶음을 완벽히 준비해냈습니다. 이제 저 안으로 들어가보죠.",
+      "proposed": "당신은 위조 서류 한 세트를 완벽히 준비해냈습니다. 이제 센터 안으로 그대로 걸어 들어갈 수 있겠죠.",
+      "alternatives": [
+        "위조 서류 한 세트를 완벽하게 준비했습니다. 이제 센터 안으로 그대로 걸어 들어갈 수 있을 겁니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "원문 'forged paperwork'(위조 서류)의 '위조' 의미가 누락되어 합법적 서류를 준비한 것처럼 번역되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:PERSUADESECURITY_POS_OUTCOME1",
+      "en": "++ NEGOTIATED ENTRY",
+      "ko_orig": "++ 정식 진입",
+      "proposed": "++ 협의 진입",
+      "alternatives": [
+        "++ 협상 진입"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "원문 'NEGOTIATED ENTRY'는 '강제 진입(FORCED ENTRY)'과 대비되는 협상/협의 기반 진입입니다. '정식 진입'은 공식 절차를 밟았다는 뉘앙스가 강합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:PERSUADESECURITY_NEU_OUTCOME1",
+      "en": "+ NEGOTIATED ENTRY",
+      "ko_orig": "+ 정식 진입",
+      "proposed": "+ 협의 진입",
+      "alternatives": [
+        "+ 협상 진입"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "POS 항목과 동일하게 'NEGOTIATED ENTRY'의 뉘앙스를 살려 통일 제안합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:FINDFENG_NEG",
+      "en": "You spend far too long wandering around the halls of the Havenage building asking questions. This is getting embarrassing.",
+      "ko_orig": "당신은 해븐에이지의 빌딩을 샅샅이 돌아다니면서 펭이 어디 있냐고 묻고 다녀보지만 그것도 참… 지치는 일이군요.",
+      "proposed": "당신은 해븐에이지 빌딩 복도를 너무 오래 돌아다니며 묻고 다닙니다. 점점 민망해지는군요.",
+      "alternatives": [
+        "당신은 해븐에이지 빌딩 복도를 한참 돌아다니며 묻고 다닙니다. 점점 민망해지는군요."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'This is getting embarrassing.'(점점 민망해진다)을 '지치는 일이군요'로 오역했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:FINDFENG_POS",
+      "en": "You dig around Feng's bay and find some notes that mention the flux. What is he working on?",
+      "ko_orig": "당신은 펭의 구역을 혼자 뒤져보다가 흐름에 대해 정리한 메모를 찾습니다. 펭이 뭘 하고 있던 걸까요?",
+      "proposed": "당신은 펭의 구역을 혼자 뒤져보다가 플럭스에 대해 적은 메모를 찾습니다. 펭이 뭘 하고 있던 걸까요?",
+      "alternatives": [
+        "당신은 펭의 구역을 혼자 뒤져보다가 흐름에 대해 적은 메모를 찾습니다. 펭이 뭘 하고 있던 걸까요?"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "확정 용어집의 'Low Flux -> 플럭스 부족'과 일관되도록 'the flux'를 '플럭스'로 통일 제안합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:FINDFENG_POS_OUTCOME1",
+      "en": "++ A DIFFICULT MAN",
+      "ko_orig": "++ 만나뵙기 힘든 사람",
+      "proposed": "++ 만나 뵙기 힘든 사람",
+      "alternatives": [
+        "++ 만나기 힘든 사람",
+        "++ 까다로운 남자"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "consistency"
+      ],
+      "reason": "'만나뵙기'는 띄어쓰기 오류('만나 뵙기')입니다. 또한 원문 'A DIFFICULT MAN'은 '만나기 힘든 사람'과 '까다로운 남자'의 중의적 표현이므로 대안을 함께 제시합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:FINDFENG_NEU_OUTCOME1",
+      "en": "+ A DIFFICULT MAN",
+      "ko_orig": "+ 만나뵙기 힘든 사람",
+      "proposed": "+ 만나 뵙기 힘든 사람",
+      "alternatives": [
+        "+ 만나기 힘든 사람",
+        "+ 까다로운 남자"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "consistency"
+      ],
+      "reason": "POS 항목과 동일하게 띄어쓰기 교정 및 중의적 표현 대안을 제시합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:EXPLOREFACILITY_COMPLETE",
+      "en": "You have discovered a path to the core of the facility. Time to seed Gardener's final spores.",
+      "ko_orig": "당신은 중앙 코어로 가는 길을 찾아냈습니다. 마지막 포자를 뿌릴 때입니다.",
+      "proposed": "당신은 중앙 코어로 가는 길을 찾아냈습니다. 가드너의 마지막 포자를 뿌릴 때입니다.",
+      "alternatives": [
+        "당신은 중앙 코어로 가는 길을 찾아냈습니다. 가드너의 마지막 포자를 심을 때입니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "원문 'Gardener's'가 누락되었습니다. 확정 용어 '가드너'를 반영했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:HACKFACILITY_NEG",
+      "en": "The terminal you connect to shorts out, delivering a heavy shock to your system. Peake helps you up.",
+      "ko_orig": "당신이 연결한 터미널이 방전되는 바람에 당신은 강한 전기 충격을 받고 쓰러지고 맙니다. 피크가 당신을 붙잡아 일으켜줍니다.",
+      "proposed": "당신이 연결한 터미널이 합선되는 바람에 당신은 강한 전기 충격을 받고 쓰러지고 맙니다. 피크가 당신을 붙잡아 일으켜줍니다.",
+      "alternatives": [
+        "당신이 연결한 터미널이 합선되면서 강한 전기 충격을 받고 쓰러집니다. 피크가 당신을 붙잡아 일으켜줍니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'shorts out'은 '방전'이 아니라 '합선(쇼트)'을 뜻합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:HACKFACILITY_NEU",
+      "en": "You connect to a terminal and download reams of data, but afterwards Peake tells you that you have been out for hours.",
+      "ko_orig": "당신은 터미널에 연결한 후 꽤 방대한 양의 데이터를 다운받습니다. 하지만 연결을 끊고 나니, 피크가 당신이 꽤 오랜 시간 동안 안에 있었다고 말해주는군요.",
+      "proposed": "당신은 터미널에 연결한 후 방대한 양의 데이터를 내려받습니다. 하지만 정신을 차려보니, 피크가 당신이 몇 시간 동안이나 의식을 잃고 있었다고 말해주는군요.",
+      "alternatives": [
+        "당신은 터미널에 연결해 방대한 데이터를 내려받습니다. 하지만 연결을 끊고 나니, 피크가 몇 시간이나 의식을 잃고 있었다고 말해주는군요."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'you have been out for hours'는 의식을 잃고 있었다는 뜻이므로 기존 '안에 있었다'는 문맥상 어색하고 부정확합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:HACKFACILITY_COMPLETE",
+      "en": "You have discovered a path to the core of the facility. Time to seed Gardener's final spores.",
+      "ko_orig": "당신은 중앙 코어로 가는 길을 찾아냈습니다. 마지막 포자를 뿌릴 때입니다.",
+      "proposed": "당신은 중앙 코어로 가는 길을 찾아냈습니다. 가드너의 마지막 포자를 뿌릴 때입니다.",
+      "alternatives": [
+        "당신은 중앙 코어로 가는 길을 찾아냈습니다. 가드너의 마지막 포자를 심을 때입니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "EXPLOREFACILITY_COMPLETE와 동일하게 원문 'Gardener's'가 누락되었습니다. 확정 용어 '가드너'를 반영했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:BERTHREFITTING_NEG",
+      "en": "The scrap you've been working on collapses under the heat of the torch, undoing all your work and scorching your hands.",
+      "ko_orig": "토치의 열기에 이음매가 녹았는지, 작업 중이던 벽 부분이 무너지고 맙니다. 손도 데이고, 일은 제자리로 돌아가버렸군요.",
+      "proposed": "토치의 열기에 이음매가 녹았는지, 작업 중이던 벽 부분이 무너지고 맙니다. 손도 데고, 일은 제자리로 돌아가버렸군요.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'데이고'는 비표준어 활용이며 표준형은 '데고'(기본형 '데다')입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SUPPLYHAULING_POS",
+      "en": "You hit a good rhythm, and soon the supplies are heading out to all corners of the Pilgrim Seed. This can work.",
+      "ko_orig": "한번 흐름을 타고, 당신은 보급품을 쉴새없이 날라댑니다. 희망이 보이는군요.",
+      "proposed": "한번 흐름을 타고, 당신은 보급품을 쉴 새 없이 날라댑니다. 희망이 보이는군요.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'쉴새없이'는 띄어쓰기 오류('쉴 새 없이')입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:HARVESTAUTOMATION_NEG",
+      "en": "You accidentally wipe some existing code and spend all your time reconstructing it. No progress at all.",
+      "ko_orig": "당신은 실수로 잘 짜여져 있던 코드를 통째로 날려버리고, 그걸 복구하는 데에만 시간도 다 날리고 맙니다.",
+      "proposed": "당신은 실수로 기존 코드를 날려버리고, 그걸 복구하는 데에만 시간을 다 쏟고 맙니다.",
+      "alternatives": [
+        "당신은 실수로 기존 코드를 통째로 날려버리고, 그걸 복구하는 데에만 시간을 다 쏟고 맙니다. 진전이 전혀 없군요."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "'잘 짜여져 있던'의 이중 피동과 '시간도 다 날리고'의 어색한 보조사('도') 및 반복 표현('날려버리고'/'날리고')을 다듬었습니다."
+    }
+  ]
+}

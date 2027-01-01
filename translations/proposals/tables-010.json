@@ -1,0 +1,345 @@
+{
+  "batch_id": "tables-010",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T14:36:16Z",
+  "items": [
+    {
+      "uid": "table:CS-TextTable:MANUALSALVAGE_NEG",
+      "en": "You ache from hammering away at the scrap, and most of it crumbles into worthless rust. You call it a day early, before you injure yourself.",
+      "ko_orig": "무너지는 고철더미를 간신히 피했지만, 고철들은 다 녹슬어 부스러지고 말았습니다. 당신은 더 다치기 전에 일찍 일을 마무리해버립니다.",
+      "proposed": "고철을 두드리고 부수느라 온몸이 쑤시고, 대부분은 쓸모없는 녹가루로 부스러지고 말았습니다. 당신은 더 다치기 전에 일찍 일을 마무리합니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'You ache from hammering away at the scrap'을 '무너지는 고철더미를 간신히 피했지만'으로 오역함."
+    },
+    {
+      "uid": "table:CS-TextTable:MANUALSALVAGE_NEU",
+      "en": "The salvaging is brutal work, but you take no small sense of satisfaction from the ordered piles and clear yard you leave behind.",
+      "ko_orig": "힘든 작업 끝에 강판들을 나란히 늘어놓고, 깨끗해진 처리장을 바라봐도 딱히 별 감흥이 떠오르질 않는군요.",
+      "proposed": "고된 인양 작업이었지만, 가지런히 정리된 고철 더미와 깨끗해진 처리장을 바라보니 적지 않은 만족감이 느껴지는군요.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'take no small sense of satisfaction(적지 않은 만족감)'을 반대 의미인 '딱히 별 감흥이 떠오르질 않는군요'로 오역함."
+    },
+    {
+      "uid": "table:CS-TextTable:MANUALSALVAGE_POS",
+      "en": "It is heavy going, but the hard work helps you forget your worries. Before long you have cleared a large portion of the yard. ",
+      "ko_orig": "일은 힘들지만 당신의 마음속에 자리잡은 걱정들을 잠시나마 잊는 데에는 도움이 됩니다. 오래지 않아 당신은 처리장의 한쪽을 깨끗하게 치워냅니다. ",
+      "proposed": "일은 힘들지만 마음속에 자리 잡은 걱정들을 잠시나마 잊는 데는 도움이 됩니다. 오래지 않아 당신은 처리장의 상당 부분을 깨끗하게 치워냅니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "띄어쓰기('자리 잡은')를 교정하고 'a large portion'의 의미를 '상당 부분'으로 정확히 반영함."
+    },
+    {
+      "uid": "table:CS-TextTable:MANUALSALVAGE_COMPLETE",
+      "en": "When you finish your shift Dragos gestures you into the office at the side of the yard. He wants to talk.",
+      "ko_orig": "일을 끝내자 드라고스가 당신보고 사무실로 와보라고 손짓합니다. 이야기할 게 있나보군요.",
+      "proposed": "교대 근무를 끝내자 드라고스가 처리장 한쪽의 사무실로 와보라고 손짓합니다. 이야기할 게 있나 보군요.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "구어체 '당신보고'와 띄어쓰기 오류('있나보군요')를 교정하고 생략된 배경 정보('처리장 한쪽의 사무실')를 보완함."
+    },
+    {
+      "uid": "table:CS-TextTable:EXPLORETHEROTUNDA_POS",
+      "en": "You systematically work your way through the busy passageways, noting some locations of interest as you do. ",
+      "ko_orig": "당신은 혼잡한 길들 사이에서 체계적으로 경로를 정해 움직입니다. 흥미로워 보이는 몇몇 장소를 마음 속에 담아두면서요.",
+      "proposed": "당신은 혼잡한 길들 사이에서 체계적으로 경로를 정해 움직입니다. 흥미로워 보이는 몇몇 장소를 마음속에 담아두면서요.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "맞춤법/띄어쓰기 오류('마음 속에' -> '마음속에')를 교정함."
+    },
+    {
+      "uid": "table:CS-TextTable:EXPLORETHEROTUNDA_NEU",
+      "en": "The Rotunda's passages are dizzying, but out of intuition or sheer luck you stumble onto a new location.",
+      "ko_orig": "통로가 참 복잡하게도 되어 있네요. 하지만 직감 덕분인지, 아니면 순전히 행운인지 당신은 새로운 장소들을 쏙쏙 골라 찾아냅니다.",
+      "proposed": "로툰다의 통로는 어지러울 만큼 복잡하지만, 직감 덕분인지 순전한 행운인지 당신은 우연히 새로운 장소를 찾아냅니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "단수·우연의 뉘앙스인 'stumble onto a new location'을 '새로운 장소들을 쏙쏙 골라 찾아냅니다'로 의역해 어긋난 의미를 교정함."
+    },
+    {
+      "uid": "table:CS-TextTable:EXPLORETHEROTUNDA_NEG",
+      "en": "You are carried by the flow of freight and bodies, with little sense of where you are going. You give up, exhausted. ",
+      "ko_orig": "어디로 가는지도 제대로 모른 채로 당신은, 그저 분주히 움직이는 사람들과 화물들에 떠밀리느라 시간을 잔뜩 씁니다. 지치기만 하는군요. 그만 합시다.",
+      "proposed": "당신은 어디로 가는지도 모른 채 화물과 인파에 떠밀리기만 하다 지쳐서 포기하고 맙니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "어색한 쉼표('당신은,')와 띄어쓰기 오류('그만 합시다')를 정리하고 문장을 자연스럽게 다듬음."
+    },
+    {
+      "uid": "table:CS-TextTable:AMBERHULLREPAIRS_POS",
+      "en": "With Ankhita's help you systematically isolate, remove, repair and reseal the hull plates. Amber looks better and better by the hour.",
+      "ko_orig": "안키타의 도움을 받아, 당신은 체계적인 과정으로 손상부를 계측, 절단, 교체, 마감합니다. 한결 나아보이네요.",
+      "proposed": "안키타의 도움을 받아, 당신은 체계적인 과정으로 손상부를 계측, 절단, 교체, 마감합니다. 한결 나아 보이네요.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류('나아보이네요' -> '나아 보이네요')를 교정함."
+    },
+    {
+      "uid": "table:CS-TextTable:AMBERHULLREPAIRS_NEU",
+      "en": "It turns out years of retrofits have made Amber a fragile patient: each repair is two steps forward and one step back.",
+      "ko_orig": "몇 년이나 개조를 반복하는 바람에 앰버는 꽤 나약한 환자 꼴이 되었군요. 어디를 손볼 때마다 두 걸음 앞으로 갔다가 한 걸음 뒤로 걷는 꼴입니다.",
+      "proposed": "몇 년이나 개조를 반복하는 바람에 앰버는 꽤 약한 환자 신세가 되었군요. 어디를 손볼 때마다 두 걸음 나아갔다가 한 걸음 물러나는 꼴입니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "인접 문장에서 '꼴'이 반복되는 어색함을 완화하고 표현을 다듬음."
+    },
+    {
+      "uid": "table:CS-TextTable:EXPRESSDELIVERY_DESC",
+      "en": "Feng wants you to take these delivery shifts so you can locate and hack his targets. The tips are a small but welcome bonus.",
+      "ko_orig": "펭이 당신한테 목표를 포착할 때까지 국수를 배달하고 다니라네요. 그래도 뭐, 하는 김에 작지만 팁이라도 받아야죠.",
+      "proposed": "펭이 목표를 찾아 해킹할 수 있도록 배달 일을 맡으라네요. 팁은 적지만 그래도 쏠쏠한 보너스죠.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문의 핵심 행동인 'hack his targets(해킹)'가 기존 번역에서 누락됨."
+    },
+    {
+      "uid": "table:CS-TextTable:EXPRESSDELIVERY_NEU",
+      "en": "Somehow you find all the units you are supposed to be delivering to, but not without cutting-back on yourself multiple times.",
+      "ko_orig": "수두룩하게 쌓인 배달 주문에 동선은 훤합니다. 당신은 정직하게 한 집씩 천천히 국수를 가져다줍니다.",
+      "proposed": "몇 번이나 왔던 길을 되돌아가야 했지만, 어쨌든 배달할 곳은 전부 찾아냈습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'Somehow you find all the units ... cutting-back on yourself multiple times'를 정반대 의미인 '동선은 훤합니다'로 오역함."
+    },
+    {
+      "uid": "table:CS-TextTable:EXPRESSDELIVERY_NEG",
+      "en": "You get lost in the maze of passages, and somehow come back, exhausted, without delivering all your orders. Min-Gi is furious.",
+      "ko_orig": "길을 잃고 헤매다가, 마침내 도착했다고 생각했더니 왠지 거기는 출발점이네요. 당신은 완전히 지쳐 배달을 몽땅 포기하고 돌아갑니다. 민지가 노발대발하는군요.",
+      "proposed": "미로 같은 통로에서 길을 잃고 헤매다 결국 지쳐서 주문을 다 배달하지 못한 채 돌아옵니다. 민지가 노발대발하는군요.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'without delivering all your orders(다 배달하지 못한 채)'를 '배달을 몽땅 포기하고'로 과장 번역한 부분을 교정함."
+    },
+    {
+      "uid": "table:CS-TextTable:EXPRESSDELIVERY_COMPLETE",
+      "en": "The buzzing in your pocket suggests the targets have been found. Time to slot the ripperworms.",
+      "ko_orig": "주머니 속에서 신호음이 들립니다. 목표를 포착한 겁니다. 리퍼웜, 네 차례란다.",
+      "proposed": "주머니 속의 진동이 목표를 찾았음을 알립니다. 이제 리퍼웜을 꽂아 넣을 차례입니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'네 차례란다'는 나레이션의 일관된 존댓말 톤에서 크게 벗어나며 어색함."
+    },
+    {
+      "uid": "table:CS-TextTable:EXPRESSDELIVERY2_DESC",
+      "en": "Delivering noodles to the nameless units of the Lowend takes guts and a certain fearlessness when it comes to asking for tips.",
+      "ko_orig": "로우엔드의 이름도 없는 아파트들로 국수를 배달하고 팁을 달라고 요청하는 건 두둑한 배짱과 대담무쌍함을 요구합니다.",
+      "proposed": "로우엔드의 이름 모를 주거 구역까지 국수를 배달하고 팁을 요구하려면 두둑한 배짱과 어느 정도의 대담함이 필요합니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'a certain fearlessness ... 요구합니다'의 직역투 표현을 자연스러운 한국어로 윤문함."
+    },
+    {
+      "uid": "table:CS-TextTable:EXPRESSDELIVERY2_NEU",
+      "en": "Somehow you find all the units you are supposed to be delivering to, but not without cutting-back on yourself multiple times.",
+      "ko_orig": "수두룩하게 쌓인 배달 주문에 동선은 훤합니다. 당신은 정직하게 한 집씩 천천히 국수를 가져다줍니다.",
+      "proposed": "몇 번이나 왔던 길을 되돌아가야 했지만, 어쨌든 배달할 곳은 전부 찾아냈습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'Somehow you find all the units ... cutting-back on yourself multiple times'를 정반대 의미인 '동선은 훤합니다'로 오역함. (EXPRESSDELIVERY_NEU와 동일)"
+    },
+    {
+      "uid": "table:CS-TextTable:EXPRESSDELIVERY2_NEG",
+      "en": "You get lost in the maze of passages, and somehow come back, exhausted, without delivering all your orders. Min-Gi is furious.",
+      "ko_orig": "길을 잃고 헤매다가, 마침내 도착했다고 생각했더니 왠지 거기는 출발점이네요. 당신은 완전히 지쳐 배달을 몽땅 포기하고 돌아갑니다. 민지가 노발대발하는군요.",
+      "proposed": "미로 같은 통로에서 길을 잃고 헤매다 결국 지쳐서 주문을 다 배달하지 못한 채 돌아옵니다. 민지가 노발대발하는군요.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'without delivering all your orders(다 배달하지 못한 채)'를 '배달을 몽땅 포기하고'로 과장 번역한 부분을 교정함. (EXPRESSDELIVERY_NEG와 동일)"
+    },
+    {
+      "uid": "table:CS-TextTable:EXPRESSDELIVERY2_COMPLETE",
+      "en": "Min-Gi has closed deliveries while he fixes the Kelp Stack, but people still keep trying to send-in orders. ",
+      "ko_orig": "민지가 켈프 스택을 수리하는 동안 배달을 중단하지만, 사람들은 여전히 주문을 보냅니다.",
+      "proposed": "민지가 켈프 스택을 수리하는 동안 배달을 중단했지만, 사람들은 여전히 주문을 넣으려 합니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'has closed deliveries'의 시제와 'keep trying to send-in orders'의 시도 뉘앙스를 정확히 반영함."
+    },
+    {
+      "uid": "table:CS-TextTable:REWIREDRONES_DESC",
+      "en": "Ankhita has a couple of glitched repair drones in storage. If you can rewire them, they can repair the Ambergris for you.",
+      "ko_orig": "안키타가, 창고에 고장난 수리용 드론 두 개를 가지고 있습니다. 이걸 재배선하는 데 성공한다면, 앰버그리스를 고치는 데 쓸 수 있을 겁니다.",
+      "proposed": "안키타가 창고에 고장 난 수리용 드론 두 대를 가지고 있습니다. 재배선에 성공한다면 앰버그리스를 고치는 데 쓸 수 있을 겁니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "불필요한 쉼표('안키타가,')와 띄어쓰기 오류('고장난' -> '고장 난'), 분류사('두 개' -> '두 대')를 교정함."
+    },
+    {
+      "uid": "table:CS-TextTable:REWIREDRONES_POS",
+      "en": "It takes time, skill and some scavenging to get the twin drones working, but you manage it. They can take the repairs from here.",
+      "ko_orig": "시간과, 기술과, 이를 악물고 들쑤시기가 필요했지만 당신은 해냈습니다. 드론들이 이제 수리를 진행할 겁니다.",
+      "proposed": "시간과 기술, 그리고 약간의 부품 수급이 필요했지만 결국 드론 두 대를 작동시켰습니다. 이제부터는 드론들이 수리를 맡을 겁니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'some scavenging'을 '이를 악물고 들쑤시기'로 부자연스럽게 오역하고 불필요한 쉼표를 남용함."
+    },
+    {
+      "uid": "table:CS-TextTable:REWIREDRONES_NEU",
+      "en": "One drone manages a couple of hours before shorting-out, while the other fries itself, and you, immediately. Ankhita looks irritated.",
+      "ko_orig": "드론 하나는 전원이 꺼지기 전 두 시간 정도 작동했습니다만, 다른 하나는 불이 붙더니 순식간에 자기 자신과 당신까지 구워버립니다. 안키타가 화를 내네요.",
+      "proposed": "드론 하나는 합선되기 전까지 두 시간 정도 버텼지만, 다른 하나는 곧바로 불이 붙어 자기 자신과 당신까지 구워버렸습니다. 안키타가 짜증 난 표정을 짓네요.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "'shorting-out(합선)'과 'looks irritated(짜증 난 표정)'의 의미를 정확히 살림."
+    },
+    {
+      "uid": "table:CS-TextTable:REWIREDRONES_NEG",
+      "en": "The activated drones run riot through the ship, slicing conduits and hull plates before Ankhita puts them down with her sidearm.",
+      "ko_orig": "활성화된 드론들이 우주선 안으로 처들어가더니, 안키타가 둘 다 쏴버리기 전까지 강판과 배관들을 미친 듯이 잘라내 버렸습니다.",
+      "proposed": "활성화된 드론들이 배 안을 날뛰며 돌아다니다, 안키타가 권총으로 쏴서 멈추기 전까지 배관과 선체 외판을 마구 잘라내 버렸습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "오탈자('처들어가더니' -> '쳐들어가더니')를 교정하고 'run riot through the ship'의 의미를 자연스럽게 번역함."
+    },
+    {
+      "uid": "table:CS-TextTable:REWIREDRONES_POS_OUTCOME1",
+      "en": "+ SHIPSHAPE PER CYCLE",
+      "ko_orig": "매 사이클마다 + 선체 복원",
+      "proposed": "+ 선체 복원 (매 사이클)",
+      "alternatives": [
+        "+ 사이클당 선체 복원"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "ui_length"
+      ],
+      "reason": "원문의 '+' UI 접두 기호 위치를 유지해 다른 결과 텍스트와 일관성을 맞춤."
+    },
+    {
+      "uid": "table:CS-TextTable:STEALDOCKPLANS_DESC",
+      "en": "Havenage security has to have plans, stealing them would be the fastest way to get to know this place... and the most dangerous.",
+      "ko_orig": "해븐에이지 보안 부서는 도면을 가지고 있을 것이 분명합니다. 그걸 훔쳐낸다면 이 장소에 대해 알아내는 굉장히 빠른 방법이 될 테지만... 당연히 굉장히 위험하겠죠.",
+      "proposed": "해븐에이지 보안 부서는 도면을 가지고 있을 겁니다. 그걸 훔치는 게 이곳을 파악하는 가장 빠른 방법이겠지만... 가장 위험한 방법이기도 하겠죠.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'굉장히'가 반복되고 장황한 문장을 간결하고 자연스럽게 다듬음."
+    },
+    {
+      "uid": "table:CS-TextTable:STEALDOCKPLANS_NEU",
+      "en": "As you are fumbling through the security office Havenage security calls out. You are gone, plans in hand, but you've been made.",
+      "ko_orig": "당신이 보안실에서 빠져 나오려니 경비가 당신을 발견하고 소리쳐 부릅니다. 위험하긴 했지만, 도면도 챙겼고, 어쨌든 빠져나오는 데에 성공합니다.",
+      "proposed": "보안실을 뒤지고 있을 때 해븐에이지 경비가 당신을 발견하고 소리칩니다. 도면을 챙겨 빠져나오긴 했지만, 이미 정체가 발각되었습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "후속 페널티(HAVENAGE WATCHLIST)와 직결되는 'but you've been made(정체가 발각됨)'가 누락되었고 'fumbling through'도 오역함."
+    },
+    {
+      "uid": "table:CS-TextTable:STEALDOCKPLANS_NEG",
+      "en": "You duck into a security office and directly into a security officer. You have to fight to make it out, taking some hard blows.",
+      "ko_orig": "보안실에 들어간 당신은 떡하니 있는 경비와 마주치고 맙니다. 도망치기 위해 당신은 험난한 싸움을 벌여야 했습니다.",
+      "proposed": "보안실로 몸을 숨겨 들어갔다가 바로 보안요원과 정면으로 마주칩니다. 빠져나오기 위해 싸워야 했고, 꽤 큰 타격을 입었습니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "후속 페널티(-- CONDITION)와 연결되는 'taking some hard blows'가 기존 번역에서 누락됨."
+    },
+    {
+      "uid": "table:CS-TextTable:STEALDOCKPLANS_NEU_OUTCOME2",
+      "en": "+++ HAVENAGE WATCHLIST",
+      "ko_orig": "+++ 해븐에이지 요주의인물",
+      "proposed": "+++ 해븐에이지 요주의 인물",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류('요주의인물' -> '요주의 인물')를 교정함."
+    },
+    {
+      "uid": "table:CS-TextTable:STEALDOCKPLANS_NEG_OUTCOME2",
+      "en": "+++ HAVENAGE WATCHLIST",
+      "ko_orig": "+++ 해븐에이지 요주의인물",
+      "proposed": "+++ 해븐에이지 요주의 인물",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류('요주의인물' -> '요주의 인물')를 교정함."
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "batch_id": "tables-020",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T14:36:40Z",
+  "items": [
+    {
+      "uid": "table:CS-TextTable:BUILDTHESTILL_DESC",
+      "en": "You'll need to cut Tala's tank down and turn it into a still and a fermentation tub, as well as setting up the room for distilling. It's a big job.",
+      "ko_orig": "당신은 탈라가 가져온 탱크를 잘라서, 증류기랑 발효 튜브로 바꿔야 합니다. 여길 증류소로 만들기 위해서요. 거대한 작업이군요.",
+      "proposed": "당신은 탈라가 가져온 탱크를 잘라서 증류기와 발효 통으로 바꾸고, 이 방을 증류에 맞게 꾸며야 합니다. 꽤 큰 작업이겠군요.",
+      "alternatives": [
+        "당신은 탈라가 가져온 탱크를 잘라서 증류기와 발효조로 바꾸고, 이 방을 증류에 맞게 꾸며야 합니다. 꽤 큰 작업입니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'fermentation tub'을 '발효 튜브'로 오역함(tube가 아닌 tub)."
+    },
+    {
+      "uid": "table:CS-TextTable:BUILDTHESTILL_NEU",
+      "en": "Fitting the coil into the still proves tricky, but you manage to figure out a process. You just hope the finished thing works.",
+      "ko_orig": "증류기에 코일을 감는 건 꽤 만만치 않다는 걸 알게 되지만, 당신은 마침내 그걸 해냅니다. 이게 되어야 할 텐데요.",
+      "proposed": "증류기에 코일을 맞추어 넣는 건 꽤 까다롭지만, 어떻게든 방법을 찾아냅니다. 완성된 게 제대로 작동하기만 바랄 뿐입니다.",
+      "alternatives": [
+        "증류기에 코일을 끼우는 게 꽤 까다롭지만, 어떻게든 요령을 찾아냅니다. 완성된 게 제대로 작동하길 바랄 뿐이죠."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'Fitting the coil into the still'은 코일을 감는 것이 아니라 맞추어 끼우는 작업이며, 뒷문장 'figure out a process / works'의 뉘앙스를 보완."
+    },
+    {
+      "uid": "table:CS-TextTable:BUILDTHESTILL_COMPLETE",
+      "en": "Somehow, it is done. A tub and still and a whole distilling set up that actually looks clean enough to use. ",
+      "ko_orig": "어떻게든, 끝냈습니다. 증류기와 튜브는 깔끔하게 사용할 준비가 다 된 것 같습니다.",
+      "proposed": "어떻게든 끝냈습니다. 통도 증류기도, 증류 설비 전체가 꽤 깔끔해서 당장 써도 될 것 같습니다.",
+      "alternatives": [
+        "어떻게든 끝냈습니다. 발효조와 증류기, 증류 설비 전체가 꽤 깔끔해서 당장 써도 될 것 같습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'tub'을 '튜브'로 오역함."
+    },
+    {
+      "uid": "table:CS-TextTable:DISARMTHESHIP_DESC",
+      "en": "Ankhita wants it all out. Weapons, countermeasures, torpedoes. It would be a risky job if you didn't know Amber so well.",
+      "ko_orig": "안키타가 몽땅 떼어내랍니다. 미사일이니 뭐니 하는 무기에 침입 무력화 장치, 뭐든지요. 앰버에 대해서 제대로 알지 못한다면 위험한 작업이 될 겁니다.",
+      "proposed": "안키타가 몽땅 떼어내랍니다. 무기, 대응 장치, 어뢰까지 전부요. 앰버를 속속들이 알지 못한다면 위험한 작업이었을 겁니다.",
+      "alternatives": [
+        "안키타가 전부 떼어내길 원합니다. 무기, 대응 장치, 어뢰까지요. 앰버를 속속들이 몰랐다면 위험한 작업이었을 겁니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "'countermeasures'는 대응 장치, 'torpedoes'는 어뢰임. 원문의 열거 구조를 살려 교정."
+    },
+    {
+      "uid": "table:CS-TextTable:DISARMTHESHIP_NEU",
+      "en": "You move defused torpedo warheads into the bay, trying not to think about what Ankhita used them for.",
+      "ko_orig": "당신은 떼어낸 미사일 신관을 조심스럽게 도크로 들고 옵니다. 안키타가 이걸 뭐하는 데에 썼을지는… 상상하지 말기로 합시다.",
+      "proposed": "당신은 신관을 제거한 어뢰 탄두를 도크로 옮깁니다. 안키타가 이걸 어디에 썼을지는... 생각하지 않기로 합니다.",
+      "alternatives": [
+        "당신은 신관을 해체한 어뢰 탄두를 조심스럽게 도크로 옮깁니다. 안키타가 이걸 어디에 썼을지는... 생각하지 않기로 합니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'defused torpedo warheads'를 '떼어낸 미사일 신관'으로 오역함."
+    },
+    {
+      "uid": "table:CS-TextTable:DISARMTHESHIP_COMPLETE",
+      "en": "That's it, the job is done, and Ankhita is eager to leave. Time to decide.",
+      "ko_orig": "다 됐습니다. 일은 끝났고, 안키타는 떠나려 합니다. 결판을 지을 때입니다.",
+      "proposed": "다 됐습니다. 일은 끝났고, 안키타는 떠나려 합니다. 이제 결정할 때입니다.",
+      "alternatives": [
+        "다 됐습니다. 일은 끝났고, 안키타는 떠나고 싶어 합니다. 이제 결정할 때입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'Time to decide.'를 '결판을 지을 때'로 옮겨 대결 뉘앙스가 들어감."
+    },
+    {
+      "uid": "table:CS-TextTable:SIPHONWATER_POS",
+      "en": "You find an outlet valve behind a web of sensors. Delicately you begin filling a tank. Eshe gives you a thumbs-up. This is working.",
+      "ko_orig": "당신은 거미줄처럼 엮인 센서들 중 출구 밸브의 것을 찾는 데에 성공합니다. 탱크를 채우는 당신에게 에쉬가 엄지를 척 들어보입니다.",
+      "proposed": "당신은 거미줄처럼 엮인 센서들 뒤에서 출구 밸브를 찾아냅니다. 조심스레 탱크를 채우는 당신에게 에쉬가 엄지를 척 들어 보입니다. 잘 풀리고 있군요.",
+      "alternatives": [
+        "거미줄처럼 엮인 센서들 뒤에서 출구 밸브를 찾아냅니다. 조심스레 탱크를 채우는 당신에게 에쉬가 엄지를 들어 보입니다. 잘 풀리고 있군요."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'출구 밸브의 것을 찾는'은 비문이며 'behind'의 의미가 어긋남. 누락된 'This is working.'도 복원."
+    },
+    {
+      "uid": "table:CS-TextTable:SIPHONWATER_NEU",
+      "en": "You tap one of the pipes but as you do you see the flashing warning light of a sensor. You hope no one notices. Eshe grimaces.",
+      "ko_orig": "파이프 중 하나를 툭 건드렸더니, 센서에서 경고음이 막 울립니다. 아무도 못 봤겠죠? 에쉬가 얼굴을 찡그리는군요.",
+      "proposed": "파이프 중 하나를 툭 건드렸더니, 센서에서 경고등이 깜빡입니다. 아무도 못 봤겠죠? 에쉬가 얼굴을 찡그리는군요.",
+      "alternatives": [
+        "파이프 중 하나를 툭 건드렸더니 센서 경고등이 깜빡입니다. 아무도 못 봤겠죠? 에쉬가 얼굴을 찡그립니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'flashing warning light'를 '경고음'으로 오역함(뒤 문장의 '못 봤겠죠?'와도 불일치)."
+    },
+    {
+      "uid": "table:CS-TextTable:HACKALERTSYSTEM_POS",
+      "en": "You reprogram a set of sensors to feed false data to each other, creating a ghost reservoir. Eshe is impressed.",
+      "ko_orig": "당신은 센서 여러 개가 서로에게 가짜 정보를 주고 받도록 프로그래밍합니다. 정보만 보면 저수조가 가득 차 있는 것처럼 보이네요. 에쉬가 감탄합니다.",
+      "proposed": "당신은 센서 여러 개가 서로에게 가짜 정보를 주고받도록 프로그래밍합니다. 정보만 보면 저수조가 가득 차 있는 것처럼 보이네요. 에쉬가 감탄합니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오타('주고 받도록' -> '주고받도록')."
+    },
+    {
+      "uid": "table:CS-TextTable:HACKALERTSYSTEM_NEG",
+      "en": "You trip a countermeasure, and an alert goes out to the full set of sensors. You and Eshe quickly slip away.",
+      "ko_orig": "당신은 해킹 보호 장치에 탐지되고 맙니다. 센서들이 전부 다 정신 없이 울리기 시작합니다. 당신들은 서둘러 빠져나와 숨습니다.",
+      "proposed": "당신은 해킹 보호 장치에 탐지되고 맙니다. 센서들이 전부 다 정신없이 울리기 시작합니다. 당신들은 서둘러 빠져나와 숨습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "맞춤법 오류('정신 없이' -> '정신없이')."
+    },
+    {
+      "uid": "table:CS-TextTable:HACKALERTSYSTEM_COMPLETE",
+      "en": "Forget the sensors, you are more worried about the security detail that has just turned up.",
+      "ko_orig": "센서 이야기는 그만 하죠. 경비한테 당장 붙잡히지나 않을까가 더 걱정입니다.",
+      "proposed": "센서 이야기는 그만하죠. 방금 나타난 경비대가 더 걱정입니다.",
+      "alternatives": [
+        "센서는 잊어버리죠. 방금 나타난 경비대가 더 걱정입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "style"
+      ],
+      "reason": "띄어쓰기('그만 하죠' -> '그만하죠') 및 'security detail that has just turned up'의 의미를 명확히 반영."
+    },
+    {
+      "uid": "table:CS-TextTable:NEGOTIATEACCESS_NEG",
+      "en": "Eshe gets angry when a farmer questions her, and you struggle to calm her down. The ensuing debate is exhausting.",
+      "ko_orig": "작업자가 던진 질문에 에쉬가 버럭 화를 내서, 당신은 그녀를 달래려 애를 씁니다. 끝 없는 논쟁이 피곤하기만 합니다.",
+      "proposed": "작업자가 던진 질문에 에쉬가 버럭 화를 내서, 당신은 그녀를 달래려 애를 씁니다. 끝없는 논쟁이 피곤하기만 합니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오타('끝 없는' -> '끝없는')."
+    },
+    {
+      "uid": "table:CS-TextTable:HARVESTALGAE_DESC",
+      "en": "Now you can freely harvest edible algae to ship to the refugee flotilla. Even Eshe admits it has a pleasant earthy taste.",
+      "ko_orig": "이제 난민선단에게 가져다줄 알개를 수확할 수 있습니다. 에쉬는 맛이 너무 투박하다고 그러네요. ",
+      "proposed": "이제 난민 선단에 가져다줄 알개를 자유롭게 수확할 수 있습니다. 에쉬조차 기분 좋은 흙내음이 난다고 인정하는군요.",
+      "alternatives": [
+        "이제 난민 선단에게 보낼 식용 알개를 자유롭게 수확할 수 있습니다. 에쉬조차 기분 좋은 흙맛이 난다고 인정하네요."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'Even Eshe admits it has a pleasant earthy taste.'를 부정적 의미('너무 투박하다고')로 정반대 오역함."
+    },
+    {
+      "uid": "table:CS-TextTable:HARVESTALGAE_NEG",
+      "en": "A slip with a drainage lever and you lose a large volume of algae. One of the farmers tries to help, but it's too late.",
+      "ko_orig": "실수로 레버를 잘못 당겨서 용수와 함께 아직 준비가 덜 된 알개가 콸콸 빠져나갑니다. 농부 하나가 황급히 달려와 도와주지만 이미 늦었네요...",
+      "proposed": "실수로 레버를 잘못 당겨서 용수와 함께 아직 준비가 덜 된 알개가 콸콸 빠져나갑니다. 작업자 하나가 황급히 달려와 도와주지만 이미 늦었네요...",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "동일 퀘스트군 내에서 'farmer'를 모두 '작업자'로 번역하고 있으나 이 항목만 '농부'로 혼용됨."
+    },
+    {
+      "uid": "table:CS-TextTable:HARVESTALGAE_POS_OUTCOME2",
+      "en": "- ALGAE GROWTH",
+      "ko_orig": "- 조류 성장도",
+      "proposed": "- 알개 성장도",
+      "alternatives": [
+        "- 조류 성장도"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "동일 항목의 설명/결과 텍스트에서 'algae'를 '알개'로 표기하고 있어 결과 라벨도 '알개 성장도'로 통일 제안."
+    },
+    {
+      "uid": "table:CS-TextTable:HARVESTALGAE_NEU_OUTCOME2",
+      "en": "- ALGAE GROWTH",
+      "ko_orig": "- 조류 성장도",
+      "proposed": "- 알개 성장도",
+      "alternatives": [
+        "- 조류 성장도"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "동일 항목의 설명/결과 텍스트에서 'algae'를 '알개'로 표기하고 있어 결과 라벨도 '알개 성장도'로 통일 제안."
+    },
+    {
+      "uid": "table:CS-TextTable:HARVESTALGAE_NEG_OUTCOME1",
+      "en": "- ALGAE GROWTH",
+      "ko_orig": "- 조류 성장도",
+      "proposed": "- 알개 성장도",
+      "alternatives": [
+        "- 조류 성장도"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "동일 항목의 설명/결과 텍스트에서 'algae'를 '알개'로 표기하고 있어 결과 라벨도 '알개 성장도'로 통일 제안."
+    },
+    {
+      "uid": "table:CS-TextTable:INTERCEPTCOMMS_DESC",
+      "en": "The cordon buzzes with radio transmissions and data packets. Intercepting them will help give you a sense of how things run here.",
+      "ko_orig": "경계선 부근에선 쉴새없이 무선 신호와 데이터 패킷이 오가고 있습니다. 중간에서 좀 채가면 이곳의 운영 방식에 대해 아는 데에 도움이 되겠죠.",
+      "proposed": "경계선 부근에선 쉴 새 없이 무선 신호와 데이터 패킷이 오가고 있습니다. 중간에서 좀 채가면 이곳의 운영 방식에 대해 아는 데에 도움이 되겠죠.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오타('쉴새없이' -> '쉴 새 없이')."
+    },
+    {
+      "uid": "table:CS-TextTable:INTERCEPTCOMMS_NEU",
+      "en": "You gather snippets of data that point to a rift in the teams working on the cordon. The refugees have growing support within Havenage.",
+      "ko_orig": "당신은 경계선 부근에서 작업 중인 팀 사이에 오가는 대화 조금을 채갑니다. 해븐에이지 안에도 난민들을 지지하는 사람들이 있긴 하네요.",
+      "proposed": "당신은 경계선 부근에서 작업 중인 팀들의 균열을 시사하는 데이터 조각들을 채갑니다. 해븐에이지 안에서도 난민들을 지지하는 사람들이 늘고 있네요.",
+      "alternatives": [
+        "경계선 팀 내부의 균열을 보여주는 데이터 조각들을 모았습니다. 해븐에이지 안에도 난민들을 지지하는 이들이 늘고 있군요."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문의 핵심 정보인 'point to a rift in the teams'(팀 내부의 균열)와 지지 증가 뉘앙스가 누락됨."
+    },
+    {
+      "uid": "table:CS-TextTable:INTERCEPTCOMMS_NEG",
+      "en": "Someone spots you tapping into some Havenage hardware, and pursues you back out into the Wastes. You get away, but are exhausted by the chase.",
+      "ko_orig": "장비 옆에서 작업하다가 발각당한 당신은 폐허까지 쉴새없이 쫓깁니다. 겨우 따돌렸지만, 완전히 탈진해버렸군요.",
+      "proposed": "장비 옆에서 작업하다가 발각당한 당신은 폐허까지 쉴 새 없이 쫓깁니다. 겨우 따돌렸지만, 완전히 탈진해버렸군요.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오타('쉴새없이' -> '쉴 새 없이')."
+    },
+    {
+      "uid": "table:CS-TextTable:BLENDINWITHACREW_NAME",
+      "en": "BLEND IN WITH A CREW",
+      "ko_orig": "선원인 척 하기",
+      "proposed": "선원인 척하기",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "맞춤법 오류('척 하기' -> '척하기')."
+    },
+    {
+      "uid": "table:CS-TextTable:BLENDINWITHACREW_POS",
+      "en": "You share rations with a crew during downtime and get a sense that not everyone working on the cordon agrees with the quarantine.",
+      "ko_orig": "당신은 쉬는 시간 동안 선원들과 도시락을 나눠 먹습니다. 느껴지는군요. 모두가 저 경계선에 동조하고 있는 건 아니라고요.",
+      "proposed": "당신은 쉬는 시간 동안 선원들과 도시락을 나눠 먹습니다. 느껴지는군요. 모두가 저 격리 조치에 동조하고 있는 건 아니라고요.",
+      "alternatives": [
+        "쉬는 시간 동안 선원들과 배급을 나눠 먹다 보니, 경계선 근무자 전부가 격리 조치에 동의하는 건 아니라는 느낌이 듭니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'the quarantine'을 '저 경계선'으로 옮겨 의미가 부정확함."
+    },
+    {
+      "uid": "table:CS-TextTable:BLENDINWITHACREW_NEU",
+      "en": "You shadow a crew and get a sense of how the cordon operations are structured, and where the data and registries are kept.",
+      "ko_orig": "당신은 선원들과 섞여서 일하는 척 하면서 데이터랑 기록부들이 보관된 위치, 경계선 본부의 구조에 대해서 알아가기 시작합니다.",
+      "proposed": "당신은 선원들과 섞여서 일하는 척하면서 데이터랑 기록부들이 보관된 위치, 경계선 본부의 구조에 대해서 알아가기 시작합니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "맞춤법 오류('척 하면서' -> '척하면서')."
+    },
+    {
+      "uid": "table:CS-TextTable:BLENDINWITHACREW_NEG",
+      "en": "The crew you shadow ends up making you work repairs on their tug. It's exhausting work and you hear little over the sound of the torch.",
+      "ko_orig": "선원 하나를 골라 따라다니다가, 어쩌다보니 같이 예인선 수리를 하게 됐습니다. 토치의 소리 때문에 아무 소리도 들리지 않고, 일은 지치기만 합니다.",
+      "proposed": "선원 하나를 골라 따라다니다가, 어쩌다 보니 같이 예인선 수리를 하게 됐습니다. 토치의 소리 때문에 아무 소리도 들리지 않고, 일은 지치기만 합니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오타('어쩌다보니' -> '어쩌다 보니')."
+    },
+    {
+      "uid": "table:CS-TextTable:CONVINCEACREW_DESC",
+      "en": "With division rife among the tug crews, gaining support for a supply shipment will just be a case of picking the right crew and approaching them discreetly.",
+      "ko_orig": "선원들 사이에서 나누는 이야기만 잘 들어본다면, 그 중에서 우호적인 한 명에게 따로 접근해서 호송을 도와달라고 요청해볼 수 있을 듯합니다.",
+      "proposed": "예인선 선원들 사이에 분열이 깊어진 지금, 보급품 수송을 도와줄 팀을 골라 은밀히 접근하면 지원을 얻어낼 수 있을 겁니다.",
+      "alternatives": [
+        "예인선 선원들 사이에 분열이 만연한 지금, 적절한 팀을 골라 은밀히 접근하기만 하면 보급품 수송에 대한 지원을 얻을 수 있을 겁니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "'division rife among the tug crews'(분열이 만연함) 및 'supply shipment'(보급품 수송)의 핵심 의미가 기존 번역에서 흐려짐."
+    }
+  ]
+}

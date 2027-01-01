@@ -1,0 +1,234 @@
+{
+  "batch_id": "tables-001",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T14:35:38Z",
+  "items": [
+    {
+      "uid": "table:CS-TextTable:CRYO_DESC",
+      "en": "Cryptocurrency, stored in airwalled sticks of memory known as chits.",
+      "ko_orig": "'칫'이라고 부르는 금속 메모리 스틱 내에 저장되는, 네트워크와 고립된 가상 화폐입니다.",
+      "proposed": "'칫'이라고 부르는, 네트워크와 차단된 메모리 스틱에 저장되는 가상 화폐입니다.",
+      "alternatives": [
+        "'칫'이라 불리는, 외부와 차단된 메모리 스틱에 저장되는 가상 화폐입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "airwalled는 '네트워크와 차단된(격리된)'의 의미이며 원문에 없는 '금속'이 추가되어 있습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:STABILIZER_DESC",
+      "en": "Corporate pharmaceutical which slows the decline of Sleeper frames.",
+      "ko_orig": "슬리퍼의 프레임이 노화하는 것을 늦춰주는 기업제 약품입니다.",
+      "proposed": "슬리퍼 프레임의 쇠퇴를 늦춰 주는 기업제 약품입니다.",
+      "alternatives": [
+        "슬리퍼 프레임의 쇠퇴를 늦추는 기업제 약품입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "awkward"
+      ],
+      "reason": "원문 decline은 '노화'보다 '쇠퇴/열화'에 가깝고, 상태 표기(DECLINING=쇠퇴 중)와 일관성을 맞추는 편이 자연스럽습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SHIPMINDCORE_DESC",
+      "en": "The core of a ship AI, amputated and in hibernation.",
+      "ko_orig": "휴면 상태에 있는 우주선 AI의 핵입니다.",
+      "proposed": "분리되어 휴면 상태에 있는 우주선 AI의 코어입니다.",
+      "alternatives": [
+        "잘려 나와 휴면 상태에 있는 우주선 AI의 코어입니다.",
+        "분리되어 휴면 상태에 있는 우주선 AI의 핵입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "원문의 amputated(절단된/분리된)가 누락되었으며, 항목명(쉽마인드 코어)과 맞춰 '핵'을 '코어'로 통일했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SABINESPASSKEY_DESC",
+      "en": "A passkey for an apartment, found wrapped around a Stabilizer vial.",
+      "ko_orig": "안정제 병 안에 들어있었던 아파트 마스터 키입니다.",
+      "proposed": "안정제 병을 감싸고 있던 아파트 마스터 키입니다.",
+      "alternatives": [
+        "안정제 병에 감겨 있던 아파트 마스터 키입니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "wrapped around는 '감싸고 있던'의 뜻으로, '안에 들어있었던'은 오역입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:HAVENAGECIPHER_DESC",
+      "en": "A valuable cipher granting access to encrypted Havenage systems.",
+      "ko_orig": "보안화된 해븐에이지 시스템에 접속할 수 있는 해독 장치입니다.",
+      "proposed": "암호화된 해븐에이지 시스템에 접속할 수 있는 해독 장치입니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "encrypted는 '보안화된'보다 '암호화된'이 정확한 번역입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SOLHEIMCIPHER_DESC",
+      "en": "An old cipher granting access to the systems of the original station.",
+      "ko_orig": "정거장의 옛날 시스템에 접속할 수 있는 오래된 해독 장치입니다.",
+      "proposed": "원래 정거장의 시스템에 접속할 수 있는 오래된 해독 장치입니다.",
+      "alternatives": [
+        "기존 정거장의 시스템에 접속할 수 있는 오래된 해독 장치입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "systems of the original station은 '정거장의 옛날 시스템'이 아니라 '원래(최초의) 정거장 시스템'을 의미합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:FENGSGUMBOX_DESC",
+      "en": "The grinning penguin says \"take me to Tambour.\"",
+      "ko_orig": "펭귄이 활짝 웃으며 말하고 있습니다. \"날 탬버로 데려가줘.\"",
+      "proposed": "펭귄이 활짝 웃으며 말하고 있습니다. \"날 탬버로 데려가 줘.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "보조 용언 띄어쓰기 오류('데려가줘' -> '데려가 줘')를 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:FLUXDATA",
+      "en": "FLUX DATA",
+      "ko_orig": "흐름 데이터",
+      "proposed": "플럭스 데이터",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "확정 용어(Low Flux -> 플럭스 부족)에 따라 Flux를 '흐름'이 아닌 '플럭스'로 통일했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:FLUXDATA_DESC",
+      "en": "A flickering, shifting fragment. Needs to be carefully decoded.",
+      "ko_orig": "깜빡거리는, 쉴새없이 변화하는 수상한 데이터입니다. 자세하게 해독해볼 필요가 있습니다.",
+      "proposed": "깜빡거리며 쉴 새 없이 변화하는 조각입니다. 주의 깊게 해독할 필요가 있습니다.",
+      "alternatives": [
+        "깜빡이며 쉴 새 없이 변화하는 조각입니다. 신중히 해독해야 합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'쉴새없이'('쉴 새 없이'), '해독해볼'('해독해 볼') 띄어쓰기 오류를 바로잡고 원문에 없는 '수상한'을 fragment('조각')로, '자세하게'를 carefully('주의 깊게')로 다듬었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DRIVETUTORIAL",
+      "en": "In Citizen Sleeper, you will unlock DRIVES as you discover more about yourself and the world. \n\nDrives guide you in pursuing specific objectives, depending on which path you wish to take. You can track drives, and any tracked Drive will place a YELLOW MARKER on locations that will help you pursue your goal.  \n\nAccess your Drives via the arrow button at the top left of the screen.",
+      "ko_orig": "시티즌 슬리퍼에서, 당신은 이 세계와 당신 스스로의 이야기를 따라갈 때마다 드라이브를 얻게 됩니다. 드라이브는 당신이 달성하고자 하는 목적을 향해 당신을 안내하는 역할을 맡을 겁니다. 드라이브를 추적하면 장소 아이콘 위에 노란색 마커가 표시됩니다. 당신이 어디로 가야 하는지 알 수 있도록요.  \n\n상단 위쪽 화살표 버튼을 눌러 드라이브 메뉴를 열고 닫으세요.",
+      "proposed": "시티즌 슬리퍼에서는 자신과 세계에 대해 더 많이 알아갈수록 드라이브를 얻게 됩니다.\n\n드라이브는 선택한 경로에 따라 특정 목표를 달성하도록 안내합니다. 드라이브를 추적하면 목표 달성에 도움이 되는 장소에 노란색 마커가 표시됩니다.\n\n화면 왼쪽 위의 화살표 버튼을 눌러 드라이브를 확인하세요.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'top left of the screen'을 '상단 위쪽'으로 잘못 옮긴 방향 오역을 수정하고, 병합된 문단 줄바꿈(\\n\\n)을 원문과 동일한 3문단(줄바꿈 4개)으로 복원했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:CHARACTERTUTORIAL",
+      "en": "You have just completed your first drive!\n\nCompleting drives unlocks DRIVE POINTS which allow you to UPGRADE your character. 1 UPGRADE is unlocked for every 2 DRIVE POINTS earned. You can view and upgrade your character by clicking the arrow on the top right of the screen. \n\nUpgrades unlock skill bonuses and perks, making survival on the Eye easier and opening up new actions.\n",
+      "ko_orig": "당신은 지금 막 첫 번째 드라이브를 완료하였습니다!\n\n드라이브를 완료하면 당신의 캐릭터를 업그레이드할 수 있도록 드라이브 포인트가 지급됩니다. 드라이브 포인트 두 개를 모으면 1회 업그레이드를 진행할 수 있습니다. 화면 우측 상단의 화살표를 클릭해서 당신의 캐릭터를 확인하고 업그레이드할 수 있습니다. \n\n업그레이드는 특성 보너스와 스킬을 제공하며, 눈에서의 생존을 더 쉽게 해 줄 뿐 아니라 또한 새로운 행동을 개방할 것입니다.",
+      "proposed": "첫 번째 드라이브를 완료했습니다!\n\n드라이브를 완료하면 캐릭터를 업그레이드할 수 있는 드라이브 포인트가 해금됩니다. 드라이브 포인트 2개를 획득할 때마다 1회 업그레이드할 수 있습니다. 화면 오른쪽 위의 화살표를 클릭해 캐릭터를 확인하고 업그레이드하세요.\n\n업그레이드로 스킬 보너스와 특전을 얻으면 눈에서의 생존이 쉬워지고 새로운 행동이 열립니다.\n",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "원문의 끝 줄바꿈(\\n) 개수를 맞추고, 뒤바뀐 'skill bonuses and perks' 어순('특성 보너스와 스킬' -> '스킬 보너스와 특전')과 과도한 번역투('당신의 캐릭터', '~할 것입니다')를 다듬었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:HACKINGTUTORIAL",
+      "en": "Something has changed inside you.\n\nYou can now access the DATA CLOUD of the eye, a network of decaying protocols and data caches. While there you can use DICE and ITEMS to access systems and extract data. But be careful, these networks are old and strange.\n\nClick the EYE button at the top of the screen to toggle this view on and off. ",
+      "ko_orig": "당신 안에서 무언가 변화가 일어납니다.\n\n당신은 이제 눈의 데이터 클라우드, 즉 버려진 프로토콜과 데이터 캐시들로 이루어진 네트워크에 접속할 수 있습니다. 당신은 주사위와 아이템을 사용하여 시스템에 접속하고 데이터를 추출해낼 수 있습니다. 하지만 조심하세요. 이 오래된 네트워크에서 이상한 기운이 느껴지거든요...\n\n화면 위쪽의 눈 모양 버튼을 클릭하여 클라우드에 접속하고 또 빠져나올 수 있습니다. ",
+      "proposed": "당신 안에서 무언가 변했습니다.\n\n이제 눈의 데이터 클라우드, 즉 쇠퇴해 가는 프로토콜과 데이터 캐시로 이루어진 네트워크에 접속할 수 있습니다. 그곳에서 주사위와 아이템으로 시스템에 접속해 데이터를 추출하세요. 하지만 조심하세요. 이 네트워크들은 오래되고 기이합니다.\n\n화면 위쪽의 눈 모양 버튼을 클릭해 이 화면을 켜고 끌 수 있습니다. ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "awkward"
+      ],
+      "reason": "반복되는 '당신' 번역투를 줄이고, 원문('these networks are old and strange')에 비해 지나치게 의역된 구어체('이상한 기운이 느껴지거든요...')를 튜토리얼 톤에 맞게 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DRAGOS_DESC",
+      "en": "Pragmatic salvager",
+      "ko_orig": "계산적인 인양꾼",
+      "proposed": "실리적인 인양꾼",
+      "alternatives": [
+        "현실적인 인양꾼"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "pragmatic은 부정적인 뉘앙스의 '계산적인'보다 '실리적인/현실적인'이 정확합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DRAGOS_DESC_LONG",
+      "en": "A pragmatic and private salvager.",
+      "ko_orig": "뭔가를 숨기는 인양꾼.",
+      "proposed": "실리적이고 사적인 인양꾼.",
+      "alternatives": [
+        "실리적이고 속내를 드러내지 않는 인양꾼.",
+        "현실적이고 과묵한 인양꾼."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문에서 'pragmatic'이 누락되었고 'private'이 '뭔가를 숨기는'으로 과역되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:NEOVEND_NAME",
+      "en": "NEOVEND",
+      "ko_orig": "네오벤드-33",
+      "proposed": "네오벤드",
+      "alternatives": [
+        "네오벤드",
+        "네오벤드-33"
+      ],
+      "confidence": "low",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "원문은 'NEOVEND'이며 다른 항목(IMPRINTEDSHIPMIND_DESC)에서도 '네오벤드'로 표기합니다. '-33' 접미사 유지 여부에 대한 확인이 필요합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:EMPHIS_DESC_LONG",
+      "en": "An imposing street food vendor.",
+      "ko_orig": "끝내주는 거리 음식 상인.",
+      "proposed": "듬직한 거리 음식 상인.",
+      "alternatives": [
+        "당당한 거리 음식 상인.",
+        "위압감 있는 거리 음식 상인."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "imposing은 '당당한/듬직한/위압감 있는'의 의미이며, '끝내주는'은 오역입니다."
+    }
+  ]
+}

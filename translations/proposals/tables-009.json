@@ -1,0 +1,206 @@
+{
+  "batch_id": "tables-009",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T14:36:08Z",
+  "items": [
+    {
+      "uid": "table:CS-TextTable:C_ALGAEACCESS_DESC",
+      "en": "Much to Eshe's frustration, you'll have to pay or talk your way into using the Algae Stack to farm food for the refugees.",
+      "ko_orig": "난민들을 위한 음식을 구하려면, 돈을 내든 허락을 맡든 양식장을 관리하는 작업자들에게 허락을 얻어내야만 합니다.",
+      "proposed": "에쉬에겐 답답한 일이겠지만, 난민들을 위한 식량을 기르려면 돈을 내든 말로 설득하든 양식장 사용 허락을 얻어내야 합니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "'허락을 맡든 ... 허락을 얻어내야만' 중복과 'pay or talk your way into' 직역/오역 교정, 원문의 에쉬 언급 보완"
+    },
+    {
+      "uid": "table:CS-TextTable:C_ALGAEGROWTH_DESC",
+      "en": "The algae takes time to grow, and each cycle more can be harvested from the stack. Patience is required.",
+      "ko_orig": "조류가 자라려면 시간이 필요할 겁니다. 더 많이 기다릴 수록 수확량도 많아질 거고요. 인내심을 가지죠.",
+      "proposed": "조류가 자라려면 시간이 필요할 겁니다. 더 많이 기다릴수록 수확량도 많아질 거고요. 인내심을 가지죠.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "맞춤법 오류 교정 ('기다릴 수록' -> '기다릴수록')"
+    },
+    {
+      "uid": "table:CS-TextTable:C_WATERFORTHEFLOTILLA_DESC",
+      "en": "Eshe needs tanks and tanks of water if she hopes to help the flotilla. Anything less is worthless to her.",
+      "ko_orig": "에쉬가 채우려고 준비한 탱크가 무수히 늘어서 있습니다. 다 채우지 못하면 난민선단에 충분히 공급하지 못 할 겁니다.",
+      "proposed": "에쉬가 채우려고 준비한 탱크가 무수히 늘어서 있습니다. 다 채우지 못하면 난민선단에 충분히 공급하지 못할 겁니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류 교정 ('못 할 겁니다' -> '못할 겁니다')"
+    },
+    {
+      "uid": "table:CS-TextTable:C_BLINDSPOT_DESC",
+      "en": "Creating a blind spot in the cordon's perimeter will give the Briar a better chance of evading detection when Eshe makes her run.",
+      "ko_orig": "경계선의 센서들에 맹점을 만듦으로써 브라이어가 탐지되지 않을 수 있는 기회를 만들 수 있을 겁니다.",
+      "proposed": "경계선 센서들에 맹점을 만들어 두면, 에쉬가 돌파할 때 브라이어가 탐지를 피할 가능성이 높아질 겁니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'만듦으로써 ... 만들 수 있을 겁니다' 표현 중복 완화 및 원문 맥락(when Eshe makes her run) 반영"
+    },
+    {
+      "uid": "table:CS-TextTable:C_FLOTILLAFRIEND_DESC",
+      "en": "Shifting ships, systems and social structures; the only way to navigate the flotilla is by rolling up your sleeves and helping out.",
+      "ko_orig": "잠깐 사이에 어디론가 사라지는 우주선들, 난민들이 가져와서 빼곡하게 늘어놓은 구조물들… 여길 다니려면 난민들이라 친해지는 게 가장 먼저일 것 같군요.",
+      "proposed": "잠깐 사이에 어디론가 사라지는 우주선들, 난민들이 가져와서 빼곡하게 늘어놓은 구조물들… 여길 다니려면 난민들과 친해지는 게 가장 먼저일 것 같군요.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "오탈자 교정 ('난민들이라' -> '난민들과')"
+    },
+    {
+      "uid": "table:CS-TextTable:C_DUSTHOUSEDECAY_DESC",
+      "en": "The dusthouses are locked in a process of decline. If they cease to function, these fragments of Step's ecosystem will be lost.",
+      "ko_orig": "점점 무너져가는 사막실이 봉쇄됐습니다. 걸음 생태계의 마지막 조각을 이렇게 잃는 걸까요.",
+      "proposed": "사막실이 점점 쇠퇴해 가는 과정에서 벗어나지 못하고 있습니다. 기능을 멈추면 걸음 생태계의 이 조각들도 영영 사라질 겁니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'locked in a process of decline'(쇠퇴 과정에서 벗어나지 못함)을 '봉쇄됐습니다'로 오역한 부분 교정"
+    },
+    {
+      "uid": "table:CS-TextTable:C_UNWELCOMEAID_DESC",
+      "en": "The more you offload supplies into the docking bay, the more attention your efforts seem to be gaining.",
+      "ko_orig": "이 무관심하게 내버려진 보급품들을 계속 내리다보면, 최소한 다들 당신이 하는 일에는 관심을 좀 가져주지 않겠어요?",
+      "proposed": "도킹 베이에 보급품을 계속 내릴수록, 당신의 행동이 점점 더 많은 관심을 끄는 것 같습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "원문에 없는 '무관심하게 내버려진' 및 반어적 의문문 의역 교정, 띄어쓰기 오류('내리다보면') 수정"
+    },
+    {
+      "uid": "table:CS-TextTable:C_AXISSUPPLY_NAME",
+      "en": "AXIS SUPPLY",
+      "ko_orig": "액시스",
+      "proposed": "액시스 보급",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "mistranslation"
+      ],
+      "reason": "원문 'AXIS SUPPLY'의 'SUPPLY' 누락 보완 (인접 항목 '액시스 지원'과 형식 통일)"
+    },
+    {
+      "uid": "table:CS-TextTable:C_TERMINALFLUX_DESC",
+      "en": "The next flux event is coming, and it can't be stopped. The sooner your preparations are complete, the better the outcome.",
+      "ko_orig": "다음 흐름이 다가오고 있습니다. 멈출 수도 없고요. 최대한 빨리 대비를 마칠 수록 그나마 더 좋은 결과를 기대할 수 있겠죠.",
+      "proposed": "다음 흐름이 다가오고 있습니다. 멈출 수도 없고요. 최대한 빨리 대비를 마칠수록 그나마 더 좋은 결과를 기대할 수 있겠죠.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "맞춤법 오류 교정 ('마칠 수록' -> '마칠수록')"
+    },
+    {
+      "uid": "table:CS-TextTable:C_ADESPERATEPLAN_DESC",
+      "en": "Peake is desperately looking for a way to combat both the coming flux event and the shadow protocol infecting the station.",
+      "ko_orig": "피크는 정거장을 망가뜨릴, 다가오는 오염과 그림자 프로토콜을 모두 막을 방법을 간절하게 찾는 중입니다.",
+      "proposed": "피크는 다가오는 흐름과 정거장을 감염시키는 그림자 프로토콜을 모두 막을 방법을 필사적으로 찾고 있습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "동일 배치 내 'flux' 표기를 '오염'에서 '흐름'으로 통일하고 어색한 쉼표 구조 개선"
+    },
+    {
+      "uid": "table:CS-TextTable:C_HACKEDENTRY_DESC",
+      "en": "To access life support you'll need to crack the complex passcode system that keeps this sensitive part of the station safe.",
+      "ko_orig": "생명 유지 시스템에 접근하려면 복호화된 이 시스템을 어떻게든 크래킹해야 합니다.",
+      "proposed": "생명 유지 시스템에 접근하려면 정거장의 이 민감한 구역을 지키는 복잡한 암호 시스템을 뚫어야 합니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'복호화된'(decrypted) 오역 교정; 원문은 민감한 구역을 지키는 복잡한 암호 시스템을 크랙하는 상황"
+    },
+    {
+      "uid": "table:CS-TextTable:C_ADIFFICULTMAN_DESC",
+      "en": "Feng is both never where he says he'll be and always late. While this is no surprise, now is not the moment for wasting time.",
+      "ko_orig": "자기가 어디 있다고 말해주거나, 아니면 한번이라도 제시간에 오는 법이 없는… 놀랍지도 않지만, 지금은 시간을 낭비할 때가 아니란 말입니다.",
+      "proposed": "펭은 자기가 말한 곳에 있는 법도 없고 늘 늦습니다. 놀라운 일은 아니지만, 지금은 시간을 낭비할 때가 아닙니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "주어(펭) 누락 보완 및 'never where he says he'll be' 오역 교정"
+    },
+    {
+      "uid": "table:CS-TextTable:C_SYSTEMSSEEDED_DESC",
+      "en": "To have any hope of controlling or limiting Gardener's spread, core systems of the Eye need to be seeded.",
+      "ko_orig": "가드너가 퍼져나가는 걸 어떻게든 통제하고 제어하려면, 필요한 곳에만 포자를 심는 게 좋을 겁니다.",
+      "proposed": "가드너의 확산을 조금이라도 통제하거나 제한하려면, 아이의 핵심 시스템에 포자를 심어야 합니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "'core systems of the Eye' 누락 보완 및 용어집 표기('아이') 적용"
+    },
+    {
+      "uid": "table:CS-TextTable:HULLDISSECTION_DESC",
+      "en": "Even the rustiest hull can hide valuable components and materials. Extracting them means cutting carefully and skillfully.",
+      "ko_orig": "아무리 녹슨 선체라도 귀중한 부품이나 소재가 있을 지도 모릅니다. 조심스럽고 재주 좋게 잘라서 꺼내 보자고요.",
+      "proposed": "아무리 녹슨 선체라도 귀중한 부품이나 소재가 있을지도 모릅니다. 조심스럽고 재주 좋게 잘라서 꺼내 보자고요.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류 교정 ('있을 지도' -> '있을지도')"
+    },
+    {
+      "uid": "table:CS-TextTable:HULLDISSECTION_POS",
+      "en": "Beneath the pockmarked hulls you find hidden containers, alloy plating and wire bundles thick as your arm, preserved in their trunking. ",
+      "ko_orig": "구멍난 선체 뒤에서 당신은 숨겨져 있던 컨테이너를 하나 찾습니다. 합금이랑 당신의 팔 두께만한 와이어 묶음이 들어 있군요.",
+      "proposed": "구멍 난 선체 아래에서 숨겨져 있던 컨테이너, 합금판, 그리고 배선관 속에 보존된 팔뚝 두께의 전선 묶음을 찾습니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "띄어쓰기 오류('구멍난' -> '구멍 난') 교정 및 원문(beneath, alloy plating, preserved in their trunking) 의미 충실화"
+    },
+    {
+      "uid": "table:CS-TextTable:HULLDISSECTION_COMPLETE",
+      "en": "When you finish your shift Dragos gestures you into the office at the side of the yard. He wants to talk.",
+      "ko_orig": "일을 끝내자 드라고스가 당신보고 사무실로 와보라고 손짓합니다. 이야기할 게 있나보군요.",
+      "proposed": "일을 끝내자 드라고스가 당신에게 사무실로 와 보라고 손짓합니다. 이야기할 게 있나 보군요.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 및 구어체 오류 교정 ('당신보고', '와보라고', '있나보군요')"
+    }
+  ]
+}

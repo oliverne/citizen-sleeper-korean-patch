@@ -1,0 +1,269 @@
+{
+  "batch_id": "tables-031",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T14:37:22Z",
+  "items": [
+    {
+      "uid": "table:CS-TextTable:SENDTHEDATA_NEU",
+      "en": "Peake's relay pings a confirmation. The data is sent. Now all you can do is wait for the response.",
+      "ko_orig": "피크의 중계기가 송신 완료 신호로 깜빡거립니다. 데이터는 송신됐습니다. 이제 둘이 어떻게 반응할지 기다리는 일만 남았습니다.",
+      "proposed": "피크의 중계기가 송신 완료 신호를 보냅니다. 데이터는 송신됐습니다. 이제 응답을 기다리는 일만 남았습니다.",
+      "alternatives": [
+        "피크의 중계기가 확인 신호를 울립니다. 데이터는 송신됐습니다. 이제 응답을 기다리는 일만 남았습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "원문 'the response'를 근거 없이 '둘이 어떻게 반응할지'로 의역했고, 'pings a confirmation'도 '깜빡거립니다'보다 신호 전송 표현이 자연스럽습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SENDTHEDATA_COMPLETE",
+      "en": "Peake's relay pings a confirmation. The data is sent. Now all you can do is wait for the response.",
+      "ko_orig": "피크의 중계기가 송신 완료 신호로 깜빡거립니다. 데이터는 송신됐습니다. 이제 둘이 어떻게 반응할지 기다리는 일만 남았습니다.",
+      "proposed": "피크의 중계기가 송신 완료 신호를 보냅니다. 데이터는 송신됐습니다. 이제 응답을 기다리는 일만 남았습니다.",
+      "alternatives": [
+        "피크의 중계기가 확인 신호를 울립니다. 데이터는 송신됐습니다. 이제 응답을 기다리는 일만 남았습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style",
+        "consistency"
+      ],
+      "reason": "원문 및 직전 SENDTHEDATA_NEU 항목과 동일하므로 같은 문구로 통일하고 '둘이 어떻게 반응할지' 의역을 교정합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SENDTHEDATA_NEU_OUTCOME1",
+      "en": "FLUX DATA SENT",
+      "ko_orig": "흐름 데이터 송신됨",
+      "proposed": "플럭스 데이터 송신됨",
+      "alternatives": [
+        "플럭스 데이터 전송됨"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "확정 용어집의 'Low Flux -> 플럭스 부족'과 일관성을 맞추기 위해 '흐름 데이터'를 '플럭스 데이터'로 통일합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SENDTHEDATA_NEU_OUTCOME2",
+      "en": "- 5 FLUX DATA",
+      "ko_orig": "- 5 흐름 데이터",
+      "proposed": "- 5 플럭스 데이터",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "확정 용어집의 'Low Flux -> 플럭스 부족'과 일관성을 맞추기 위해 '흐름 데이터'를 '플럭스 데이터'로 통일하고 '- 5 ' 접두를 유지합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SEEDLIFESUPPORT_NAME",
+      "en": "SEED LIFE SUPPORT",
+      "ko_orig": "포자 심기",
+      "proposed": "생명 유지 시스템 포자 심기",
+      "alternatives": [
+        "생명 유지 장치 포자 심기",
+        "생명 유지 포자 심기"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "서로 다른 세 위치(LIFE SUPPORT / CONTROL CENTER / POWER ROUTING)가 모두 '포자 심기'로 동일하게 번역되어 대상 시스템이 구분되지 않습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SEEDLIFESUPPORT_COMPLETE",
+      "en": "The garden is implanted, now it must grow.",
+      "ko_orig": "따뜻한 열기를 내뿜는 서버 스택의 연결부와 구석까지 포자를, 새 생명을 심었습니다. 잘 자라기만을 빌죠.",
+      "proposed": "정원이 심어졌습니다. 이제 자라날 차례입니다.",
+      "alternatives": [
+        "정원이 심어졌습니다. 이제 자랄 일만 남았습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문은 'The garden is implanted, now it must grow.'이나 기존 번역은 _NEU의 서버 스택 문구가 오복사되어 원문과 불일치합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SEEDROTATIONALCONTROL_NAME",
+      "en": "SEED CONTROL CENTER",
+      "ko_orig": "포자 심기",
+      "proposed": "제어 센터 포자 심기",
+      "alternatives": [
+        "제어 센터에 포자 심기"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "서로 다른 세 위치(LIFE SUPPORT / CONTROL CENTER / POWER ROUTING)가 모두 '포자 심기'로 동일하게 번역되어 대상 시스템이 구분되지 않습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SEEDROTATIONALCONTROL_DESC",
+      "en": "Spores from the Greenway implanted here will seed a garden that the Gardener will be forced to protect. At least that's the theory.",
+      "ko_orig": "그린웨이에서 가져온 포자들을 심으면, 가드너는 이 '정원'을 보호할 수밖에 없을 겁니다. 최소한 이론 상으로는요.",
+      "proposed": "그린웨이에서 가져온 포자들을 심으면, 가드너는 이 '정원'을 보호할 수밖에 없을 겁니다. 최소한 이론상으로는요.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'이론 상으로는요'의 띄어쓰기 오류를 '이론상으로는요'로 교정합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SEEDROTATIONALCONTROL_NEU",
+      "en": "You feed spores into the machinery and control consoles, dusting the machines with new life.",
+      "ko_orig": "당신은 먼지가 낀 기계와 제어 콘솔들 위로 포자를, 새 생명을 수놓습니다.",
+      "proposed": "당신은 기계와 제어 콘솔 위로 포자를 뿌려, 새 생명을 수놓습니다.",
+      "alternatives": [
+        "당신은 기계와 제어 콘솔에 포자를 뿌려, 새 생명으로 덮습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'dusting the machines with new life'(새 생명을 뿌리듯 덮다)의 동사 'dusting'이 '먼지가 낀 기계'라는 형용사로 오역되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SEEDROTATIONALCONTROL_COMPLETE",
+      "en": "The garden is implanted, now it must grow.",
+      "ko_orig": "따뜻한 열기를 내뿜는 서버 스택의 연결부와 구석까지 포자를, 새 생명을 심었습니다. 잘 자라기만을 빌죠.",
+      "proposed": "정원이 심어졌습니다. 이제 자라날 차례입니다.",
+      "alternatives": [
+        "정원이 심어졌습니다. 이제 자랄 일만 남았습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문은 'The garden is implanted, now it must grow.'이나 LIFE SUPPORT의 서버 스택 문구가 잘못 복사되어 있습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SEEDPOWERROUTING_NAME",
+      "en": "SEED POWER ROUTING",
+      "ko_orig": "포자 심기",
+      "proposed": "전력 배선 포자 심기",
+      "alternatives": [
+        "전력 배선에 포자 심기",
+        "전력 라우팅 포자 심기"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "서로 다른 세 위치(LIFE SUPPORT / CONTROL CENTER / POWER ROUTING)가 모두 '포자 심기'로 동일하게 번역되어 대상 시스템이 구분되지 않습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SEEDPOWERROUTING_COMPLETE",
+      "en": "The garden is implanted, now it must grow.",
+      "ko_orig": "따뜻한 열기를 내뿜는 서버 스택의 연결부와 구석까지 포자를, 새 생명을 심었습니다. 잘 자라기만을 빌죠.",
+      "proposed": "정원이 심어졌습니다. 이제 자라날 차례입니다.",
+      "alternatives": [
+        "정원이 심어졌습니다. 이제 자랄 일만 남았습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문은 'The garden is implanted, now it must grow.'이나 LIFE SUPPORT의 서버 스택 문구가 잘못 복사되어 있습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:NODE422_DESC",
+      "en": "This node is barely visible, just an access key left on some long forgotten desk in a sealed Solheim office.",
+      "ko_orig": "잠긴 솔하임 사무실 위 기억 속에서 잊힌 지 오래일 책상 위에, 남겨진 암호화 키만이 간신히 보이는군요.",
+      "proposed": "이 노드는 간신히 보일 뿐입니다. 봉인된 솔하임 사무실 안, 오래전 잊힌 책상 위에 놓인 접속 키 하나뿐이군요.",
+      "alternatives": [
+        "봉인된 솔하임 사무실의 오래전 잊힌 책상 위에 남겨진 접속 키 하나만 간신히 보이는 노드입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "'사무실 위 ... 책상 위에'의 어색한 표현과 반복을 다듬고, 'access key'를 '암호화 키' 대신 원문에 맞게 '접속 키'로 바로잡습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:YATAGANAGENT2_DESC",
+      "en": "Some gang enforcer's implants are chirping out comm signals. Time to see what they are talking about.",
+      "ko_orig": "몇몇 집행자들의 임플란트가 신호를 발신하고 있습니다. 무슨 내용인가 볼까요?",
+      "proposed": "어떤 갱단 집행자의 임플란트가 통신 신호를 발신하고 있습니다. 무슨 내용인지 볼까요?",
+      "alternatives": [
+        "어떤 갱단 집행자의 임플란트가 통신 신호를 보내고 있습니다. 무슨 이야기를 나누는지 볼까요?"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "원문 'Some gang enforcer's'(단수, 갱단 집행자)가 '몇몇 집행자들의'로 복수 오역되었고 'gang'과 'comm'이 누락되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:NODE4693_DESC",
+      "en": "This node is orbited by the remains of a corporate countermeasure, broken long ago by hackers.",
+      "ko_orig": "이 노드는 기업 보안 장치의 일부였지만, 오래 전에 해커에 의해 해제된 채로 버려지고 말았습니다.",
+      "proposed": "이 노드 주위에는 오래전 해커들이 무력화한 기업 대응 장치의 잔해가 떠돌고 있습니다.",
+      "alternatives": [
+        "이 노드 주위에는 오래전 해커들에게 해제된 기업 보안 장치의 잔해가 떠돌고 있습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'orbited by the remains of a corporate countermeasure'의 의미가 누락되었고 '오래 전에'의 띄어쓰기 오류('오래전에')가 있습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:NODE9426_DESC",
+      "en": "This node pulses faintly as it mines cryo at a glacial pace, abandoned by the hacker that repurposed it.",
+      "ko_orig": "해커들이 재사용하지 못하게 막아둔 곳에서, 이 노드만이 크리오를 캐내면서 미약하게 신호를 발신하고 있습니다.",
+      "proposed": "이 노드는 용도를 바꾼 해커에게 버려진 채, 아주 느린 속도로 크리오를 채굴하며 희미하게 맥동하고 있습니다.",
+      "alternatives": [
+        "용도를 바꾼 해커가 버리고 간 이 노드는 아주 느린 속도로 크리오를 채굴하며 희미하게 맥동합니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'abandoned by the hacker that repurposed it'(개조했던 해커에게 버려진)가 '재사용하지 못하게 막아둔 곳'으로 오역되었고 'at a glacial pace'도 누락되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:YATAGANAGENT_DESC",
+      "en": "Some gang enforcer's implants are chirping out comm signals. Time to see what they are talking about.",
+      "ko_orig": "몇몇 집행자들의 임플란트가 신호를 발신하고 있습니다. 무슨 내용인가 볼까요?",
+      "proposed": "어떤 갱단 집행자의 임플란트가 통신 신호를 발신하고 있습니다. 무슨 내용인지 볼까요?",
+      "alternatives": [
+        "어떤 갱단 집행자의 임플란트가 통신 신호를 보내고 있습니다. 무슨 이야기를 나누는지 볼까요?"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "YATAGANAGENT2_DESC와 원문이 동일하므로 단수/복수 및 'gang' 누락 교정을 동일하게 적용합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:NEST041_DESC",
+      "en": "From what you can gather this nest contains thousands of name strings. Are these Erlin's Eye residents?",
+      "ko_orig": "이 둥지에서 찾을 수 있는 건 수천 개나 되는 이름들의 목록입니다. 눈의 주민들인 걸까요?",
+      "proposed": "이 둥지에서 찾을 수 있는 건 수천 개나 되는 이름들의 목록입니다. 엘린의 눈 주민들인 걸까요?",
+      "alternatives": [
+        "파악한 바에 따르면 이 둥지에는 수천 개의 이름 문자열이 담겨 있습니다. 엘린의 눈 주민들일까요?"
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집의 'Erlin's Eye -> 엘린의 눈' 표기를 준수해 '눈의 주민들'을 '엘린의 눈 주민들'로 수정합니다."
+    }
+  ]
+}

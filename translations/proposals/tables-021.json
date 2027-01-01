@@ -1,0 +1,165 @@
+{
+  "batch_id": "tables-021",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T14:36:40Z",
+  "items": [
+    {
+      "uid": "table:CS-TextTable:CONVINCEACREW_POS",
+      "en": "You notice a crew sat apart from the others. Apparently they have been discussing smuggling supplies through the cordon themselves.",
+      "ko_orig": "당신은 외따로 떨어져 있는 선원 한 명을 발견하고 다가갑니다. 아까 전에 경계선 너머에도 보급품이 필요할 거라는 이야기를 하던 사람이었거든요.",
+      "proposed": "당신은 다른 이들과 떨어져 앉은 선원들을 발견합니다. 그들 역시 경계선을 넘어 보급품을 밀반입하는 이야기를 나누고 있었던 모양입니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 'a crew'(선원들)와 'smuggling supplies through the cordon'(경계선을 통한 보급품 밀반입)이 '선원 한 명'과 '보급품이 필요할 거라는 이야기'로 오역되어 핵심 의미(밀반입)가 누락되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:CONVINCEACREW_COMPLETE",
+      "en": "You have a crew marked out, they've agreed to escort the Briar through the cordon on your supply mission.",
+      "ko_orig": "당신은 적당한 선원 하나를 골라 보급품 전달을 위해 브라이어를 호송해달라는 요청을 수락받는 데에 성공합니다.",
+      "proposed": "적당한 선원들을 점찍어 두었습니다. 그들은 보급 임무 중 브라이어를 경계선 너머로 호송하기로 동의했습니다.",
+      "alternatives": [
+        "적당한 선원들을 확보했습니다. 그들은 보급 임무 중 브라이어를 경계선 너머로 호송하기로 동의했습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'a crew'와 'they'가 선원 한 명으로 축소되었고, '요청을 수락받는 데에 성공합니다'가 번역투로 어색합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SLICETHRUSTERS_POS",
+      "en": "You manage to hit the hangar during a shift change, and the whole place is empty. You come away with a thruster set with little effort.",
+      "ko_orig": "당신은 근무 동안 격납고에 배정받는 데에 성공했습니다. 텅 비어 있네요. 별 노력도 기울이지 않고 당신은 추진기 쪽에 접근합니다.",
+      "proposed": "교대 시간을 틈타 격납고에 들어가는 데 성공합니다. 안은 텅 비어 있네요. 별다른 수고 없이 추진기 세트를 챙겨 나옵니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'hit the hangar during a shift change'가 '근무 동안 격납고에 배정받는'으로, 'come away with a thruster set'이 '추진기 쪽에 접근합니다'로 오역되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SLICETHRUSTERS_NEG",
+      "en": "You rush the job a nick a fuel line, crippling the tug and blasting you backward. You limp out of the hangar fast but people notice.",
+      "ko_orig": "관심을 좀 돌리려고 연료유를 누출시켰다가, 그만 폭발을 일으키고 맙니다. 절뚝이면서 격납고는 벗어났지만 의심을 사겠군요...",
+      "proposed": "서두르다가 실수로 연료관을 건드려 예인선이 망가지고, 폭발에 휘말려 뒤로 튕겨 나갑니다. 절뚝거리며 서둘러 격납고를 벗어났지만 사람들의 눈에 띄고 맙니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'rush the job and nick a fuel line'(서두르다 실수로 연료관을 손상시킴)을 '관심을 좀 돌리려고 연료유를 누출시켰다'로 의도와 원인을 정반대로 오역했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:ACCELERATEGROWTH_NEG",
+      "en": "You accidentally overfeed the stack, and have to manual cycle out the entire water supply. You and Eshe are dead on your feet by the end.",
+      "ko_orig": "실수로 당신은 비료를 너무 많이 줘버려서, 물을 몽땅 빼버려야 했습니다. 당신과 에쉬는 지쳐서 널브러집니다.",
+      "proposed": "실수로 비료를 너무 많이 주는 바람에 물을 몽땅 빼내야 했습니다. 당신과 에쉬는 지쳐서 널브러집니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'실수로 당신은 ~줘버려서'의 어순과 불필요한 대명사가 어색하여 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DEFLECTSUSPICION_POS",
+      "en": "You play devil's advocate to a crew disgruntled with the cordon and the quarantine. You make sure everyone notices your arguments.",
+      "ko_orig": "격리와 경계선에 불만을 품은 선원에게, 당신은 악의적으로 보일 만큼 그걸 변호합니다. 모두가 당신의 발언을 잘 본 것 같군요.",
+      "proposed": "경계선과 격리에 불만을 품은 선원 앞에서, 당신은 일부러 격리를 옹호하는 입장을 취합니다. 모두가 당신의 주장을 똑똑히 들었을 겁니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "관용구 'play devil's advocate'(일부러 반대 입장을 취함)를 '악의적으로 보일 만큼'으로 오역했습니다. 후반부 '잘 본 것 같군요'도 어색합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DEFLECTSUSPICION_NEG",
+      "en": "Your attempts to ingratiate yourself with security only make you stand out more when they ask to see your contractor ID.",
+      "ko_orig": "보안 부서 사람들의 비위를 맞추려던 당신이 여기 계약자로 일하고 있단 소릴 듣더니 상대가 신분증을 요구합니다. 당신은 당황해서 달아나고 맙니다.",
+      "proposed": "보안 부서 사람들의 환심을 사려던 시도는 오히려 눈에 띄는 결과를 낳았습니다. 그들이 계약자 신분증을 보여 달라고 요구합니다.",
+      "alternatives": [
+        "보안 부서 사람들의 환심을 사려다 오히려 더 눈에 띄고 말았습니다. 그들이 당신의 계약자 신분증을 요구합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "주어 호응이 어긋나고, 원문에 없는 '당황해서 달아나고 맙니다'가 덧붙여져 있습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DAMAGECONTROL_DESC",
+      "en": "The wave hit systems more than anything, especially those on the ships, so there's a thousand tiny repair jobs to be done.",
+      "ko_orig": "시스템들을 휩쓸고 간 파도는, 문자 몇 개로 표현할 수 없는 손상을 남기고 말았습니다. 온 사방에 사소한 고장이 수천 개가 넘는군요...",
+      "proposed": "파도는 무엇보다 시스템, 특히 우주선의 시스템에 큰 타격을 입혔습니다. 사방에 손볼 자잘한 고장이 수천 건은 되겠군요.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "원문('hit systems more than anything')과 거리가 먼 '문자 몇 개로 표현할 수 없는 손상'이라는 어색한 표현을 원문에 맞게 다듬었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SYSTEMSMAINTENANCE_DESC",
+      "en": "The crew won't let you into the dusthouses, but there are plenty of supporting systems that could do with some love and care.",
+      "ko_orig": "당신을 사막실 안으로 들여보내줄 것 같지는 절대 않습니다만, 여기 보조 시스템들만 해도 당신의 손길이 보살필 수 있는 게 얼마나 많은데요.",
+      "proposed": "선원들이 사막실 안으로 들여보내 주지는 않겠지만, 손길이 필요한 보조 시스템은 얼마든지 있습니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'당신의 손길이 보살필 수 있는 게 얼마나 많은데요'라는 어색한 번역투 문장을 간결하고 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SYSTEMSMAINTENANCE_NEU",
+      "en": "You look at some of the shutter control systems fried by the flux event. It's slow progress, but the crew will notice the fix.",
+      "ko_orig": "당신은 흐름이 망가뜨린 셔터 컨트롤 시스템을 다시 손봅니다. 진전은 느리지만, 지나가는 선원들도 당신이 그걸 수리하는 걸 곁눈질합니다.",
+      "proposed": "당신은 플럭스로 망가진 셔터 제어 시스템을 손봅니다. 진전은 느리지만, 선원들도 수리한 흔적을 알아챌 겁니다.",
+      "alternatives": [
+        "플럭스 현상으로 망가진 셔터 제어 시스템을 손봅니다. 진전은 느리지만, 선원들도 수리한 흔적을 알아챌 겁니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "용어집 확정 표기('Low Flux -> 플럭스 부족')와의 일관성을 위해 '흐름'을 '플럭스'로 통일하고, '지나가는 선원들도 곁눈질합니다'를 원문('will notice the fix')에 맞게 다듬었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SYSTEMSMAINTENANCE_NEG",
+      "en": "You access the esoteric systems of the dusthouses, and get totally lost in their subroutines. Extracting yourself is exhausting.",
+      "ko_orig": "당신은 사막실의 숨겨진 시스템에 접속했다가, 복잡한 서브루틴들 사이에서 그만 나오는 길을 잃고 맙니다. 당신은 완전히 곤혹을 치른 끝에 간신히 스스로를 빼냅니다.",
+      "proposed": "당신은 사막실의 난해한 시스템에 접속했다가 서브루틴 사이에서 완전히 길을 잃고 맙니다. 겨우 빠져나오느라 진이 다 빠집니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'곤혹을 치른'은 맞춤법 오류('곤욕을 치른'이 바른 표기)이며, '간신히 스스로를 빼냅니다'도 번역투로 어색합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DUSTHOUSESHIELDING_DESC",
+      "en": "Aki has devised upgrades that will protect the dusthouses from both flux and their slow decay. She needs you to implement them.",
+      "ko_orig": "아키가 서서히 진행되는 생태계 파괴, 그리고 흐름으로부터 동시에 사막실을 보호할 방안을 강구 중입니다. 그걸 실행에 옮기려면 당신의 도움이 필요하겠죠.",
+      "proposed": "아키가 플럭스와 서서히 진행되는 노후화로부터 사막실을 보호할 업그레이드를 고안했습니다. 그걸 실행에 옮기려면 당신의 도움이 필요합니다.",
+      "alternatives": [
+        "아키가 플럭스와 서서히 진행되는 노후화로부터 사막실을 보호할 방안을 고안했습니다. 그걸 실행에 옮기려면 당신의 도움이 필요합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "용어집('Low Flux -> 플럭스 부족')과의 일관성을 위해 '흐름'을 '플럭스'로 통일하고, 이미 완료된 시제('has devised')를 '강구 중'이 아닌 '고안했습니다'로 바로잡았습니다."
+    }
+  ]
+}

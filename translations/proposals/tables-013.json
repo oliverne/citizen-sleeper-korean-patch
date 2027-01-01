@@ -1,0 +1,245 @@
+{
+  "batch_id": "tables-013",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T14:36:08Z",
+  "items": [
+    {
+      "uid": "table:CS-TextTable:SIDEREALHULLSHIFT_POS",
+      "en": "You work with the other shipbuilders like a well-oiled machine. You pass the post-shift inspection with ease.",
+      "ko_orig": "당신은 다른 조선공들과 호흡을 맞춰 하나의 기계처럼 부드럽게 작업을 이어나갑니다. 근무 교대 전 검사를 손쉽게 통과한 건 두 말할 것도 없고요.",
+      "proposed": "당신은 다른 조선공들과 호흡을 맞춰 기름칠 잘 된 기계처럼 부드럽게 작업합니다. 근무 후 검사도 손쉽게 통과합니다.",
+      "alternatives": [
+        "당신은 다른 조선공들과 호흡을 맞춰 기름칠 잘 된 기계처럼 부드럽게 작업합니다. 교대 후 검사도 손쉽게 통과합니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'post-shift inspection'이 '근무 교대 전 검사'로 오역됨('근무 후 검사'가 정확). '두 말할' 띄어쓰기 오류도 함께 정리."
+    },
+    {
+      "uid": "table:CS-TextTable:SIDEREALHULLSHIFT_NEU",
+      "en": "You work hard, but you know you made a couple of mistakes. The inspection team will mark you down for sure.",
+      "ko_orig": "열심히 일하지만 실수 두 번이 있었던 걸 당신도 알고 있습니다. 검사 팀이 감점을 기록해놓고 당신을 지켜보겠죠.",
+      "proposed": "당신은 열심히 일하지만 몇 번 실수한 걸 알고 있습니다. 검사 팀이 감점을 기록할 게 분명합니다.",
+      "alternatives": [
+        "열심히 일하지만 실수를 몇 번 한 걸 당신도 알고 있습니다. 검사 팀이 감점을 기록할 게 분명합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'실수 두 번이 있었던 걸'의 부자연스러운 번역투를 다듬고 원문에 없는 '당신을 지켜보겠죠' 표현을 제거함."
+    },
+    {
+      "uid": "table:CS-TextTable:SIDEREALHULLSHIFT_NEG",
+      "en": "A terrible shift, you end up redoing an entire hull section as the inspection team watches. Another like this and you are out.",
+      "ko_orig": "끔찍한 실수를 계속 저지른 끝에, 당신은 결국 검사 팀이 감시하는 가운데에 당신이 맡았던 전 구역을 다시 작업합니다. 또 이러면 쫓겨나겠는데요...",
+      "proposed": "끔찍한 근무입니다. 결국 검사 팀이 지켜보는 가운데 선체 한 구역 전체를 다시 작업합니다. 또 이러면 쫓겨나겠군요.",
+      "alternatives": [
+        "끔찍한 근무였습니다. 결국 검사 팀이 지켜보는 가운데 선체 한 구역 전체를 다시 작업해야 했습니다. 또 이러면 쫓겨나겠군요."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "'A terrible shift'와 'an entire hull section'이 과잉 의역/누락됨. '가운데에'의 불필요한 조사와 말줄임표도 정리."
+    },
+    {
+      "uid": "table:CS-TextTable:SIDEREALHULLSHIFT_COMPLETE",
+      "en": "One too many black marks against your name means you are turned away at the yard. Frustrating.",
+      "ko_orig": "당신 이름 옆의 감점이 너무 많아지고, 당신은 조선소에서 뒤돌아나올 수밖에 없습니다. 실망스럽군요...",
+      "proposed": "이름 옆의 감점이 너무 쌓여 결국 조선소에서 쫓겨났습니다. 답답하군요.",
+      "alternatives": [
+        "당신 이름 옆의 감점이 너무 쌓여 조선소에서 돌려보내졌습니다. 답답하군요."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'뒤돌아나올'의 부자연스러운 표현/띄어쓰기를 고치고 'turned away'와 'Frustrating.'의 뉘앙스를 살림."
+    },
+    {
+      "uid": "table:CS-TextTable:PLAYTABLA_NEU",
+      "en": "You end up in a tight match with an older man, and a small crowd gathers. You lose, but the pats on your shoulder suggest you gained some supporters.",
+      "ko_orig": "당신은 나이든 남자와 팽팽하게 겨룬 끝에 패배합니다. 관중은 그리 많지 않았지만, 몇몇 손들이 당신의 어깨를 토닥이고 지나가는군요.",
+      "proposed": "당신은 나이 든 남자와 팽팽하게 겨룬 끝에 패배합니다. 관중은 그리 많지 않았지만, 몇몇 손들이 당신의 어깨를 토닥이고 지나가는군요.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'나이든' 띄어쓰기 오류 교정('나이 든')."
+    },
+    {
+      "uid": "table:CS-TextTable:PLAYTABLA_NEG",
+      "en": "As you shift your caps along the board you hear laughter; a child explains you are going the wrong way. You lose the round and your cryo.",
+      "ko_orig": "뚜껑을 움직이자 뒤에서 누가 웃음을 터뜨립니다. 꼬맹이 하나가 당신이 무슨 실수를 한 건지 열심히 설명합니다. 당신은 패배하고 맙니다.",
+      "proposed": "뚜껑을 보드 위로 움직이자 웃음소리가 들립니다. 꼬맹이 하나가 반대 방향으로 가고 있다며 열심히 설명합니다. 당신은 판과 크리오를 모두 잃고 맙니다.",
+      "alternatives": [
+        "뚜껑을 보드 위로 움직이자 웃음소리가 들립니다. 꼬맹이 하나가 방향을 잘못 잡았다고 열심히 설명합니다. 당신은 이 판과 크리오를 모두 잃고 맙니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문의 'going the wrong way'와 'and your cryo'(크리오 손실) 내용이 누락되어 보완함."
+    },
+    {
+      "uid": "table:CS-TextTable:BLOCKMAINTENANCE_POS",
+      "en": "You refit the long-broken fans of a family's air filters. They insist you join them for dinner, and the children are delighted by your presence.   ",
+      "ko_orig": "당신은 한참이나 고장나 있던 공기 필터의 팬을 수리해 줍니다. 보답으로 그들은 당신을 저녁 식사에 초대하고, 아이들은 당신의 모습을 보고 재미있어합니다.",
+      "proposed": "당신은 한참이나 고장 나 있던 공기 필터의 팬을 수리해 줍니다. 보답으로 그들은 당신을 저녁 식사에 초대하고, 아이들은 당신의 모습을 보고 재미있어합니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'고장나 있던' 띄어쓰기 오류 교정('고장 나 있던')."
+    },
+    {
+      "uid": "table:CS-TextTable:BLOCKMAINTENANCE_NEG",
+      "en": "You help an older resident to revive their terminal, but after hours of assembling and reassembling you realize you have fried the CPU.",
+      "ko_orig": "당신은 터미널을 수리하는 걸 도와줍니다. 하지만 몇 시간동안 조립하고 분해하기를 반복하고 있자니, 당신의 회로가 먼저 타 버릴 것 같습니다.",
+      "proposed": "당신은 한 나이 든 주민의 터미널을 수리하는 걸 도와줍니다. 하지만 몇 시간 동안 조립하고 분해하기를 반복한 끝에, CPU를 태워 먹었다는 걸 깨닫습니다.",
+      "alternatives": [
+        "당신은 나이 든 주민의 터미널을 수리하는 걸 도와줍니다. 하지만 몇 시간 동안 조립하고 분해하기를 반복한 끝에, CPU를 태워 먹었다는 걸 깨닫습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'you realize you have fried the CPU'가 '당신의 회로가 먼저 타 버릴 것 같습니다'로 오역됨. '몇 시간동안' 띄어쓰기도 함께 교정."
+    },
+    {
+      "uid": "table:CS-TextTable:TABLAROOM_POS",
+      "en": "You hit a stride of good games, amassing a solid stack of chits. In your final game, a decisive defeat, the other player applauds.",
+      "ko_orig": "당신은 가볍게 연승가도를 달리며 칫을 쓸어담습니다. 마지막 경기에서 결정적인 패배를 당한 상대방은 감탄하며 박수를 보냅니다.",
+      "proposed": "당신은 가볍게 연승 가도를 달리며 칫을 쓸어 담습니다. 마지막 경기에서 결정적인 패배를 당한 상대방은 감탄하며 박수를 보냅니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'연승가도를' 및 '쓸어담습니다' 띄어쓰기 오류 교정."
+    },
+    {
+      "uid": "table:CS-TextTable:TABLAROOM_NEU",
+      "en": "After a good start you lose your focus, blocked by an older woman with incredible precision. You leave soon after, keeping some winnings.",
+      "ko_orig": "시작은 좋았지만, 중년의 여성이 굉장한 수를 보이는 바람에 당신은 흐름을 끊기고 맙니다. 그래도 당신은 꽤 벌어들인 채 떠납니다.",
+      "proposed": "시작은 좋았지만, 중년의 여성이 굉장한 수를 보이는 바람에 당신은 흐름이 끊기고 맙니다. 그래도 당신은 꽤 벌어들인 채 떠납니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "조사 오류('흐름을 끊기고 맙니다' -> '흐름이 끊기고 맙니다') 교정."
+    },
+    {
+      "uid": "table:CS-TextTable:TABLAROOM_NEG",
+      "en": "You can't seem to hit a streak, but keep trying, and before long you've lost a whole stack of chits. Time to leave.",
+      "ko_orig": "어떻게 한 판도 못 이깁니까. 그래도 계속 덤비지만, 당신은 준비한 칫을 몽땅 털립니다. 안 해요, 안 해.",
+      "proposed": "연승은커녕 한 판도 제대로 풀리지 않습니다. 그래도 계속 매달렸다가 금세 칫을 몽땅 잃고 맙니다. 이만 떠날 시간입니다.",
+      "alternatives": [
+        "도무지 감을 못 잡은 채 계속 덤비다가, 금세 칫을 몽땅 잃고 맙니다. 이만 떠날 시간입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "consistency"
+      ],
+      "reason": "2인칭 나레이션 톤에서 '안 해요, 안 해.' 같은 1인칭 구어체가 갑자기 튀므로 일관된 톤으로 윤문."
+    },
+    {
+      "uid": "table:CS-TextTable:NOODLEMANUFACTURE_DESC",
+      "en": "Min-Gi has a kelp stack in the basement, and he makes noodles from the seaweed. He doesn't pay much but he'll feed anyone who does a shift.",
+      "ko_orig": "민지는 지하에 켈프 스택을 가지고 있습니다. 그걸로 국수를 만들고요. 일을 해 준다면 그리 많은 보수는 못 주겠지만 최소한 굶을 걱정은 하지 말랍니다.",
+      "proposed": "민기는 지하에 켈프 스택을 가지고 있습니다. 그걸로 국수를 만들고요. 일을 해 준다면 그리 많은 보수는 못 주겠지만 최소한 굶을 걱정은 하지 말랍니다.",
+      "alternatives": [
+        "민지는 지하에 켈프 스택을 가지고 있습니다. 그걸로 국수를 만들고요. 일을 해 준다면 그리 많은 보수는 못 주겠지만 최소한 굶을 걱정은 하지 말랍니다."
+      ],
+      "confidence": "low",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "원문 'Min-Gi'가 대명사 'he'(남성)로 지칭되는데 기존 번역은 '민지'로 표기됨. 본문/다른 씬과의 통일 여부 검토 필요."
+    },
+    {
+      "uid": "table:CS-TextTable:NOODLEMANUFACTURE_POS",
+      "en": "You extrude batch after batch of noodles, swirling them into tangled nests. Min-Gi slips you a few extra chits with your portion.",
+      "ko_orig": "당신은 국수를 뽑아내고 또 뽑아냅니다. 국수들이 소용돌이치면서 화려하게 얽힙니다. 근무가 끝나고 민지가 칫 몇 개를 팁으로 줍니다.",
+      "proposed": "당신은 국수를 뽑아내고 또 뽑아냅니다. 국수들이 소용돌이치면서 화려하게 얽힙니다. 근무가 끝나고 민기가 칫 몇 개를 팁으로 줍니다.",
+      "alternatives": [
+        "당신은 국수를 뽑아내고 또 뽑아냅니다. 국수들이 소용돌이치면서 화려하게 얽힙니다. 근무가 끝나고 민지가 칫 몇 개를 팁으로 줍니다."
+      ],
+      "confidence": "low",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "'Min-Gi'(he) 인명 표기 일관성 검토 필요(민기 vs 민지)."
+    },
+    {
+      "uid": "table:CS-TextTable:NOODLEMANUFACTURE_NEG",
+      "en": "You mess up a batch, and Min-Gi docks your pay, and makes you eat the results. The noodles are unpleasantly gooey.",
+      "ko_orig": "당신은 국수 한 세트를 망치고 맙니다. 보수는 물건너갔고요. 결과물도 직접 먹으랍니다. 음, 기분 나쁠 정도로 끈적하군요.",
+      "proposed": "당신은 국수 한 묶음을 망치고 맙니다. 보수는 깎였고, 결과물도 직접 먹으랍니다. 음, 기분 나쁠 정도로 끈적하군요.",
+      "alternatives": [
+        "당신은 국수 한 묶음을 망치고 맙니다. 보수는 물 건너갔고요. 결과물도 직접 먹으랍니다. 음, 기분 나쁠 정도로 끈적하군요.",
+        "당신은 국수 한 묶음을 망치고 맙니다. 민기는 보수를 깎고 결과물도 직접 먹으랍니다. 음, 기분 나쁠 정도로 끈적하군요."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "'docks your pay'(보수를 깎다)가 '물건너갔고요'로 과장/오역되었으며 띄어쓰기('물 건너갔고요')도 어긋남."
+    },
+    {
+      "uid": "table:CS-TextTable:SYSTEMSFITTING_DESC",
+      "en": "The Sidereal Horizon is webbed with complex systems, bundled like nerves in a body. Your job is to lay these systems in.",
+      "ko_orig": "사이디어리얼 호라이즌은 복잡한 시스템으로 얼기설기 얽혀 있습니다. 마치 사람의 몸 속 신경처럼요. 이제 당신이 그 시스템을 배치해야 합니다.",
+      "proposed": "사이디어리얼 호라이즌은 복잡한 시스템으로 얼기설기 얽혀 있습니다. 마치 사람의 몸속 신경처럼요. 이제 당신이 그 시스템을 배치해야 합니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'몸 속' 맞춤법 오류 교정('몸속')."
+    },
+    {
+      "uid": "table:CS-TextTable:SYSTEMSFITTING_NEU",
+      "en": "You end up ankle-deep in braided cables, wiring and rewiring. Eventually you settle the systems, but it's a struggle.",
+      "ko_orig": "당신은 어쩌다 케이블 배선을 완전히 꼬아먹고 맙니다. 어찌어찌 재배선을 한 끝에 시스템은 설치됐지만, 진짜 힘들었습니다.",
+      "proposed": "당신은 꼬인 케이블 더미에 발목까지 파묻힌 채 배선하고 또 배선합니다. 어찌어찌 시스템은 자리 잡았지만, 정말 힘들었습니다.",
+      "alternatives": [
+        "당신은 어쩌다 꼬인 케이블 사이에 발목까지 파묻혀 배선을 거듭합니다. 어찌어찌 시스템은 설치됐지만, 정말 힘들었습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "원문 'ankle-deep in braided cables, wiring and rewiring'의 묘사를 살리고 '꼬아먹고' 같은 다소 거친 표현을 다듬음."
+    },
+    {
+      "uid": "table:CS-TextTable:SIDEREALASSEMBLY_DESC",
+      "en": "You have been promoted to the assembly team working on the hull itself, welding the fabricated blocks of the ship into place. A vast job.",
+      "ko_orig": "당신은 선체를 직접 다루는 조립 팀의 소속으로 승진했습니다. 블록들을 제 자리에 끼워넣고 또 용접해야 하죠. 어마어마한 일이 따로 없습니다.",
+      "proposed": "당신은 선체를 직접 다루는 조립 팀의 소속으로 승진했습니다. 블록들을 제자리에 끼워 넣고 또 용접해야 하죠. 어마어마한 일이 따로 없습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'제 자리에' 및 '끼워넣고' 띄어쓰기 오류 교정."
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "batch_id": "tables-022",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T14:36:54Z",
+  "items": [
+    {
+      "uid": "table:CS-TextTable:DUSTHOUSESHIELDING_NEU",
+      "en": "The dusthouses are huge and the adjustments precise. You make progress on the external shields but it is tiring work.",
+      "ko_orig": "사막실은 넓고, 작업은 실수를 허락하지 않습니다. 당신은 차폐막을 강화하는 작업을 계속 해나갑니다만, 지친 발은 자꾸만 모래사장에 푹푹 빠져듭니다...",
+      "proposed": "사막실은 넓고 작업은 정밀함을 요구합니다. 외부 차폐막 작업은 진전되고 있지만, 꽤 지치는 일입니다.",
+      "alternatives": [
+        "사막실은 넓고 작업은 정밀해야 합니다. 외부 차폐막 작업이 진척되고 있긴 하지만, 꽤 고된 일입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 'external shields(외부 차폐막)'가 누락되었고, 사막실(dusthouse) 내부 작업을 '모래사장'으로 과도하게 의역해 배경과 어긋납니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DUSTHOUSESHIELDING_POS",
+      "en": "You work inside a dusthouse, layering the internal walls with careful plating. The rattle of the dust becomes a comforting backdrop.",
+      "ko_orig": "당신은 가장자리를 따라가면서 사막실의 내벽 강화 작업을 해나갑니다. 모래바람이 만드는 고요한 메아리가 마음을 편안하게 하네요.",
+      "proposed": "당신은 사막실 안에서 내벽에 꼼꼼히 판재를 덧대며 일합니다. 모래가 부딪히는 소리가 어느새 마음을 편안하게 해주는 배경음이 됩니다.",
+      "alternatives": [
+        "당신은 사막실 안에서 내벽에 차곡차곡 철판을 덧댑니다. 탁탁 부딪히는 모래 소리가 어느새 편안한 배경음이 됩니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'rattle of the dust(모래가 달그락거리는/부딪히는 소리)'를 '고요한 메아리'로 옮겨 모순적이고 의미가 어긋납니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DUSTHOUSESHIELDING_COMPLETE",
+      "en": "The dusthouses are fully shielded, and within their amber interiors the ecosystem of Step prospers.",
+      "ko_orig": "사막실과 그 생태계 시스템들은 이제 완벽하게 보호되어 있습니다.",
+      "proposed": "사막실은 이제 완벽히 차폐되었고, 호박빛으로 물든 내부에서 걸음의 생태계가 번영하고 있습니다.",
+      "alternatives": [
+        "사막실의 차폐 작업이 완전히 끝났습니다. 호박빛 내부에서 걸음의 생태계가 번성하고 있습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "원문의 'amber interiors(호박빛 내부)'와 'prospers(번영한다)'가 생략되어 문맥적 묘사가 크게 줄어들었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:STEPSILKCARE_POS",
+      "en": "With remarkable intuition you not only support the stepsilk but harden it. Aki smiles when she sees the result.",
+      "ko_orig": "당신은 직감적으로 걸음비단에 최선일 관리법을 깨닫습니다. 한층 더 굳게 뿌리내린 걸음비단을 보고 아키가 부드러운 미소를 짓습니다.",
+      "proposed": "당신은 직감적으로 걸음비단에 최선인 관리법을 깨닫습니다. 한층 더 굳게 뿌리내린 걸음비단을 보고 아키가 부드러운 미소를 짓습니다.",
+      "alternatives": [
+        "당신은 직감적으로 걸음비단에 가장 알맞은 관리법을 깨닫습니다. 한층 단단해진 걸음비단을 보고 아키가 미소 짓습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'최선일 관리법'은 어미 오타로, '최선인 관리법'으로 수정해야 자연스럽습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:STEPSILKCARE_COMPLETE",
+      "en": "The stepsilk is in the best condition it ever has been. The roots are strong and the fibers thick.",
+      "ko_orig": "뿌리는 굳고 섬유질은 견고합니다. 여지껏 그 어느 때보다 걸음비단은 최상의 상태입니다.",
+      "proposed": "뿌리는 굳고 섬유질은 견고합니다. 여태껏 그 어느 때보다 걸음비단은 최상의 상태입니다.",
+      "alternatives": [
+        "뿌리는 튼튼하고 섬유질은 두껍습니다. 걸음비단이 지금껏 그 어느 때보다 최상의 상태입니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'여지껏'은 비표준어로 표준어인 '여태껏'으로 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SUPPLYUNLOADING_NAME",
+      "en": "UNLOAD SUPPLIES",
+      "ko_orig": "보급품 하륙",
+      "proposed": "보급품 하역",
+      "alternatives": [
+        "보급품 내리기"
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "화물이나 보급품을 내리는 작업의 표준 용어는 '하륙(사람·물건이 육지에 내림)'보다 '하역'입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SUPPLYUNLOADING_DESC",
+      "en": "Sol's shipment of supplies sits partially unloaded, the crew absent. If you want to help, the best way would be to finish the job.",
+      "ko_orig": "솔이 보낸 보급품은 하륙되다 만 채이고, 선원들은 어디로 갔나 모르겠습니다. 이 하륙을 끝내는 게 가장 최선의 도움이겠죠?",
+      "proposed": "솔이 보낸 보급품은 하역되다 만 채이고, 선원들은 어디로 갔나 모르겠습니다. 이 하역을 끝내는 게 최선의 도움이겠죠?",
+      "alternatives": [
+        "솔이 보낸 보급품은 내리다 만 채 방치되어 있고, 선원들은 자리를 비웠습니다. 돕고 싶다면 이 작업을 끝내는 게 최선일 것입니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "typo"
+      ],
+      "reason": "'하륙'을 '하역'으로 통일하고, 중복 표현인 '가장 최선의'에서 불필요한 '가장'을 제거했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SUPPLYUNLOADING_COMPLETE",
+      "en": "The supplies are unloaded, and a hush has descended on the docking structure.",
+      "ko_orig": "보급품을 다 내린 차에, 주변이 소란스러워지는 게 느껴집니다...",
+      "proposed": "보급품을 다 내리자, 도킹 구조물에 정적이 내려앉았습니다...",
+      "alternatives": [
+        "보급품 하역이 끝났고, 도킹 구역에는 정적이 내려앉았습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'a hush has descended'는 주위가 조용해졌다(정적이 내려앉았다)는 뜻으로, '소란스러워진다'는 정반대 오역입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:CREWSOCIALISING_NEG",
+      "en": "You get persuaded into a traditional Song dice game and end up losing a stack of chits. You can hear the crews laughing.",
+      "ko_orig": "노래의 전통이라는 주사위 게임에 참여했다가, 당신은 칫을 왕창 잃습니다. 떠나는 당신의 뒤에서 선원들이 껄껄꺼리며 웃습니다.",
+      "proposed": "노래의 전통이라는 주사위 게임에 참여했다가, 당신은 칫을 왕창 잃습니다. 떠나는 당신의 뒤에서 선원들이 껄껄거리며 웃습니다.",
+      "alternatives": [
+        "노래의 전통 주사위 게임에 말려들었다가 칫을 왕창 잃고 맙니다. 선원들의 웃음소리가 들려옵니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'껄껄꺼리며'는 '껄껄거리며'의 명백한 오탈자입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:CREWSOCIALISING_NEU",
+      "en": "You hang out by a supply station and strike up conversation with those that come and go. People are happy to chat.",
+      "ko_orig": "당신은 보급 스테이션 주위에서 서성거리며 대화하는 사람들 사이에 낍니다. 즐거운 한담이 오갑니다. ",
+      "proposed": "당신은 보급 스테이션 주위에서 서성거리며 대화하는 사람들 사이에 낍니다. 즐거운 한담이 오갑니다.",
+      "alternatives": [
+        "당신은 보급 스테이션 주위에서 서성거리며 오가는 사람들과 대화를 시작합니다. 사람들은 기꺼이 이야기를 나눕니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "문장 끝의 불필요한 공백을 제거했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:CREWSOCIALISING_POS",
+      "en": "You are taken under the wing of a riotous crew who give you a Song-brewed spirit that burns like fire and leaves a lasting buzz.",
+      "ko_orig": "당신은 쾌활하게 떠들면서 술을 들이키는 선원들 틈에 낍니다. 노래꾼들 고유의, 타오르는 듯한 영혼을 느끼면서요.",
+      "proposed": "당신은 쾌활하게 떠들며 술을 들이키는 선원들 틈에 낍니다. 불처럼 뜨겁고 여운이 오래 남는 노래꾼들의 독주를 얻어 마시면서요.",
+      "alternatives": [
+        "호탕한 선원 무리가 당신을 끼워 주더니, 불처럼 목을 태우고 오래도록 취기가 남는 노래꾼 전통 독주를 건넵니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'a Song-brewed spirit that burns like fire and leaves a lasting buzz'의 'spirit'은 '영혼'이 아니라 '증류주/독주'를 뜻하는 명백한 오역입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:AXISJOBBOARD_DESC",
+      "en": "The axis houses an overflowing job board of engineering tasks requested by the crews. You can help out here.",
+      "ko_orig": "게시판에는 선원들이 올려놓은 공학 작업 구인으로 빼곡합니다. 자신 있는 걸로 잘 골라보죠.",
+      "proposed": "게시판은 선원들이 올려놓은 공학 작업 구인으로 빼곡합니다. 자신 있는 걸로 잘 골라보죠.",
+      "alternatives": [
+        "액시스의 게시판에는 선원들이 의뢰한 공학 작업들이 빼곡합니다. 여기서 도울 수 있을 겁니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'게시판에는 ~로 빼곡합니다'는 조사 호응이 어색하므로 '게시판은 ~로 빼곡합니다'로 수정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:AXISJOBBOARD_NEG",
+      "en": "You take on a complex drive-repair job which is both impossible and exhausting. The crew isn't impressed when you give up.",
+      "ko_orig": "복잡한 엔진 수리를 떠맡아보지만, 어떻게 하는지도 모르겠고 하면 할수록 지치기만 합니다. 당신이 포기하자 의뢰자는 놀랍지도 않다는 표정입니다.",
+      "proposed": "복잡한 엔진 수리를 떠맡아보지만, 어떻게 하는지도 모르겠고 하면 할수록 지치기만 합니다. 당신이 포기하자 의뢰자는 탐탁지 않아 하는 표정입니다.",
+      "alternatives": [
+        "복잡한 엔진 수리를 떠맡았지만 도무지 엄두가 나지 않고 지치기만 합니다. 결국 포기하자 선원들은 별로 달가워하지 않습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'isn't impressed'는 '놀랍지도 않다'가 아니라 '달가워하지 않는다/탐탁지 않아 한다'는 뜻입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:AXISJOBBOARD_NEU",
+      "en": "You take on a patch job that has been on the board for ages and clear it quickly. The crew are very pleased.",
+      "ko_orig": "당신은 어느 우주선에서 한참이나 묵혀뒀던 보수 작업을 재빠르게 처리해줍니다. 당신에게 꽤 고마워네요.",
+      "proposed": "당신은 어느 우주선에서 한참이나 묵혀뒀던 보수 작업을 재빠르게 처리해줍니다. 당신에게 꽤 고마워하네요.",
+      "alternatives": [
+        "당신은 게시판에 한참이나 방치돼 있던 보수 작업을 재빠르게 처리해줍니다. 선원들이 무척 기뻐하네요."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'고마워네요'에서 '하'가 누락된 명백한 오탈자입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:PILGRIMSEEDSUPPORT_DESC",
+      "en": "Even Sol's own ship requires help. But figuring out what jobs need doing first, and who to help, is a challenge.",
+      "ko_orig": "일단 당장 솔의 우주선부터 도움이 시급합니다. 하지만 누구를 먼저, 어느 일을 먼저 도울 거냐가 항상 난제인 거죠.",
+      "proposed": "일단 당장 솔의 우주선부터 도움이 시급합니다. 하지만 누구를 먼저, 어느 일을 먼저 처리할지가 항상 난제인 거죠.",
+      "alternatives": [
+        "솔의 우주선조차 도움이 필요한 상황입니다. 하지만 어떤 일을 먼저, 누구를 먼저 도와야 할지 가려내기가 쉽지 않습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'어느 일을 먼저 도울 거냐가'는 '일을 돕다'의 부자연스러운 연어이므로 '처리할지가'로 다듬었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:PILGRIMSEEDSUPPORT_NEG",
+      "en": "You spend your time pulled in all directions, and finish only one or two tasks. The scale of the work is overwhelming.",
+      "ko_orig": "당신은 갈팡질팡 뭘 해야 할지 몰라 뛰어다녀보지만, 결국 기껏 해야 한두 일을 처리할 수 있을 뿐입니다. 사방에 구멍이 뚫린 항아리 같군요...",
+      "proposed": "당신은 갈팡질팡 뭘 해야 할지 몰라 뛰어다녀보지만, 결국 기껏해야 한두 가지 일을 처리할 수 있을 뿐입니다. 사방에 구멍이 뚫린 항아리 같군요...",
+      "alternatives": [
+        "이리저리 끌려다니며 시간을 쓰다 보니 겨우 한두 가지 일만 끝냈습니다. 일의 규모가 버겁습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'기껏해야'는 붙여 써야 하며, '한두 일'보다 '한두 가지 일'이 자연스럽습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DEVISEASTRATEGY_DESC",
+      "en": "Peake is tirelessly analyzing the flux data and testing countermeasures on the shadow protocol. They need your help.",
+      "ko_orig": "피크는 쉬지도 않고 흐름 데이터를 분석하고, 그림자 프로토콜을 막기 위한 대응책을 구상 중입니다. 당신의 도움이 절실하겠죠.",
+      "proposed": "피크는 쉬지도 않고 플럭스 데이터를 분석하고, 그림자 프로토콜을 막기 위한 대응책을 구상 중입니다. 당신의 도움이 절실하겠죠.",
+      "alternatives": [
+        "피크는 쉬지 않고 플럭스 데이터를 분석하며 그림자 프로토콜에 맞설 대응책을 시험하고 있습니다. 당신의 도움이 필요합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "용어집의 'Low Flux -> 플럭스 부족' 기준에 맞춰 'flux' 표기를 '플럭스'로 통일 제안합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:BREACHBULKHEAD_DESC",
+      "en": "A massive bulkhead lies between you and the rotational control systems. You'll need to cut through to have any hope of access.",
+      "ko_orig": "이 두꺼운 격벽 너머에 회전 제어 시스템이 있습니다. 아무래도 잘라내고 들어가는 수밖에는 방법이 없어보입니다.",
+      "proposed": "이 두꺼운 격벽 너머에 회전 제어 시스템이 있습니다. 아무래도 잘라내고 들어가는 수밖에는 방법이 없어 보입니다.",
+      "alternatives": [
+        "이 두꺼운 격벽 너머에 회전 제어 시스템이 있습니다. 들어가려면 잘라내고 통과하는 수밖에 없어 보입니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "보조용언 띄어쓰기('없어보입니다' -> '없어 보입니다')를 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:BREACHBULKHEAD_NEG",
+      "en": "The bulkhead's shielding causes a sudden flare in your cutting torch and you pull away, singed by the heat.",
+      "ko_orig": "격벽의 겉에 있던 차폐막 때문에 당신의 토치에서 불이 확 피어오르고, 당신은 서둘러 토치를 한쪽으로 던져버립니다. 좀 그을렸네요.",
+      "proposed": "격벽의 겉에 있던 차폐막 때문에 당신의 토치에서 불이 확 피어오르고, 당신은 서둘러 몸을 뒤로 뺍니다. 좀 그을렸네요.",
+      "alternatives": [
+        "격벽 차폐재 때문에 절단 토치에서 갑자기 불꽃이 튀어 오릅니다. 열기에 살짝 그을리며 급히 몸을 뺍니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'you pull away'는 토치를 던져버렸다는 뜻이 아니라 본인이 몸을 뒤로 뺐다는 뜻입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:BREACHBULKHEAD_POS",
+      "en": "You cut through a hidden support strut and the bulkhead shudders. A couple more of those and you are through.",
+      "ko_orig": "당신은 운좋게도 지지대만 차 있는 빈 공간을 파고 들어갑니다. 이런 식으로 조금만 더 하면 금방 들어가겠는데요.",
+      "proposed": "당신은 운 좋게도 숨겨진 지지대를 잘라냈고 격벽이 덜컹거립니다. 이런 식으로 조금만 더 하면 금방 들어가겠는데요.",
+      "alternatives": [
+        "숨겨진 지지대를 잘라내자 격벽이 덜컹거립니다. 몇 개만 더 자르면 곧 통과할 수 있겠네요."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'운좋게도' 띄어쓰기 교정 및 'cut through a hidden support strut and the bulkhead shudders'를 모순적인 표현('지지대만 차 있는 빈 공간') 없이 정확히 옮겼습니다."
+    }
+  ]
+}

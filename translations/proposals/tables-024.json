@@ -1,0 +1,346 @@
+{
+  "batch_id": "tables-024",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T14:36:47Z",
+  "items": [
+    {
+      "uid": "table:CS-TextTable:AXISRECLAMATION_NAME",
+      "en": "AXIS RECLAMATION",
+      "ko_orig": "액시스 재사용",
+      "proposed": "액시스 회수",
+      "alternatives": [
+        "액시스 자재 회수",
+        "액시스 재활용"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "RECLAMATION은 '재사용'보다 '회수' 또는 '재활용'이 원문 및 문맥(자재 회수)에 더 정확합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:AXISRECLAMATION_DESC",
+      "en": "As the docking axis is dismantled and the individual ships refitted, as much of the material as possible needs to be reclaimed.",
+      "ko_orig": "도킹 액시스를 해체하면, 떼내어 쓸 수 있는 건 최대한 그렇게 하는 게 당연하겠죠.",
+      "proposed": "도킹 액시스를 해체하고 개별 함선을 개조하는 동안, 자재는 최대한 회수해야 합니다.",
+      "alternatives": [
+        "도킹 액시스를 해체하고 개별 함선을 개조하는 동안, 자재는 최대한 회수해 써야 합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 'individual ships refitted'가 누락되었고 '떼내어'도 비표준 표현이라 문장을 정리했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:AXISRECLAMATION_NEG",
+      "en": "Working outside the axis you accidentally depressurize an airlock, blasting you into another part of the axis with incredible force.",
+      "ko_orig": "바깥에서 작업하고 들어오던 당신은 에어로크의 순간적인 감압 때문에, 순식간에 내동댕이쳐져 여기저기 손상을 입고 맙니다.",
+      "proposed": "바깥에서 작업하던 당신은 실수로 에어록을 감압시켜, 엄청난 힘으로 액시스의 다른 구역에 내동댕이쳐집니다.",
+      "alternatives": [
+        "액시스 바깥에서 작업하던 당신은 실수로 에어록을 감압시켜, 엄청난 힘에 밀려 액시스의 다른 구역으로 내동댕이쳐집니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'accidentally depressurize'의 과실 뉘앙스를 살리고, 외래어 표기 '에어로크'를 '에어록'으로 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:AXISRECLAMATION_NEU",
+      "en": "Cutting apart the axis is doubly difficult when you have to try to preserve it. But with care you manage to make progress.",
+      "ko_orig": "액시스를 잘 절단하는 건, 그걸 보수할 때보다 두 배는 더 힘든 느낌입니다. 하지만 조심스럽게 당신은 작업을 이어나갑니다.",
+      "proposed": "자재를 보존하면서 액시스를 절단하는 일은 두 배는 더 힘듭니다. 하지만 조심스레 작업을 진행해 나갑니다.",
+      "alternatives": [
+        "액시스를 보존하면서 절단하는 일은 두 배는 더 힘듭니다. 하지만 조심스럽게 작업을 이어 나갑니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'when you have to try to preserve it'을 '보수할 때보다'로 오역했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:CREWMANAGEMENT_DESC",
+      "en": "The crews of Ember's Song are effective but headstrong and stubborn. They need direction and management.",
+      "ko_orig": "노래의 선원들은 유능하지만, 고집도 자존심도 너무 셉니다. 방향을 정해주고 통제해줄 사람이 필요하겠지요.",
+      "proposed": "엠버의 노래 선원들은 유능하지만, 고집도 세고 완고합니다. 방향을 잡아 주고 통제해 줄 사람이 필요하겠지요.",
+      "alternatives": [
+        "'엠버의 노래' 선원들은 유능하지만 고집도 세고 완고합니다. 방향을 잡아 주고 통제해 줄 사람이 필요하겠죠."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "고유명사 'Ember's Song'이 '노래'로 축약되어 의미가 손실되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:CREWMANAGEMENT_NEG",
+      "en": "You try to settle a dispute between two crews and end up getting involved in a minor scuffle. Nothing is resolved.",
+      "ko_orig": "당신은 두 선원들 사이의 논쟁을 종식시키려 해보지만 결국은 드잡이질 사이에 끼어 수난을 겪고 맙니다. 갈등은 전혀 해결되지도 않았고요.",
+      "proposed": "두 선원 팀 사이의 다툼을 중재하려다 가벼운 몸싸움에 휘말리고 맙니다. 아무것도 해결되지 않았습니다.",
+      "alternatives": [
+        "두 선원 팀 사이의 분쟁을 해결하려다 가벼운 몸싸움에 휘말리고 맙니다. 아무것도 해결되지 않았습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'two crews'를 '두 선원들'로 옮겨 모호하며, '드잡이질'을 더 자연스러운 '몸싸움'으로 다듬었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:CREWMANAGEMENT_POS",
+      "en": "You manage to convince two rival crews to work together, refitting their ships. Both benefit from the other's expertise.",
+      "ko_orig": "당신은 항상 앙숙이던 두 선원 그룹이 같이 일할 수 있도록 설득하는 데에 성공합니다. 양쪽 다 각자 다른 서로의 전문성에 놀랍도록 도움을 받네요.",
+      "proposed": "당신은 앙숙이던 두 선원 팀이 함께 일하도록 설득하는 데 성공합니다. 양쪽 다 서로의 전문성 덕분에 큰 도움을 얻습니다.",
+      "alternatives": [
+        "당신은 항상 앙숙이던 두 선원 팀이 함께 일해 함선을 개조하도록 설득하는 데 성공합니다. 양쪽 다 서로의 전문성 덕분에 큰 도움을 얻습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'각자 다른 서로의 전문성에 놀랍도록 도움을 받네요'의 번역투 표현을 자연스럽게 윤문했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:CREWMANAGEMENT_COMPLETE",
+      "en": "The partially dismantled axis floats in the flotilla. You hope it will be enough.",
+      "ko_orig": "이제 껍데기만 남은 액시스가 보입니다. 이걸로 충분하겠죠.",
+      "proposed": "일부만 해체된 액시스가 선단 사이를 떠다닙니다. 이걸로 충분하길 바랍니다.",
+      "alternatives": [
+        "부분적으로 해체된 액시스가 선단 사이를 떠다닙니다. 이걸로 충분하겠죠."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "AXISRECLAMATION_COMPLETE 문장이 잘못 복제되어 'partially dismantled'가 '껍데기만 남은'으로 오역되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:PAYFORPASSAGE_NEU",
+      "en": "A heavily tattooed spacer takes your chits and tells you to prepare. She'll be waiting at the edge for your arrival.",
+      "ko_orig": "온몸에 문신을 두른 스페이서가 당신의 칫을 채간 뒤 준비되면 말해달라고 합니다. 페리가 당신을 기다리고 있을 겁니다.",
+      "proposed": "온몸에 문신을 두른 스페이서가 당신의 칫을 챙긴 뒤 준비하라고 합니다. 그녀는 가장자리에서 당신이 오기를 기다릴 겁니다.",
+      "alternatives": [
+        "온몸에 문신을 두른 스페이서가 당신의 칫을 챙긴 뒤 준비하라고 합니다. 가장자리에서 당신을 기다리고 있을 겁니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'takes'를 '채간'으로 옮겨 거칠고, 'tells you to prepare. She'll be waiting at the edge'의 의미가 어긋났습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:PAYFORPASSAGE_COMPLETE",
+      "en": "A heavily tattooed spacer takes your chits and tells you to prepare. She'll be waiting at the edge for your arrival.",
+      "ko_orig": "온몸에 문신을 두른 스페이서가 당신의 칫을 채간 뒤 준비되면 말해달라고 합니다. 페리가 당신을 기다리고 있을 겁니다.",
+      "proposed": "온몸에 문신을 두른 스페이서가 당신의 칫을 챙긴 뒤 준비하라고 합니다. 그녀는 가장자리에서 당신이 오기를 기다릴 겁니다.",
+      "alternatives": [
+        "온몸에 문신을 두른 스페이서가 당신의 칫을 챙긴 뒤 준비하라고 합니다. 가장자리에서 당신을 기다리고 있을 겁니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "PAYFORPASSAGE_NEU와 동일 원문이므로 일관되게 교정합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:GETADRINK_NEU",
+      "en": "Mossy tones and aniseed sharpness fills your mouth. It isn't totally unpleasant, at least you can taste it.",
+      "ko_orig": "텁텁하고 톡톡 튀는 풀맛이 참… 그치만 어쩐지 완전히 별로라고 할 순 없겠네요.",
+      "proposed": "텁텁한 이끼 맛과 톡 쏘는 향이 입 안을 채웁니다. 완전히 별로라고는 할 수 없네요. 적어도 맛은 느껴지니까요.",
+      "alternatives": [
+        "이끼 향과 톡 쏘는 아니스 맛이 입 안을 채웁니다. 완전히 불쾌하진 않군요. 적어도 맛은 느껴지니까요."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "비표준어 '그치만'을 교정하고 누락된 'at least you can taste it'을 보완했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:GETADRINK_COMPLETE",
+      "en": "A second glass of what you now know as \"Girolle\" arrives in front of you. You hear a shout from behind you.",
+      "ko_orig": "'꾀꼬리버섯주'라는 설명과 함께 두 번째 잔이 당신의 앞에 내어집니다. 그 때, 뒤에서 누군가 소리치는 게 들립니다.",
+      "proposed": "'꾀꼬리버섯주'라는 설명과 함께 두 번째 잔이 당신의 앞에 내어집니다. 그때, 뒤에서 누군가 소리치는 게 들립니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'그 때'의 띄어쓰기 오류('그때')를 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:ORDERFUNGUS_NEU",
+      "en": "Your mouth stings as your sensorium sends warning signals over and over. This is the good stuff.",
+      "ko_orig": "당신의 감각 센서가 경고 신호를 보내고 또 보낼 수록 입 안이 격렬하게 따끔거립니다. 정말 맛있네요.",
+      "proposed": "당신의 감각 센서가 경고 신호를 보내고 또 보낼수록 입 안이 격렬하게 따끔거립니다. 정말 맛있네요.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'보낼 수록'의 띄어쓰기 오류('보낼수록')를 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:AQUIRESTABILIZER2_NEU",
+      "en": "Toshiro takes the chits and hands you a vial. You quickly leave.",
+      "ko_orig": "토시로가 칫을 받고 당신에게 병 하나를 건넵니다. 당신은 서둘러 그 곳을 벗어납니다.",
+      "proposed": "토시로가 칫을 받고 당신에게 병 하나를 건넵니다. 당신은 서둘러 그곳을 벗어납니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'그 곳'의 띄어쓰기 오류('그곳')를 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:AQUIRESTABILIZER2_COMPLETE",
+      "en": "Toshiro takes the chits and hands you a vial. You quickly leave.",
+      "ko_orig": "토시로가 칫을 받고 당신에게 병 하나를 건넵니다. 당신은 서둘러 그 곳을 벗어납니다.",
+      "proposed": "토시로가 칫을 받고 당신에게 병 하나를 건넵니다. 당신은 서둘러 그곳을 벗어납니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'그 곳'의 띄어쓰기 오류('그곳')를 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:AQUIRESTABILIZER_DESC",
+      "en": "Sabine is selling off the case of stabilizer vial by vial. You haven't been able to talk with them since your last visit.",
+      "ko_orig": "사빈이 안정제를 병 단위로 팔고 있습니다. 저번 마지막 방문 이후로, 사빈과 한 마디 대화조차 나눌 기회가 없습니다.",
+      "proposed": "사빈이 안정제를 병 단위로 팔고 있습니다. 지난 방문 이후로 사빈과 한마디 대화조차 나눌 기회가 없습니다.",
+      "alternatives": [
+        "사빈이 안정제 상자를 병 단위로 팔고 있습니다. 지난 방문 이후로 사빈과 한마디 대화조차 나눌 기회가 없었습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "'저번 마지막 방문'의 중복 표현과 '한 마디' 띄어쓰기('한마디')를 다듬었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:AQUIRESTABILIZER_NEU",
+      "en": "Toshiro takes the chits and hands you a vial. When you ask after Sabine he doesn't respond.",
+      "ko_orig": "토시로가 칫을 받고 당신에게 병 하나를 건넵니다. 사빈을 만나게는 해 주지 않는군요.",
+      "proposed": "토시로가 칫을 받고 당신에게 병 하나를 건넵니다. 사빈의 안부를 물어도 그는 대답하지 않습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'When you ask after Sabine he doesn't respond'의 의미를 오역했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:AQUIRESTABILIZER_COMPLETE",
+      "en": "Toshiro takes the chits and hands you a vial. When you ask after Sabine he doesn't respond.",
+      "ko_orig": "토시로가 칫을 받고 당신에게 병 하나를 건넵니다. 사빈을 만나게는 해 주지 않는군요.",
+      "proposed": "토시로가 칫을 받고 당신에게 병 하나를 건넵니다. 사빈의 안부를 물어도 그는 대답하지 않습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "AQUIRESTABILIZER_NEU와 동일 원문이므로 일관되게 교정합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:BUYRATIONS_COMPLETE",
+      "en": "Tala is busy debating Andrei Erlin's legacy with a Havenage member. You know from experience not to interrupt.",
+      "ko_orig": "탈라는 안드레이 엘린의 유산이 어쩌니 하는 해븐에이지 사람과 다투느라 정신이 없습니다. 경험 상 이럴 땐 끼어들지 않는 게 상책이죠.",
+      "proposed": "탈라는 안드레이 엘린의 유산을 두고 해븐에이지 구성원과 논쟁하느라 정신이 없습니다. 경험상 이럴 땐 끼어들지 않는 게 상책이죠.",
+      "alternatives": [
+        "탈라는 안드레이 엘린의 유산이 어쩌니 하는 해븐에이지 사람과 다투느라 정신이 없습니다. 경험상 이럴 땐 끼어들지 않는 게 상책이죠."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'경험 상'의 띄어쓰기 오류('경험상')를 교정하고 구절을 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:INJECTSTABILIZER_DESC",
+      "en": "Without regular doses of stabilizer, Sleeper bodies actively decay. A corporate insurance policy to disincentivize escapees like you.",
+      "ko_orig": "정기적으로 안정제를 주입하지 않으면 슬리퍼의 몸은 무너지게 되어 있습니다. 당신같은 도망자들의 의욕을 무참히 짓밟기 위한 보험적인 수단이죠.",
+      "proposed": "정기적으로 안정제를 주입하지 않으면 슬리퍼의 몸은 서서히 붕괴합니다. 당신 같은 도망자를 막기 위한 기업의 보험이죠.",
+      "alternatives": [
+        "정기적으로 안정제를 주입하지 않으면 슬리퍼의 몸은 무너지게 되어 있습니다. 당신 같은 도망자를 막기 위한 기업의 보험이죠."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'당신같은' 띄어쓰기('당신 같은')를 교정하고 '보험적인 수단'을 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:BUYSOMESCRAP_NEU",
+      "en": "You hand over your chits and they point you to a crate of salvage. Time to see what you just bought... feeling lucky?",
+      "ko_orig": "당신은 칫을 몇 개 건네 주고, 그들은 인양물 상자 하나를 가리키며 가져가라고 합니다. 당신이 산 게 뭔지 한 번 보자고요... 운수가 좋으려나요?",
+      "proposed": "당신은 칫을 몇 개 건네주고, 그들은 인양물 상자 하나를 가리키며 가져가라고 합니다. 당신이 산 게 뭔지 한번 보자고요... 운수가 좋으려나요?",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'건네 주고', '한 번'의 띄어쓰기를 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:BUYSOMESCRAP_COMPLETE",
+      "en": "The rest of the scrap is going elsewhere. Maybe they'll sell you some more next time they dock.",
+      "ko_orig": "나머지 고철들은 다른 데로 팔려 나갔습니다. 다음에 다시 정박하면 또 무언가 팔지 않겠습니까.",
+      "proposed": "나머지 고철들은 다른 데로 팔려 나갔습니다. 다음에 다시 정박하면 또 팔지도 모르겠네요.",
+      "alternatives": [
+        "나머지 고철들은 다른 데로 팔려 나갔습니다. 다음에 다시 정박하면 또 조금 팔지도 모르겠네요."
+      ],
+      "confidence": "high",
+      "categories": [
+        "style",
+        "consistency"
+      ],
+      "reason": "갑자기 어투가 '팔지 않겠습니까'로 튀어 주변 나레이션(해요체/합니다체)과 불일치합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:BUYSOMESCRAP_NEU_OUTCOME3",
+      "en": "+ SCRAP ALLOWANCE",
+      "ko_orig": "+ 정량 할당",
+      "proposed": "+ 고철 할당량",
+      "alternatives": [
+        "+ 고철 할당",
+        "+ 고철 구매 한도"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "원문의 'SCRAP' 의미가 빠져 있습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SELLCOMPONENTS_DESC",
+      "en": "The Ort Exchange is always hungry for new hardware to buy up, break down and sell off, and you are happy to supply it.",
+      "ko_orig": "쓰레기 거래소는 새로울 물건을 흥정해서, 사 들이고, 또 팔고 싶어 목말라 있습니다. 기꺼이요.",
+      "proposed": "쓰레기 거래소는 언제나 새 부품을 사들여 분해하고 되팔 생각에 목말라 있습니다. 기꺼이 공급해 주죠.",
+      "alternatives": [
+        "오르트 거래소는 언제나 새 부품을 사들여 분해하고 되팔 생각에 목말라 있습니다. 기꺼이 공급해 주죠."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "'새로울 물건' 오타 및 '사 들이고' 띄어쓰기를 교정하고 누락된 'break down(분해)'을 복원했습니다."
+    }
+  ]
+}

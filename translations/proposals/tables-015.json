@@ -1,0 +1,246 @@
+{
+  "batch_id": "tables-015",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T14:36:12Z",
+  "items": [
+    {
+      "uid": "table:CS-TextTable:ACCESSMANIFESTS_POS",
+      "en": "You start to draw connections from manifest to manifest, noting the patterns and flows. There's something beautiful in the chaos.",
+      "ko_orig": "당신은 매니페스트를 무수히 연결하고 비교해가면서, 그 안에서 자연스럽게 흐름을 그립니다. 혼돈 속에 묘한 질서가 숨어 있군요.",
+      "proposed": "당신은 매니페스트를 무수히 연결하고 비교해가면서, 그 안에서 자연스러운 패턴과 흐름을 포착합니다. 혼돈 속에 아름다운 무언가가 숨어 있군요.",
+      "alternatives": [
+        "당신은 매니페스트를 무수히 연결하고 비교해가면서, 그 안에서 자연스럽게 흐름을 그립니다. 혼돈 속에 묘한 아름다움이 숨어 있군요."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'something beautiful in the chaos'가 '묘한 질서가 숨어 있군요'로 의역되어 의미('아름다움')가 달라졌습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:ACCESSMANIFESTS_NEG",
+      "en": "There are just too many bays. After looking at tens of manifests you are exhausted, and no closer to understanding this place.",
+      "ko_orig": "도크가 어떻게 이렇게 많죠? 기껏해야 열 개 남짓을 봤을 뿐인데 당신은 벌써 지칩니다. 뭘 알게 된 건지도 모르겠고요.",
+      "proposed": "도크가 어떻게 이렇게 많죠? 수십 개의 매니페스트를 봤는데도 벌써 지칩니다. 이곳을 이해하는 데에는 조금도 가까워지지 못했군요.",
+      "alternatives": [
+        "도크가 어떻게 이렇게 많죠? 수십 개의 매니페스트를 봤는데도 벌써 지칩니다. 이곳에 대해 뭘 알게 된 건지도 모르겠고요."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'tens of manifests'(수십 개)를 '열 개 남짓'으로 오역했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SPACERSOCIALISING_NAME",
+      "en": "SPACER SOCIALISING",
+      "ko_orig": "스페이서 친구들",
+      "proposed": "스페이서와의 교류",
+      "alternatives": [
+        "스페이서 교류",
+        "스페이서 친목"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "행동 버튼 이름('SPACER SOCIALISING')으로 '스페이서 친구들'은 다소 어색합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SPACERSOCIALISING_POS",
+      "en": "Somehow you end up on a fraction-drive freighter, for a long-awaited reunion between two spacer crews. Their knowledge is invaluable.",
+      "ko_orig": "정신을 차려보니 당신은 화물선 위에서, 오래도록 서로를 찾아왔던 두 스페이서 선원의 재회에 동참하고 있군요. 온갖 귀중한 정보가 쏟아져 나옵니다.",
+      "proposed": "정신을 차려보니 당신은 프랙션 드라이브 화물선 위에서, 오래 기다려 온 두 스페이서 선원 팀의 재회에 동참하고 있군요. 온갖 귀중한 정보가 쏟아져 나옵니다.",
+      "alternatives": [
+        "정신을 차려보니 당신은 화물선 위에서, 오래 기다려 온 두 스페이서 선원 팀의 재회에 동참하고 있군요. 그들의 지식은 더할 나위 없이 귀중합니다.",
+        "정신을 차려보니 당신은 프랙션 드라이브 화물선 위에서, 오랫동안 기다려 온 두 스페이서 선원단의 재회에 동참하고 있군요. 그들의 지식은 더할 나위 없이 귀중합니다."
+      ],
+      "confidence": "low",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'fraction-drive' 표기가 생략되었고, 'two spacer crews'가 '두 스페이서 선원'(단수 2명)으로 번역되었습니다. 'fraction-drive' 용어 확정 여부가 불분명해 대안을 함께 제시합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:TANKCLADDING_NAME",
+      "en": "TANK RECLADDING",
+      "ko_orig": "클래딩 검사",
+      "proposed": "탱크 클래딩 보수",
+      "alternatives": [
+        "탱크 외벽 보수",
+        "클래딩 보수"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "'RECLADDING'은 단순 검사가 아니라 클래딩(외벽 피복)을 다시 입히거나 보수하는 작업입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:TANKCLADDING_NEU",
+      "en": "Between you and Bliss a single leak is found and sealed. You both agree that this is taking too long.",
+      "ko_orig": "당신과 블리스 둘 다 겨우 하나씩 누설부를 찾아내 메웠을 뿐입니다. 이거 너무 오래 걸리겠는데요.",
+      "proposed": "당신과 블리스가 합쳐 겨우 누설부 하나를 찾아내 메웠을 뿐입니다. 둘 다 이 방식은 너무 오래 걸린다는 데 동의합니다.",
+      "alternatives": [
+        "당신과 블리스가 합쳐 겨우 누설부 하나를 찾아내 메웠을 뿐입니다. 이거 너무 오래 걸리겠는데요."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'Between you and Bliss a single leak is found'(둘이 합쳐 1개)를 '둘 다 겨우 하나씩'(각자 1개씩, 총 2개)으로 오역했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:TANKCLADDING_NEG",
+      "en": "Inspecting the vast, featureless surface of the tanker is mentally and physically exhausting. You don't find a single leak.",
+      "ko_orig": "겉보기로는 아무 티도 안 나는 광활한 선체를 멍하니 돌아다니자니 심적으로도, 정신적으로도 완전히 탈진하고 맙니다. 누설부가 도대체 어디 있는 거죠...",
+      "proposed": "특징 하나 없이 광활한 탱커 선체를 멍하니 검사하자니 정신적으로도, 육체적으로도 완전히 탈진하고 맙니다. 누설부가 도대체 어디 있는 거죠...",
+      "alternatives": [
+        "겉보기로는 아무 티도 안 나는 광활한 선체를 멍하니 돌아다니자니 정신적으로도, 육체적으로도 완전히 탈진하고 맙니다. 누설부가 도대체 어디 있는 거죠..."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'mentally and physically exhausting'을 '심적으로도, 정신적으로도'라고 같은 뜻으로 중복 오역했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SYSTEMFLUSH_NEU",
+      "en": "Only half the tanks vent the tracer, revealing some, but not all of the leaks. You should have double-checked your sequencing.",
+      "ko_orig": "시퀀스를 잘 따른 것 같습니다만 탱크 중 절반은 비상 배출에 실패합니다. 누설부를 다 찾은 것 같진 않군요.",
+      "proposed": "탱크 중 절반만 추적 유체를 배출해 누설부 일부만 드러납니다. 시퀀스를 두 번 확인했어야 했습니다.",
+      "alternatives": [
+        "탱크 중 절반만 추적 유체를 배출해 누설부 일부만 드러납니다. 순서를 한 번 더 확인했어야 했습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'You should have double-checked your sequencing'(시퀀스를 재확인했어야 했다)이 '시퀀스를 잘 따른 것 같습니다만'으로 반대로 번역되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SYSTEMFLUSH_NEG",
+      "en": "The emergency sequence causes a cascading depressurisation in the tank you are inside. You are battered by the flailing fuel lines.",
+      "ko_orig": "비상 배출 시스템을 작동하자 당신이 있던 탱크 내부가 연쇄적으로 감압됩니다. 당신은 마구 날아다니는 연료유 라인들에 두들겨맞고 맙니다.",
+      "proposed": "비상 배출 시스템을 작동하자 당신이 있던 탱크 내부가 연쇄적으로 감압됩니다. 당신은 마구 날아다니는 연료유 라인들에 두들겨 맞고 맙니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류('두들겨맞고' → '두들겨 맞고')입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SYSTEMFLUSH_COMPLETE",
+      "en": "The emergency system needs rebooting and repriming, you won't have time to do this again before the contract is up.",
+      "ko_orig": "비상 배출 시스템을 쓰려면 다시 재부팅하고 라인들을 조정해야 합니다. 계약 기간이 다 가기 전에 그걸 할 시간은 없겠는데요.",
+      "proposed": "비상 배출 시스템을 쓰려면 재부팅하고 라인들을 다시 조정해야 합니다. 계약 기간이 다 가기 전에 그걸 할 시간은 없겠는데요.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'다시 재부팅하고'는 의미가 중복('다시' + '재-')되는 표현입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:WALKTHEGREENWAY_NEG",
+      "en": "You become lost in the chambers of the Greenway, choked by rotting plant life, and tangled in overgrown passages. ",
+      "ko_orig": "당신은 그린웨이의 챔버들 사이에서, 무성한 덤불과 썩어가는 나무들 사이에서 완전히 길을 잃고 맙니다.",
+      "proposed": "당신은 썩어 가는 식물과 무성한 덤불에 뒤엉킨 그린웨이의 챔버들 사이에서 완전히 길을 잃고 맙니다.",
+      "alternatives": [
+        "당신은 썩어 가는 식물과 무성한 덤불이 뒤엉킨 그린웨이의 통로들 사이에서 완전히 길을 잃고 맙니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "한 문장에 '사이에서'가 두 번 반복되어 어색합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:MAPTHEPATHWAYS_NEG",
+      "en": "You clear your slate over and over, unable to mark out even the basic layers of the Greenway. You decide you are too tired, and give up.",
+      "ko_orig": "하다 못해 가장 기본적인 길조차 제대로 그리기가 힘들어서 당신은 슬레이트에 무언가를 그렸다 지우기를 끝도 없이 반복합니다. 힘들어 죽겠네요, 포기하렵니다.",
+      "proposed": "하다못해 가장 기본적인 길조차 제대로 그리기가 힘들어서 당신은 슬레이트에 무언가를 그렸다 지우기를 끝도 없이 반복합니다. 힘들어 죽겠네요, 포기하렵니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "맞춤법 띄어쓰기 오류('하다 못해' → '하다못해')입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:WORKTHESTACKS_NEG",
+      "en": "A fault in your assigned stack costs you a whole crop, and your yield is small at the end of the cycle. Next time you'll double check.",
+      "ko_orig": "당신이 맡은 스택에서 실수를 하는 바람에 모든 생산물을 반납해야 했고, 최종적인 결과는 보잘것없군요. 다음엔 두 번은 확인해 보는 게 좋겠습니다.",
+      "proposed": "당신이 맡은 스택의 결함으로 작물 전체를 망치는 바람에, 사이클이 끝났을 때 수확량이 보잘것없군요. 다음엔 두 번씩 확인해 보는 게 좋겠습니다.",
+      "alternatives": [
+        "당신이 맡은 스택에 결함이 생겨 작물을 통째로 잃고, 사이클이 끝났을 때 수확량이 보잘것없군요. 다음엔 두 번씩 확인해 봐야겠습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'A fault in your assigned stack costs you a whole crop'(스택 결함으로 작물을 통째로 잃음)이 '실수... 모든 생산물을 반납해야 했고'로 오역되었고, 확정 용어 '사이클'('end of the cycle')이 누락되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:WORKTHESTACKS_COMPLETE",
+      "en": "Access to the stacks is closed this cycle.",
+      "ko_orig": "스택은 굳게 닫혀 있습니다.",
+      "proposed": "이번 사이클에는 스택 출입이 닫혀 있습니다.",
+      "alternatives": [
+        "이번 사이클은 스택 출입이 통제됩니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "원문 'this cycle'(이번 사이클) 정보가 누락되었습니다. 확정 용어 '사이클'을 포함해 게임플레이 정보를 보존해야 합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:STEALTHEHARVEST_POS",
+      "en": "You wait for a break then hit one of the stacks, grabbing an entire tray of produce and disappearing back into the tunnels of the Greenway.",
+      "ko_orig": "당신은 휴식 시간을 노려 스택 중 하나로 처들어갑니다. 당신은 트레이 하나에 있는 걸 몽땅 다 집어서 그린웨이의 터널로 유유히 사라집니다.",
+      "proposed": "당신은 휴식 시간을 노려 스택 중 하나로 쳐들어갑니다. 트레이 하나에 담긴 농산물을 몽땅 집어 들고 그린웨이의 터널로 유유히 사라집니다.",
+      "alternatives": [
+        "당신은 휴식 시간을 노려 스택 중 하나로 쳐들어갑니다. 당신은 트레이 하나에 있는 걸 몽땅 다 집어서 그린웨이의 터널로 유유히 사라집니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "오탈자('처들어갑니다' → '쳐들어갑니다')를 교정하고 '당신은' 반복을 줄였습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:STEALTHEHARVEST_NEG",
+      "en": "A farmer catches you at a stack and you take a battering before you slink off into the tunnels to nurse your wounds. You can't return.",
+      "ko_orig": "농부 하나가 터널을 빠져나가려던 당신을 발견하고, 당신은 몰매를 맞고 쫓겨납니다. 다시 돌아올 여지도 없겠네요.",
+      "proposed": "스택에서 농부 하나에게 들킨 당신은 몰매를 맞은 뒤 상처를 추스르려 터널로 숨어듭니다. 다시는 돌아갈 수 없겠네요.",
+      "alternatives": [
+        "스택에서 농부 하나에게 들킨 당신은 몰매를 맞고 쫓겨나 상처를 치료하러 터널로 기어 들어갑니다. 다시 돌아올 여지도 없겠네요."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'catches you at a stack'(스택에서 발각됨)이 '터널을 빠져나가려던 당신을 발견'으로 잘못 묘사되었고, 터널로 도주해 상처를 돌보는 내용이 생략되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:STEALTHEHARVEST_COMPLETE",
+      "en": "Access to the stacks is closed this cycle.",
+      "ko_orig": "스택은 굳게 닫혀 있습니다.",
+      "proposed": "이번 사이클에는 스택 출입이 닫혀 있습니다.",
+      "alternatives": [
+        "이번 사이클은 스택 출입이 통제됩니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "원문 'this cycle'(이번 사이클) 정보가 누락되었습니다. 확정 용어 '사이클'을 포함해 게임플레이 정보를 보존해야 합니다."
+    }
+  ]
+}

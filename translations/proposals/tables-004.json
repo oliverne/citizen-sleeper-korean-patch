@@ -1,0 +1,193 @@
+{
+  "batch_id": "tables-004",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T14:35:29Z",
+  "items": [
+    {
+      "uid": "table:CS-TextTable:FOUNDERSGAP_NAME",
+      "en": "FOUNDER'S GAP",
+      "ko_orig": "무너진 협곡",
+      "proposed": "파운더스 갭",
+      "alternatives": [
+        "파운더스의 틈",
+        "창립자의 협곡"
+      ],
+      "confidence": "low",
+      "categories": [
+        "consistency",
+        "mistranslation"
+      ],
+      "reason": "FOUNDER'S FERRY는 '파운더스 페리'로 음차했으나 FOUNDER'S GAP은 '무너진 협곡'으로 의역되어 일관성이 떨어지고 Founder's가 누락됨."
+    },
+    {
+      "uid": "table:CS-TextTable:MERCHANTFREIGHTER_DESC",
+      "en": "Travelling merchants",
+      "ko_orig": "여기저기 떠도는 상선",
+      "proposed": "떠돌이 상인들",
+      "alternatives": [
+        "유랑 상인들",
+        "여기저기 떠도는 상인들"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'Travelling merchants'는 상선이 아니라 떠도는 상인들을 가리킴."
+    },
+    {
+      "uid": "table:CS-TextTable:ORTFABRICATOR_NAME",
+      "en": "ORT FABRICATOR",
+      "ko_orig": "쓰레기 거래소",
+      "proposed": "고철 조립기",
+      "alternatives": [
+        "폐자재 조립기",
+        "오르트 조립기"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "'ORT FABRICATOR'는 거래소가 아니라 폐자재·고철 조립기이며, 바로 아래 설명('아직 쓸 수 있는 조립기')과도 불일치함."
+    },
+    {
+      "uid": "table:CS-TextTable:MIN-GIEXPRESS_NAME",
+      "en": "MIN-GI EXPRESS",
+      "ko_orig": "민지 익스프레스",
+      "proposed": "민기 익스프레스",
+      "alternatives": [
+        "민지 익스프레스"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "로마자 표기 'MIN-GI'는 한국어 이름 '민기'에 해당함('민지'는 Min-ji)."
+    },
+    {
+      "uid": "table:CS-TextTable:MIN-GIEXPRESS_DESC",
+      "en": "Noodle Factory & Delivery",
+      "ko_orig": "국수 가게, 배달 겸함",
+      "proposed": "국수 공장 및 배달",
+      "alternatives": [
+        "국수 공장, 배달 가능"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "'Factory'의 의미가 누락되었고 '배달 겸함'은 UI 설명으로 다소 어색함."
+    },
+    {
+      "uid": "table:CS-TextTable:SHENIMPORTEXPORT_DESC",
+      "en": "Spoke exporter",
+      "ko_orig": "첨탑의 물류업자",
+      "proposed": "첨탑의 수출업자",
+      "alternatives": [
+        "첨탑의 무역업자"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'exporter'는 물류업자보다 수출업자가 정확함."
+    },
+    {
+      "uid": "table:CS-TextTable:GIMBAL_DESC_LONG",
+      "en": "Spinning spacer bar.",
+      "ko_orig": "현기증 나는 바",
+      "proposed": "회전하는 스페이서 바.",
+      "alternatives": [
+        "빙글빙글 도는 스페이서 바.",
+        "현기증 나는 바."
+      ],
+      "confidence": "low",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "원문 'Spinning spacer bar.'의 의미를 살리고 마침표를 보존함."
+    },
+    {
+      "uid": "table:CS-TextTable:EMBERSWAKE_DESC",
+      "en": "Malfunctioning fuel tanker",
+      "ko_orig": "고장난 유조선",
+      "proposed": "고장 난 유조선",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'고장 나다'의 활용형으로 띄어쓰기 오류 교정('고장난' -> '고장 난')."
+    },
+    {
+      "uid": "table:CS-TextTable:FOUNDERSFERRY_DESC",
+      "en": "Greenway transit",
+      "ko_orig": "그린웨이 행",
+      "proposed": "그린웨이행",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "접미사 '-행'은 앞말에 붙여 써야 함('그린웨이 행' -> '그린웨이행')."
+    },
+    {
+      "uid": "table:CS-TextTable:FOUNDERSFERRY2_DESC",
+      "en": "Rim transit",
+      "ko_orig": "테두리 행",
+      "proposed": "테두리행",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "접미사 '-행'은 앞말에 붙여 써야 함('테두리 행' -> '테두리행')."
+    },
+    {
+      "uid": "table:CS-TextTable:HYPHADORM_NAME",
+      "en": "HYPHA DORM",
+      "ko_orig": "하이파 공동 숙사",
+      "proposed": "하이파 공동 숙소",
+      "alternatives": [
+        "하이파 기숙사"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'숙사'보다 '숙소'가 현대 한국어에서 훨씬 자연스러움."
+    },
+    {
+      "uid": "table:CS-TextTable:HYPHADORM_DESC",
+      "en": "Commune sleeping quarters",
+      "ko_orig": "공동체의 쉼터",
+      "proposed": "공동체 숙소",
+      "alternatives": [
+        "공동체의 침소"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'sleeping quarters'는 단순 휴식 공간인 '쉼터'보다 '숙소'가 정확함."
+    },
+    {
+      "uid": "table:CS-TextTable:SERVERUNIT_DESC",
+      "en": "Sealed Hunter nest",
+      "ko_orig": "잠겨있는 헌터 둥지",
+      "proposed": "봉인된 헌터 둥지",
+      "alternatives": [
+        "잠겨 있는 헌터 둥지"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'Sealed'는 '잠겨 있는'보다 '봉인된'이 정확하며, 기존 '잠겨있는'의 띄어쓰기 오류도 함께 해소됨."
+    }
+  ]
+}

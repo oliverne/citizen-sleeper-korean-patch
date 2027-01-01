@@ -1,0 +1,293 @@
+{
+  "batch_id": "tables-002",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T14:35:33Z",
+  "items": [
+    {
+      "uid": "table:CS-TextTable:UNKNOWN_DESC_LONG",
+      "en": "Where are you?",
+      "ko_orig": "여기가 어디였죠...?",
+      "proposed": "여기는 어디지?",
+      "alternatives": [
+        "당신은 어디에 있는가?",
+        "여기가 어디지?"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "consistency"
+      ],
+      "reason": "원문은 현재 시제 의문문(\"Where are you?\")이나 기존 번역은 과거형 존댓말(\"어디였죠...?\")로 되어 있어 2인칭 건조한 SF UI 톤과 맞지 않습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:RABIAH_DESC_LONG",
+      "en": "Loyal Yatagan lieutenant.",
+      "ko_orig": "야타간의 충성스러운 선도자.",
+      "proposed": "야타간의 충성스러운 부관.",
+      "alternatives": [
+        "야타간의 충성스러운 간부."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "\"lieutenant\"는 조직 내 '부관' 또는 '간부'를 뜻하며, '선도자'(pioneer/guide)는 명백한 오역입니다. RABIAH_DESC, RABIAHSOFFICE_DESC와 함께 통일합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:CASTOR_DESC_LONG",
+      "en": "Lowend data fence.",
+      "ko_orig": "호기심 많은 데이터 장물아비.",
+      "proposed": "로우엔드의 데이터 장물아비.",
+      "alternatives": [
+        "로우엔드의 데이터 장물아비."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문은 \"Lowend data fence.\"이나 기존 번역은 CASTOR_DESC의 \"Curious data fence\"(\"호기심 많은\")가 잘못 복사되어 'Lowend' 정보가 누락되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:RIKO_DESC_LONG",
+      "en": "Head of the Hypha Botany.",
+      "ko_orig": "하이파의 식물학 담당.",
+      "proposed": "하이파 식물학 책임자.",
+      "alternatives": [
+        "하이파 식물학부 책임자.",
+        "하이파 식물학 수장."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "\"Head of\"는 단순 '담당'보다 상위 직책인 '책임자'에 가깝습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:THE CLOUD_DESC",
+      "en": "In the data ghost of the Eye",
+      "ko_orig": "눈의 데이터 영혼 내부",
+      "proposed": "아이의 데이터 잔영 내부",
+      "alternatives": [
+        "아이의 데이터 유령 내부",
+        "아이의 데이터 잔영 속"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "용어집 기준 \"The Eye\"는 '아이'로 표기해야 하며, \"data ghost\"도 '영혼'보다 '잔영' 또는 '유령'이 SF 맥락에 자연스럽습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:THE CLOUD_DESC_LONG",
+      "en": "In the data ghost of the Eye.",
+      "ko_orig": "눈의 데이터 영혼 내부.",
+      "proposed": "아이의 데이터 잔영 내부.",
+      "alternatives": [
+        "아이의 데이터 유령 내부.",
+        "아이의 데이터 잔영 속."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "THE CLOUD_DESC와 동일하게 용어집 기준(\"The Eye\" -> '아이')을 적용하고 \"data ghost\" 표현을 다듬었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:HUNTER_DESC",
+      "en": "Sentient protocol unravelling.",
+      "ko_orig": "탐색 프로토콜 의식체",
+      "proposed": "풀려가는 의식체 프로토콜.",
+      "alternatives": [
+        "무너져가는 지각 프로토콜.",
+        "풀려가는 의식체 프로토콜."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 \"Sentient protocol unravelling.\"에서 'unravelling'(풀려가는/무너져가는)이 누락되었고 원문에 없는 '탐색'이 추가되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:HUNTER_DESC_LONG",
+      "en": "Sentient protocol unravelling.",
+      "ko_orig": "탐색 프로토콜 의식체",
+      "proposed": "풀려가는 의식체 프로토콜.",
+      "alternatives": [
+        "무너져가는 지각 프로토콜.",
+        "풀려가는 의식체 프로토콜."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "HUNTER_DESC와 동일하게 'unravelling' 누락 및 '탐색' 오역을 교정하고, 원문 끝 마침표를 반영했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:???_DESC_LONG",
+      "en": "Who is this?",
+      "ko_orig": "누구죠...?",
+      "proposed": "누구지?",
+      "alternatives": [
+        "이건 누구지?",
+        "누구인가?"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "consistency"
+      ],
+      "reason": "UI 짧은 설명 문구에서 불필요한 존댓말과 말줄임표(\"누구죠...?\")를 덜어내어 건조한 톤과 일관되게 맞췄습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:GARDENER_DESC",
+      "en": "Ingrown farm administrator",
+      "ko_orig": "그린웨이 관리 프로토콜",
+      "proposed": "뿌리 내린 농장 관리자",
+      "alternatives": [
+        "뿌리 내린 농장 관리자",
+        "내재된 농장 관리자"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 \"Ingrown farm administrator\"의 'Ingrown'과 'farm administrator'가 '그린웨이 관리 프로토콜'로 의역되어 원문 의미가 많이 벗어났습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:GARDENER_DESC_LONG",
+      "en": "Ingrown farm administrator.",
+      "ko_orig": "그린웨이 관리 프로토콜",
+      "proposed": "뿌리 내린 농장 관리자.",
+      "alternatives": [
+        "뿌리 내린 농장 관리자.",
+        "내재된 농장 관리자."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "GARDENER_DESC와 동일하게 직역 기반 의미 복원 및 원문 마침표를 반영했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:ETHAN_DESC",
+      "en": "Cynical bounty hunter",
+      "ko_orig": "차가운 현상금 사냥꾼",
+      "proposed": "냉소적인 현상금 사냥꾼",
+      "alternatives": [
+        "냉소적인 현상금 사냥꾼"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "\"Cynical\"은 '차가운'보다 '냉소적인'이 정확합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:ETHAN_DESC_LONG",
+      "en": "Cynical bounty hunter.",
+      "ko_orig": "차가운 현상금 사냥꾼.",
+      "proposed": "냉소적인 현상금 사냥꾼.",
+      "alternatives": [
+        "냉소적인 현상금 사냥꾼."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "ETHAN_DESC와 동일하게 \"Cynical\"을 '냉소적인'으로 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:RABIAHSOFFICE_DESC",
+      "en": "Yatagan lieutenant's office",
+      "ko_orig": "야타간 선도자의 사무실",
+      "proposed": "야타간 부관의 사무실",
+      "alternatives": [
+        "야타간 간부의 사무실"
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "\"lieutenant\"를 '선도자'로 오역한 부분을 '부관'으로 교정해 RABIAH_DESC/RABIAH_DESC_LONG과 통일합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:RABIAH_DESC",
+      "en": "Yatagan lieutenant",
+      "ko_orig": "야타간의 선도자",
+      "proposed": "야타간의 부관",
+      "alternatives": [
+        "야타간의 간부"
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "\"lieutenant\"를 '선도자'로 오역한 부분을 '부관'으로 교정해 RABIAH_DESC_LONG/RABIAHSOFFICE_DESC와 통일합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:FENG'S BAY_DESC_LONG",
+      "en": "Havenage systems building.",
+      "ko_orig": "해븐에이지 시스템의 빌딩.",
+      "proposed": "해븐에이지 시스템 건물.",
+      "alternatives": [
+        "해븐에이지 시스템 건물.",
+        "해븐에이지 시스템 빌딩."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'시스템의 빌딩'은 소유격 조사 '의'가 불필요하고 번역투가 강해 '시스템 건물.'로 다듬었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:ASHTON_DESC",
+      "en": "Disgraced Mercenary",
+      "ko_orig": "명예를 버린 용병",
+      "proposed": "불명예를 안은 용병",
+      "alternatives": [
+        "명예가 실추된 용병",
+        "불명예를 안은 용병"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "\"Disgraced\"는 스스로 '명예를 버린' 것이 아니라 외부에 의해 '불명예를 안은/실추된' 상태를 의미합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:ASHTON_DESC_LONG",
+      "en": "Disgraced mercenary.",
+      "ko_orig": "명예를 버린 용병.",
+      "proposed": "불명예를 안은 용병.",
+      "alternatives": [
+        "명예가 실추된 용병.",
+        "불명예를 안은 용병."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "ASHTON_DESC와 동일하게 \"Disgraced\"의 수동적 의미를 살려 교정했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:MAYWICK_DESC_LONG",
+      "en": "Essen-Arp hunter.",
+      "ko_orig": "에센 아르프의 사냥꾼.",
+      "proposed": "에센 아르프의 헌터.",
+      "alternatives": [
+        "에센 아르프의 헌터.",
+        "에센 아르프의 사냥꾼."
+      ],
+      "confidence": "low",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "용어집에서 Hunter를 '헌터'로 확정했으나, 소문자 일반명사 'hunter'(AI 헌터가 아닌 에센 아르프의 인간 추격자)이므로 '사냥꾼' 유지 여부 인간 검토가 필요합니다."
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "batch_id": "tables-014",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T14:36:11Z",
+  "items": [
+    {
+      "uid": "table:CS-TextTable:SIDEREALASSEMBLY_COMPLETE",
+      "en": "This phase of the Sidereal Horizon's construction is complete. You blink at the vast hull, and suddenly feel very tired.",
+      "ko_orig": "이번 페이즈는 여기까지입니다. 당신은 문득 거대한 선체를 올려다봅니다. 갑자기 피곤이 몰려오는군요...",
+      "proposed": "사이디어리얼 호라이즌의 이번 건조 단계가 끝났습니다. 거대한 선체를 바라보며 눈을 깜빡이자, 갑자기 깊은 피로감이 몰려옵니다.",
+      "alternatives": [
+        "사이디어리얼 호라이즌의 이번 건조 단계가 끝났습니다. 당신은 거대한 선체를 바라보다가, 갑자기 깊은 피로감을 느낍니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "원문의 'Sidereal Horizon's construction'이 생략되었고 '페이즈'라는 외래어 대신 '건조 단계'로 옮기는 편이 자연스럽습니다. (SIDEREALFITUP_COMPLETE와 동일 문구)"
+    },
+    {
+      "uid": "table:CS-TextTable:SIDEREALFITUP_DESC",
+      "en": "Your work as a junior tech has qualified you to work in the team handling the final tech fit-up of the Sidereal Horizon's bridge. A vast job.",
+      "ko_orig": "이제 당신은 사이디어리얼 호라이즌의 브릿지에 장착될 설비들을 최종 점검하는 주니어 기술자로 일하게 되었습니다. 머나먼 여정이 될 겁니다.",
+      "proposed": "이제 당신은 사이디어리얼 호라이즌의 브릿지에 장착될 최종 설비 작업을 맡은 팀에서 주니어 기술자로 일하게 되었습니다. 엄청난 규모의 일입니다.",
+      "alternatives": [
+        "당신은 주니어 기술자로 일한 경력을 인정받아 사이디어리얼 호라이즌 브리지의 최종 설비 작업을 담당하는 팀에 합류하게 되었습니다. 막대한 작업입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'final tech fit-up'을 '최종 점검'으로, 'A vast job.'을 '머나먼 여정이 될 겁니다.'로 의역해 원문 의미(설비 작업, 방대한 작업량)와 다소 어긋납니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SIDEREALFITUP_POS",
+      "en": "You spend the shift in a flow state, linking systems to systems like thread on a loom. Your mind is a diagram of cause and effect.",
+      "ko_orig": "베틀이 뽑아낸 실이 그러하듯, 연과 연줄이 그러하듯 당신은 시스템과 시스템 사이를 부드러운 흐름으로 연결합니다. 노력하지 않고도 이 모든 일이 자연스럽게 이루어지는군요.",
+      "proposed": "베틀 위의 실처럼 시스템과 시스템을 연결하며 몰입 상태로 근무를 이어갑니다. 당신의 머릿속은 마치 인과관계의 도표 같습니다.",
+      "alternatives": [
+        "베틀 위의 실처럼 시스템과 시스템을 연결하며 몰입한 채 교대 근무를 보냅니다. 당신의 머릿속은 원인과 결과로 이루어진 도표가 됩니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "원문에 없는 '연과 연줄'이 추가되고 핵심 문장인 'Your mind is a diagram of cause and effect.'가 누락되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SIDEREALFITUP_NEU",
+      "en": "At times it seems the tangled systems will never be laid straight, but linkage by linkage your team progresses. ",
+      "ko_orig": "한번씩 보면, 도무지 이 시스템들을 잘 풀어내서 연결할 수 있을 것 같지 않습니다만, 그래도 당신의 팀은 점진적으로 전진합니다.",
+      "proposed": "한 번씩 보면 도무지 이 얽힌 시스템들을 바로잡을 수 없을 것 같지만, 하나씩 연결해 나가며 당신의 팀은 조금씩 앞으로 나아갑니다.",
+      "alternatives": [
+        "가끔은 얽힌 시스템들이 결코 제대로 정리되지 않을 것만 같지만, 하나씩 연결하며 당신의 팀은 앞으로 나아갑니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'한번씩'은 띄어쓰기 오류('한 번씩')이며, '점진적으로 전진합니다'는 한자어가 겹쳐 어색합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SIDEREALFITUP_NEG",
+      "en": "As you tear out and re-lay systems you feel the pressure this work is putting on your decaying body. This job could kill you.",
+      "ko_orig": "당신이 릴레이 시스템 중 하나를 잘못 연결하자 당신의 신체에 강렬한 충격이 전해져옵니다. 잘못 하면 진짜 죽을 수도 있겠습니다...",
+      "proposed": "시스템을 뜯어내고 다시 설치하는 동안, 이 작업이 쇠약해져 가는 몸에 가하는 부담이 고스란히 느껴집니다. 이 일 때문에 진짜 죽을 수도 있겠습니다.",
+      "alternatives": [
+        "시스템을 뜯어내고 다시 배치하면서, 이 작업이 쇠약해져 가는 몸에 가하는 압박을 느낍니다. 이 일은 당신을 죽일 수도 있습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "명백한 오역입니다. 're-lay(다시 깔다/배치하다)'를 'relay(릴레이)'로 잘못 읽어 '충격이 전해진다'고 지어냈으며, 원문의 'decaying body(쇠약해져 가는 몸)'에 대한 압박이 누락되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SIDEREALFITUP_COMPLETE",
+      "en": "This phase of the Sidereal Horizon's construction is complete. You blink at the vast hull, and suddenly feel very tired.",
+      "ko_orig": "이번 페이즈는 여기까지입니다. 당신은 문득 거대한 선체를 올려다봅니다. 갑자기 피곤이 몰려오는군요...",
+      "proposed": "사이디어리얼 호라이즌의 이번 건조 단계가 끝났습니다. 거대한 선체를 바라보며 눈을 깜빡이자, 갑자기 깊은 피로감이 몰려옵니다.",
+      "alternatives": [
+        "사이디어리얼 호라이즌의 이번 건조 단계가 끝났습니다. 당신은 거대한 선체를 바라보다가, 갑자기 깊은 피로감을 느낍니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "SIDEREALASSEMBLY_COMPLETE와 동일한 원문이므로 번역 일관성을 맞춥니다."
+    },
+    {
+      "uid": "table:CS-TextTable:BABYSITMINA_POS",
+      "en": "By the end of the day Mina curls up in your lap as you read her a story. She's asleep when Lem gets back, and you two eat together.",
+      "ko_orig": "하루가 끝나가고, 당신의 무릎에 앉아서 당신이 들려주는 이야기를 듣던 미나는 렘이 돌아올 때쯤엔 이미 잠에 들고 맙니다. 당신은 렘과 함께 저녁을 먹습니다.",
+      "proposed": "하루가 끝날 무렵, 당신의 무릎에 몸을 웅크리고 이야기를 듣던 미나는 렘이 돌아올 때쯤 이미 잠들어 있습니다. 당신은 렘과 함께 저녁을 먹습니다.",
+      "alternatives": [
+        "하루가 저물어갈 무렵, 이야기를 들려주자 미나는 당신의 무릎에 몸을 웅크리고 눕습니다. 렘이 돌아왔을 때 미나는 잠들어 있었고, 당신과 렘은 함께 저녁을 먹습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'잠에 들고 맙니다'는 아쉬움·부정적 뉘앙스('~고 말다')가 있어 따뜻한 장면의 분위기와 맞지 않습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:BABYSITMINA_NEU",
+      "en": "Mina leads you on a winding tour of the block, chatting to the neighbors and collecting snacks. For a while you forget about everything else.",
+      "ko_orig": "미나가 당신을 데리고 구경 삼아 아파트를 한 바퀴 돕니다. 이웃들이랑 수다도 떨고, 과자도 얻어먹고요. 잠시동안만이라도, 머리 아픈 문제들을 잊을 수 있던 시간이었습니다.",
+      "proposed": "미나가 당신을 데리고 구경 삼아 아파트를 한 바퀴 돕니다. 이웃들이랑 수다도 떨고, 과자도 얻어먹고요. 잠시 동안만이라도, 머리 아픈 문제들을 잊을 수 있던 시간이었습니다.",
+      "alternatives": [
+        "미나가 당신을 데리고 구경 삼아 아파트를 한 바퀴 돕니다. 이웃들이랑 수다도 떨고, 과자도 얻어먹고요. 잠시나마 다른 모든 것을 잊을 수 있었습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'잠시동안만이라도'는 띄어쓰기 오류입니다('잠시 동안만이라도')."
+    },
+    {
+      "uid": "table:CS-TextTable:BABYSITMINA_COMPLETE",
+      "en": "Mina is with Harriet next door today, it seems she's well enough to take her again.",
+      "ko_orig": "미나가 오늘은 옆집에 사는 해리엇이랑 있을 모양이네요.",
+      "proposed": "미나는 오늘 옆집에 사는 해리엇이랑 있을 모양이네요. 다시 맡아줄 수 있을 만큼 괜찮아졌나 봅니다.",
+      "alternatives": [
+        "미나는 오늘 옆집 해리엇과 함께 있을 예정입니다. 다시 돌봐줄 수 있을 만큼 건강해진 모양이네요."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "뒷 문장 'it seems she's well enough to take her again.'이 누락되었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SEALUNIT_POS_OUTCOME1",
+      "en": "++ MAKESHIFT APARTMENT",
+      "ko_orig": "++ 임시 수리",
+      "proposed": "++ 임시 아파트",
+      "alternatives": [
+        "++ 임시 거처"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "이어지는 항목 'COMFY APARTMENT'가 '편안한 아파트'로 번역되어 있으므로 'MAKESHIFT APARTMENT'도 '임시 아파트'로 통일하는 편이 일관적입니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SEALUNIT_NEU_OUTCOME1",
+      "en": "+ MAKESHIFT APARTMENT",
+      "ko_orig": "+ 임시 수리",
+      "proposed": "+ 임시 아파트",
+      "alternatives": [
+        "+ 임시 거처"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "SEALUNIT_POS_OUTCOME1과 동일하게 'COMFY APARTMENT(편안한 아파트)'와의 일관성을 맞춥니다."
+    },
+    {
+      "uid": "table:CS-TextTable:HOMEIMPROVEMENTS_NAME",
+      "en": "HOME IMPROVEMENTS",
+      "ko_orig": "이어지는 개선",
+      "proposed": "집 단장",
+      "alternatives": [
+        "주거 환경 개선",
+        "아파트 단장"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'이어지는 개선'은 원문 'HOME IMPROVEMENTS'의 의미('집')가 빠져 있고 UI 제목으로 어색합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:HOMEIMPROVEMENTS_NEG",
+      "en": "You struggle away at a single job, but eventually, the fix is made. Step by step you'll get this place in shape.",
+      "ko_orig": "당신은 겨우 작업 하나를 가지고 낑낑대다가 겨우 마무리합니다. 한 걸음씩이라도 나아가야죠.",
+      "proposed": "당신은 작업 하나를 가지고 한참 낑낑대다가 겨우 마무리합니다. 한 걸음씩이라도 나아가야죠.",
+      "alternatives": [
+        "작업 하나에 한참 매달린 끝에야 결국 마무리합니다. 한 걸음씩이라도 이 공간을 제대로 가꿔 나갈 겁니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "한 문장 안에 '겨우'가 두 번 반복되어 어색합니다."
+    },
+    {
+      "uid": "table:CS-TextTable:CROSSTHEWARRENS_POS",
+      "en": "Somehow, deep in the spoke, you come across a thoroughfare, lit by work lamps, where groups pass back and forth with ease.",
+      "ko_orig": "어쩌다보니 사람들을 따라 깊은 곳까지 들어왔는데, 오르기도 편하고 빛도 환하게 밝혀진 좋은 통로가 있네요.",
+      "proposed": "어쩌다 보니 사람들을 따라 깊은 곳까지 들어왔는데, 오르기도 편하고 빛도 환하게 밝혀진 좋은 통로가 있네요.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'어쩌다보니'는 띄어쓰기 오류입니다('어쩌다 보니')."
+    },
+    {
+      "uid": "table:CS-TextTable:CROSSTHEWARRENS_NEU",
+      "en": "A series of tangled passages spits you out of the other side of the Spoke with a little more knowledge than when you went in.",
+      "ko_orig": "일단 길을 골라 가다보니 반대편으로 나오긴 했는데, 거기나 여기나 똑같은 것처럼 보이는 게 조금 문제군요.",
+      "proposed": "일단 얽힌 통로들을 따라가다 보니 반대편으로 나오긴 했습니다. 들어갈 때보다는 조금 더 알게 된 기분이네요.",
+      "alternatives": [
+        "얽히고설킨 통로들을 지나 첨탑 반대편으로 나왔습니다. 들어갈 때보다는 이 구조에 대해 조금 더 알게 되었네요."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문은 '들어갈 때보다 조금 더 알게 된 채로 반대편으로 나왔다'는 긍정적 성과인데, 기존 번역은 '똑같은 것처럼 보이는 게 문제'라며 의미를 정반대로 옮겼습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:SCALETHESPOKE_NEU",
+      "en": "You spend hours on a staircase that never seems to end. When you reach its peak the view is incredible, but you feel the pain.",
+      "ko_orig": "이 계단에 끝이 있긴 한 건가요? 몇 시간 째인지도 모르겠네요. 다리는 아파오지만, 그래도 아래를 보니 대단한 경치가 당신을 반기네요.",
+      "proposed": "이 계단에 끝이 있긴 한 건가요? 몇 시간째인지도 모르겠네요. 다리는 아파오지만, 그래도 아래를 보니 대단한 경치가 당신을 반기네요.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'몇 시간 째인지도'에서 접미사 '째'는 앞말에 붙여 써야 합니다('몇 시간째인지도')."
+    },
+    {
+      "uid": "table:CS-TextTable:EXAMPLEACTION_DESC",
+      "en": "To perform an action drag the dice to the slot to the right. If you have a +1 or -1 in the required skill the dice will change to reflect this.",
+      "ko_orig": "행동을 수행하려면 우측 빈 칸에 주사위를 끌어다 놓으세요. -1에서 +2까지, 스킬 보너스가 있다면 주사위의 수치도 그에 맞게 변할 것입니다.",
+      "proposed": "행동을 수행하려면 우측 빈 칸에 주사위를 끌어다 놓으세요. 필요한 스킬에 +1이나 -1이 있다면 주사위의 수치도 그에 맞게 변할 것입니다.",
+      "alternatives": [
+        "행동을 수행하려면 우측 빈 칸에 주사위를 끌어다 놓으세요. 필요한 스킬에 +1 또는 -1 보너스가 있다면 주사위 수치도 그에 맞게 변할 것입니다.",
+        "행동을 수행하려면 우측 빈 칸에 주사위를 끌어다 놓으세요. -1에서 +2까지, 스킬 보너스가 있다면 주사위의 수치도 그에 맞게 변할 것입니다."
+      ],
+      "confidence": "low",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문은 '+1 or -1'인데 기존 번역은 '-1에서 +2까지'로 표기되어 있습니다. 실제 게임 시스템의 스킬 범위(-1~+2)를 반영한 의역일 가능성이 있어 인간 확인이 필요합니다."
+    }
+  ]
+}
