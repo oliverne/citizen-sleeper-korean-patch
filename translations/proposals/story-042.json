@@ -1,0 +1,155 @@
+{
+  "batch_id": "story-042",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:16:24Z",
+  "items": [
+    {
+      "uid": "story:root/2/TheEyeIssues/0/0",
+      "en": "He touches a stack of hardware. \"The Eye is old, and it was never meant to run like this. The master control points that Erlin and Havenage installed, they keep it spinning from the rim. That isn't ideal.\"",
+      "ko_orig": "그가 옆에 있던 장비를 손으로 툭 칩니다. \"눈은 너무 낡았어. 엘린과 해븐에이지가 설치한 마스터 컨트롤 포인트가 어떻게든 눈을 살아 있게는 하고 있지만, 원래 이런 방식으로 관리되려던 게 아니다보니 이상적이라고는 전혀 할 수 없고 말이야.\"",
+      "proposed": "그가 옆에 있던 장비를 손으로 툭 칩니다. \"엘린의 눈은 너무 낡았어. 엘린과 해븐에이지가 설치한 마스터 컨트롤 포인트가 바깥 테두리에서 어떻게든 계속 돌게는 하고 있지만, 원래 이런 식으로 운영하려던 게 아니다 보니 이상적이라고는 할 수 없지.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "확정 용어 `The Eye` -> `엘린의 눈` 적용, 원문 `keep it spinning from the rim` 의미 반영, 띄어쓰기 `아니다 보니` 교정 및 문장 다듬기."
+    },
+    {
+      "uid": "story:root/2/FengFixesTracker/0/2",
+      "en": "\"But in the time since I got back, I added something extra. That tracker of yours doesn't just show Essen-Arp where you are, it transmits data about the state of your body, your current condition.\"",
+      "ko_orig": "\"그리고 내가 돌아온 뒤로 기능을 하나 더 추가했어. 네 추적기는 에센 아르프에 위치만 보내는 게 아니야. 네 몸이 어떤 상태인지, 지금 몸 상태가 어떤지도 전송하고 있거든.\"",
+      "proposed": "\"그리고 돌아온 뒤로 기능을 하나 더 추가했어. 네 추적기는 에센 아르프에 위치만 보내는 게 아니야. 네 신체의 상태, 지금 컨디션까지 전송하고 있거든.\"",
+      "alternatives": [
+        "\"그리고 내가 돌아온 뒤로 기능을 하나 더 추가했어. 네 추적기는 에센 아르프에 위치만 보내는 게 아니야. 네 몸의 상태, 지금 컨디션에 대한 데이터도 전송하고 있거든.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "기존 번역의 `몸이 어떤 상태인지, 지금 몸 상태가 어떤지도` 중복 표현을 원문(`state of your body, your current condition`)에 맞춰 자연스럽게 정리."
+    },
+    {
+      "uid": "story:root/2/Ripped/0/0",
+      "en": "\"Just slot it already.\" You take the drive and hold it in your hand, then you close your eyes and open up your access ports, take down your defenses.",
+      "ko_orig": "\"빨리 연결해봐.\" 당신은 드라이브를 받아 손에 쥐고, 눈을 감은 뒤 당신의 접근 포트를 개방합니다. 방어 체계를 잠시 비활성화하고요.",
+      "proposed": "\"빨리 연결해 봐.\" 당신은 드라이브를 받아 손에 쥐고, 눈을 감은 뒤 접근 포트를 개방합니다. 방어 체계를 잠시 비활성화하고요.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "style"
+      ],
+      "reason": "띄어쓰기 `연결해 봐` 교정 및 불필요한 `당신의` 반복 제거."
+    },
+    {
+      "uid": "story:root/2/FengAtTheTambour/0",
+      "en": "Feng lets the word 'free' hang in the air a little before he continues. \"Seems like it might be finally time for a celebration.\" Feng wraps his arm around you. \"Jenna still owes us those drinks.\"",
+      "ko_orig": "펭이 내뱉은 '자유'라는 단어는, 당신들 사이에 남아 잔잔히 맴돕니다. 펭은 잠시 그렇게 여운을 만끽하다가 다시 말합니다. \"축배를 들기엔 완벽한 시간인데.\" 펭이 당신의 어깨에 팔을 두릅니다. \"그때 제나한테 주문한 음료수, 아직도 안 갖다줬잖아?\"",
+      "proposed": "펭이 내뱉은 '자유'라는 단어는 당신들 사이에 남아 잔잔히 맴돕니다. 펭은 잠시 그 여운을 두었다가 다시 말합니다. \"이제 드디어 축하할 시간이 온 것 같은데.\" 펭이 당신의 어깨에 팔을 두릅니다. \"제나한테 아직 얻어마실 술이 남았잖아?\"",
+      "alternatives": [
+        "펭이 내뱉은 '자유'라는 단어는 당신들 사이에 남아 잔잔히 맴돕니다. 펭은 잠시 그 여운을 두었다가 다시 말합니다. \"이제 드디어 축하할 시간이 온 것 같은데.\" 펭이 당신의 어깨에 팔을 두릅니다. \"제나가 우리한테 아직 술 한잔 사기로 했잖아?\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "`Jenna still owes us those drinks.`를 \"주문한 음료수 아직 안 갖다줬다\"로 오역한 부분을 바로잡음."
+    },
+    {
+      "uid": "story:root/2/FengAtTheTambour/4",
+      "en": "As you walk away from the building you look up at the wide curve of the Eye, up at the Hub and the other rim beyond it.",
+      "ko_orig": "걸음을 옮기며 당신은 고개를 들어 위를 바라봅니다. 눈의 완만한 곡면, 높이 솟은 허브와 그 너머 펼쳐진 반대쪽의 테를요.",
+      "proposed": "걸음을 옮기며 당신은 고개를 들어 위를 바라봅니다. 엘린의 눈이 그리는 완만한 곡면, 높이 솟은 허브와 그 너머 펼쳐진 반대쪽의 테를요.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "style"
+      ],
+      "reason": "확정 용어 `The Eye` -> `엘린의 눈` 통일 적용 및 자연스러운 조사 처리."
+    },
+    {
+      "uid": "story:root/2/FengAtTheTambour/10",
+      "en": "It simply means that in this moment, this place has a future, and it is one that you know, deeply and truly, is worth protecting.",
+      "ko_orig": "그저, 당신은 가슴 깊은 곳에서 느낄 뿐입니다. 누가 뭐래도 눈에는 미래가 있을 거라는 걸요. 그리고 그 미래는, 온 힘을 다해 지킬 가치가 있다는 것만요.",
+      "proposed": "그저, 당신은 가슴 깊은 곳에서 느낄 뿐입니다. 누가 뭐래도 엘린의 눈에는 미래가 있다는 걸요. 그리고 그 미래는 온 힘을 다해 지킬 가치가 있다는 걸요.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "style"
+      ],
+      "reason": "확정 용어 `The Eye` 문맥의 단독 `눈에는`을 `엘린의 눈에는`으로 통일하고 어미 반복 정리."
+    },
+    {
+      "uid": "story:root/2/GoodEndFeng/0/0",
+      "en": "Feng grins at you as the bay door slides open.",
+      "ko_orig": "구역 문간에서 펭이 활짝 웃으며 당신을 반갑게 맞이해 들어갑니다.",
+      "proposed": "구역 문이 스르르 열리자 펭이 당신을 보며 활짝 웃습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 `Feng grins at you as the bay door slides open.`에 비해 기존 `맞이해 들어갑니다`가 어색하고 문이 열리는 묘사가 누락됨."
+    },
+    {
+      "uid": "story:root/2/GoodEndFeng/0/6",
+      "en": "\"That was the slickest operation this station has seen!\" He hugs you firmly. \"You made my job easy.\" He shakes you by the shoulders. \"I'm so proud.\"",
+      "ko_orig": "\"그것보다 더 매끄럽게 할 순 없었을걸!\" 그가 당신을 꽉 끌어안습니다. \"다 네 덕분이야.\" 그 다음 어깨를 붙잡고 앞뒤로 흔들면서요. \"우리가 얼마나 자랑스러운지.\"",
+      "proposed": "\"그것보다 더 매끄럽게 할 순 없었을걸!\" 그가 당신을 꽉 끌어안습니다. \"다 네 덕분이야.\" 그다음 어깨를 붙잡고 앞뒤로 흔들면서요. \"정말 자랑스럽다.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "`I'm so proud.`의 화자를 `우리`로 잘못 옮긴 오역 교정 및 `그다음` 붙여쓰기."
+    },
+    {
+      "uid": "story:root/2/HardinScene1/0/25/c-0/0",
+      "en": "This already looks like trouble. You lower your head and shift your direction as smoothly as you are able. ",
+      "ko_orig": "이미 충분히 골치아픈 일이 된 것처럼 보입니다. 당신은 고개를 숙이고 최대한 자연스럽게 원래 가려던 길을 가는 척 발걸음을 돌립니다. ",
+      "proposed": "이미 충분히 골치 아픈 일이 된 것처럼 보입니다. 당신은 고개를 숙이고 최대한 자연스럽게 원래 가려던 길을 가는 척 발걸음을 돌립니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 `골치 아픈` 교정(후행 공백 보존)."
+    },
+    {
+      "uid": "story:root/2/HardinKnowsYou/2",
+      "en": "\"A corporate tool. You aren't welcome here.\" He nods at his security officers and they keep their distance. You eye them cautiously.",
+      "ko_orig": "\"기업의 도구. 아무도 자넬 환영한 적 없네.\" 그가 다가오고 있는 요원들을 향해 고개를 끄덕이자 그들은 멈춰 서서 대기합니다. 위험하게 느껴지는군요.",
+      "proposed": "\"기업의 도구. 여기선 환영받지 못하네.\" 그가 보안요원들에게 고개를 끄덕이자 그들은 거리를 두고 대기합니다. 당신은 그들을 경계하며 지켜봅니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "`keep their distance` 및 `You eye them cautiously.`의 원문 의미를 보다 정확히 반영."
+    },
+    {
+      "uid": "story:root/2/WentWithFengHardin/0/20/c-2/0",
+      "en": "\"Feigning ignorance... or perhaps just abandoned?\" Hardin shakes his head. \"I believe you should choose your conspirators more wisely. I almost feel sorry for you.\" ",
+      "ko_orig": "\"아무것도 모르는 척인가… 아니면 정말로 버려진 건가?\" 하딘이 고개를 젓습니다. \"일을 꾸밀 거면 동업자를 잘 골랐어야지. 진심으로 유감이야.\" ",
+      "proposed": "\"아무것도 모르는 척인가... 아니면 정말로 버려진 건가?\" 하딘이 고개를 젓습니다. \"일을 꾸밀 거면 동업자를 잘 골랐어야지. 안쓰러울 정도군.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "mistranslation",
+        "style"
+      ],
+      "reason": "비표준 유니코드 말줄임표 `…`를 ASCII `...`로 교정하고, `I almost feel sorry for you.`의 냉소적 뉘앙스 반영(후행 공백 보존)."
+    }
+  ]
+}

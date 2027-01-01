@@ -1,0 +1,74 @@
+{
+  "batch_id": "story-064",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:17:39Z",
+  "items": [
+    {
+      "uid": "story:root/2/GoodNewsForLemAndMina/0/14/c-0/0",
+      "en": "\"Don't worry, the breach cannot be traced to the specific ID's I am about to create.\" ",
+      "ko_orig": "\"걱정 말게. 내가 지금 생성하려는 ID랑 그 침입은 전혀 연관지을 방법이 없으니까.\" ",
+      "proposed": "\"걱정 말게. 내가 지금 생성하려는 ID랑 그 침입은 전혀 연관 지을 방법이 없으니까.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "국립국어원 맞춤법상 '연관 짓다'는 띄어 써야 하므로 '연관지을'을 '연관 지을'로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/TheDie/0/0",
+      "en": "He passes you the square and you rest it in your palm, a small, white, perfect cube. Suddenly you feel a sharp pain, and flinch. The cube jumps from your hand and rattles along the walkway. You look at Castor apologetically.",
+      "ko_orig": "캐스터가 네모난 물건을 건넵니다. 손바닥 위에 올려 놓으니 작고 새하얀 완벽한 정육면체입니다. 그때 갑자기 날카로운 통증이 밀려와 당신은 몸을 움찔합니다. 큐브가 손에서 튀어 나와 보행로를 따라 달그락거리며 굴러갑니다. 당신은 미안한 마음으로 캐스터를 바라봅니다.",
+      "proposed": "캐스터가 네모난 물건을 건넵니다. 손바닥 위에 올려놓으니 작고 새하얀 완벽한 정육면체입니다. 그때 갑자기 날카로운 통증이 밀려와 당신은 몸을 움찔합니다. 큐브가 손에서 튀어나와 보행로를 따라 달그락거리며 굴러갑니다. 당신은 미안한 마음으로 캐스터를 바라봅니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'올려놓다', '튀어나오다'는 한 단어이므로 '올려 놓으니' -> '올려놓으니', '튀어 나와' -> '튀어나와'로 붙여쓰기를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/TheDie/0/16/c-0/0",
+      "en": "\"You did Sleeper.\" Castor adjusts his glasses. \"You have to understand that I could have done this without you knowing. This way, everything is on the table, so to speak.\"",
+      "ko_orig": "\"자넨 했네, 슬리퍼.\" 캐스터가 안경을 고쳐 씁니다. \"자네한테 아무것도 알려주지도 않고 이걸 할 수도 있었네. 하지만 그러지 않았어. 말하자면, 협상 테이블 위에서 모든 걸 공정하게 밝혔지.\"",
+      "proposed": "\"자넨 동의했네, 슬리퍼.\" 캐스터가 안경을 고쳐 씁니다. \"자네한테 아무것도 알려주지도 않고 이걸 할 수도 있었네. 하지만 그러지 않았어. 말하자면, 협상 테이블 위에서 모든 걸 공정하게 밝혔지.\"",
+      "alternatives": [
+        "\"자넨 이미 동의했네, 슬리퍼.\" 캐스터가 안경을 고쳐 씁니다. \"자네한테 아무것도 알려주지도 않고 이걸 할 수도 있었네. 하지만 그러지 않았어. 말하자면, 협상 테이블 위에서 모든 걸 공정하게 밝혔지.\"",
+        "\"동의했네, 슬리퍼.\" 캐스터가 안경을 고쳐 씁니다. \"자네한테 아무것도 알려주지도 않고 이걸 할 수도 있었네. 하지만 그러지 않았어. 말하자면, 협상 테이블 위에서 모든 걸 공정하게 밝혔지.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "앞선 대사(\"동의한 적 없습니다.\")에 대한 응답으로 \"자넨 했네\"는 영어 \"You did\"의 직역투로 어색하므로 '동의'를 명시해 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/FinalCall/0/0",
+      "en": "Lem starts to look a little nervous. \"You in trouble? Debt?\" ",
+      "ko_orig": "렘이 더 걱정하기 시작합니다 \"무슨 문제라도 생겼어? 빚이야?\" ",
+      "proposed": "렘이 더 걱정하기 시작합니다. \"무슨 문제라도 생겼어? 빚이야?\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "서술문 끝의 마침표가 누락되어 보완했습니다."
+    },
+    {
+      "uid": "story:root/2/LemVeryHappy/0/0",
+      "en": "You show him the ID films, and he whistles at the portraits. \"Impressive stuff.\" He pats you on the shoulder. \"You should stay until Mina gets home! We can tell her together.\" ",
+      "ko_orig": "당신은 그에게 ID 필름들을 보여줍니다. 그가 사진을 보더니 휘파람을 붑니다. \"믿을 수 없어.\" 그가 당신의 어깨에 손을 얹습니다. \"미나가 올 때까지 같이 기다리자! 같이 말해주자고.\" ",
+      "proposed": "당신은 그에게 ID 필름을 보여줍니다. 그가 사진을 보더니 휘파람을 붑니다. \"대단한데.\" 그가 당신의 어깨에 손을 얹습니다. \"미나가 올 때까지 같이 기다리자! 같이 말해주자고.\" ",
+      "alternatives": [
+        "당신은 그에게 ID 필름을 보여줍니다. 그가 사진을 보더니 휘파람을 붑니다. \"근사한데.\" 그가 당신의 어깨에 손을 얹습니다. \"미나가 올 때까지 같이 기다리자! 같이 말해주자고.\" ",
+        "당신은 그에게 ID 필름을 보여줍니다. 그가 사진을 보더니 휘파람을 붑니다. \"정말 대단하군.\" 그가 당신의 어깨에 손을 얹습니다. \"미나가 올 때까지 같이 기다리자! 같이 말해주자고.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "'Impressive stuff.'의 감탄 뉘앙스를 살려 '믿을 수 없어.'보다 자연스러운 '대단한데.'로 다듬고, 불필요한 복수 접미사('필름들을')를 '필름을'로 정리했습니다."
+    }
+  ]
+}

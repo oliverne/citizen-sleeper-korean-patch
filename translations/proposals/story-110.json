@@ -1,0 +1,121 @@
+{
+  "batch_id": "story-110",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:20:34Z",
+  "items": [
+    {
+      "uid": "story:root/2/TheTerriblePlan/0/22/c-1/0",
+      "en": "Peake turns. \"Is it?\" They are angry. \"Is it OK that we have to decide this, to attempt this, alone?\" ",
+      "ko_orig": "피크가 휙 당신을 바라봅니다. \"괜찮다고?\" 갑자기 피크가 다소 흥분해서 말합니다. \"우리끼리 이걸 결정하고, 또 실행에 옮겨야 하는데, 아무것도 모르는 채로도 괜찮다고?\" ",
+      "proposed": "피크가 휙 당신을 바라봅니다. \"괜찮다고?\" 피크가 화를 내며 말합니다. \"우리끼리 이걸 결정하고 실행에 옮겨야 하는데, 그게 괜찮다고?\" ",
+      "alternatives": [
+        "피크가 휙 돌아봅니다. \"괜찮다고?\" 피크가 화를 냅니다. \"이걸 우리끼리 결정하고 시도해야 한다는 게, 정말 괜찮다고?\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 'They are angry.'가 '다소 흥분해서'로 약화되었고, 원문에 없는 '아무것도 모르는 채로도'가 덧붙여져 'alone'의 뉘앙스가 흐려졌습니다. 원문 끝 공백을 유지했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeRelents/0/0",
+      "en": "You know as well as Peake that this is it. You know it because over the past cycles you have run every simulation, every possibility you could think of and still come up with nothing. You have stared a hole into your screen, and dreamt of that black shadow, creeping in at the edges of your vision.",
+      "ko_orig": "이게 유일한 방법이라는 걸 피크도, 당신도 알고 있습니다. 지난 사이클 내내 온갖 시뮬레이션을 돌려보고, 가능한 한 모든 경우의 수를 따져봐도, 그 어떤 소득도 없었으니까요. 화면 위의 뚫린 검은 구멍만을, 시야 가장자리에서 꿈틀거리는 그 얼룩을 온종일 쳐다보고, 꿈에서도 스멀스멀 다가오는 검은 그림자를 보더라도 그랬으니까요.",
+      "proposed": "이게 유일한 방법이라는 걸 피크도, 당신도 알고 있습니다. 지난 사이클 내내 온갖 시뮬레이션을 돌려보고, 가능한 모든 경우의 수를 따져 봐도 아무런 소득이 없었으니까요. 화면을 뚫어져라 쳐다보다가, 시야 가장자리로 스멀스멀 다가오는 검은 그림자 꿈을 꿀 정도였으니까요.",
+      "alternatives": [
+        "이게 끝이라는 걸 피크도, 당신도 알고 있습니다. 지난 사이클 내내 온갖 시뮬레이션을 돌려보고, 떠올릴 수 있는 모든 가능성을 따져 봐도 아무런 답이 나오지 않았으니까요. 화면이 뚫어져라 쳐다보다가, 시야 가장자리로 스멀스멀 기어드는 검은 그림자 꿈까지 꾸었으니까요."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "관용구 'stared a hole into your screen'(화면을 뚫어져라 쳐다보다)을 '화면 위의 뚫린 검은 구멍만을'로 직역 오역했고, 마지막 문장의 연결 어미도 어색합니다."
+    },
+    {
+      "uid": "story:root/2/PeakeRelents/0/16",
+      "en": "\"It can't be worse than a total collapse.\"",
+      "ko_orig": "\"전부 무너지는 것보다 나쁠 순...\"",
+      "proposed": "\"전부 무너지는 것보다 나쁠 순 없어.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문은 완결된 문장('It can't be worse than a total collapse.')인데 기존 번역은 말줄임표로 끝나 핵심 서술어('없어.')가 누락되었습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeRelents/0/32/c-2/0",
+      "en": "\"Me neither.\" Peake shrugs, exhausted. \"But unless you want to spend our final cycles in this room rerunning simulations, then this is all we've got.\"",
+      "ko_orig": "\"나도 마찬가지야.\" 피크가 지친 표정으로, 어깨를 으쓱입니다. \"하지만 흐름을 맞기 직전까지 이 방에서 시뮬레이션이나 계속 돌려볼 게 아니라면, 이제 우리한텐 이 방법뿐이야.\"",
+      "proposed": "\"나도 마찬가지야.\" 피크가 지친 표정으로 어깨를 으쓱입니다. \"하지만 남은 마지막 사이클을 이 방에서 시뮬레이션이나 계속 돌리며 보낼 게 아니라면, 이제 우리한텐 이 방법뿐이야.\"",
+      "alternatives": [
+        "\"나도 마찬가지야.\" 피크가 지친 표정으로 어깨를 으쓱입니다. \"하지만 마지막 사이클들을 이 방에서 시뮬레이션이나 다시 돌리며 보낼 게 아니라면, 우리한텐 이 방법뿐이야.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'final cycles'가 '흐름을 맞기 직전까지'로 오역되어 확정 용어 '사이클'이 누락되었고, '지친 표정으로, 어깨를'의 불필요한 쉼표를 제거했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeMush/4",
+      "en": "\"But...\" They pause. \"We'll need a way into those systems. Havenage have most of them locked down for safety purposes. We can't just walk in.\"",
+      "ko_orig": "\"하지만...\" 피크가 숨을 들이쉽니다. \"시스템에 들어갈 방법도 찾아야 해. 안전을 위한다는 명목으로, 해븐에이지가 아래쪽 대부분의 구역을 잠가버렸으니까. 그냥 걸어들어갈 순 없을 거야.\"",
+      "proposed": "\"하지만...\" 피크가 잠시 멈춥니다. \"그 시스템들에 들어갈 방법도 찾아야 해. 안전을 위한다는 명목으로 해븐에이지가 대부분을 잠가 버렸으니까. 그냥 걸어 들어갈 순 없을 거야.\"",
+      "alternatives": [
+        "\"하지만...\" 피크가 말을 멈춥니다. \"그 시스템들에 들어갈 방법도 필요해. 해븐에이지가 안전을 이유로 대부분을 잠가 놓았으니까. 그냥 걸어 들어갈 순 없을 거야.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'most of them'은 앞서 언급한 시스템들을 가리키는데 '아래쪽 대부분의 구역을'로 번역해 원문에 없는 '아래쪽'이 추가되었습니다."
+    },
+    {
+      "uid": "story:root/2/FengWillHelp/0/10/c-0/6",
+      "en": "You both leave the ship, carried forward by the excitement of the plan, and an eagerness to not look at the details too closely.",
+      "ko_orig": "당신들은 함께 모든 게 잘될 거란 희망, 그리고 상당히 엉성한 자세한 부분은 굳이 생각하지 않으려는 노력을 가지며 브라이어를 빠져나갑니다.",
+      "proposed": "당신과 피크는 계획에 대한 설렘, 그리고 자세한 내용은 굳이 깊이 따지지 않으려는 마음에 떠밀려 함께 브라이어를 빠져나갑니다.",
+      "alternatives": [
+        "두 사람은 계획에 대한 기대감과, 세부 사항은 너무 깊이 들여다보지 않으려는 마음에 떠밀려 함께 브라이어를 빠져나갑니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'상당히 엉성한 자세한 부분은 굳이 생각하지 않으려는 노력을 가지며'는 번역투가 심하고 원문에 없는 '상당히 엉성한'이 덧붙여져 있습니다."
+    },
+    {
+      "uid": "story:root/2/FengWillHelp/0/10/c-0/8",
+      "en": "You push any lingering questions to the back of your mind.",
+      "ko_orig": "미련이 남은 질문들은, 일단 당신의 마음속에 밀어넣는 데에 전념하고...",
+      "proposed": "남아 있는 질문들은 마음 한구석으로 밀어 둡니다.",
+      "alternatives": [
+        "당신은 남아 있는 질문들을 머릿속 뒤편으로 밀어 둡니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'미련이 남은 질문들은, 일단 당신의 마음속에 밀어넣는 데에 전념하고...'는 부자연스러운 번역투입니다."
+    },
+    {
+      "uid": "story:root/2/AccessNeeded/0/12/c-1/0",
+      "en": "Peake sighs. \"Sounds about right. I thought we were done breaking into Havenage facilities, I really did.\"",
+      "ko_orig": "피크가 한숨을 쉽니다. \"그럴 것 같았어. 해븐에이지 시설에 무단으로 들어가는 일은 이제 끝났다고 생각했는데, 정말 그랬거든.\"",
+      "proposed": "피크가 한숨을 쉽니다. \"그럴 것 같았어. 해븐에이지 시설에 무단으로 들어가는 일은 이제 끝났다고 생각했는데, 정말 그렇게 생각했거든.\"",
+      "alternatives": [
+        "피크가 한숨을 쉽니다. \"그럴 것 같았어. 해븐에이지 시설에 무단으로 침입하는 일은 이제 끝났다고 생각했는데, 진짜로 그렇게 생각했는데.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'I really did.'는 앞 절의 'I thought'(그렇게 생각했다)를 강조하는 표현인데, '정말 그랬거든'으로 번역하면 실제로 일이 끝났다는 반대 의미가 됩니다."
+    }
+  ]
+}

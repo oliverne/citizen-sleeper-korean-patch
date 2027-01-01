@@ -1,0 +1,168 @@
+{
+  "batch_id": "story-033",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:15:45Z",
+  "items": [
+    {
+      "uid": "story:root/2/FengScene1/0/6",
+      "en": "You approach. \"Easier to come in this way. Security, all that.\" He gives you a look. \"You know.\"",
+      "ko_orig": "당신은 가까이 갑니다. \"이 쪽으로 가는 게 더 편할 거야. 보안 때문이든, 뭐든.\" 그가 당신을 바라봅니다. \"무슨 말인지 알겠지.\"",
+      "proposed": "당신은 가까이 갑니다. \"이쪽으로 들어오는 게 더 편할 거야. 보안 때문이든, 뭐든.\" 그가 당신을 바라봅니다. \"무슨 말인지 알겠지.\"",
+      "alternatives": [
+        "당신은 가까이 갑니다. \"이쪽으로 가는 게 더 편할 거야. 보안 때문이든, 뭐든.\" 그가 당신을 바라봅니다. \"무슨 말인지 알겠지.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "'이 쪽으로'는 띄어쓰기 오류('이쪽으로')이며, 원문 'come in this way'에 맞춰 '들어오는 게'로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/FengExplainer2/0/0",
+      "en": "He taps a nearby server stack which bleeps in response. \"This is my treasure trove, all dredged up from this sea of systems we call the Eye. You wouldn't believe what this place runs on.\"",
+      "ko_orig": "그가 옆에 있던 서버 스택을 탁 치자 삐- 하고 신호음이 울립니다. \"이건 다 내 보물들이야, 우리가 눈이라고 부르는 시스템의 바다에서 건져낸 거지. 이 정거장이 어떻게 굴러가고 있는 건지 절대 못 믿을걸.\"",
+      "proposed": "그가 옆에 있던 서버 스택을 탁 치자 삐- 하고 신호음이 울립니다. \"이건 다 내 보물들이야, 우리가 엘린의 눈이라고 부르는 시스템의 바다에서 건져낸 거지. 이 정거장이 어떻게 굴러가고 있는 건지 절대 못 믿을걸.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 'the Eye'를 '눈'에서 '엘린의 눈'으로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/FengExplainer2/0/4",
+      "en": "\"Residents here look up at the Eye and think they are seeing a constant, a concrete reality. But this place is a system in constant flux, decaying and growing, collapsing into new configurations.\"",
+      "ko_orig": "\"여기 사람들이 보기에 눈은 견고한, 움직이지 않는 실체 같겠지. 하지만 여긴 사실 끊임없는 흐름 속에서 쓰러졌다가 다시 자라고, 완전히 붕괴하고는 다시 새로운 구조로 변화하는 시스템 그 자체야.\"",
+      "proposed": "\"여기 사람들이 보기에 엘린의 눈은 견고한, 움직이지 않는 실체 같겠지. 하지만 여긴 사실 끊임없는 흐름 속에서 쓰러졌다가 다시 자라고, 완전히 붕괴하고는 다시 새로운 구조로 변화하는 시스템 그 자체야.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 'the Eye'를 '눈은'에서 '엘린의 눈은'으로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/FengExplainer2/0/18",
+      "en": "\"I can't.\"",
+      "ko_orig": "\"못해.\"",
+      "proposed": "\"못 봐.\"",
+      "alternatives": [
+        "\"아니, 못 봐.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "직전 질문 \"볼 수 있지, 그렇지?\"에 대한 답변으로 \"못해.\"보다 \"못 봐.\"가 자연스럽습니다."
+    },
+    {
+      "uid": "story:root/2/FengExplainer2/0/22/c-0/1",
+      "en": "\"It makes sense right? You are between here and there, between the people and their systems. You light this place up like a beacon. That's what I need.\"",
+      "ko_orig": "\"말이 되지? 넌 이곳과 저곳, 사람과 그들이 만든 시스템 사이에 있어. 봉화처럼 이 정거장을 환하게 밝히고 다닌다고. 바로 그 능력이 필요해.\"",
+      "proposed": "\"말이 되지? 넌 이곳과 저곳, 사람과 그들이 만든 시스템 사이에 있어. 신호기처럼 이 정거장을 환하게 밝히고 다닌다고. 바로 그 능력이 필요해.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "이어지는 c-1/1 및 FengsRequest/0/0에서 'beacon'을 '신호기'로 번역하고 있어 '봉화처럼'을 '신호기처럼'으로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/FengsRequest/0/0",
+      "en": "You glance at the lights around you, and as you do they seem to flicker, to realign, to follow your gaze. Feng notices it too. \"I'm guessing being a beacon isn't always ideal when you are on the run though?\"",
+      "ko_orig": "당신은 주변의 불빛들을 바라봅니다. 그러자 그것들은 당신의 시선을 따라 깜빡이고 동조됩니다. 펭도 그것을 알아챕니다. \"살아있는 신호기라. 누군가에게 추적당하고 있을 때는 번거롭기 짝이 없겠군, 그래.\"",
+      "proposed": "당신은 주변의 불빛들을 바라봅니다. 그러자 그것들은 당신의 시선을 따라 깜빡이고 동조됩니다. 펭도 그것을 알아챕니다. \"살아있는 신호기라. 누군가에게 쫓기고 있을 때는 영 반갑지 않겠지?\"",
+      "alternatives": [
+        "당신은 주변의 불빛들을 바라봅니다. 그러자 그것들은 당신의 시선을 따라 깜빡이고 동조됩니다. 펭도 그것을 알아챕니다. \"살아있는 신호기라. 누군가에게 추적당하고 있을 때는 번거롭기 짝이 없겠지?\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "style"
+      ],
+      "reason": "씬 전체에서 펭이 반말(해체)을 쓰는데 여기서만 \"~겠군, 그래.\"로 어투가 튀므로 일관되게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/InWithFeng/2",
+      "en": "Feng passes you a ragged looking metal tab. \"A gift.\" He smiles, \"It's a Solheim cipher. I dug it up from the depths of the station. Slot that into an old network gate and you'll be able to pull out all kinds of secrets from the nodes inside.\"",
+      "ko_orig": "펭이 당신에게 낡은 쇠막대 같은 걸 넘깁니다. \"선물이야.\" 그가 웃습니다.\"그건 솔하임 사이퍼야. 정거장 아래 깊숙이 파묻혀 있던 걸 꺼냈지. 옛날 네트워크 게이트에다 꽂으면 내부 노드들로부터 온갖 비밀들은 다 빼낼 수 있을 거야.\"",
+      "proposed": "펭이 당신에게 낡은 쇠막대 같은 걸 넘깁니다. \"선물이야.\" 그가 웃습니다. \"그건 솔하임 사이퍼야. 정거장 아래 깊숙이 파묻혀 있던 걸 꺼냈지. 옛날 네트워크 게이트에다 꽂으면 내부 노드들로부터 온갖 비밀들을 다 빼낼 수 있을 거야.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "마침표 뒤 띄어쓰기 누락(웃습니다.\"그건 -> 웃습니다. \"그건) 및 조사 오류(비밀들은 -> 비밀들을)를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/InWithFeng/10",
+      "en": "You step, blinking, back out into the passage. Those flickering lights still in the back of your mind.",
+      "ko_orig": "당신은 묘하게 마음 한켠에 남는, 깜빡이는 불빛들이 비추는 침침한 통로로 다시 나아갑니다.",
+      "proposed": "당신은 눈을 깜박이며 통로로 다시 나섭니다. 그 깜박이던 불빛들이 아직도 머릿속 한켠에 남아 있습니다.",
+      "alternatives": [
+        "당신은 눈을 깜박이며 통로로 다시 나옵니다. 그 깜박이던 불빛들이 아직도 머릿속 한켠에 남아 있습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "원문은 깜박이는 불빛이 통로를 비추는 것이 아니라 머릿속에 잔상으로 남아 있다는 의미이며, 'blinking'의 주체도 주인공입니다."
+    },
+    {
+      "uid": "story:root/2/SadFeng/8",
+      "en": "You step, blinking, back out into the passage. Those flickering lights still in the back of your mind.",
+      "ko_orig": "당신은 묘하게 마음 한켠에 남는, 깜빡이는 불빛들이 비추는 침침한 통로로 다시 나아갑니다.",
+      "proposed": "당신은 눈을 깜박이며 통로로 다시 나섭니다. 그 깜박이던 불빛들이 아직도 머릿속 한켠에 남아 있습니다.",
+      "alternatives": [
+        "당신은 눈을 깜박이며 통로로 다시 나옵니다. 그 깜박이던 불빛들이 아직도 머릿속 한켠에 남아 있습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "InWithFeng/10과 동일한 원문으로, 깜박이는 불빛이 머릿속에 남아 있다는 원문 의미를 정확히 살렸습니다."
+    },
+    {
+      "uid": "story:root/2/FengScene2/0/6",
+      "en": "\"Shitheads!\" Feng's voice echoes from behind a stack, followed by the hammer of a fist on a metal casing. \"These snakey shitheads...\"",
+      "ko_orig": "\"개새끼!\" 펭의 목소리가 스택 뒤편에서, 주먹으로 강철을 내려치는 소리와 함께 울려퍼집니다. \"교활한 새끼...\"",
+      "proposed": "\"개새끼!\" 펭의 목소리가 스택 뒤편에서, 주먹으로 강철을 내려치는 소리와 함께 울려 퍼집니다. \"교활한 새끼...\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'울려퍼집니다'의 띄어쓰기 오류('울려 퍼집니다')를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/FengScene2/0/20/c-0/0",
+      "en": "\"Sleeper!\" Feng's smiling head pops out from behind a stack. ",
+      "ko_orig": "\"슬리퍼!\" 펭이 활짝 웃으며 스택 뒤편에서 솟아오릅니다. ",
+      "proposed": "\"슬리퍼!\" 웃는 얼굴의 펭이 스택 뒤편에서 고개를 내밉니다. ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "consistency"
+      ],
+      "reason": "'head pops out'을 직역한 '솟아오릅니다'가 어색하며, 바로 아래 c-1/0의 '고개를 내밉니다'와 일관되게 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/FengFoundEm/0/22/c-1/0",
+      "en": "\"People, yes... but whose people?\" ",
+      "ko_orig": "\"사람이라, 좋아... 하지만 어떤 사람?\" ",
+      "proposed": "\"사람이라, 좋아... 하지만 어느 쪽 사람?\" ",
+      "alternatives": [
+        "\"사람이라, 좋아... 하지만 누구의 사람?\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'whose people?'(이어지는 선택지가 솔하임/해븐에이지)의 의미를 살려 '어떤 사람?'을 '어느 쪽 사람?'으로 수정했습니다."
+    }
+  ]
+}

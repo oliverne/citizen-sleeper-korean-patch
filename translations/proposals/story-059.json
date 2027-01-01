@@ -1,0 +1,189 @@
+{
+  "batch_id": "story-059",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:17:09Z",
+  "items": [
+    {
+      "uid": "story:root/2/LemGivesDirection/0/0",
+      "en": "Lem strokes Mina's hair. \"Look, you want to go up to the Hub and ask around, be my guest! I can't get up there with Mina down here, and I'm sure the Sidereal will bring in a crowd. But be careful. This kind of thing always attracts scammers and thieves.\"",
+      "ko_orig": "렘이 미나의 머리를 배배 꼽니다. \"허브에 올라가서 탐문해볼 거면, 얼마든지 그렇게 해. 난 여기 미나를 데리고 있어야 해서 같이는 못 가. 아마 사이디어리얼을 보겠다고 사람들이 엄청 몰릴 거야. 그러니까 조심해. 사기꾼이랑 도둑들한텐 딱 좋은 곳이니까.\"",
+      "proposed": "렘이 미나의 머리를 쓰다듬습니다. \"허브에 올라가서 탐문해볼 거면, 얼마든지 그렇게 해. 난 여기 미나를 데리고 있어야 해서 같이는 못 가. 아마 사이디어리얼을 보겠다고 사람들이 엄청 몰릴 거야. 그러니까 조심해. 이런 일엔 늘 사기꾼과 도둑들이 꼬이게 마련이니까.\"",
+      "alternatives": [
+        "렘이 미나의 머리를 쓰다듬습니다. \"허브에 올라가서 탐문해볼 거면, 얼마든지 그렇게 해. 난 여기 미나를 데리고 있어야 해서 같이는 못 가. 아마 사이디어리얼을 보겠다고 사람들이 엄청 몰릴 거야. 그러니까 조심해. 이런 일엔 늘 사기꾼이랑 도둑들이 꼬이니까.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'strokes Mina's hair'를 '배배 꼽니다'로 오역했고, 마지막 문장의 'This kind of thing always attracts scammers and thieves.'도 원문 의미에 가깝게 바로잡았습니다."
+    },
+    {
+      "uid": "story:root/2/LemGivesDirection/0/2",
+      "en": "\"You find any way onboard, you take it. You need help to get there? Ask me. But for now me and Meanie here are sticking to the Eye.\" She looks up at him and smiles.",
+      "ko_orig": "\"배에 탈 방법을 찾으면 자네라도 타. 도움이 필요하면 나한테 부탁하고. 하지만 당장은 나와 우리 심술쟁이 미나는 이곳 엘린의 눈에 남을 거야.\" 미나가 렘을 올려다보며 웃습니다.",
+      "proposed": "\"배에 탈 방법을 찾으면 일단 타. 도움이 필요하면 나한테 부탁하고. 하지만 당장은 나와 우리 심술쟁이 미나는 이곳 엘린의 눈에 남을 거야.\" 미나가 렘을 올려다보며 웃습니다.",
+      "alternatives": [
+        "\"배에 탈 방법을 찾으면 꼭 타. 도움이 필요하면 나한테 부탁하고. 하지만 당장은 나와 우리 심술쟁이 미나는 이곳 엘린의 눈에 남을 거야.\" 미나가 렘을 올려다보며 웃습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "awkward"
+      ],
+      "reason": "같은 씬 앞뒤(0/0, 0/16)에서 렘은 주인공에게 반말을 쓰는데 '자네라도 타'만 어투가 튀며 원문('you take it')에 없는 표현입니다."
+    },
+    {
+      "uid": "story:root/2/SoloFlight/0/15/c-1/0",
+      "en": "You take a minute. This is happening so fast and you just need a minute. There is a tension in the air, and you aren't sure if it comes from the gathered crowd or the fear of being caught. You take a moment to reassure yourself. You can do this. ",
+      "ko_orig": "일이 너무 일사천리로 진행되는 기분이어서 오히려 당신은 머뭇거립니다. 뭔가 긴장감이 느껴집니다. 사람들이 너무 많아서 그렇게 느끼는 걸까요, 아니면 잡힐까봐 두려운 걸까요? 당신은 스스로를 안심시키려 노력합니다. 할 수 있지 않습니까. ",
+      "proposed": "일이 너무 일사천리로 진행되는 기분이어서 오히려 당신은 머뭇거립니다. 뭔가 긴장감이 느껴집니다. 사람들이 너무 많아서 그렇게 느끼는 걸까요, 아니면 잡힐까 봐 두려운 걸까요? 당신은 스스로를 안심시키려 노력합니다. 할 수 있습니다. ",
+      "alternatives": [
+        "잠시 숨을 고릅니다. 일이 너무 빠르게 진행되는 기분이라 잠깐 시간이 필요합니다. 공기 중에 긴장감이 감돕니다. 사람들이 너무 많아서 그런 걸까요, 아니면 잡힐까 봐 두려운 걸까요? 당신은 스스로를 다독입니다. 할 수 있습니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "'할 수 있지 않습니까.'는 번역투로 어색하며, '잡힐까봐'는 '잡힐까 봐'로 띄어 써야 합니다. 후행 공백은 원문과 동일하게 유지했습니다."
+    },
+    {
+      "uid": "story:root/2/CheckingInSolo/0/6",
+      "en": "The face printed in the film is one you recognise immediately, but it is not you. At least, it is not how you look now. You squint at this ghost, confused why you hadn't noticed earlier. ",
+      "ko_orig": "필름에 있는 사진을 당신은 바로 알아봤었었죠. 그치만 이제 보니 당신이 아닌데요? 최소한, 지금 당신의 모습은 분명히 아닙니다. 도대체 이건 그럼 누구인 거죠? 왜 여태껏 알아채지 못했는지 당신은 혼란에 빠집니다. ",
+      "proposed": "필름에 인쇄된 얼굴은 당신이 단번에 알아볼 수 있는 얼굴이지만, 당신이 아닙니다. 적어도 지금 당신의 모습은 아닙니다. 당신은 이 유령 같은 얼굴을 가늘게 뜬 눈으로 바라보며, 왜 더 일찍 알아채지 못했는지 혼란에 빠집니다. ",
+      "alternatives": [
+        "필름에 인쇄된 얼굴은 한눈에 알아볼 수 있는 얼굴이지만, 당신이 아닙니다. 적어도 지금 당신의 모습은 아닙니다. 당신은 이 유령 같은 얼굴을 찌푸리며 바라보고, 왜 더 일찍 알아채지 못했는지 혼란스러워합니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "style",
+        "mistranslation"
+      ],
+      "reason": "'알아봤었었죠'는 삼중 과거시제 오탈자이며, '그치만', '도대체 이건 그럼 누구인 거죠?'는 원문에 없고 앞뒤의 차분한 나레이션 어조와 맞지 않습니다."
+    },
+    {
+      "uid": "story:root/2/CheckingInSolo/0/9",
+      "en": "It is a picture you remember being taken. A memory that you didn't know you had. You remember signing the forms, the walk to the sleeper tanks, the cold metal floor. You remember the Essen-Arp employee who helped you in, her smile clean and surgical. ",
+      "ko_orig": "그 사진은 찍히던 순간이 기억나는 사진입니다. 자신에게 그런 기억이 있다는 사실조차 몰랐습니다. 서류에 서명하던 때, 슬리퍼 탱크로 걸어가던 길, 발밑의 차가운 금속 바닥이 떠오릅니다. 당신이 안으로 들어가도록 도왔던 에센 아르프 직원과 외과의처럼 깔끔하고 무표정한 미소까지요. ",
+      "proposed": "찍히던 순간이 기억나는 사진입니다. 자신에게 그런 기억이 있다는 사실조차 몰랐습니다. 서류에 서명하던 때, 슬리퍼 탱크로 걸어가던 길, 발밑의 차가운 금속 바닥이 떠오릅니다. 당신이 안으로 들어가도록 도왔던 에센 아르프 직원과 외과의처럼 깔끔하고 무표정한 미소까지요. ",
+      "alternatives": [
+        "언제 찍혔는지 기억나는 사진입니다. 자신에게 그런 기억이 있다는 사실조차 몰랐습니다. 서류에 서명하던 때, 슬리퍼 탱크로 걸어가던 길, 발밑의 차가운 금속 바닥이 떠오릅니다. 당신이 안으로 들어가도록 도왔던 에센 아르프 직원과 외과의처럼 깔끔하고 사무적인 미소까지요. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'그 사진은 ... 사진입니다.'의 단어 중복을 덜어 문장을 간결하게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/CheckingInSolo/0/38/c-0/0",
+      "en": "You call out. You aren't sure why. They don't seem to hear you. The guard asks you to come forward again. What are you doing? ",
+      "ko_orig": "당신은 그들을 향해 소리칩니다. 왜 그랬는지는 자신도 모릅니다. 상대는 당신의 목소리를 듣지 못한 것 같습니다. 경비원이 다시 앞으로 나오라고 재촉합니다. 대체 무엇을 하고 있는 걸까요? ",
+      "proposed": "당신은 그들을 향해 소리칩니다. 왜 그랬는지는 자신도 모릅니다. 그들은 당신의 목소리를 듣지 못한 것 같습니다. 경비원이 다시 앞으로 나오라고 재촉합니다. 대체 무엇을 하고 있는 걸까요? ",
+      "alternatives": [
+        "당신은 그들을 향해 소리칩니다. 왜 그랬는지는 자신도 모릅니다. 그들은 듣지 못한 것 같습니다. 경비원이 다시 앞으로 나오라고 재촉합니다. 대체 무엇을 하고 있는 걸까요? "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "앞 문장에서 '그들'로 지칭한 렘과 미나를 '상대는'으로 받아 어색합니다."
+    },
+    {
+      "uid": "story:root/2/LemTakeMyPlace2/0/0",
+      "en": "You shout for Lem to come, and he struggles through the crowd. Your screaming and shouting seems to have riled them up, and they are starting to push at the cordon.",
+      "ko_orig": "드디어 렘이 당신의 목소리를 듣고 군중들을 헤치고 다가오기 시작합니다. 당신이 정신 없이 고함치는 통에 사람들이 무슨 상황인지 궁금해하며 경계를 넘어 다가오려 합니다.",
+      "proposed": "당신이 이리 오라고 소리치자 렘이 군중을 헤치고 힘들게 다가옵니다. 당신이 정신없이 고함을 치는 통에 군중이 동요하며 통제선을 밀어붙이기 시작합니다.",
+      "alternatives": [
+        "당신이 렘을 향해 소리치자 그가 군중을 헤치고 힘들게 다가옵니다. 당신이 고함을 지르는 바람에 사람들이 흥분해 통제선을 밀어붙이기 시작합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "typo",
+        "awkward"
+      ],
+      "reason": "'군중들을'의 불필요한 복수 표기와 '정신 없이' 띄어쓰기를 고치고, 'riled them up, and they are starting to push at the cordon'의 긴박한 뉘앙스를 살렸습니다."
+    },
+    {
+      "uid": "story:root/2/LemTakeMyPlace2/0/2",
+      "en": "Lem arrives with Mina, both looking terrified. \"Sleeper, what are you doing?\" The guard is shouting now too, not at you, but at the crowd.",
+      "ko_orig": "렘이 미나를 데리고 헐떡거리며 도착합니다. 겁에 질린 표정으로요. \"슬리퍼. 뭐하는 거야, 도대체?\" 보안요원은 이제 당신을 내버려두고, 사람들을 진정시키려 애를 쓰고 있습니다.",
+      "proposed": "렘이 미나를 데리고 헐떡거리며 도착합니다. 겁에 질린 표정으로요. \"슬리퍼. 뭐 하는 거야, 도대체?\" 보안요원도 이제 당신이 아니라 군중을 향해 고함을 지르고 있습니다.",
+      "alternatives": [
+        "렘이 미나를 데리고 겁에 질린 표정으로 도착합니다. \"슬리퍼, 뭐 하는 거야?\" 보안요원도 이제 당신이 아니라 군중을 향해 고함을 지르고 있습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'뭐 하는' 띄어쓰기를 고치고, 'shouting now too, not at you, but at the crowd'를 '진정시키려 애를 쓰고 있습니다'로 순화한 부분을 원문에 맞게 바로잡았습니다."
+    },
+    {
+      "uid": "story:root/2/LemTakeMyPlace2/0/6",
+      "en": "\"You should go.\"",
+      "ko_orig": "\"승선할 때야.\"",
+      "proposed": "\"네가 가야 해.\"",
+      "alternatives": [
+        "\"렘, 네가 가.\"",
+        "\"네가 떠나야 해.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'You should go.'는 자신이 아니라 렘이 승선해야 한다는 의미인데, '승선할 때야.'는 시간상 출발할 때가 되었다는 뜻으로 뉘앙스가 어긋납니다."
+    },
+    {
+      "uid": "story:root/2/LemIDHand/0/0",
+      "en": "You stuff the ID film into his hand and pull him under the cordon. The guards look nervously at the crowd.",
+      "ko_orig": "미나를 안은 렘의 손에 ID 필름을 쥐어준 후 그를 경계 바로 앞까지 당겨옵니다. 보안요원들은 여전히 군중들과 다투는 중입니다.",
+      "proposed": "미나를 안은 렘의 손에 ID 필름을 쥐어준 뒤 그를 통제선 안으로 끌어당깁니다. 보안요원들은 초조한 눈으로 군중을 바라봅니다.",
+      "alternatives": [
+        "렘의 손에 ID 필름을 쑤셔 넣고 그를 통제선 아래로 끌어당깁니다. 보안요원들은 초조하게 군중을 지켜봅니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'pull him under the cordon'은 통제선 안으로 끌어당긴다는 뜻이며, 'look nervously at the crowd'는 군중과 다투는 중이 아니라 초조하게 군중을 바라본다는 의미입니다."
+    },
+    {
+      "uid": "story:root/2/LemIDHand/0/4",
+      "en": "\"Let him board.\"",
+      "ko_orig": "\"승선시킵니다.\"",
+      "proposed": "\"이 사람을 승선시켜 주세요.\"",
+      "alternatives": [
+        "\"이 사람 태워 주세요.\"",
+        "\"이 사람을 보내 주세요.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "보안요원에게 렘을 승선시키라고 요청하는 대사인데 '승선시킵니다.'는 서술형/보고체처럼 어색합니다."
+    },
+    {
+      "uid": "story:root/2/LemBoardingCrazy/22",
+      "en": "That, you think, is the future you wish to make here, on Erlin's Eye. ",
+      "ko_orig": "당신의 생각은 한없이 날개를 펼칩니다. 여기, 엘린의 눈에서 당신이 만들어갈 미래로요. ",
+      "proposed": "당신은 생각합니다. 여기 엘린의 눈에서 당신이 만들어가고 싶은 미래가 바로 그것이라고요. ",
+      "alternatives": [
+        "바로 그것이 여기 엘린의 눈에서 당신이 만들어가고 싶은 미래라고 생각합니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "원문 'That, you think, is the future you wish to make here, on Erlin's Eye.'에 없는 표현('한없이 날개를 펼칩니다')으로 과하게 의역되어 직전 문장과의 호응이 약해졌습니다."
+    }
+  ]
+}

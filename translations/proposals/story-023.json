@@ -1,0 +1,200 @@
+{
+  "batch_id": "story-023",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:15:04Z",
+  "items": [
+    {
+      "uid": "story:root/2/SabineScene1/0/7",
+      "en": "You shuffle down the flickering hallway, towards the open apartment door. You keep your head down and your shoulders high in the queue, trying not to bring attention to yourself.  ",
+      "ko_orig": "당신은 불빛이 깜빡거리는 거주 블록의 복도에서, 문이 열린 집으로 향하는 대기열에 서 있습니다. 당신은 어깨 높이로 머리를 숙인 채 주의를 끌지 않으려고 노력합니다.  ",
+      "proposed": "당신은 불빛이 깜빡이는 복도를 따라 열린 문으로 발을 끌며 걸어갑니다. 대기열 속에서 고개를 숙이고 어깨를 잔뜩 움츠린 채 주의를 끌지 않으려 애씁니다.  ",
+      "alternatives": [
+        "당신은 불빛이 깜빡이는 복도에서 열린 문으로 향하는 대기열을 따라 발을 끌며 걸어갑니다. 고개를 숙이고 어깨를 잔뜩 움츠린 채 주의를 끌지 않으려 노력합니다.  "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'keep your head down and your shoulders high'를 '어깨 높이로 머리를 숙인 채'로 오역했습니다. 'shuffle down'의 발을 끌며 이동하는 동작도 누락되었습니다. 원문의 후행 공백 2칸을 유지했습니다."
+    },
+    {
+      "uid": "story:root/2/SabineScene1/0/13",
+      "en": "You suppress a shiver and shuffle forward to the front of the queue. You try to find something to distract yourself.",
+      "ko_orig": "당신은 오한을 억누르며 대기열을 따라 앞부분까지 계속 갑니다. 딴 생각할 만한 게 없으려나요?",
+      "proposed": "당신은 오한을 억누르며 대기열 앞쪽까지 발을 끌며 나아갑니다. 주의를 돌릴 만한 무언가를 찾으려 애씁니다.",
+      "alternatives": [
+        "당신은 오한을 억누르며 대기열 앞쪽까지 발을 끌며 나아갑니다. 주의를 돌릴 만한 것을 찾으려 합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "2인칭 서술 지문인데 마지막 문장이 '딴 생각할 만한 게 없으려나요?'로 갑작스러운 의문형 말투로 바뀝니다('딴생각' 띄어쓰기 오류 포함). 일관된 서술 어투로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/SabineScene1/0/28/c-1/4",
+      "en": "His broad shoulders are framed with a metal exoskeleton. A couple of mirror-like implants sit below his eyes like mercury teardrops; subsidiary sense input or aesthetic markers, you aren't sure. You also aren't familiar with the geometric, blade-like tattoo on his arm, but you make a note of it. You avert your eyes when he looks back at the queue.",
+      "ko_orig": "그의 넓은 어깨는 강철 외골격으로 둘러싸여 있습니다. 눈 밑에는 꼭 수은으로 된 눈물자국 같이 생긴 임플란트가 있습니다. 뭔가 보조 신경 역할을 한다거나, 아니면 그냥 심미적인 만족감을 위한 걸까요? 잘 모르겠습니다. 그의 팔에는 칼날 모양 타투가 새겨져 있습니다. 그것 또한 용도는 모르겠습니다만, 어쨌든 당신은 그것도 기억해 둡니다. 그가 당신 근처 대기열로 시선을 돌리자 당신은 얼른 시선을 회피합니다.",
+      "proposed": "그의 넓은 어깨에는 금속 외골격이 둘러져 있습니다. 눈 밑에는 수은 방울 눈물처럼 거울 같은 임플란트 한 쌍이 박혀 있습니다. 보조 감각 장치인지, 그저 미용 목적인지는 알 수 없습니다. 팔에 새겨진 기하학적인 칼날 모양 타투도 낯설지만, 일단 기억해 둡니다. 그가 대기열 쪽으로 다시 시선을 돌리자 당신은 얼른 눈길을 피합니다.",
+      "alternatives": [
+        "그의 넓은 어깨는 금속 외골격으로 둘러싸여 있습니다. 눈 밑에는 수은 눈물처럼 거울 같은 임플란트 한 쌍이 달려 있습니다. 보조 감각 장치인지, 단순한 미용 표식인지 확신할 수 없습니다. 팔의 기하학적인 칼날 모양 타투도 낯설지만, 일단 기억해 둡니다. 그가 대기열 쪽으로 다시 시선을 돌리자 당신은 얼른 눈길을 피합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'눈물자국 같이' 띄어쓰기 오류, 2인칭 지문에서 어긋나는 의문형('~위한 걸까요?'), '시선을 회피합니다' 같은 부자연스러운 표현을 정리하고 누락된 수식어('mirror-like', 'geometric')를 보완했습니다."
+    },
+    {
+      "uid": "story:root/2/SabineInspection/0/2",
+      "en": "\"How long have you been on the station?\" They ask, the scanner still to their eye.",
+      "ko_orig": "\"정거장에 온지는 얼마나 되었죠?\" 사빈이 아직도 눈에 스캐너를 댄 채로 물어봅니다.",
+      "proposed": "\"정거장에 온 지는 얼마나 되었죠?\" 사빈이 아직도 눈에 스캐너를 댄 채로 물어봅니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "시간 경과를 나타내는 의존 명사 '지'는 앞말과 띄어 써야 합니다('온지는' -> '온 지는')."
+    },
+    {
+      "uid": "story:root/2/SabineInspection2/0/0",
+      "en": "They set the diagnostic scanner on the table. \"I'm going to start by assuming you don't know anything.\" They take your arm and roll up your sleeve, inspecting your synthetic skin.",
+      "ko_orig": "사빈은 탁자 위에 스캐너를 내려 놓습니다. \"당신이 아무것도 모른다고 생각하고 시작할게요.\" 사빈이 당신의 팔을 잡더니 소매를 걷어 올리고, 당신의 합성 피부를 검사합니다.",
+      "proposed": "사빈은 탁자 위에 스캐너를 내려놓습니다. \"당신이 아무것도 모른다고 생각하고 시작할게요.\" 사빈이 당신의 팔을 잡더니 소매를 걷어 올리고, 당신의 합성 피부를 검사합니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'내려놓다'는 한 단어이므로 붙여 써야 합니다('내려 놓습니다' -> '내려놓습니다')."
+    },
+    {
+      "uid": "story:root/2/SabineInspection2/0/4",
+      "en": "\"Essen-Arp doesn't like to see its proprietary technology let loose. To prevent bodies like yours, 'frames' as they call them, from being stolen, repurposed, or in your case, escaping, they built-in a process of so-called 'planned obsolescence'.\"",
+      "ko_orig": "\"에센 아르프는 특허 기술이 풀려나기를 원하지 않아요. 그들이 말하기론 당신같은 '프레임'이 도둑맞거나, 재활용되거나, 당신처럼 도망치는 걸 막기 위해서 '계획적 구식화'라고 부르는 설계를 내장시켜 놓았죠.\"",
+      "proposed": "\"에센 아르프는 특허 기술이 풀려나기를 원하지 않아요. 그들이 말하기론 당신 같은 '프레임'이 도둑맞거나, 재활용되거나, 당신처럼 도망치는 걸 막기 위해서 '계획적 구식화'라고 부르는 설계를 내장해 놓았죠.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'당신같은' 띄어쓰기 오류('당신 같은')와 불필요한 사동 표현 '내장시켜 놓았죠'('내장해 놓았죠')를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/SabineInspection3/0/0",
+      "en": "They swap to your other arm, running some thin metal device over your skin. You feel your forearm tremble.",
+      "ko_orig": "사빈은 반대쪽 팔을 받아서, 강철로 된 얇은 장치를 당신의 피부에 대고 움직여봅니다. 당신의 팔뚝이 부르르 떨립니다.",
+      "proposed": "사빈은 반대쪽 팔을 받아 얇은 금속 장치를 당신의 피부 위로 움직여 봅니다. 당신의 팔뚝이 부르르 떨립니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "consistency"
+      ],
+      "reason": "원문은 'metal'이며 같은 씬의 SabineInspection3/0/6에서 '금속 기구'로 번역되어 있어 '강철'을 '금속'으로 통일했습니다. '움직여봅니다' 띄어쓰기도 함께 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/SabineInspection3/0/2",
+      "en": "\"I'm sorry,\" Sabine says, and you are unsure if they mean for the cold touch of the metal or everything else.",
+      "ko_orig": "\"미안해요.\" 사빈이 말하지만, 당신은 그 사과가 차가운 강철을 갑자기 갖다댄 것에 대한 것인지 아니면 그 밖의 모든 것에 대해서인지 분간이 가질 않습니다.",
+      "proposed": "\"미안해요.\" 사빈이 말하지만, 당신은 그 사과가 차가운 금속을 갖다 댄 것에 대한 것인지 아니면 그 밖의 모든 것에 대한 것인지 분간이 가지 않습니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward",
+        "consistency"
+      ],
+      "reason": "같은 씬의 '금속' 표기 통일, '갖다댄' -> '갖다 댄' 띄어쓰기 교정, 구어체 축약형 '분간이 가질 않습니다'를 표준 서술체 '분간이 가지 않습니다'로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/SabineInspection3/0/8",
+      "en": "Silence fills the room as Sabine works, and then the silence gives way to tension. You stare at their back, willing them to say something. Anything.",
+      "ko_orig": "사빈이 정리하는 동안 침묵이 방을 메웁니다. 침묵은 곧 긴장감을 불러 옵니다. 당신은 사빈의 등을 바라봅니다, 사빈이 뭔가 말이라도 좀 했으면 싶습니다. 아무 말이나요.",
+      "proposed": "사빈이 정리하는 동안 침묵이 방을 메웁니다. 침묵은 곧 긴장감을 불러옵니다. 당신은 사빈의 등을 바라보며 무슨 말이라도 해주길 바랍니다. 아무 말이라도.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "style",
+        "awkward"
+      ],
+      "reason": "'불러 옵니다' 띄어쓰기 오류, 쉼표 오용('바라봅니다,'), 2인칭 지문 끝에 갑자기 나타나는 구어체 존칭('아무 말이나요.')을 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/SabineInspection3/0/20",
+      "en": "\"Why help me?\"",
+      "ko_orig": "\"왜 저를 도와주려는 거죠?\"",
+      "proposed": "\"왜 날 도와주는 거야?\"",
+      "alternatives": [
+        "\"왜 저를 도와주려는 거죠?\"",
+        "\"왜 나를 도와주는 거지?\""
+      ],
+      "confidence": "low",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 사빈 씬의 주인공 대사 대부분이 반말('그래.', '아니.', '어떻게 알았지?', '고마워.', '상관없어.', '나한테 실험해보는 거야?')인데 이 항목만 존댓말입니다. 반말 통일안을 제안하나 어투 선택은 인간 검토가 필요합니다."
+    },
+    {
+      "uid": "story:root/2/SabineScene1End/2",
+      "en": "You nod and leave, Sabine still staring out, unmoving. When you reach the lower level of the market you look back up through the panels of the roof, to see if you can see their face, but the room looks dark against the lights of the market. You duck your head and walk off into the crowd.",
+      "ko_orig": "당신이 끄덕이고 나가는 동안에도, 사빈은 가만히 서서 바깥을 바라보고 있습니다. 당신은 지상층까지 내려온 후 뒤돌아 사빈이 보이는 지 확인하려고 올려다봅니다. 하지만 시장의 요란한 불빛 때문에 방 안은 검게 보일 뿐입니다. 당신은 고개를 내리고 군중 속으로 파고듭니다.",
+      "proposed": "당신이 끄덕이고 나가는 동안에도, 사빈은 가만히 서서 바깥을 바라보고 있습니다. 당신은 지상층까지 내려온 후 뒤돌아 사빈이 보이는지 확인하려고 올려다봅니다. 하지만 시장의 요란한 불빛 때문에 방 안은 검게 보일 뿐입니다. 당신은 고개를 내리고 군중 속으로 파고듭니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "연결 어미 '-는지'는 앞말에 붙여 써야 합니다('보이는 지' -> '보이는지')."
+    },
+    {
+      "uid": "story:root/2/SabineScene2/0/9",
+      "en": "\"I have no idea how Yatagan...\" They trail off. \"We should treat this with caution. It looks authentic, but I have no idea if it really is what it appears to be.\"",
+      "ko_orig": "\"야타간이 도대체 이걸 어떻게...\" 사빈이 말끝을 흐립니다. \"그치만 조심해야 할 것 같아요. 아무리 봐도 진품인 것 같긴 한데, 보이는 그대로라고 장담은 못 하겠네요.\"",
+      "proposed": "\"야타간이 도대체 이걸 어떻게...\" 사빈이 말끝을 흐립니다. \"그렇지만 조심해야 할 것 같아요. 아무리 봐도 진품인 것 같긴 한데, 보이는 그대로라고 장담은 못 하겠네요.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "style"
+      ],
+      "reason": "사빈의 차분하고 의사다운 말투에 비해 '그치만'은 지나치게 구어적입니다. '그렇지만'으로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/SabinesTest/0/18",
+      "en": "\"Which means?",
+      "ko_orig": "\"그게 무슨 뜻이죠?",
+      "proposed": "\"그게 무슨 뜻이야?",
+      "alternatives": [
+        "\"그게 무슨 뜻이죠?",
+        "\"그게 무슨 뜻이지?"
+      ],
+      "confidence": "low",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 사빈 씬의 주인공 대사 대부분이 반말인데 이 항목만 존댓말입니다. 원문과 동일하게 닫는 따옴표는 생략했습니다. 어투 통일 여부는 인간 검토가 필요합니다."
+    },
+    {
+      "uid": "story:root/2/SabinesTest/0/22/c-1/1",
+      "en": "\"Which means the stabilizer should be able to encode any organic or biosynthetic matter to be accepted by your immune system.\"",
+      "ko_orig": "\"그러니까, 안정제가 생물적이거나 생합적인 거라면 뭐든지 재암호화해서 당신의 면역 시스템이 그걸 배제하지 않도록 할 거라는 거예요.\"",
+      "proposed": "\"그러니까, 안정제가 유기물이나 생합성 물질이라면 무엇이든 면역 체계가 받아들일 수 있도록 부호화할 수 있다는 거예요.\"",
+      "alternatives": [
+        "\"그러니까, 안정제가 유기물이나 생합성 물질이라면 뭐든지 받아들여지도록 면역 체계에 부호화할 수 있다는 거예요.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "terminology",
+        "consistency"
+      ],
+      "reason": "'생합적인'은 명백한 오타입니다('생합성'). 직전 선택지 분기(SabinesTest/0/22/c-0/1)와 동일한 원문 구절이므로 '유기물이나 생합성 물질', '면역 체계', '부호화' 표기를 일관되게 통일했습니다."
+    }
+  ]
+}

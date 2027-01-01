@@ -1,0 +1,215 @@
+{
+  "batch_id": "story-087",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:19:12Z",
+  "items": [
+    {
+      "uid": "story:root/2/EsheBias/0/8",
+      "en": "\"Don't start, Peake. Don't ask me to 'be reasonable' or calm down. Thousands of people are desperate out there, being reasonable will only prolong their suffering.\"  ",
+      "ko_orig": "\"끼어들지 마, 피크. 나한테 '이성적'으로 굴라거나 '진정'하라고 말하지 마. 그딴 건, 저기 갇혀 있는 수천 명의 고통을 연장시킬 뿐이야.\"  ",
+      "proposed": "\"끼어들지 마, 피크. 나한테 '이성적'으로 굴라거나 '진정'하라고 말하지 마. 바깥의 수천 명이 절박한 상황인데, 이성적으로 구는 건 그 사람들의 고통을 늘릴 뿐이야.\"  ",
+      "alternatives": [
+        "\"끼어들지 마, 피크. 나한테 '이성적'으로 굴라거나 '진정'하라고 말하지 마. 바깥의 수천 명이 절박해. 이성적으로 구는 건 그 사람들의 고통을 늘릴 뿐이야.\"  ",
+        "\"끼어들지 마, 피크. 나한테 '이성적'으로 굴라거나 '진정'하라고 하지 마. 저 바깥에 수천 명이 절박하게 기다리고 있어. 이성적으로 굴다간 고통만 길어질 뿐이야.\"  "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "원문의 'desperate'가 누락되고 '갇혀 있는'이 추가되었으며, '연장시킬 뿐이야'는 다소 번역투이므로 '늘릴 뿐이야'로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/EsheBias/0/23/c-0/0",
+      "en": "Eshe turns away. \"I'm done with this. You are risking this entire supply run just by being here.\" She walks back into the bay and starts checking the straps on the crates. \"I go next cycle. We don't need you any more. Get out.\"  ",
+      "ko_orig": "에쉬가 돌아섭니다. \"됐어. 넌 이 모든 일을 위험에 빠뜨리고 있어.\" 그녀가 안쪽으로 들어가 상자의 고박을 하나하나 확인하기 시작합니다. \"난 다음 사이클에 출발할 거야. 네 도움은 여기서 끝이야. 여기서 나가.\"  ",
+      "proposed": "에쉬가 돌아섭니다. \"됐어. 넌 여기 있는 것만으로도 이 보급 작전 전체를 위험에 빠뜨리고 있어.\" 그녀가 화물창 안쪽으로 들어가 상자의 고정 끈을 확인하기 시작합니다. \"난 다음 사이클에 출발할 거야. 네 도움은 여기서 끝이야. 여기서 나가.\"  ",
+      "alternatives": [
+        "에쉬가 돌아섭니다. \"됐어. 넌 여기 있는 것만으로도 이 보급 작전을 위험에 빠뜨리고 있어.\" 그녀가 화물창 안으로 돌아가 상자의 고정 끈을 확인하기 시작합니다. \"난 다음 사이클에 출발할 거야. 넌 이제 필요 없어. 나가.\"  "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 'just by being here'와 'supply run'이 생략되었고, '고박'은 낯선 용어라 '고정 끈'으로 쉽게 풀어 썼습니다."
+    },
+    {
+      "uid": "story:root/2/EsheBias/0/23/c-1/0",
+      "en": "Eshe doesn't move for a moment, then she lifts a hand to rub her temples. She goes to say something, then stops. She walks back into the bay and starts checking the straps on the crates.  ",
+      "ko_orig": "에쉬는 잠시 우두커니 멈춰 있다가 손을 들어 관자놀이를 문지릅니다. 뭔가 말하려다가 포기하고는, 그냥 안쪽으로 들어가 상자의 고박을 하나하나 확인하기 시작합니다.  ",
+      "proposed": "에쉬는 잠시 우두커니 멈춰 있다가 손을 들어 관자놀이를 문지릅니다. 뭔가 말하려다가 포기하고는, 다시 안쪽으로 들어가 상자의 고정 끈을 확인하기 시작합니다.  ",
+      "alternatives": [
+        "에쉬는 잠시 멈춰 서 있다가 손을 들어 관자놀이를 문지릅니다. 무언가 말하려다 멈추고, 화물창 안으로 돌아가 상자의 고정 끈을 확인하기 시작합니다.  "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "awkward"
+      ],
+      "reason": "앞선 선택지 분기(EsheBias/0/23/c-0/0)와 일관되게 '고박'을 '고정 끈'으로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/EsheBias/0/23/c-1/3",
+      "en": "\"I will make the run.\" She yanks on a strap. \"No more distractions.\"  ",
+      "ko_orig": "\"난 갈 거야.\" 그녀가 끈을 확 잡아당겨 상자를 묶습니다. \"더 이상 날 어지럽히지 마.\"  ",
+      "proposed": "\"난 갈 거야.\" 그녀가 끈을 확 잡아당깁니다. \"더 이상 방해하지 마.\"  ",
+      "alternatives": [
+        "\"난 갈 거야.\" 그녀가 끈을 확 잡아당깁니다. \"더는 방해받기 싫어.\"  "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'날 어지럽히지 마'는 부자연스러운 직역투이므로 'No more distractions'에 맞는 자연스러운 대사로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/HeleneWarning/0/12/c-1/0",
+      "en": "\"What do you expect?\" Peake looks tired.",
+      "ko_orig": "\"뭘 예상하고 있는 건데?\" 지친 모습으로 피크가 말합니다.",
+      "proposed": "\"뭘 기대하고 있는 건데?\" 지친 모습으로 피크가 말합니다.",
+      "alternatives": [
+        "\"뭘 바라고 있는 건데?\" 지친 모습으로 피크가 말합니다.",
+        "\"그럼 어떻게 하길 바란 거야?\" 지친 모습으로 피크가 말합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "반어적·체념적 문맥의 'What do you expect?'를 '예상'으로 옮기면 의미가 어색하므로 '기대'로 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeTired/0/22/c-1/0",
+      "en": "Peake grimaces. \"I was worried you would say that.\"",
+      "ko_orig": "피크가 얼굴을 찌푸립니다. \"자네가 그렇게 말할까 봐 걱정했어.\"",
+      "proposed": "피크가 얼굴을 찌푸립니다. \"네가 그렇게 말할까 봐 걱정했어.\"",
+      "alternatives": [
+        "피크가 얼굴을 찌푸립니다. \"네가 그렇게 말할 줄 알고 걱정했어.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 씬(PeakeTired)과 인접 씬 전체에서 피크가 슬리퍼에게 '너/네' 반말을 사용하는데 여기만 '자네'가 튀어나와 어투가 깨집니다."
+    },
+    {
+      "uid": "story:root/2/PeakeTired/0/22/c-2/0",
+      "en": "Peake nods. \"Me neither.\" They look at Eshe. \"But you see her? She knows, and she saved my life. So I'm going to say we do it.\" ",
+      "ko_orig": "피크가 고개를 끄덕입니다. \"나도 모르겠어.\" 에쉬를 바라봅니다. \"하지만 에쉬는 확신하고 있어. 그 애는 내 목숨을 구해 줬거든. 그러니까 난 실행해야 한다고 생각해.\" ",
+      "proposed": "피크가 고개를 끄덕입니다. \"나도 모르겠어.\" 에쉬를 바라봅니다. \"하지만 에쉬는 확신하고 있어. 내 목숨을 구해 줬거든. 그러니까 난 실행해야 한다고 생각해.\" ",
+      "alternatives": [
+        "피크가 고개를 끄덕입니다. \"나도 모르겠어.\" 에쉬를 바라봅니다. \"하지만 저 사람 보여? 에쉬는 확신하고 있고, 내 목숨을 구해 줬어. 그러니까 난 실행해야 한다고 생각해.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "style"
+      ],
+      "reason": "이어지는 NoToTheJob/0/2에서 피크가 에쉬를 '저 사람'으로 지칭하는 점과 비교할 때 '그 애는'이 다소 어색하고 일관성이 떨어집니다."
+    },
+    {
+      "uid": "story:root/2/PeakeOnward/4",
+      "en": "They slip away to help Eshe, leaving you alone to replay the conversation in your head. A certain kind of grim determination settling in the room. Last chance to prepare.",
+      "ko_orig": "피크는 에쉬를 도우러 갑니다. 남은 건 당신과 당신이 되새김질하고 있는 대화의 흐름뿐입니다. 모진 결의의 분위기만이 화물창 안을 메웁니다. 무엇이든 준비할 시간도 이제 그리 길게 남지 않았습니다.",
+      "proposed": "피크는 에쉬를 도우러 갑니다. 홀로 남은 당신은 머릿속으로 대화를 되짚습니다. 모진 결의가 화물창 안을 채웁니다. 준비할 마지막 기회입니다.",
+      "alternatives": [
+        "피크는 에쉬를 도우러 갑니다. 홀로 남은 당신은 방금 나눈 대화를 머릿속으로 되짚습니다. 화물창 안에 무거운 결의가 내려앉습니다. 준비할 마지막 기회입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'되새김질하고 있는 대화의 흐름뿐입니다', '결의의 분위기만이' 등 번역투·장황한 표현을 정리하고 'Last chance to prepare.'의 핵심 의미를 살렸습니다."
+    },
+    {
+      "uid": "story:root/2/NoToTheJob/0/2",
+      "en": "They look at Eshe. \"But do you see her?\" They look back at you. \"She knows how we got here, she is driving this thing forward, and she...\" They pause. \"She saved my life.\"",
+      "ko_orig": "피크가 에쉬를 바라봅니다. \"하지만 저 사람을 봐.\" 다시 당신에게 시선을 돌립니다. \"우리가 어떻게 여기까지 왔는지 아는 사람이야. 지금도 이 일을 이끌고 있고, 또...\" 그가 잠시 말을 멈춥니다. \"내 목숨을 구해 줬어.\"",
+      "proposed": "피크가 에쉬를 바라봅니다. \"하지만 저 사람을 봐.\" 다시 당신에게 시선을 돌립니다. \"우리가 어떻게 여기까지 왔는지 아는 사람이야. 지금도 이 일을 이끌고 있고, 또...\" 피크가 잠시 말을 멈춥니다. \"내 목숨을 구해 줬어.\"",
+      "alternatives": [
+        "피크가 에쉬를 바라봅니다. \"하지만 저 사람을 봐.\" 다시 당신에게 시선을 돌립니다. \"우리가 어떻게 여기까지 왔는지 아는 사람이야. 지금도 이 일을 이끌고 있고, 또...\" 피크는 잠시 말을 멈춥니다. \"내 목숨을 구해 줬어.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "원문에서 'they'로 지칭하는 피크를 다른 모든 지문처럼 '피크'로 통일했습니다. ('그가' 혼용 제거)"
+    },
+    {
+      "uid": "story:root/2/NoToTheJob/0/4",
+      "en": "\"So if your answer is no, I'm going to need you to stand back and get out of our way, because wherever she goes, that's where I'll follow.\"",
+      "ko_orig": "\"그러니까 네 대답이 만약 '아니'라면, 그냥 여기서 나가서 돌아오지 말아줘. 그녀가 어디를 가든, 나는 따라갈 거니까.\"",
+      "proposed": "\"그러니까 네 대답이 만약 '아니'라면, 뒤로 물러나서 우리 길에서 비켜 줘. 그녀가 어디를 가든, 나는 따라갈 거니까.\"",
+      "alternatives": [
+        "\"그러니까 네 대답이 '아니'라면, 뒤로 물러나서 비켜 줘. 그녀가 어디를 가든 난 따라갈 거니까.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'stand back and get out of our way'에 없는 '돌아오지 말아줘'가 덧붙여져 원문 의미가 변형되었습니다. 띄어쓰기('비켜 줘')도 함께 정리했습니다."
+    },
+    {
+      "uid": "story:root/2/NoToTheJob/0/18/c-0/0",
+      "en": "Peake smiles weakly, their eyes glistening. \"You can't ask me to do that, Sleeper. You can't.\"",
+      "ko_orig": "피크가 가냘프게 웃습니다. 작은 눈물이 피크의 눈에 맺혀 있습니다. \"그럴 수 없어, 슬리퍼. 어쩔 수 없는 거야.\"",
+      "proposed": "피크가 힘없이 웃습니다. 눈가에 눈물이 맺혀 있습니다. \"그럴 수 없어, 슬리퍼. 어쩔 수 없는 거야.\"",
+      "alternatives": [
+        "피크가 힘없이 웃습니다. 눈가에 물기가 어려 있습니다. \"그럴 수 없어, 슬리퍼. 안 되는 거야.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'smiles weakly'를 '가냘프게 웃습니다'로 옮긴 표현과 '작은 눈물이 피크의 눈에 맺혀'의 중복을 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/HelpOrNot/0/12/c-0/0",
+      "en": "Peake nods. \"OK then.\" They squeeze your shoulder. \"Onward.\"",
+      "ko_orig": "피크가 끄덕입니다. \"그래, 그럼.\" 그가 당신의 어깨에 손을 얹습니다. \"남은 건 하나뿐이네.\"",
+      "proposed": "피크가 고개를 끄덕입니다. \"좋아, 그럼.\" 피크가 당신의 어깨를 꼭 잡습니다. \"앞으로 나아가자.\"",
+      "alternatives": [
+        "피크가 끄덕입니다. \"그래, 그럼.\" 피크가 당신의 어깨를 꼭 잡습니다. \"앞으로 나아가자.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "mistranslation"
+      ],
+      "reason": "PeakeTired/0/22/c-0/0과 완전히 같은 원문('Onward.')인데 '남은 건 하나뿐이네.'로 의역되어 일관성이 깨지며, '그가' 대신 '피크가'로 지칭을 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/NoHeist/4",
+      "en": "Peake looks down, shaking their head. \"Then you are free to go.\"",
+      "ko_orig": "피크가 고개를 저으며 떨어뜨립니다. \"알겠어, 가도 돼.\"",
+      "proposed": "피크가 고개를 숙인 채 젓습니다. \"알겠어, 가도 돼.\"",
+      "alternatives": [
+        "피크가 고개를 푹 숙이며 저어 보입니다. \"알겠어, 가도 돼.\"",
+        "피크가 시선을 내리깔고 고개를 젓습니다. \"알겠어, 가도 돼.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'고개를 저으며 떨어뜨립니다'는 부자연스러운 직역이므로 자연스러운 한국어 동작 묘사로 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/NoHeist/8",
+      "en": "You leave the Briar, perhaps for the final time. Unsure what comes next.",
+      "ko_orig": "당신은 브라이어를 떠납니다. 이 다음엔 무슨 일이 일어나는 걸까요, 아니면 이게 마지막인 걸까요.",
+      "proposed": "당신은 브라이어를 떠납니다. 어쩌면 마지막일지도 모릅니다. 다음엔 무슨 일이 벌어질지 알 수 없습니다.",
+      "alternatives": [
+        "당신은 브라이어를 떠납니다. 어쩌면 이게 마지막일지도 모릅니다. 앞일은 아직 알 수 없습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문은 '어쩌면 마지막'과 '다음 일을 모름'의 두 문장인데 기존 번역은 둘 중 하나를 묻는 선택 의문문('~할까요, 아니면 ~할까요')으로 왜곡했습니다."
+    }
+  ]
+}

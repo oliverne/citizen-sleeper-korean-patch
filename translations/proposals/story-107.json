@@ -1,0 +1,197 @@
+{
+  "batch_id": "story-107",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:19:52Z",
+  "items": [
+    {
+      "uid": "story:root/2/PetrFinal/2",
+      "en": "\"You remind me of a student of mine, one who entered the program from one of the smaller colonies. They didn't have the advantages of some of the others, but they were stubborn. Stubborn as hell.\"",
+      "ko_orig": "\"자넬 보면 예전에 가르치던 학생 한 명이 떠올라. 작은 개척지에서 교육 과정에 들어온 아이였지. 다른 학생들처럼 유리한 조건을 가진 건 아니었지만 고집 하나는 대단했어. 지독할 만큼 말이야.\"",
+      "proposed": "\"널 보면 예전에 가르치던 학생 한 명이 떠올라. 작은 개척지에서 교육 과정에 들어온 아이였지. 다른 학생들처럼 유리한 조건을 가진 건 아니었지만 고집 하나는 대단했어. 지독할 만큼 말이야.\"",
+      "alternatives": [
+        "\"자넬 보면 예전에 가르치던 학생 한 명이 떠올라. 작은 개척지에서 교육 과정에 들어온 아이였지. 다른 학생들처럼 유리한 조건을 가진 건 아니었지만 고집 하나는 대단했어. 지독할 만큼 말이야.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 씬(PetrFinal)의 /0(\"넌\") 및 /12(\"네가\")와 2인칭 대명사가 혼용되어 있어 \"널\"로 통일 제안."
+    },
+    {
+      "uid": "story:root/2/PetrFinal/8",
+      "en": "\"Singers are stubborn, Sleeper. We aren't going to change easily. We won't forgive easily, or take help easily. But we'll hold strong, you can count on us for that.\"",
+      "ko_orig": "\"노래꾼들은 다 고집불통이야, 슬리퍼. 우린 쉽게 변하지 않아. 쉽게 용서할 줄도 모르고, 도움의 손길도 의아하게 쳐다보지. 하지만 우린 뭐든지 버텨낼 거야. 그거 하나만큼은 믿어도 돼.\"",
+      "proposed": "\"노래꾼들은 다 고집불통이야, 슬리퍼. 우린 쉽게 변하지 않아. 쉽게 용서할 줄도 모르고, 쉽게 도움을 받지도 않지. 하지만 우린 뭐든지 버텨낼 거야. 그거 하나만큼은 믿어도 돼.\"",
+      "alternatives": [
+        "\"노래꾼들은 다 고집불통이야, 슬리퍼. 우린 쉽게 변하지 않아. 쉽게 용서하지도 않고, 쉽게 도움을 받지도 않지. 하지만 우린 버텨 낼 거야. 그거 하나만큼은 믿어도 돼.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 \"or take help easily\"는 도움을 쉽게 받지 않는다는 뜻으로, \"의아하게 쳐다보지\"는 의역이 지나침."
+    },
+    {
+      "uid": "story:root/2/PetrFinal/12",
+      "en": "\"Tell him we will resist. If that means resisting Hearth's imperialist ambitions, so be it. If it means resisting the flux, so be it. And if it means to, as you have, help others resist those same pressures. So be it.\"",
+      "ko_orig": "\"우린 맞서 싸울 거라고 전해 줘. 불꽃의 제국주의적 야망에 맞서야 한다면 그렇게 할 거야. 흐름에 맞서야 한다면 그것도 마찬가지야. 네가 그랬던 것처럼 남들도 그런 압박을 이겨 내도록 도와야 한다면, 기꺼이 그렇게 하겠다고.\"",
+      "proposed": "\"우린 맞서 싸울 거라고 전해 줘. 엠버의 불꽃의 제국주의적 야망에 맞서야 한다면 그렇게 할 거야. 흐름에 맞서야 한다면 그것도 마찬가지야. 네가 그랬던 것처럼 남들도 그런 압박을 이겨 내도록 도와야 한다면, 기꺼이 그렇게 하겠다고.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어 기준에 따라 단독 \"Hearth\"를 \"불꽃\"이 아닌 \"엠버의 불꽃\"으로 통일."
+    },
+    {
+      "uid": "story:root/2/PetrFinal/16",
+      "en": "He turns, his step lighter, and heads off towards the center of the axis's hub.",
+      "ko_orig": "그가 돌아섭니다. 발걸음은 한결 가벼워보입니다. 허브의 중앙으로 향하는 그를 보며, 당신도 걸음을 옮깁니다.",
+      "proposed": "\"그가 돌아섭니다. 한결 가벼워 보이는 발걸음으로 축 허브의 중앙을 향해 걸어갑니다.\"",
+      "alternatives": [
+        "\"그가 돌아섭니다. 한결 가벼워진 발걸음으로 축 허브의 중앙을 향해 갑니다.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "원문에 없는 \"그를 보며, 당신도 걸음을 옮깁니다.\"가 추가되어 있으며 \"가벼워보입니다\" 띄어쓰기 오류 교정."
+    },
+    {
+      "uid": "story:root/2/PeakeNoteScene/0",
+      "en": "As you leave, you find a note pinned on the outside of the door.",
+      "ko_orig": "막 나가려는데, 문 한가운데에 메모가 붙어 있습니다.",
+      "proposed": "막 나가려는데, 문 바깥쪽에 메모가 붙어 있습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 \"on the outside of the door\"를 \"문 한가운데에\"로 오역."
+    },
+    {
+      "uid": "story:root/2/PeakeNoteScene/4",
+      "en": "You pocket the note and glance around the corridor. Looks like you are doing this.",
+      "ko_orig": "당신은 메모를 주머니에 집어놓고 통로를 한번 훑어봅니다.",
+      "proposed": "당신은 메모를 주머니에 집어넣고 통로를 한번 훑어봅니다. 아무래도 정말 해야 할 것 같습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "\"집어놓고\"는 \"집어넣고\"의 오탈자이며, 원문 \"Looks like you are doing this.\" 문장이 누락되어 복원."
+    },
+    {
+      "uid": "story:root/2/PeakeNoteScene/6",
+      "en": "Time to make a plan.",
+      "ko_orig": "계획을 짜러 가볼까요.",
+      "proposed": "계획을 세울 시간입니다.",
+      "alternatives": [
+        "계획을 세울 때입니다.",
+        "이제 계획을 짜 봅시다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style"
+      ],
+      "reason": "\"Time to make a plan.\"의 건조한 2인칭 SF 나레이션 톤에 맞춰 수정."
+    },
+    {
+      "uid": "story:root/2/PeakeFluxData/0/2",
+      "en": "You look at the tiny drive. A casket of dark secrets.",
+      "ko_orig": "당신은 그 작은 드라이브를 바라봅니다. 암울한 비밀이 담겨 있는 그 자그마한 걸요.",
+      "proposed": "당신은 그 작은 드라이브를 바라봅니다. 어두운 비밀을 담은 작은 상자 같습니다.",
+      "alternatives": [
+        "당신은 그 작은 드라이브를 바라봅니다. 어두운 비밀이 담긴 작은 함 같습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "\"암울한 비밀이 담겨 있는 그 자그마한 걸요.\"는 어색한 어투이며 \"A casket of dark secrets.\"의 시적 뉘앙스를 살려 윤문."
+    },
+    {
+      "uid": "story:root/2/PeakeShadow/0/10",
+      "en": "\"You must keep looking.\"",
+      "ko_orig": "\"계속 시도해봐야 해.\"",
+      "proposed": "\"계속 찾아봐야 해.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 \"keep looking\"에 맞춰 \"시도해봐야\"보다 \"찾아봐야\"가 더 정확함."
+    },
+    {
+      "uid": "story:root/2/HelpPeake/0/0",
+      "en": "Peake closes their hand around the drive. \"We need help Sleeper. This is about everyone on this station.\" They sigh. \"We have to set up a meeting. To tell someone who can do something about all this.\"",
+      "ko_orig": "피크가 드라이브를 꽉 쥡니다. \"그래, 하지만 도움이 필요해. 이건 이 정거장의 모두가 관련된 문제야.\" 피크가 한숨을 쉽니다. \"이 일에 뭔가 조치를 취할 수 있는 사람을 불러서, 함께 이야기를 해봐야 해.\"",
+      "proposed": "피크가 드라이브를 꽉 쥡니다. \"도움이 필요해, 슬리퍼. 이건 이 정거장의 모두가 관련된 문제야.\" 피크가 한숨을 쉽니다. \"이 일에 뭔가 조치를 취할 수 있는 사람을 불러서, 함께 이야기를 해봐야 해.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문에 없는 \"그래, 하지만\"이 추가되고 호칭 \"슬리퍼\"가 누락되어 원문에 맞게 교정."
+    },
+    {
+      "uid": "story:root/2/HelpPeake/0/20/c-0/0",
+      "en": "\"Perhaps.\" Peake pauses. \"Maybe the flotilla will have a better chance of survival if they have the data. But what about the Eye, will they protect it?\"",
+      "ko_orig": "\"아마도.\" 피크가 생각해봅니다. \"이 데이터가 있다면, 난민선단이 살아남는 데에 어떤 식으로든 도움이 되겠지. 하지만 눈은 어쩌고? 그들이 과연 눈을 지키려고 할까?\"",
+      "proposed": "\"아마도.\" 피크가 생각해 봅니다. \"이 데이터가 있다면, 난민선단이 살아남는 데에 어떤 식으로든 도움이 되겠지. 하지만 엘린의 눈은 어쩌고? 그들이 과연 엘린의 눈을 지키려고 할까?\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어 기준에 따라 단독 \"the Eye\"를 \"눈\"이 아닌 \"엘린의 눈\"으로 통일."
+    },
+    {
+      "uid": "story:root/2/PeakeConcern/0/0",
+      "en": "They look away. \"Another flux event is coming, I'm sure of it, and I'm not sure... I'm not sure we can survive without help.\"",
+      "ko_orig": "피크가 시선을 돌립니다. \"흐름이 다시 찾아오고 있어. 확실해. 그리고… 누구의 도움도 받지 않고는 우리가 과연 살아남을 수 있을지는 조금도 확실하지 않고.\"",
+      "proposed": "피크가 시선을 돌립니다. \"흐름이 다시 찾아오고 있어. 확실해. 그리고... 도움 없이는 우리가 살아남을 수 있을지 확신할 수 없어.\"",
+      "alternatives": [
+        "피크가 시선을 돌립니다. \"흐름이 다시 찾아오고 있어. 확실해. 그리고... 누구의 도움도 없이는 우리가 살아남을 수 있을지... 확신이 서지 않아.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "비표준 말줄임표(…)를 ASCII(...)로 통일하고 어색한 문말 표현을 자연스럽게 윤문."
+    },
+    {
+      "uid": "story:root/2/PeakeConcern/0/4",
+      "en": "\"You know Sol, you know Helene, they trust you. To them I'm just another spacer, but you are a part of this place.\"",
+      "ko_orig": "\"너는 솔도, 헬렌도 알고, 둘 모두 너를 믿어. 그 둘 모두에게 나는 그냥 다른 일개 스페이서일 뿐이야. 하지만 넌 여기, 눈의 일부니까.\"",
+      "proposed": "\"너는 솔도, 헬렌도 알고, 둘 모두 너를 믿어. 그 둘에게 나는 그저 일개 스페이서일 뿐이야. 하지만 넌 여기, 엘린의 눈의 일부니까.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "awkward"
+      ],
+      "reason": "확정 용어 기준에 따라 \"눈\"을 \"엘린의 눈\"으로 통일하고, 중복 표현(\"다른 일개\")을 정리."
+    },
+    {
+      "uid": "story:root/2/ThanksThanksPeake/2",
+      "en": "They step back, looking thin and pale in the harsh station light. \"Come talk to me once it's done.\" And they slip away into the Eye.",
+      "ko_orig": "피크가 물러납니다. 정거장의 불빛 아래 모습이, 어쩐지 더 창백하고 가냘퍼보입니다. \"끝나면 얘기해줘.\" 그리고 피크는 사라집니다.",
+      "proposed": "피크가 물러납니다. 거친 정거장 불빛 아래 모습이 유독 창백하고 가냘퍼 보입니다. \"끝나면 얘기해 줘.\" 그리고 피크는 엘린의 눈 속으로 모습을 감춥니다.",
+      "alternatives": [
+        "피크가 물러납니다. 거친 정거장 불빛 아래 유독 야위고 창백해 보입니다. \"끝나면 얘기해 줘.\" 그리고 피크는 엘린의 눈 속으로 사라집니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "원문 \"into the Eye\" 누락 보완 및 확정 용어(\"엘린의 눈\") 적용, \"가냘퍼보입니다\" 띄어쓰기 교정."
+    }
+  ]
+}

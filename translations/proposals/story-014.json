@@ -1,0 +1,90 @@
+{
+  "batch_id": "story-014",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:15:04Z",
+  "items": [
+    {
+      "uid": "story:root/2/Memories/10",
+      "en": "The sadness of remaining forever unknown, even to yourself.",
+      "ko_orig": "자기 자신에게조차 영영 알려지지 않을 무언가가 남아 있다는 슬픔입니다.",
+      "proposed": "자기 자신에게조차 영영 알 수 없는 존재로 남는다는 슬픔입니다.",
+      "alternatives": [
+        "자기 자신에게조차 영영 낯선 존재로 남는다는 슬픔입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'remaining forever unknown, even to yourself'는 '당신' 자신이 자기 자신에게조차 알려지지 않은 채 남는다는 의미인데, 기존 번역은 '무언가가 남아 있다'로 주체가 어긋나 있습니다."
+    },
+    {
+      "uid": "story:root/2/Another/4",
+      "en": "You do remember one, however, an Extractor who you ended up on an asteroid extraction detail with. Like most sleepers, they had a few nascent memories left behind from the person they were 'emulated' from.",
+      "ko_orig": "하지만 한 슬리퍼는 기억납니다. 당신과 함께 소행성 자원 추출 작업에 투입됐던 추출자였습니다. 다른 슬리퍼들처럼 그에게도 원본 인간의 의식을 '모사'하는 과정에서 남은 희미한 기억이 조금 있었습니다.",
+      "proposed": "하지만 한 슬리퍼는 기억납니다. 당신과 함께 소행성 자원 추출 작업에 투입됐던 채굴공이었습니다. 다른 슬리퍼들처럼 그에게도 원본 인간의 의식을 '모사'하는 과정에서 남은 희미한 기억이 조금 있었습니다.",
+      "alternatives": [
+        "하지만 한 슬리퍼는 기억납니다. 당신과 함께 소행성 채굴 작업에 투입됐던 채굴공이었습니다. 다른 슬리퍼들처럼 그에게도 원본 인간의 의식을 '모사'하는 과정에서 남은 희미한 기억이 조금 있었습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집 기준에 따라 'Extractor'는 '추출자'가 아니라 '채굴공'으로 통일해야 합니다."
+    },
+    {
+      "uid": "story:root/2/EmphistheTeller/0/4",
+      "en": "He points to a pattern of larger circles on his shoulder. \"They drill in and anchor it here, then all the way down the arm,\" he taps each scar on the way. \"It maps mechanical movements to the suit exactly, a one to one mechanical replication. You swing your arm, a two-ton arm swings too.\"",
+      "ko_orig": "그가 어깨 부분, 좀 더 큰 원형의 자국을 가리킵니다. \"여길 파고 심어넣어, 그리고 팔 아래로 쭉 내려가지.\" 그가 팔뚝 아래로 나 있는 흉터들을 하나씩 짚어보입니다. \"이걸 심은 사람이 하는 행동을, 슈트에 그대로 전달해주는 거야. 네가 팔을 휘두르면, 2톤은 족히 넘는 슈트의 팔 부분도 동시에 똑같이 움직이는 식으로.\"",
+      "proposed": "그가 어깨 부분, 좀 더 큰 원형의 자국을 가리킵니다. \"여길 파고 심어 넣어, 그리고 팔 아래로 쭉 내려가지.\" 그가 팔뚝 아래로 나 있는 흉터들을 하나씩 짚어 보입니다. \"이걸 심은 사람이 하는 행동을 슈트에 그대로 전달해 주는 거야. 네가 팔을 휘두르면 2톤은 족히 넘는 슈트의 팔 부분도 동시에 똑같이 움직이는 식으로.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'심어넣어', '짚어보입니다', '전달해주는'의 띄어쓰기를 교정하고 불필요한 쉼표를 정리해 대사를 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/EmphistheTeller/0/8",
+      "en": "\"But the bonesuits weren't good. The rate of failures was high, and failures meant arms torn off, anchors torn out, broken bones. Bad stuff. So after a while Conway discontinued them, 'No longer competitive,' they said.\" He checks the broth, turning down the heat and adding the mushrooms.",
+      "ko_orig": "\"하지만 본슈트엔 문제가 있었어. 고장이 너무 잦았으니까. 단순히 고장으로 끝나지 않았어. 그 신체 고정식 제어기와 함께, 뼈가 부러지고 팔이 찢겨나갔지. 졸작이지. 그래서 콘웨이는 얼마 안 있다가 생산을 중단했어. '경쟁력이 없다'고 말하면서.\" 그가 냄비 뚜껑을 열어보고는, 불을 줄이고 버섯을 넣습니다.",
+      "proposed": "\"하지만 본슈트엔 문제가 있었어. 고장이 너무 잦았으니까. 단순히 고장으로 끝나지 않았지. 팔이 찢겨 나가고 고정 장치가 뜯겨 나가고 뼈가 부러졌어. 엉망이었지. 그래서 콘웨이는 얼마 안 있다가 생산을 중단했어. '경쟁력이 없다'고 말하면서.\" 그가 냄비 뚜껑을 열어 보고는 불을 줄이고 버섯을 넣습니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'anchors torn out'은 고정 장치가 몸에서 뜯겨 나갔다는 뜻인데, 기존 번역은 '그 신체 고정식 제어기와 함께'로 옮겨 의미가 흐려졌습니다. 또한 '졸작이지'보다 'Bad stuff'의 어감에 맞는 표현으로 다듬고 띄어쓰기를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/BrothTime/2",
+      "en": "You drink the broth slowly, chewing the Matsutake and thinking. Emphis busies himself with cleaning the pans and the bowl, sealing the kelp back up for another day.",
+      "ko_orig": "당신은 천천히 국을 마십니다. 버섯을 씹으면서, 생각하면서요. 엠피스는 요리 도구들을 씻고 정리하면서, 남은 켈프들을 잘 보관하느라 분주하고요.",
+      "proposed": "당신은 천천히 국물을 마십니다. 송이버섯을 씹으며 상념에 잠깁니다. 엠피스는 냄비와 그릇을 씻어 정리하고, 남은 다시마를 다음에 쓰려고 잘 밀봉해 둡니다.",
+      "alternatives": [
+        "당신은 천천히 국을 마십니다. 송이버섯을 씹으며 생각에 잠깁니다. 엠피스는 요리 도구들을 씻어 정리하고, 남은 다시마를 다음에 쓰려고 잘 밀봉해 둡니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "terminology",
+        "style"
+      ],
+      "reason": "앞선 씬(EmphisScene4, MakingDashi)에서 'kelp'를 '다시마'로 번역했으나 여기만 '켈프들'로 혼용되었습니다. 아울러 서술문 어투가 '~고요'로 흔들리는 부분을 자연스럽게 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/EthanScene0/0/18",
+      "en": "Stay Still.",
+      "ko_orig": "멈춰섭니다.",
+      "proposed": "멈춰 섭니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'멈춰 섭니다'는 띄어 쓰는 것이 맞춤법에 맞습니다."
+    }
+  ]
+}

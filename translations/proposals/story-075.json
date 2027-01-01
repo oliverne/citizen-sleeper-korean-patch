@@ -1,0 +1,261 @@
+{
+  "batch_id": "story-075",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:18:41Z",
+  "items": [
+    {
+      "uid": "story:root/2/RikoPuzzle/0/0",
+      "en": "Riko looks at you directly, and you suddenly realize how much she is enjoying this. \"So here is our puzzle, Sleeper. Spores from the groves won't grow in the lab.\"",
+      "ko_orig": "리코가 당신을 빤히 봅니다. 당신은 그녀가 이 연구를 얼마나 즐기고 있는지 문득 느낍니다. \"이게 우리가 풀어야 할 퍼즐이죠, 슬리퍼. 포자는 연구실에서는 자라지 않아요.\"",
+      "proposed": "리코가 당신을 빤히 봅니다. 당신은 그녀가 이 연구를 얼마나 즐기고 있는지 문득 느낍니다. \"이게 우리가 풀어야 할 퍼즐이죠, 슬리퍼. 숲의 포자는 연구실에서는 자라지 않아요.\"",
+      "alternatives": [
+        "리코가 당신을 빤히 봅니다. 당신은 그녀가 이 연구를 얼마나 즐기고 있는지 문득 느낍니다. \"이게 우리가 풀어야 할 퍼즐이죠, 슬리퍼. 숲에서 나온 포자는 연구실에서는 자라지 않아요.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "원문의 'from the groves'가 누락되어 있습니다. 확정 용어('Grove' -> '숲')를 반영해 '숲의 포자는'으로 보완했습니다."
+    },
+    {
+      "uid": "story:root/2/RikoPuzzle/0/16/c-0/0",
+      "en": "\"Look, I'm guessing, an educated guess, this is, that the closer these spores are to the groves the better they will germinate. ",
+      "ko_orig": "\"짐작이긴 하지만, 그래도 근거가 있는 추측이에요. 포자들이 배양실에 가까울수록 더 잘 자라는 것 같거든요. ",
+      "proposed": "\"짐작이긴 하지만, 그래도 근거가 있는 추측이에요. 포자들이 숲에 가까울수록 더 잘 발아하는 것 같거든요. ",
+      "alternatives": [
+        "\"짐작이긴 하지만, 그래도 근거가 있는 추측이에요. 포자들이 숲에 가까울수록 더 잘 발아하는 것 같거든요. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "원문 'the groves'가 '배양실'로 오역되었습니다. 확정 용어('Grove' -> '숲')와 'germinate'(발아하다)로 교정하고 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/RikoPuzzle/0/16/c-1/0",
+      "en": "Riko looks impressed. \"Well, well, an eager mycologist! I'd never have guessed. I assume you set yourself up in the Aviary? I've been eyeing that place up for its proximity to the groves.\" ",
+      "ko_orig": "리코가 감명받은 듯 보입니다. \"음, 음. 그럴 줄은 상상도 못했는데, 열정적인 균류학자로군요! 아마도 새장이겠죠? 배양실과 가장 비슷한 장소로 거기를 눈여겨보고 있었거든요.\" ",
+      "proposed": "리코가 감명받은 듯 보입니다. \"음, 음. 그럴 줄은 상상도 못했는데, 열정적인 균류학자로군요! 새장에 자리를 잡았겠죠? 숲과 가까워서 거기를 눈여겨보고 있었거든요.\" ",
+      "alternatives": [
+        "리코가 감명받은 듯 보입니다. \"음, 음. 그럴 줄은 상상도 못했는데, 열정적인 균류학자로군요! 아마도 새장이겠죠? 숲과 가까워서 거기를 눈여겨보고 있었거든요.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "원문 'for its proximity to the groves'가 '배양실과 가장 비슷한 장소로'로 심각하게 오역되었습니다. 확정 용어('숲')를 반영해 교정하고 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/HappyRiko/0",
+      "en": "\"Bring me whatever grows, not just Matsutake. There's more than a couple of variants in there, so I'll need plenty of samples.\" She plucks a Matsutake cap from the tray.",
+      "ko_orig": "\"송이버섯뿐 아니라, 다른 것들을 가져와도 좋아요. 버섯의 종류도 다양하니, 샘플도 많을 수록 좋죠.\" 그녀가 트레이에서 송이버섯을 뽑아냅니다.",
+      "proposed": "\"송이버섯뿐 아니라 자라는 건 뭐든 가져와요. 버섯의 종류도 다양하니, 샘플도 많을수록 좋죠.\" 그녀가 트레이에서 송이버섯 갓을 집어 듭니다.",
+      "alternatives": [
+        "\"송이버섯뿐 아니라, 다른 것들을 가져와도 좋아요. 버섯의 종류도 다양하니, 샘플도 많을수록 좋죠.\" 그녀가 트레이에서 송이버섯 갓을 뽑아냅니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "'많을 수록'은 '많을수록'이 맞는 띄어쓰기이며, 원문의 'whatever grows'와 'Matsutake cap'(송이버섯 갓)의 의미를 보완했습니다."
+    },
+    {
+      "uid": "story:root/2/RikoScene3/0/8",
+      "en": "\"At the time, Erlin was trying to stabilize the union and establish control over the Eye in the wake of Solheim's collapse. It was chaos, competing factions, failing systems, so many dead and injured from the riots. That was his priority.\"",
+      "ko_orig": "\"그때, 엘린은 솔하임 붕괴의 여파로부터 주도권을 되찾고 연합을 안정시키기 위해 노력하고 있었죠. 완전히 혼돈이었어요. 세력들은 서로 다투고, 시스템은 엉망이 되고, 폭동에서 부상자와 사망자가 속출했죠. 이걸 해결하는 게 그의 일순위였어요.\"",
+      "proposed": "\"그때, 엘린은 솔하임 붕괴의 여파 속에서 연합을 안정시키고 엘린의 눈을 장악하려고 애쓰고 있었죠. 완전히 혼돈이었어요. 세력들은 서로 다투고, 시스템은 엉망이 되고, 폭동에서 부상자와 사망자가 속출했죠. 이걸 해결하는 게 그의 일순위였어요.\"",
+      "alternatives": [
+        "\"그때, 엘린은 솔하임 붕괴의 여파 속에서 연합을 안정시키고 엘린의 눈의 통제권을 잡으려 애쓰고 있었죠. 완전히 혼돈이었어요. 세력들은 서로 다투고, 시스템은 엉망이 되고, 폭동에서 부상자와 사망자가 속출했죠. 이걸 해결하는 게 그의 일순위였어요.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "원문 'establish control over the Eye'의 고유명사 'the Eye'가 누락되었습니다. 확정 용어('엘린의 눈')를 반영해 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/RikoScene3/0/22/c-0/0",
+      "en": "\"Erlin was interested in people, not plants. He was a pragmatist, and for good reason.\"",
+      "ko_orig": "\"엘린의 관심사는 풀때기가 아니라, 사람이었으니까요. 그는 실용주의자였어요. 좋은 의미로요.\"",
+      "proposed": "\"엘린의 관심사는 식물이 아니라 사람이었으니까요. 그는 실용주의자였고, 그럴 만한 이유가 있었죠.\"",
+      "alternatives": [
+        "\"엘린의 관심사는 풀때기가 아니라 사람이었으니까요. 그는 실용주의자였고, 그럴 만한 이유가 있었죠.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'for good reason'은 '좋은 의미로요'가 아니라 '그럴 만한 이유가 있었죠'라는 뜻입니다."
+    },
+    {
+      "uid": "story:root/2/RikoTunnel/0/4",
+      "en": "\"What we found was a disaster, nothing like what you see here.\"",
+      "ko_orig": "\"우리가 본 것은 재앙이었어요. 지금 당신이 보고 있는 모습은 그때 없었죠.\"",
+      "proposed": "\"우리가 마주한 건 재앙이었어요. 지금 보이는 모습과는 전혀 달랐죠.\"",
+      "alternatives": [
+        "\"우리가 본 것은 재앙이었어요. 지금 보이는 모습과는 전혀 달랐죠.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'지금 당신이 보고 있는 모습은 그때 없었죠'보다 원문 'nothing like what you see here'에 가깝고 자연스러운 문장으로 윤문했습니다."
+    },
+    {
+      "uid": "story:root/2/RikoTunnel/0/6",
+      "en": "\"Half of the Greenway was leaking oxygen into space, the plants flash frozen. The other half was a swamp of mulch, as decaying matter clogged every system. We worked hard, we lost good people, we cleaned up and closed up, but it was never going to be enough.\"",
+      "ko_orig": "\"그린웨이의 절반에서는 산소가 우주로 누출되고 있었고, 식물들은 꽁꽁 얼어붙어 있었죠. 다른 절반에서는 썩은 멀치가 늪처럼 모든 시스템들의 작동을 막고 있었죠. 우린 죽어라 일했어요. 좋은 사람들을 잃었고, 치우고, 또 수리해도, 영영 충분하지 않을 것만 같았죠.\"",
+      "proposed": "\"그린웨이의 절반에서는 산소가 우주로 누출되고 있었고, 식물들은 꽁꽁 얼어붙어 있었죠. 다른 절반에서는 썩은 덮개층이 늪처럼 모든 시스템의 작동을 막고 있었어요. 우린 죽어라 일했어요. 좋은 사람들을 잃었고, 치우고, 또 수리해도 영영 충분하지 않을 것만 같았죠.\"",
+      "alternatives": [
+        "\"그린웨이의 절반에서는 산소가 우주로 누출되고 있었고, 식물들은 꽁꽁 얼어붙어 있었죠. 다른 절반에서는 썩은 멀치가 늪처럼 모든 시스템의 작동을 막고 있었어요. 우린 죽어라 일했어요. 좋은 사람들을 잃었고, 치우고, 또 수리해도 영영 충분하지 않을 것만 같았죠.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "style"
+      ],
+      "reason": "RikoHasATheory/2의 '덮개층'(mulch)과 표기를 통일하고, 중복 복수('시스템들의')와 '있었죠' 반복을 정리했습니다."
+    },
+    {
+      "uid": "story:root/2/RikoTunnel/0/8",
+      "en": "\"After many, many cycles, we all knew this place was doomed, but we kept on working, talking less and less, because we couldn't face it. We all developed a death wish: if the Greenway was going to die, so would we.\"",
+      "ko_orig": "\"사이클이 많이, 또 많이 흐르고 난 다음에야, 우리는 이곳이 완전히 무너졌다는 걸 인정했어요. 하지만 우린 계속 일했죠. 대화는 점점 사라져갔고요. 도저히 인정할 수 없었으니까요. 하지만 우린 다 죽음만을 상상했어요. 그린웨이의 죽음, 그리고 우리의 죽음.\"",
+      "proposed": "\"사이클이 많이, 또 많이 흐르고 난 뒤, 우리는 이곳이 가망 없다는 걸 다들 알았어요. 하지만 계속 일했죠. 대화는 점점 사라져 갔고요. 도저히 현실을 마주할 수 없었으니까요. 우린 다들 죽음을 바랐어요. 그린웨이가 죽는다면, 우리도 함께 죽겠다고요.\"",
+      "alternatives": [
+        "\"사이클이 많이, 또 많이 흐르고 난 다음에야 우리는 이곳이 가망 없다는 걸 다들 알았어요. 하지만 계속 일했죠. 대화는 점점 사라져 갔고요. 도저히 인정할 수 없었으니까요. 우린 다들 죽음을 바랐어요. 그린웨이가 죽는다면, 우리도 함께 죽겠다고요.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "원문과 달리 기존 번역은 '인정했어요' 직후 '도저히 인정할 수 없었으니까요'라고 되어 모순됩니다. 'knew'(알았다) / 'face it'(마주하다)으로 정리하고 '사라져 갔고요' 띄어쓰기를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/RikoTunnel/0/22/c-1/0",
+      "en": "\"It did not,\" Riko smiles. ",
+      "ko_orig": "\"그랬죠.\" 리코가 미소를 짓습니다. ",
+      "proposed": "\"죽지 않았죠.\" 리코가 미소를 짓습니다. ",
+      "alternatives": [
+        "\"그러게요.\" 리코가 미소를 짓습니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "직전 대사 '하지만 죽지 않았어요...'에 대한 응답 'It did not'를 '그랬죠'로 옮겨 부정의 동의가 모호합니다. '죽지 않았죠.'로 명확히 하고 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/TheChange/0/20/c-0/0",
+      "en": "\"I imagine they were delicious, nutritious, almost uniquely so,\" she muses, \"after all, they were designed for you.\"",
+      "ko_orig": "\"맛있었겠죠, 영양가도 풍부하고요. 여기선 드물게요.\" 그녀의 목소리가 조금 벅차오릅니다. \"알고 보니, 그것들은 당신을 위해 자라난 거였어요.\"",
+      "proposed": "\"맛있고 영양가도 풍부했겠죠. 유례가 없을 정도로요.\" 그녀의 목소리가 조금 벅차오릅니다. \"알고 보니, 그것들은 당신을 위해 설계된 거였어요.\"",
+      "alternatives": [
+        "\"맛있고 영양가도 풍부했겠죠. 거의 유례가 없을 정도로요.\" 그녀의 목소리가 조금 벅차오릅니다. \"알고 보니, 그것들은 당신을 위해 자라난 거였어요.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'almost uniquely so'는 '여기선 드물게요'가 아니라 맛있고 영양가 풍부한 정도가 유례없다는 뜻입니다. 'designed for you'도 생태계의 의식 떡밥에 맞춰 '설계된'으로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/RikoExplainsTheClubheads/0/0",
+      "en": "Riko has a mischievous look. \"At first I thought it was the location they were grown in that made the mushrooms from the aviary, from the labs, or from the grove different to each other. But what I have come to understand is that it is the person growing them.\"",
+      "ko_orig": "리코가 짓궂은 표정을 짓습니다. \"처음에는 새 사육장이나 연구실, 숲에서 자란 버섯들이 서로 다른 이유가 재배 장소 때문인 줄 알았어요. 그런데 알고 보니 중요한 건 어디서 기르느냐가 아니라 누가 기르느냐였죠.\"",
+      "proposed": "리코가 짓궂은 표정을 짓습니다. \"처음에는 새장이나 연구실, 숲에서 자란 버섯들이 서로 다른 이유가 재배 장소 때문인 줄 알았어요. 그런데 알고 보니 중요한 건 어디서 기르느냐가 아니라 누가 기르느냐였죠.\"",
+      "alternatives": [
+        "리코가 짓궂은 표정을 짓습니다. \"처음에는 새장이나 연구실, 숲에서 자란 버섯들이 서로 다른 이유가 재배 장소 때문인 줄 알았어요. 그런데 알고 보니 중요한 건 어디서 기르느냐가 아니라 누가 기르느냐였죠.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "같은 퀘스트 라인의 다른 씬(RikoPuzzle, ForwardPlanning)에서는 'Aviary'를 '새장'으로 통일하고 있으나 여기만 '새 사육장'으로 되어 있어 일관성을 맞췄습니다."
+    },
+    {
+      "uid": "story:root/2/RikoExplainsTheClubheads/0/6",
+      "en": "\"Back when the tide turned, when the Greenway started to recover, we all felt something. A response. It was as if this place was not just alive, as a forest is alive, but alive in other ways: communicative, responsive. We shrugged it off at the time, but now I understand why.\"",
+      "ko_orig": "\"흐름이 바뀌었을 때, 그러니까 그린웨이가 복구되기 시작했을 때, 우리 모두는 무언가를 느꼈었어요. 응답. 숲이 살아있다고 말하는 그런 단순한 개념이 아니라, 이 장소는 무언가... 우리에게 반응하고, 우리와 대화하는 존재라는걸요. 우린 모두 어깨를 으쓱거리고 그걸 무시했죠. 하지만 이제는 그 이유를 알아요.\"",
+      "proposed": "\"흐름이 바뀌었을 때, 그러니까 그린웨이가 회복되기 시작했을 때, 우리 모두 무언가를 느꼈어요. 응답이었죠. 숲이 살아 있다고 말하는 그런 단순한 개념이 아니라, 이곳은 무언가... 우리에게 반응하고 대화하는 존재라는 걸요. 그때는 다들 대수롭지 않게 넘겼지만, 이제는 그 이유를 알아요.\"",
+      "alternatives": [
+        "\"흐름이 바뀌었을 때, 그러니까 그린웨이가 복구되기 시작했을 때, 우리 모두는 무언가를 느꼈었어요. 응답. 숲이 살아 있다고 말하는 그런 단순한 개념이 아니라, 이 장소는 무언가... 우리에게 반응하고, 우리와 대화하는 존재라는 걸요. 우린 모두 어깨를 으쓱거리고 그걸 무시했죠. 하지만 이제는 그 이유를 알아요.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "띄어쓰기 오류('살아있다고' -> '살아 있다고', '존재라는걸요' -> '존재라는 걸요')를 교정하고 'shrugged it off' 등 직역투를 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/RikoExplainsTheClubheads/0/22/c-1/0",
+      "en": "\"That is what I wish to know too. What being is in control here?\" ",
+      "ko_orig": "\"나도 그게 알고 싶어요. 대체 여기 무엇이 있는 걸까요?\" ",
+      "proposed": "\"저도 그게 알고 싶어요. 대체 어떤 존재가 이곳을 통제하고 있는 걸까요?\" ",
+      "alternatives": [
+        "\"나도 그게 알고 싶어요. 대체 어떤 존재가 여기를 통제하고 있는 걸까요?\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'What being is in control here?'의 'in control'(통제/지배하고 있는) 의미가 '무엇이 있는 걸까요'로 약화되어 보완했습니다. 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/ForwardPlanning/0/14/c-0/0",
+      "en": "Riko can barely contain her excitement. \"I should like to see those, please bring me some next time you are here.\"",
+      "ko_orig": "리코가 보일듯 말듯 기뻐합니다. \"한번 보고 싶군요. 다음에 내게 올 때 들고 와줘요.\"",
+      "proposed": "리코가 흥분을 감추지 못합니다. \"한번 보고 싶군요. 다음에 올 때 꼭 들고 와 줘요.\"",
+      "alternatives": [
+        "리코가 흥분을 감추지 못합니다. \"한번 보고 싶군요. 다음에 내게 올 때 들고 와 줘요.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'can barely contain her excitement'가 정반대 뉘앙스인 '보일듯 말듯 기뻐합니다'로 오역되었습니다. '와줘요' 띄어쓰기('와 줘요')도 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/RikoHasATheory/4",
+      "en": "\"Of course, as a botanist, I saw this as part of the natural processes of this ecosystem, even if the timescales seemed absurdly short. But what I am wondering is if that antidote was a gift.\" Riko meets your eyes. \"Perhaps if you are patient you will receive your gift too, Sleeper.\"",
+      "ko_orig": "\"물론 식물학자로서, 그 시간이 터무니없이 짧긴 했지만, 어쨌든 생태계의 자연적인 현상이라고 생각은 해요. 하지만 지금 내가 생각하고 있는 건, 그 해독제는 선물이 아니었을까 하는 거예요.\" 리코가 당신을 바라봅니다. \"끈기가 있다면, 당신도 선물을 받을지 모르죠.\"",
+      "proposed": "\"물론 식물학자로서, 그 시간이 터무니없이 짧긴 했지만 어쨌든 생태계의 자연적인 현상이라고 여겼죠. 하지만 지금 제가 생각하는 건, 그 해독제가 선물이 아니었을까 하는 거예요.\" 리코가 당신을 바라봅니다. \"끈기가 있다면, 당신도 선물을 받을지 모르죠, 슬리퍼.\"",
+      "alternatives": [
+        "\"물론 식물학자로서, 그 시간이 터무니없이 짧긴 했지만 어쨌든 생태계의 자연적인 현상이라고 생각했죠. 하지만 지금 내가 생각하는 건, 그 해독제가 선물이 아니었을까 하는 거예요.\" 리코가 당신을 바라봅니다. \"끈기가 있다면, 당신도 선물을 받을지 모르죠, 슬리퍼.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "원문 과거시제('I saw this')를 살리고, 마지막 호칭 'Sleeper'('슬리퍼') 누락을 복원했습니다."
+    },
+    {
+      "uid": "story:root/2/RikoHasATheory/8",
+      "en": "After a while you stand and leave, with a quiet nod to Riko, leaving her to her memories.",
+      "ko_orig": "잠시 뒤에 당신은 리코에게 가만히 고개를 끄덕여 보입니다. 기억들을 회상하고 있는 리코를 뒤로 하고 당신은 떠납니다.",
+      "proposed": "잠시 뒤에 당신은 리코에게 가만히 고개를 끄덕여 보입니다. 기억에 잠긴 리코를 뒤로하고 당신은 떠납니다.",
+      "alternatives": [
+        "잠시 뒤에 당신은 리코에게 가만히 고개를 끄덕여 보입니다. 기억을 회상하고 있는 리코를 뒤로하고 당신은 떠납니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "'기억들을 회상하고'의 중복 의미를 '기억에 잠긴'으로 간결하게 다듬고 '뒤로 하고'를 '뒤로하고'로 띄어쓰기 교정했습니다."
+    }
+  ]
+}

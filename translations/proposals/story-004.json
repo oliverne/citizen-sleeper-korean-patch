@@ -1,0 +1,105 @@
+{
+  "batch_id": "story-004",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:14:17Z",
+  "items": [
+    {
+      "uid": "story:root/2/DragosThanks/0/0",
+      "en": "\"I should thank you. This place was on its last legs when you turned up, and now look at this.\" The ship descends slowly, its interior visible through multiple hull breaches. You struggle to gather the same enthusiasm as Dragos for this monstrous craft, you can't help but think of what became of its crew.",
+      "ko_orig": "\"자네에게 고맙다는 말을 해야겠군. 자네가 처음 왔을 때만 해도 고철장은 곧 문을 닫을 판이었는데. 이젠 저걸 보게.\" 선체가 천천히 내려오고, 여러 군데 찢어진 외판 틈으로 내부가 보입니다. 당신은 드라고스만큼 기뻐할 수 없습니다. 저 거대한 배에 타고 있던 선원들이 어떻게 됐을지 자꾸 생각나기 때문입니다.",
+      "proposed": "\"자네에게 고맙다는 말을 해야겠군. 자네가 처음 왔을 때만 해도 처리장은 곧 문을 닫을 판이었는데. 이젠 저걸 보게.\" 선체가 천천히 내려오고, 여러 군데 찢어진 외판 틈으로 내부가 보입니다. 당신은 드라고스만큼 기뻐할 수 없습니다. 저 거대한 배에 타고 있던 선원들이 어떻게 됐을지 자꾸 생각나기 때문입니다.",
+      "alternatives": [
+        "\"자네에게 고맙다는 말을 해야겠군. 자네가 처음 왔을 때만 해도 이곳은 곧 문을 닫을 판이었는데. 이젠 저걸 보게.\" 선체가 천천히 내려오고, 여러 군데 찢어진 외판 틈으로 내부가 보입니다. 당신은 드라고스만큼 기뻐할 수 없습니다. 저 거대한 배에 타고 있던 선원들이 어떻게 됐을지 자꾸 생각나기 때문입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 씬 배치에서 'yard'가 모두 '처리장'으로 통일되어 있으므로 '고철장'을 '처리장'으로 맞추어 일관성을 유지하는 편이 좋습니다."
+    },
+    {
+      "uid": "story:root/2/DragosThanks/0/14/c-1/0",
+      "en": "\"Believe it or not, I managed to convince our salvager friends to give it to me on credit,\" He glances at you. ",
+      "ko_orig": "\"믿든 말든, 나는 우리 인양꾼 친구들이 내게 이걸 외상으로 주도록 설득하는 데 성공했네.\" 그가 당신을 바라봅니다. ",
+      "proposed": "\"믿든 말든, 우리 인양꾼 친구들을 설득해서 이걸 외상으로 받아냈네.\" 그가 당신을 바라봅니다. ",
+      "alternatives": [
+        "\"믿든 말든, 우리 인양꾼 친구들을 설득해서 이걸 외상으로 넘겨받았네.\" 그가 당신을 바라봅니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'convince ~ to ~'를 직역한 번역투('~하도록 설득하는 데 성공했네')를 자연스러운 한국어 구어체로 다듬었습니다. 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/DragosNegScene2/0/12",
+      "en": "Investigate.",
+      "ko_orig": "확인해봅니다.",
+      "proposed": "확인해 봅니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "보조 용언 '보다'는 앞말과 띄어 쓰는 것이 맞춤법 원칙('확인해 봅니다')입니다."
+    },
+    {
+      "uid": "story:root/2/HoldBackYard/0/20/c-1/0",
+      "en": "Dragos turns back to the yard and notices you in the shadows. ",
+      "ko_orig": "드라고스가 뒤돌아 보더니 어둠 속의 당신을 찾아냅니다. ",
+      "proposed": "드라고스가 뒤돌아보더니 어둠 속의 당신을 찾아냅니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'뒤돌아보다'는 한 단어이므로 붙여 써야 합니다. 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/DefendDragosYard/0/6",
+      "en": "You turn to Dragos, who is glancing around the yard, hands shaking.",
+      "ko_orig": "당신은 드라고스를 향해 돌아섭니다. 손을 덜덜 떨면서 그는 처리장 저편을 멍하니 바라보고 있습니다.",
+      "proposed": "당신이 드라고스를 돌아보자, 그는 떨리는 손을 감추지 못한 채 처리장 이곳저곳을 둘러보고 있습니다.",
+      "alternatives": [
+        "당신은 드라고스 쪽으로 돌아섭니다. 그는 떨리는 손을 감추지 못한 채 처리장 이곳저곳을 둘러보고 있습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "mistranslation"
+      ],
+      "reason": "같은 원문인 story:root/2/HoldBackYard/0/6과 동일하게 통일했습니다. 기존 '저편을 멍하니 바라보고 있습니다'는 원문 'glancing around the yard'의 의미와 어긋납니다."
+    },
+    {
+      "uid": "story:root/2/DragosSnapsYard/2",
+      "en": "You return to the stack of hull plates, thumbing the torch back on and cutting away. You try not to think of the way the salvager looked at you, his eyes fixed on you with both disgust and fear. ",
+      "ko_orig": "당신은 선체 더미들이 쌓인 곳으로 돌아 와서, 다시 토치를 집어 들고 마저 선체를 절단하려 합니다. 당신을 바라보던 인양꾼의 시선이 떠오릅니다. 역겨움과 두려움이 뒤섞인… 당신은 그것을 잊으려 노력합니다. ",
+      "proposed": "당신은 선체 강판이 쌓인 곳으로 돌아와서 다시 절단기를 들고 선체를 자르려 합니다. 당신을 바라보던 인양꾼의 시선이 떠오릅니다. 역겨움과 두려움이 뒤섞인... 당신은 그것을 잊으려 노력합니다. ",
+      "alternatives": [
+        "당신은 선체 강판이 쌓인 곳으로 돌아와 절단기를 다시 켜고 작업을 이어 갑니다. 역겨움과 두려움이 뒤섞인 채 당신을 바라보던 인양꾼의 시선을 애써 떠올리지 않으려 합니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "consistency",
+        "awkward"
+      ],
+      "reason": "띄어쓰기 오류('돌아 와서'->'돌아와서'), 배치 내 용어 불일치('선체 더미'->'선체 강판', '토치'->'절단기'), 비표준 유니코드 말줄임표('…'->ASCII '...')를 함께 교정했습니다. 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/KeepWorking/0",
+      "en": "You thumb the power stud and the torch jumps back to life. This is his business, the less you get caught up in it the better. If your time on the Eye so far has taught you anything, it's that there's always trouble available for those willing to come meet it. You won't make that mistake again. ",
+      "ko_orig": "당신이 전원 버튼을 누르자 절단기에 다시 불꽃이 튑니다. 이건 드라고스의 문제입니다. 당신까지 휘말릴 필요는 없습니다. 엘린의 눈에서 지내며 깨달은 게 하나 있다면, 이곳에는 찾아 나서지 않아도 골칫거리가 넘쳐난다는 사실입니다. 다시는 스스로 그런 일에 뛰어들지 않을 겁니다. ",
+      "proposed": "당신이 전원 버튼을 누르자 절단기에 다시 불꽃이 튑니다. 이건 드라고스의 문제입니다. 당신까지 휘말릴 필요는 없습니다. 엘린의 눈에서 지내며 깨달은 게 하나 있다면, 이곳에는 스스로 맞서러 나서는 사람을 기다리는 골칫거리가 늘 있다는 사실입니다. 다시는 스스로 그런 일에 뛰어들지 않을 겁니다. ",
+      "alternatives": [
+        "당신이 전원 버튼을 누르자 절단기에 다시 불꽃이 튑니다. 이건 드라고스의 문제입니다. 당신까지 휘말릴 필요는 없습니다. 엘린의 눈에서 지내며 깨달은 게 하나 있다면, 기꺼이 찾아 나서는 이에게는 언제든 골칫거리가 기다리고 있다는 사실입니다. 다시는 스스로 그런 일에 뛰어들지 않을 겁니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'for those willing to come meet it'은 다음 문장('다시는 스스로 그런 일에 뛰어들지 않을 겁니다')과 연결되어, 굳이 나서서 맞닥뜨리는 사람에게 골칫거리가 널려 있다는 뜻입니다. 기존 번역('찾아 나서지 않아도')은 의미가 반대로 뒤집혀 있습니다. 후행 공백을 보존했습니다."
+    }
+  ]
+}

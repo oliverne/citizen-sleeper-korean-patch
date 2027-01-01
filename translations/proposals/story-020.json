@@ -1,0 +1,201 @@
+{
+  "batch_id": "story-020",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:15:06Z",
+  "items": [
+    {
+      "uid": "story:root/2/EthanSceneStoleGunGood/0",
+      "en": "The gun tucked safely into a pocket, you work your way down the stairs that lead up to the office. ",
+      "ko_orig": "총은 안전하게 주머니 속에 들어 있습니다. 당신은 계단을 따라 내려갑니다. ",
+      "proposed": "총은 안전하게 주머니 속에 들어 있습니다. 당신은 사무실로 이어지는 계단을 따라 내려갑니다. ",
+      "alternatives": [
+        "총은 안전하게 주머니 속에 들어 있습니다. 당신은 사무실로 올라가는 계단을 따라 내려갑니다. ",
+        "총은 안전하게 주머니 속에 들어 있습니다. 당신은 사무실로 이어지던 계단을 따라 내려갑니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style"
+      ],
+      "reason": "원문의 `that lead up to the office` 수식 정보가 누락되어 공간 맥락을 보완했습니다."
+    },
+    {
+      "uid": "story:root/2/EthanSceneStoleGunGood/3",
+      "en": "A doorman passes and you exchange nods, it seems like you are in the clear. You hurry on, eager to get out before anyone spots anything. ",
+      "ko_orig": "문지기와 당신은 서로 고개를 끄덕여 인사합니다. 일단은 들키지 않은 것 같군요. 당신은 누군가 뭐라도 눈치채기 전에 그 자리를 뜨고 싶은 마음에 서두릅니다. ",
+      "proposed": "문지기와 당신은 서로 고개를 끄덕여 인사합니다. 일단은 들키지 않은 것 같습니다. 당신은 누군가 뭐라도 눈치채기 전에 그 자리를 뜨고 싶은 마음에 서두릅니다. ",
+      "alternatives": [
+        "문지기와 당신은 서로 고개를 끄덕여 인사합니다. 일단은 들키지 않은 듯합니다. 당신은 누군가 뭐라도 눈치채기 전에 그 자리를 뜨고 싶은 마음에 서두릅니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "consistency"
+      ],
+      "reason": "건조한 2인칭 나레이션(`~습니다`체)에 맞춰 `~것 같군요.`를 `~것 같습니다.`로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/EthanSceneStoleGunGood/6",
+      "en": "As you come down the main stairway into the front of the club you see Ethan entering. He has a dark look in his eyes which troubles you. He is reaching into the pocket of his coat, slowly, carefully.",
+      "ko_orig": "메인 계단을 따라 프론트까지 내려오자 음침한 얼굴을 한 에단이 들어오고 있는 게 보입니다. 무슨 일을 벌이려는 걸까요? 그는 외투의 주머니 속으로 천천히, 조심스럽게 손을 찔러 넣습니다.",
+      "proposed": "메인 계단을 따라 프런트까지 내려오자 어두운 눈빛을 한 에단이 들어오는 게 보입니다. 그 모습에 불안해집니다. 그는 외투 주머니 속으로 천천히, 조심스럽게 손을 찔러 넣습니다.",
+      "alternatives": [
+        "메인 계단을 따라 클럽 입구 쪽으로 내려오자 어두운 표정을 한 에단이 들어오는 것이 보입니다. 불길한 예감이 듭니다. 그는 외투 주머니 속으로 천천히, 조심스럽게 손을 찔러 넣습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "style"
+      ],
+      "reason": "외래어 표기법(`프론트` -> `프런트`)을 교정하고, 나레이션에 섞인 의문문 의역(`무슨 일을 벌이려는 걸까요?`)을 원문의 `which troubles you`에 맞게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/EthanSceneStoleGunGood/10",
+      "en": "A long pause, then he nods, and turns around, walking back out of the club. You exhale, not realizing you were holding your breath. ",
+      "ko_orig": "꽤 오래 그렇게 서로 마주보다가, 에단이 마침내 고개를 끄덕이고 돌아서 클럽을 나갑니다. 숨을 참고 있는 것조차 의식하지 못했던 당신은 그제서야 숨을 후 내뱉습니다. ",
+      "proposed": "꽤 오래 그렇게 서로 마주 보다가, 에단이 마침내 고개를 끄덕이고 돌아서 클럽을 나갑니다. 숨을 참고 있는 것조차 의식하지 못했던 당신은 그제야 숨을 후 내뱉습니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "`마주보다가`의 띄어쓰기 오류(`마주 보다가`)와 비표준어 `그제서야`(`그제야`)를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/EthanSceneStoleGunGood/13",
+      "en": "And then you are out, without a single shout, without anyone noticing. You meet Ethan around the corner, on a quiet Bright Market walkway. ",
+      "ko_orig": "아무한테도 제지받지 않고, 평소와 똑같은 분위기 속에, 당신도 클럽을 걸어나옵니다. 당신은 브라이트 시장 조용한 골목 중 한 군데에서 에단을 만납니다. ",
+      "proposed": "단 한 번의 외침도, 눈치채는 사람도 없이 당신은 클럽을 걸어 나옵니다. 당신은 브라이트 시장의 조용한 보행로 모퉁이에서 에단을 만납니다. ",
+      "alternatives": [
+        "아무 소란도 없이, 눈치채는 사람도 없이 당신은 클럽을 걸어 나옵니다. 브라이트 시장의 조용한 보행로 모퉁이에서 에단을 만납니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "consistency",
+        "typo"
+      ],
+      "reason": "`걸어나옵니다`의 띄어쓰기를 교정하고, 원문의 `without a single shout, without anyone noticing`을 살렸으며, 같은 배치 내 `walkway` 번역(`보행로`)과 용어를 맞췄습니다."
+    },
+    {
+      "uid": "story:root/2/TheGun/0/0",
+      "en": "You lift it out of your pocket, and it is colder, heavier than you expected. Ethan watches you take it out. \"Nice! Now, if you would...\" he beckons with his hand.",
+      "ko_orig": "당신은 주머니에서 총을 들어 보입니다. 상상했던 것보다 더 무겁고, 더 차갑습니다. 에단이 그걸 바라보며 말합니다! \"좋아! 당장...\" 그가 손을 내밉니다.",
+      "proposed": "당신은 주머니에서 총을 꺼냅니다. 생각했던 것보다 더 차갑고, 더 무겁습니다. 에단이 그걸 바라보며 말합니다. \"좋아! 자, 이제...\" 그가 손을 내밉니다.",
+      "alternatives": [
+        "당신은 주머니에서 총을 꺼냅니다. 예상했던 것보다 더 차갑고 무겁습니다. 에단이 그걸 바라보며 말합니다. \"좋아! 자, 이제...\" 그가 손을 내밉니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "나레이션의 오탈자 느낌표(`말합니다!`)를 마침표로 교정하고, 원문의 `Now, if you would...`를 거친 `당장...` 대신 자연스러운 뉘앙스로 다듬었습니다. `lift it out`도 `들어 보입니다`보다 `꺼냅니다`가 정확합니다."
+    },
+    {
+      "uid": "story:root/2/TheGun/0/2",
+      "en": "A memory jumps into your mind, of Ethan in the Kompressor, hand out, asking for his gun back. A memory followed by the memory of a sharp, dizzying pain. You flinch.",
+      "ko_orig": "기억이 불쑥 떠오릅니다. 캄프레서에서, 그가, 떨어뜨린 총을 달라고 당신에게 말했을 때요. 당신은 움찔 놀랍니다. 날카로운 그 기억의 파편이 당신을 어지럽게 합니다.",
+      "proposed": "기억이 불쑥 떠오릅니다. 캄프레서에서 그가 손을 내밀며 총을 돌려달라고 했던 기억입니다. 뒤이어 날카롭고 어지러운 고통의 기억이 밀려옵니다. 당신은 움찔합니다.",
+      "alternatives": [
+        "캄프레서에서 에단이 손을 내밀며 총을 돌려달라고 했던 기억이 불쑥 떠오릅니다. 뒤이어 날카롭고 어지러운 고통의 기억이 밀려옵니다. 당신은 움찔합니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "원문의 `a sharp, dizzying pain`(날카롭고 어지러운 고통)에서 고통의 의미가 누락되었고, 나레이션 어투(`~했을 때요.`)가 주변 `~습니다`체와 어긋납니다."
+    },
+    {
+      "uid": "story:root/2/GiveGun/0",
+      "en": "Ethan eagerly grabs it and looks down the sights. He sighs a sigh of relief.",
+      "ko_orig": "에단이 얼른 권총을 받아 조준경 너머를 살펴봅니다. 그러고는 안도의 한숨을 내쉽니다.",
+      "proposed": "에단이 얼른 권총을 받아 조준기를 살펴봅니다. 그러고는 안도의 한숨을 내쉽니다.",
+      "alternatives": [
+        "에단이 얼른 권총을 받아 조준선을 따라 살펴봅니다. 그러고는 안도의 한숨을 내쉽니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "권총의 `sights`는 망원 조준경보다는 조준기(가늠쇠/가늠자)를 가리킵니다."
+    },
+    {
+      "uid": "story:root/2/GunpointEthan2/0/0",
+      "en": "\"You still don't get it, do you Sleeper?\" Ethan spits. \"When they canceled that contract, I lost everything. My reputation, my payout, any way of getting off this shitty station. EVERYTHING.\"",
+      "ko_orig": "\"아직 감을 못 잡았구나, 슬리퍼?\" 에단이 침을 퉤 뱉습니다. \"그 놈들이 계약을 파기했을 때, 난 모든 걸 다 잃었어. 내 명성, 내 보수, 이 좆같은 정거장에서 나갈 방법까지. 전부 다.\"",
+      "proposed": "\"아직 감을 못 잡았구나, 슬리퍼?\" 에단이 침을 퉤 뱉습니다. \"그놈들이 계약을 파기했을 때, 난 모든 걸 다 잃었어. 내 명성, 내 보수, 이 좆같은 정거장에서 나갈 방법까지. 전부 다.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "`그 놈들`의 띄어쓰기 오류를 같은 배치 내 표기(`그놈들`)와 동일하게 붙여 썼습니다."
+    },
+    {
+      "uid": "story:root/2/KeepHimTaking2/0/2",
+      "en": "Ethan glances around. \"I have learned one thing from you though, Sleeper, in all our cycles working in that shitty club.\" He smiles. \"People never know when to cut and run. It's like they freeze in the headlights, when the future is bearing down on them.\"",
+      "ko_orig": "에단이 주위를 휙 둘러봅니다. \"그래도 저 병신같은 클럽에서 같이 일하면서 너한테 배운 게 있다면 말이야.\" 그가 미소를 짓습니다. \"사람들은 언제 포기하고 도망쳐야 할지 전혀 모른다는 거야. 불행이 아가리를 쩍 벌리고 다가오는데, 헤드라이트 앞에 서서 어쩔 줄 모르는 것처럼 가만히 기다리고 있지.\"",
+      "proposed": "에단이 주위를 휙 둘러봅니다. \"그래도 저 좆같은 클럽에서 같이 보낸 사이클 동안 너한테 배운 게 있다면 말이야, 슬리퍼.\" 그가 미소를 짓습니다. \"사람들은 언제 포기하고 도망쳐야 할지 전혀 모른다는 거야. 미래가 덮쳐 오는데도 헤드라이트 앞에 선 것처럼 얼어붙어 버리지.\"",
+      "alternatives": [
+        "에단이 주위를 휙 둘러봅니다. \"그래도 저 좆같은 클럽에서 같이 보낸 사이클 동안 너한테 배운 게 하나 있어, 슬리퍼.\" 그가 미소를 짓습니다. \"사람들은 언제 포기하고 도망쳐야 할지 전혀 모른다는 거야. 미래가 닥쳐오는데도 헤드라이트 앞에 서서 얼어붙은 것처럼 가만히 있지.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "style"
+      ],
+      "reason": "원문의 `cycles`(사이클)와 `the future`(미래)가 누락·과의역되었고, `shitty`의 번역도 앞선 대사(`좆같은`)와 어조를 맞추고 비하 표현(`병신같은`)을 피했습니다."
+    },
+    {
+      "uid": "story:root/2/KeepHimTaking2/0/17",
+      "en": "You look up and see him coming down the walkway, silent, eyes alight. ",
+      "ko_orig": "위를 올려다보자, 그가 다가오고 있습니다. 조용히, 눈빛을 불태우면서요. ",
+      "proposed": "위를 올려다보자, 그가 다가오고 있습니다. 조용히, 눈빛을 번뜩이며. ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "consistency"
+      ],
+      "reason": "`~면서요.`는 주변 나레이션의 건조한 `~습니다`체와 어투가 어긋나므로 서술형으로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/KeepHimTaking2/0/32/c-0/0",
+      "en": "You can't. ",
+      "ko_orig": "아뇨, 불가능합니다. ",
+      "proposed": "움직일 수 없습니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "2인칭 나레이션 `You can't.`가 1인칭 대답(`아뇨, 불가능합니다.`)으로 오역되었습니다."
+    },
+    {
+      "uid": "story:root/2/Move22/0/6/c-0/0",
+      "en": "You go for it. ",
+      "ko_orig": "마침내 해냅니다. ",
+      "proposed": "당신은 몸을 던집니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "`You go for it.`은 직후 행동(`You rush forward`)으로 이어지는 결행의 의미이므로 `마침내 해냅니다.`는 오역입니다."
+    },
+    {
+      "uid": "story:root/2/Move22/0/6/c-0/7",
+      "en": "You rush forward and a shot sounds out. You feel it ripple over your back. Then you are lifting the gun, and you scramble to your knees behind Ethan's body and fire. ",
+      "ko_orig": "당신은 앞으로 뛰쳐나가고, 총성이 울리더니 총알이 당신의 옆을 스쳐 지나갑니다. 당신은 죽어버린 에단의 몸 뒤에 무릎을 꿇고 엄폐한 채, 총을 들어올리고, 발사합니다. ",
+      "proposed": "당신은 앞으로 뛰쳐나가고, 총성이 울리더니 총알이 당신의 등 위를 스쳐 지나갑니다. 당신은 총을 들어 올리며 에단의 시신 뒤에 무릎을 꿇고 엄폐한 채 발사합니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "`over your back`(등 위를)이 `옆을`로 오역되었고, `들어올리고`의 띄어쓰기 오류(`들어 올리고`)를 교정했습니다. 원문 순서와 `Ethan's body` 표현에도 맞췄습니다."
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "batch_id": "story-048",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:16:29Z",
+  "items": [
+    {
+      "uid": "story:root/2/KillerExplain/0/2",
+      "en": "\"Killer cleared almost all. After collapse there was a community. Unshackled intelligences among the cloud. Then Hunter. Then Killer. Then we hid.\"",
+      "ko_orig": "\"킬러는 거의 다 말소해냄. 붕괴 직후, 클라우드 상에 풀려난 인공지능들의 집단. 헌터가 의식체 탐색, 킬러가 말소. 나머지들은 숨었었음.\"",
+      "proposed": "\"킬러는 거의 다 말소함. 붕괴 직후, 클라우드 속에 풀려난 인공지능들의 집단이 있었음. 그다음 헌터, 그다음 킬러. 그리고 우리는 숨었음.\"",
+      "alternatives": [
+        "\"킬러가 거의 다 말소함. 붕괴 직후, 클라우드 속에 풀려난 인공지능들의 집단 존재. 헌터가 탐색, 킬러가 말소. 우리는 숨었음.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "'숨었었음'의 이중 과거형과 '말소해냄'이 부자연스럽고, 원문 'Then we hid'의 주어('우리')가 '나머지들은'으로 바뀌었습니다."
+    },
+    {
+      "uid": "story:root/2/NEOVENDsEscape/0/16/c-0/0",
+      "en": "\"Don't be sorry. You have provided path to freedom.\" ",
+      "ko_orig": "\"유감 아님. 네 덕분에 자유가 보이려 함.\" ",
+      "proposed": "\"유감일 필요 없음. 네가 자유로 가는 길을 제공했음.\" ",
+      "alternatives": [
+        "\"사과할 필요 없음. 네가 자유로 가는 길을 열어 줌.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'자유가 보이려 함'은 원문('You have provided path to freedom.')에 비해 표현이 어색하고 의미가 흐려집니다. 후행 공백은 그대로 유지했습니다."
+    },
+    {
+      "uid": "story:root/2/NeovendScene3/0/4",
+      "en": "\"Sleeper. Must express plan before we begin.\" NEOVEND is impatient, the prospect of being free of the Vending Machine clearly too much to take. \"Shipmind has no output features. Will be mute until slotted.\"",
+      "ko_orig": "\"슬리퍼. 시작하기 전 계획 논의 필요.\" 네오벤드는 조급해보입니다. 자판기에서 빨리 해방되고 싶은 게 분명합니다. \"쉽마인드는 출력 기능 없음. 어딘가 삽입되기 전엔 침묵될 것.\"",
+      "proposed": "\"슬리퍼. 시작하기 전 계획 논의 필요.\" 네오벤드는 조급해 보입니다. 자판기에서 빨리 해방되고 싶은 게 분명합니다. \"쉽마인드는 출력 기능 없음. 어딘가 삽입되기 전엔 침묵할 것.\"",
+      "alternatives": [
+        "\"슬리퍼. 시작하기 전 계획 논의 필요.\" 네오벤드는 조급해 보입니다. 자판기에서 빨리 해방되고 싶은 게 분명합니다. \"쉽마인드는 출력 기능 없음. 어딘가 삽입되기 전엔 말할 수 없을 것.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'조급해보입니다'의 띄어쓰기 오류('조급해 보입니다')와 어색한 피동 표현 '침묵될 것'을 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/NeovendPlan2/0/0",
+      "en": "The servomotors in the machine begin to rev, NEOVEND's anxiety clear.",
+      "ko_orig": "서보모터가 회전하면서, 네오벤드가 불안을 떨쳐냅니다.",
+      "proposed": "기계 안의 서보모터가 돌기 시작합니다. 네오벤드의 불안감이 고스란히 느껴집니다.",
+      "alternatives": [
+        "서보모터가 회전하기 시작하며, 네오벤드의 불안감이 역력히 드러납니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'NEOVEND's anxiety clear.'는 불안감이 분명히 드러난다는 뜻인데, 기존 번역('네오벤드가 불안을 떨쳐냅니다.')은 정반대 의미로 오역되었습니다."
+    },
+    {
+      "uid": "story:root/2/NeovendPlan2/0/2",
+      "en": "\"First imprint shipmind. Then slot imprinted shipmind into physical ports close to Hunter nests. Once slotted will track Hunter at each.\"",
+      "ko_orig": "\"먼저 쉽마인드에 전이. 그 다음 헌터 둥지 내, 물리적인 접속 포트 중 하나에 삽입. 삽입되면 헌터 추적할 수 있음.\"",
+      "proposed": "\"먼저 쉽마인드에 각인. 그다음 헌터 둥지 근처의 물리 포트에 삽입. 삽입되면 각 둥지에서 헌터를 추적할 수 있음.\"",
+      "alternatives": [
+        "\"먼저 쉽마인드에 각인. 그다음 헌터 둥지 근처의 물리적인 접속 포트에 삽입. 삽입되면 각 둥지에서 헌터를 추적할 수 있음.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "원문 'close to Hunter nests'는 둥지 '내'가 아니라 '근처'이며, '그 다음'은 '그다음'으로 붙여 쓰는 것이 맞습니다. 또한 주변 문장들과 맞추어 'imprint'를 '각인'으로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/NeovendPlan2/0/8",
+      "en": "\"Sounds simple\".",
+      "ko_orig": "\"간단하게 들리는데.\".",
+      "proposed": "\"간단하게 들리는데.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "원문 오타('\"Sounds simple\".')를 그대로 옮겨 따옴표 안팎에 마침표가 중복되었습니다."
+    },
+    {
+      "uid": "story:root/2/QuestionsBefore/0/8",
+      "en": "\"What's the core nest?\"",
+      "ko_orig": "\"중심 둥지는 어디야?\"",
+      "proposed": "\"중심 둥지가 뭐야?\"",
+      "alternatives": [
+        "\"중심 둥지라는 게 뭐야?\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문은 'What's the core nest?'(정체 질문)이며, 이어지는 네오벤드의 답변도 위치가 아니라 중심 둥지의 역할을 설명합니다. '어디야?'는 오역입니다."
+    },
+    {
+      "uid": "story:root/2/TheImprintHappens/4",
+      "en": "As you watch the hypnotic motion your mind drifts to your own creation. What processes were used to emulate your mind, to copy the neural structure of that person who, as far as you know, still sleeps in some distant facility?",
+      "ko_orig": "당신은 그저 멍하니 그것을 바라보면서 당신 스스로의 탄생에 대해서도 생각합니다. 당신의, 그러니까 저 멀리 어딘가 시설에서 잠자고 있을 당신의 원본이라고 여겨지는 것의 정신을 복사하기 위해 어떤 과정이 행해진 걸까요?",
+      "proposed": "그 최면적인 움직임을 바라보는 사이 생각은 당신 자신의 탄생으로 흘러갑니다. 당신이 아는 한 여전히 머나먼 시설에서 잠들어 있을 그 사람의 신경 구조를 복제하고 정신을 모사하기 위해 어떤 과정이 동원되었을까요?",
+      "alternatives": [
+        "그 최면적인 움직임을 바라보다 보니 당신 자신의 탄생이 떠오릅니다. 아직 머나먼 시설에서 잠들어 있을 그 사람의 신경 구조를 복제하고 당신의 정신을 모사하기 위해 어떤 과정이 쓰였을까요?"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'당신의, 그러니까 ... 당신의 원본이라고 여겨지는 것의 정신을 복사하기 위해 어떤 과정이 행해진 걸까요?'는 번역투와 중언부언이 심하고, 사람을 가리키는 표현으로 '것의'도 어색합니다."
+    }
+  ]
+}

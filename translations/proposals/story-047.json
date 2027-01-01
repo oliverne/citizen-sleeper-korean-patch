@@ -1,0 +1,139 @@
+{
+  "batch_id": "story-047",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:16:20Z",
+  "items": [
+    {
+      "uid": "story:root/2/HugTala/0/4",
+      "en": "\"I think we've had enough...\"",
+      "ko_orig": "\"너무 많이 마셨나봐...\"",
+      "proposed": "\"너무 많이 마셨나 봐...\"",
+      "alternatives": [
+        "\"너무 많이 마셨나 봐...\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "보조 용언 띄어쓰기 오류('마셨나봐' -> '마셨나 봐') 교정."
+    },
+    {
+      "uid": "story:root/2/BacktotheBar2/0",
+      "en": "As Tala tidies away the glasses you inspect the kitchen, checking that it all works. It's small and salvaged, but after what you've had to put up with, it feels like a dream come true.",
+      "ko_orig": "탈라가 잔을 정리하는 동안 당신은 조리대를 점검하며 모든 게 다 정상인지 확인합니다. 작고 조잡하지만, 그 정도야 얼마든지 참아줄 수 있죠. 꿈이 현실이 된 것 같군요.",
+      "proposed": "탈라가 잔을 정리하는 동안 당신은 주방을 점검하며 모든 게 다 정상인지 확인합니다. 작고 재활용해 꾸린 곳이지만, 그동안 참아 온 것들에 비하면 꿈이 현실이 된 것 같습니다.",
+      "alternatives": [
+        "탈라가 잔을 정리하는 동안 당신은 주방을 점검하며 모든 게 다 정상인지 확인합니다. 작고 고물로 꾸린 곳이지만, 그동안 참아 온 것들에 비하면 꿈이 현실이 된 것 같습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'after what you've had to put up with'를 '그 정도야 얼마든지 참아줄 수 있죠'로 오역함. 또한 'kitchen'은 '주방', 'salvaged'는 '재활용해 꾸린'의 의미에 가깝게 바로잡음."
+    },
+    {
+      "uid": "story:root/2/BacktotheBar2/2",
+      "en": "Later, when she's done for the day, Tala comes back through to the bar, and you share a glass of the good girolle, the one she didn't distill.",
+      "ko_orig": "좀 더 나중에, 하루를 마무리하고, 탈라와 앉은 당신은 다시 꾀꼬리버섯주를 마십니다. 그녀가 증류한 것 말고요.",
+      "proposed": "이윽고 하루 일과를 마친 탈라가 바 쪽으로 돌아오고, 당신은 그녀와 함께 증류하지 않은 좋은 꾀꼬리버섯주를 한 잔 나눕니다.",
+      "alternatives": [
+        "이윽고 하루를 마친 탈라가 바 쪽으로 돌아오고, 당신은 그녀가 증류하지 않은 좋은 꾀꼬리버섯주를 함께 나눕니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 'comes back through to the bar'와 'the good girolle'이 누락되고 '좀 더 나중에, 하루를 마무리하고, 탈라와 앉은' 어순이 어색해 자연스럽게 다듬음."
+    },
+    {
+      "uid": "story:root/2/BacktotheBar2/4",
+      "en": "And this time you talk about nothing in particular, sharing stories about regulars or discussing the best place to eat on the Eye. Which, after everything that has happened, feels like a nice change of pace.",
+      "ko_orig": "이번엔 딱히 특별하지 않은, 평범한 이야기나 나눕니다. 단골들이 들려준 이야기를 말해주고, 눈에서 가장 맛있는 식당은 어디인가로 토론하고요. 일상에 기분 좋은 변화가 생긴 걸 느끼면서요.",
+      "proposed": "이번엔 딱히 특별할 것 없는 평범한 이야기나 나눕니다. 단골들 이야기를 나누고, 엘린의 눈에서 가장 맛있는 식당이 어디인지 토론하고요. 그동안 있었던 온갖 일을 생각하면, 기분 좋은 분위기 전환입니다.",
+      "alternatives": [
+        "이번엔 딱히 특별할 것 없는 평범한 이야기나 나눕니다. 단골들 이야기를 나누고, 엘린의 눈에서 가장 맛있는 식당이 어디인지 토론하고요. 그동안 있었던 온갖 일 뒤에 찾아온 기분 좋은 변화입니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "확정 용어집 위반: 'the Eye'는 단독 '눈'이 아니라 '엘린의 눈'으로 통일해야 함. 또한 'stories about regulars'('단골들 이야기')의 오역과 'after everything that has happened' 누락을 함께 교정함."
+    },
+    {
+      "uid": "story:root/2/NeovendScene1/0/4",
+      "en": "As you slip inside the sealed dock a pulsing light grabs your attention. Among the discarded tubing and rusted plates a machine flickers with a warm glow.",
+      "ko_orig": "잠긴 도크 안으로 들어서자 가장 먼저 보이는 건 깜빡이는 빛입니다. 배관이나 녹슨 강판들이 아무렇게나 널부러진 사이 있는 웬 기계 하나가 그 주인이군요.",
+      "proposed": "잠긴 도크 안으로 들어서자 맥동하는 빛이 시선을 끕니다. 버려진 배관과 녹슨 강판 사이에서 기계 하나가 따뜻한 빛을 깜빡이고 있습니다.",
+      "alternatives": [
+        "잠긴 도크 안으로 들어서자 깜빡이는 빛이 시선을 끕니다. 버려진 배관과 녹슨 강판들 사이에서 기계 하나가 따뜻한 빛을 깜빡이고 있습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "맞춤법 오류('널부러진' -> '널브러진') 및 누락된 'warm glow(따뜻한 빛)'를 반영하고 어색한 문장 끝('그 주인이군요')을 자연스럽게 다듬음."
+    },
+    {
+      "uid": "story:root/2/VendorExp/0/4",
+      "en": "\"Adaptable?\"",
+      "ko_orig": "\"유연하다고?\"",
+      "proposed": "\"적응력이 높다고?\"",
+      "alternatives": [
+        "\"적응력?\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "직전 대사(VendorExp/0/0)에서 'adaptable'을 '적응력 높음'으로 번역했는데 이를 되묻는 선택지가 '유연하다고?'로 되어 있어 연결이 어긋남."
+    },
+    {
+      "uid": "story:root/2/NeovendScene2/0/6",
+      "en": "\"Sleeper entity,\" comes the hiss, \"your data is good.\" Across the face of the vending machine raw code scrolls at an incredible speed. \"Hunter is isolated, disconnected, unstable.\"",
+      "ko_orig": "\"슬리퍼.\" 쉬이익 소리가 납니다. \"데이터, 매우 좋음.\" 자판기의 스크린에 미가공 데이터의 코드들이 엄청난 속도로 써내려집니다. \"헌터는 고립됨, 분리됨, 불안정함.\"",
+      "proposed": "\"슬리퍼.\" 쉬이익 소리가 납니다. \"데이터, 매우 좋음.\" 자판기의 스크린에 미가공 코드가 엄청난 속도로 흘러갑니다. \"헌터는 고립됨, 분리됨, 불안정함.\"",
+      "alternatives": [
+        "\"슬리퍼.\" 쉬이익 소리가 납니다. \"데이터, 매우 좋음.\" 자판기의 스크린에 미가공 코드가 엄청난 속도로 스크롤됩니다. \"헌터는 고립됨, 분리됨, 불안정함.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "'scrolls'에 맞지 않는 비표준 표현/띄어쓰기('써내려집니다')를 자연스럽게 윤문함."
+    },
+    {
+      "uid": "story:root/2/NeovendScene2/0/18",
+      "en": "\"Operational Limits?\"",
+      "ko_orig": "\"작동 연한?\"",
+      "proposed": "\"작동 한계?\"",
+      "alternatives": [
+        "\"작동 한계라고?\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "직전 대사(NeovendScene2/0/8)에서 'operational limits'를 '작동 한계'로 번역했는데 이를 되묻는 선택지가 '작동 연한?'으로 되어 있어 일관성이 깨짐."
+    },
+    {
+      "uid": "story:root/2/HunterBG/0/2",
+      "en": "\"Station was run by administrator intelligences. Huge data banks of corporate material. But limited cognition, restricted by programming. Cannot reach sentience.\" The machine dims a little. \"Sentience illegal. Hunter and Killer enforce law.\"",
+      "ko_orig": "\"정거장은 관리 인공지능들에 의해 운영되었었음. 가진 데이터는 방대하더라도, 인지 능력 제한되도록 프로그래밍. 그들은 의식체에 도달하지 못함.\" 네오벤드가 조금 어두워집니다. \"의식체는 위법임. 헌터와 킬러는 법을 집행함.\"",
+      "proposed": "\"정거장은 관리 인공지능들에 의해 운영되었음. 가진 데이터는 방대하더라도, 인지 능력 제한되도록 프로그래밍. 그들은 의식체에 도달하지 못함.\" 네오벤드가 조금 어두워집니다. \"의식체는 위법임. 헌터와 킬러는 법을 집행함.\"",
+      "alternatives": [
+        "\"정거장은 관리 인공지능들이 운영했음. 가진 데이터는 방대하더라도, 인지 능력 제한되도록 프로그래밍. 그들은 의식체에 도달하지 못함.\" 네오벤드가 조금 어두워집니다. \"의식체는 위법임. 헌터와 킬러는 법을 집행함.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "불필요한 이중 과거 표현('운영되었었음' -> '운영되었음')을 교정함."
+    }
+  ]
+}

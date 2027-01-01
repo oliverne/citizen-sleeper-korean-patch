@@ -1,0 +1,157 @@
+{
+  "batch_id": "story-062",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:17:38Z",
+  "items": [
+    {
+      "uid": "story:root/2/CastorSaysSit2/0/14/c-0/0",
+      "en": "He rotates the board so the white caps are in front of you. \"Let's begin.\" ",
+      "ko_orig": "그가 당신 쪽으로 해 기물들이 가도록 게임판을 잡고 돌립니다. \"시작하지.\" ",
+      "proposed": "그가 당신 쪽으로 백 기물들이 가도록 게임판을 잡고 돌립니다. \"시작하지.\" ",
+      "alternatives": [
+        "그가 당신 쪽으로 흰 기물들이 가도록 게임판을 잡고 돌립니다. \"시작하지.\" ",
+        "그가 당신 쪽으로 해 기물들이 가도록 게임판을 잡고 돌립니다. \"시작하지.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "mistranslation"
+      ],
+      "reason": "원문은 `white caps`이며, 동일 대사인 `CastorSaysSit/0/14/c-0/0`에서는 `백 기물들`로 번역되어 있습니다. 앞의 \"낮이 좋나, 밤이 좋나?\"에 맞춘 의역일 수 있으나 표기 통일성과 원문 충실도를 위해 `백 기물들`로 맞추는 편이 자연스럽습니다."
+    },
+    {
+      "uid": "story:root/2/CastorSaysSit2/0/14/c-1/0",
+      "en": "He nods, the black counters are already on your side. \"Let's begin.\" ",
+      "ko_orig": "그가 끄덕입니다. 달 기물들이 이미 당신 쪽에 배치되어 있습니다. \"시작하지.\" ",
+      "proposed": "그가 끄덕입니다. 흑 기물들이 이미 당신 쪽에 배치되어 있습니다. \"시작하지.\" ",
+      "alternatives": [
+        "그가 끄덕입니다. 검은 기물들이 이미 당신 쪽에 배치되어 있습니다. \"시작하지.\" ",
+        "그가 끄덕입니다. 달 기물들이 이미 당신 쪽에 배치되어 있습니다. \"시작하지.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "mistranslation"
+      ],
+      "reason": "원문은 `black counters`이며, 동일 대사인 `CastorSaysSit/0/14/c-1/0`에서는 `흑 기물들`로 번역되어 있습니다. 표기 통일성과 원문 충실도를 위해 `흑 기물들`로 맞추는 편이 자연스럽습니다."
+    },
+    {
+      "uid": "story:root/2/PlayTavla2/0/2",
+      "en": "Play passes back and forth between you, the dice changing hands as the caps spread along the board. As it does, Castor speaks, eyes not leaving the caps. \"It is good to see you again, Sleeper. I was hoping to catch you before you left. If only to play you at tavla.\" He smiles. You take your turn, rolling a 5 and a 6.",
+      "ko_orig": "당신들은 주사위를 굴리고, 기물들을 서서히 전개하며 서로 차례를 주고받습니다. 캐스터는 기물들을 계속 바라보며 말합니다. \"또 만나서 반갑네, 슬리퍼. 그때 자네가 떠나기 전에 붙잡고 싶었었거든. 그냥 타블라 한 판 하고 싶어서라도 말일세.\" 그가 미소를 짓습니다. 당신 차례입니다. 주사위에서는 5와 6이 나왔습니다.",
+      "proposed": "당신들은 주사위를 굴리고, 기물들을 서서히 전개하며 서로 차례를 주고받습니다. 캐스터는 기물들을 계속 바라보며 말합니다. \"또 만나서 반갑네, 슬리퍼. 그때 자네가 떠나기 전에 붙잡고 싶었거든. 그냥 타블라 한 판 하고 싶어서라도 말일세.\" 그가 미소를 짓습니다. 당신 차례입니다. 주사위에서는 5와 6이 나왔습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "`싶었었거든`은 과거 선어말 어미가 중복된 비문/오타성 표현이므로 `싶었거든`으로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/CastorFirstMeet/0/21/c-1/0",
+      "en": "\"Please.\" A group of children pushes past, shouting as they do. He gestures at them, \"You are ruining their game.\" He laughs a broad and easy laugh. ",
+      "ko_orig": "\"부탁하지.\" 아이들 한 무리가 꺅꺅거리며 당신을 밀치고 지나갑니다. 그가 그 아이들을 가리킵니다. \"방해하고 있기도 하니.\" 그가 여유롭게 너털웃음을 터뜨립니다. ",
+      "proposed": "\"부탁하지.\" 아이들 한 무리가 꺅꺅거리며 당신을 밀치고 지나갑니다. 그가 그 아이들을 가리킵니다. \"자네가 아이들 놀이를 방해하고 있으니 말이야.\" 그가 여유롭게 너털웃음을 터뜨립니다. ",
+      "alternatives": [
+        "\"부탁하지.\" 아이들 한 무리가 꺅꺅거리며 당신을 밀치고 지나갑니다. 그가 그 아이들을 가리킵니다. \"아이들 놀이를 방해하고 있으니 말이야.\" 그가 여유롭게 너털웃음을 터뜨립니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "원문 `\"You are ruining their game.\"`이 `\"방해하고 있기도 하니.\"`로 지나치게 축약되어 목적어와 맥락이 불명확합니다. 주어와 목적어를 살려 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/PlayTavla/0/2",
+      "en": "Play passes back and forth between you, the dice changing hands as the caps spread along the board. As it does, Castor speaks, eyes not leaving the caps. \"It is unusual to see a Sleeper on the Eye. That's why I wanted to play you.\" You take your turn, rolling a 5 and a 6.",
+      "ko_orig": "당신들은 주사위를 굴리고, 기물들을 부지런히 움직이며 서로 차례를 주고받습니다. 캐스터는 기물들을 계속 바라보며 말합니다. \"눈에서 슬리퍼를 만나기란 쉽지 않은 일이지. 그래서 타블라 한 판 하고 싶었던 것도 있네.\" 당신 차례입니다. 주사위에서는 5와 6이 나왔습니다.",
+      "proposed": "당신들은 주사위를 굴리고, 기물들을 부지런히 움직이며 서로 차례를 주고받습니다. 캐스터는 기물들을 계속 바라보며 말합니다. \"엘린의 눈에서 슬리퍼를 만나기란 쉽지 않은 일이지. 그래서 타블라 한 판 하고 싶었던 것도 있네.\" 당신 차례입니다. 주사위에서는 5와 6이 나왔습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 `the Eye` 단독 표기는 `눈` 대신 `엘린의 눈`으로 통일해야 합니다."
+    },
+    {
+      "uid": "story:root/2/PlayTavla/0/6",
+      "en": "Play carefully.",
+      "ko_orig": "방어적으로 합니다.",
+      "proposed": "방어적인 수를 둡니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "awkward"
+      ],
+      "reason": "동일한 선택지인 `PlayTavla2/0/6`의 `방어적인 수를 둡니다.`와 통일했으며 보드게임 문맥에서도 더 자연스럽습니다."
+    },
+    {
+      "uid": "story:root/2/PlayTavla/0/12",
+      "en": "Play aggressively.",
+      "ko_orig": "공격적으로 합니다.",
+      "proposed": "공격적인 수를 둡니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "awkward"
+      ],
+      "reason": "동일한 선택지인 `PlayTavla2/0/12`의 `공격적인 수를 둡니다.`와 통일했으며 보드게임 문맥에서도 더 자연스럽습니다."
+    },
+    {
+      "uid": "story:root/2/TavlaDefense/0/8",
+      "en": "\"Never.\"",
+      "ko_orig": "\"한번도요.\"",
+      "proposed": "\"한 번도요.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "횟수를 나타내는 `한 번`은 띄어 써야 합니다."
+    },
+    {
+      "uid": "story:root/2/TavlaOffense/0/8",
+      "en": "\"Never.\"",
+      "ko_orig": "\"한번도요.\"",
+      "proposed": "\"한 번도요.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "횟수를 나타내는 `한 번`은 띄어 써야 합니다."
+    },
+    {
+      "uid": "story:root/2/CastorReunite/0/4",
+      "en": "You roll again, under pressure now, trying to slip your caps out from under Castor's before he solidifies control of the game. \"So what I am curious about is how you see yourself in all of this.\" Castor asks, \"What does this tangle of truths make you?\"",
+      "ko_orig": "당신은 다시 주사위를 굴리고, 캐스터가 완전히 주도권을 휘어잡기 전에, 당신의 기물을 빼내려고 해봅니다. \"하나 또 궁금한 건, 이 상황에서 자네는 스스로를 어떤 관점으로 보고 있을지야.\" 캐스터가 묻습니다. \"이 뒤죽박죽인 진실이, 자네에게 가져다주는 건 뭔가?\"",
+      "proposed": "당신은 다시 주사위를 굴리고, 캐스터가 완전히 주도권을 휘어잡기 전에 당신의 기물을 빼내려 애씁니다. \"하나 더 궁금한 건, 이 상황에서 자네가 스스로를 어떻게 보고 있는지야.\" 캐스터가 묻습니다. \"이 얽힌 진실이 자네를 무엇으로 만드는가?\"",
+      "alternatives": [
+        "당신은 다시 주사위를 굴리고, 캐스터가 완전히 주도권을 휘어잡기 전에 당신의 기물을 빼내려 애씁니다. \"하나 또 궁금한 건, 이 상황에서 자네는 스스로를 어떻게 보고 있는지야.\" 캐스터가 묻습니다. \"이 뒤죽박죽인 진실이 자네를 어떤 존재로 만드는가?\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "`\"What does this tangle of truths make you?\"`는 이어지는 선택지(`자유`/`파멸할 운명`/`앞으로 나아가야죠`)로 보아 \"이 얽힌 진실이 자네를 무엇으로 만드는가?\"라는 정체성에 대한 질문입니다. 기존 번역(`자네에게 가져다주는 건 뭔가?`)은 의미가 어긋나며, `어떤 관점으로 보고 있을지야`도 번역투여서 함께 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/CastorWins/0/4",
+      "en": "He smiles warmly. \"We have much to learn from each other.\" He slides his glasses back up his nose and sits back. \"I feel we could share knowledge, ideas, perhaps even data...\" his eyes glint with that last word, \"...to our mutual benefit.\" He slides his final cap from the board. It is over, he has won.",
+      "ko_orig": "그가 따스하게 미소를 보입니다. \"서로를 더 잘 알 필요가 있을 것 같네.\" 그가 안경을 고쳐 쓰고는 똑바로 앉습니다. \"공유할 수 있을 거야. 지식, 생각, 아니면... 데이터.\" 마지막 단어에서 그의 눈이 반짝입니다. \"…상호 이익을 위해 말일세.\" 그가 마지막 자기 기물을 탈출시킵니다. 끝입니다. 그가 이겼군요.",
+      "proposed": "그가 따스하게 미소를 보입니다. \"서로를 더 잘 알 필요가 있을 것 같네.\" 그가 안경을 고쳐 쓰고는 똑바로 앉습니다. \"공유할 수 있을 거야. 지식, 생각, 아니면... 데이터.\" 마지막 단어에서 그의 눈이 반짝입니다. \"...상호 이익을 위해 말일세.\" 그가 마지막 자기 기물을 탈출시킵니다. 끝입니다. 그가 이겼군요.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "consistency"
+      ],
+      "reason": "문장 내 앞부분의 `...`와 달리 비표준 유니코드 말줄임표(`…`)가 혼용되어 있으므로 폰트 문자셋 및 표기 일관성 규칙에 따라 ASCII `...`로 통일했습니다."
+    }
+  ]
+}

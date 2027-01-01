@@ -1,0 +1,202 @@
+{
+  "batch_id": "story-079",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:18:31Z",
+  "items": [
+    {
+      "uid": "story:root/2/CastorFree/0/0",
+      "en": "\"I only wish for you to exercise that strong drive of yours. If it happens to align with my own then that is pleasing to me, but if it does not I cannot punish you.\"",
+      "ko_orig": "\"내가 원한 건, 단지 자네가 자네의 강렬한 소망을 이루기 위해 투신하는 거였으니까. 그게 내 목적과 부합해준다면 좋았겠지만, 그게 아니라고 내가 자네에게 뭘 어떻게 할 수 있겠나.\"",
+      "proposed": "\"내가 원한 건, 단지 자네가 그 강한 드라이브를 발휘하는 것뿐이었네. 그게 내 목적과 부합하면 좋았겠지만, 그렇지 않다고 해서 자네를 벌할 수는 없지.\"",
+      "alternatives": [
+        "\"내가 원한 건, 단지 자네가 그 강한 드라이브를 발휘하는 것뿐이었네. 그게 내 목적과 맞아떨어지면 좋았겠지만, 그렇지 않다고 해서 자네를 벌할 수는 없지.\"",
+        "\"내가 원한 건, 단지 자네가 그 강한 추진력을 발휘하는 것뿐이었네. 그게 내 목적과 부합하면 좋았겠지만, 그렇지 않다고 해서 자네를 벌할 수는 없지.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "awkward"
+      ],
+      "reason": "'자네가 자네의' 반복과 '소망을 이루기 위해 투신하는' 과역을 다듬고, 확정 용어 '드라이브'(또는 일반 의미 '추진력')를 반영했습니다."
+    },
+    {
+      "uid": "story:root/2/CelisCastor/0/0",
+      "en": "\"Cendre Celis has taken a step back from the public eye. It seems some internal struggles are playing out within their pristine halls.\" Castor sighs, \"But I doubt core politics are of much concern to you.\"",
+      "ko_orig": "\"센드르 셀리스는 이제 공적인 자리에서는 한 발자국 물러났어. 아마도 내부에서 다툼이 일어나고 있는 것처럼 보여.\" 캐스터가 한숨을 쉽니다. \"하지만 자네는 그런 건 전혀 상관하지 않을 것 같군.\"",
+      "proposed": "\"센드르 셀리스는 이제 공적인 자리에서 한 걸음 물러났네. 그 깨끗한 전당 안에서 내부 다툼이 벌어지고 있는 듯하군.\" 캐스터가 한숨을 쉽니다. \"하지만 자네에겐 중심부 정치가 그리 관심거리는 아니겠군.\"",
+      "alternatives": [
+        "\"센드르 셀리스는 이제 공적인 자리에서 한 걸음 물러났네. 그 깨끗한 전당 안에서 내부 다툼이 벌어지고 있는 듯하군.\" 캐스터가 한숨을 쉽니다. \"하지만 자네에겐 코어 쪽 정치가 그리 관심거리는 아니겠군.\"",
+        "\"센드르 셀리스는 이제 공적인 자리에서 한 걸음 물러났네. 그 깨끗한 전당 안에서 내부 다툼이 벌어지고 있는 듯해.\" 캐스터가 한숨을 쉽니다. \"하지만 자네에겐 중심부 정치가 그리 관심거리는 아니겠군.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "awkward"
+      ],
+      "reason": "캐스터의 한 대사 안에서 반말('물러났어', '보여')과 하게체('같군')가 혼용되어 일관되게 통일하고, 누락된 'within their pristine halls'와 'core politics' 의미를 보완했습니다."
+    },
+    {
+      "uid": "story:root/2/CelisCastor/0/2",
+      "en": "Castor moves down along the rail. \"The Eye though, that seems to be your primary concern. Am I right?\"",
+      "ko_orig": "캐스터가 레일을 따라 움직입니다. \"하지만 지금 자네의 주된 관심사는 여기, 눈이 된 것 같군. 내 말이 맞나?\"",
+      "proposed": "캐스터가 레일을 따라 움직입니다. \"하지만 지금 자네의 주된 관심사는 여기, 엘린의 눈인 것 같군. 내 말이 맞나?\"",
+      "alternatives": [
+        "캐스터가 레일을 따라 움직입니다. \"하지만 지금 자네의 주된 관심사는 여기, 엘린의 눈인 것 같군. 내 말이 맞나?\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어 기준에 따라 단독 표기된 'The Eye'('눈')를 '엘린의 눈'으로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/CelisCastor/0/18",
+      "en": "\"I still plan to leave.\"",
+      "ko_orig": "\"언제든 떠날 겁니다.\"",
+      "proposed": "\"아직 떠날 생각입니다.\"",
+      "alternatives": [
+        "\"여전히 떠날 계획입니다.\"",
+        "\"아직 떠날 생각입니다.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'I still plan to leave.'를 '언제든 떠날 겁니다.'로 옮겨 의미가 달라졌습니다. '아직 떠날 생각입니다.'로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/CastorGo/0",
+      "en": "He raises his eyebrows. \"Once a runner, always a runner, is that it? Well there are many escape vectors here. This hub alone sees plenty of traffic.\"",
+      "ko_orig": "그가 눈썹을 꿈틀거립니다. \"도망자였고, 도망자일 건가? 뭐, 탈출할 길은 많네. 오가는 우주선들로 붐비니 말이야.\"",
+      "proposed": "그가 눈썹을 꿈틀거립니다. \"한번 도망자는 영원한 도망자인 건가? 뭐, 탈출할 길은 많네. 이 허브만 해도 오가는 우주선들로 붐비니 말이야.\"",
+      "alternatives": [
+        "그가 눈썹을 치켜올립니다. \"한번 도망자는 영원한 도망자인 건가? 뭐, 탈출할 길은 많네. 이 허브만 해도 오가는 배들이 많으니 말이야.\"",
+        "그가 눈썹을 꿈틀거립니다. \"도망자 버릇은 못 버린다, 이건가? 뭐, 탈출할 길은 많네. 이 허브만 해도 오가는 우주선들로 붐비니 말이야.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'도망자였고, 도망자일 건가?'라는 직역투를 자연스러운 관용 표현으로 다듬고, 누락된 'This hub alone'을 반영했습니다."
+    },
+    {
+      "uid": "story:root/2/CastorPlots/2",
+      "en": "\"I have more projects than I can count, so many games still to play and things to learn. May your future cycles be as fruitful as my own.\"",
+      "ko_orig": "\"난 아직도 셀 수도 없는 프로젝트를 진행 중이야. 여전히 배울 것도 많고, 즐길 거리도 넘쳐나네. 지금 내가 느끼는 것처럼, 자네의 미래가 부디 풍요롭기를 바랄 뿐이야.\"",
+      "proposed": "\"난 아직도 셀 수도 없는 프로젝트를 진행 중이야. 여전히 배울 것도 많고, 즐길 거리도 넘쳐나네. 자네의 앞으로의 사이클도 나만큼 풍요롭기를 바라네.\"",
+      "alternatives": [
+        "\"난 아직도 셀 수도 없는 프로젝트를 진행 중이야. 여전히 배울 것도 많고, 즐길 거리도 넘쳐나네. 자네의 앞으로의 사이클도 나만큼 풍요롭기를 바라네.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "원문의 'future cycles'에 담긴 세계관 용어 '사이클'을 살리고 문장 끝을 자연스럽게 정리했습니다."
+    },
+    {
+      "uid": "story:root/2/MoritzPostCredits/0/6",
+      "en": "He settles into the webbing beside the table and clunks them down onto the magnetic table. This place, you have decided, is ridiculous. ",
+      "ko_orig": "모리츠가 테이블 옆 그물형 좌석에 몸을 앉히고 자석식 테이블에 음료를 철컥 내려놓습니다. 당신은 이곳이 정말 우스꽝스러운 장소라고 결론 내립니다. ",
+      "proposed": "모리츠가 테이블 옆 그물형 좌석에 자리를 잡고 자석식 테이블에 음료를 철컥 내려놓습니다. 당신은 이곳이 정말 우스꽝스러운 장소라고 결론 내립니다. ",
+      "alternatives": [
+        "모리츠가 테이블 옆 그물형 좌석에 자리를 잡고 자석식 테이블에 음료를 철컥 내려놓습니다. 당신은 이곳이 정말 우스꽝스러운 장소라고 결론 내립니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'몸을 앉히고'는 어색한 표현이므로 '자리를 잡고'로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/MoritzPlans/0/0",
+      "en": "Moritz rubs the back of his head. \"One cycle at a time, that's how we'll take it. Nice and easy.\" You aren't sure if he is talking to himself or you.",
+      "ko_orig": "모리츠가 뒤통수를 문지릅니다. \"한 번에 한 사이클씩, 천천히. 복잡할 것 없이, 간단하게, 그렇게.\" 혼잣말인가요, 아니면 당신에게 하는 말인가요? 불확실하네요.",
+      "proposed": "모리츠가 뒤통수를 문지릅니다. \"한 번에 한 사이클씩, 천천히. 복잡할 것 없이, 간단하게, 그렇게.\" 당신은 그가 혼잣말을 하는 건지, 당신에게 하는 말인지 잘 모르겠습니다.",
+      "alternatives": [
+        "모리츠가 뒤통수를 문지릅니다. \"한 번에 한 사이클씩, 천천히. 복잡할 것 없이, 간단하게, 그렇게.\" 당신은 그가 혼잣말을 하는 건지, 당신에게 하는 말인지 잘 모르겠습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'불확실하네요.'라는 번역투를 2인칭 서술 톤에 맞게 자연스럽게 윤문했습니다."
+    },
+    {
+      "uid": "story:root/2/MoritzPlans/0/14/c-1/0",
+      "en": "Moritz laughs. \"Alright, alright.\"",
+      "ko_orig": "모리츠가 웃음을 터뜨립니다. \"그래, 맞아.\"",
+      "proposed": "모리츠가 웃음을 터뜨립니다. \"알았어, 알았어.\"",
+      "alternatives": [
+        "모리츠가 웃음을 터뜨립니다. \"알았어, 알았어.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "\"Alright, alright.\"는 동의가 아닌 유쾌한 수긍 표현이므로 \"그래, 맞아.\" 대신 \"알았어, 알았어.\"로 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/MoritzDrinks/2",
+      "en": "Later, when you finally leave the Gimbal, Moritz is still laughing. You help him out of the spinning Gimbal and back into the Hub, sending him on his way home to the Bay. ",
+      "ko_orig": "당신들이 짐벌을 떠날 때까지도, 여전히 모리츠는 웃느라 정신이 없습니다. 당신은 모리츠를 데리고 다시 허브로, 그가 머무르는 도크로 데리고 갑니다. ",
+      "proposed": "이윽고 마침내 짐벌을 떠날 때까지도, 모리츠는 여전히 웃느라 정신이 없습니다. 당신은 그를 회전하는 짐벌 밖 허브로 부축해 내보낸 뒤, 도크로 돌아가는 길에 배웅합니다. ",
+      "alternatives": [
+        "이윽고 마침내 짐벌을 떠날 때까지도, 모리츠는 여전히 웃느라 정신이 없습니다. 당신은 그를 회전하는 짐벌 밖 허브로 부축해 내보낸 뒤, 도크로 돌아가는 길에 배웅합니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "'데리고... 데리고 갑니다' 중복을 해소하고, 'sending him on his way home to the Bay'(배웅한다)의 원문 의미를 정확히 살렸습니다."
+    },
+    {
+      "uid": "story:root/2/MoritzDrinks/5",
+      "en": "Then you pause for a moment to watch the stars as they spin and spin around the Eye. ",
+      "ko_orig": "그러고 다시 내려오는 길에, 당신은 잠시 멈춰섭니다. 눈의 주위를 돌고, 또 도는 별들을 바라보면서요. ",
+      "proposed": "그러고 나서 당신은 잠시 멈춰 섭니다. 엘린의 눈 주위를 돌고, 또 도는 별들을 바라보면서요. ",
+      "alternatives": [
+        "그러고 나서 당신은 잠시 멈춰 섭니다. 엘린의 눈 주위를 돌고, 또 도는 별들을 바라보면서요. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "typo"
+      ],
+      "reason": "확정 용어 기준에 따라 단독 'the Eye'('눈')를 '엘린의 눈'으로 통일하고, 띄어쓰기('멈춰섭니다' -> '멈춰 섭니다')를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/MoritzDrinks/8",
+      "en": "You smile to yourself, and think of Bliss and Ankhita out there somewhere, among those points of light. ",
+      "ko_orig": "당신은 가만히 웃습니다. 저 별들 중 하나에, 어딘가에, 블리스와 안키타가 이 쪽을 바라보고 있겠죠. 당신은 가만히 읊조립니다. ",
+      "proposed": "당신은 가만히 미소 지으며, 저 수많은 빛점 어딘가에 있을 블리스와 안키타를 떠올립니다. ",
+      "alternatives": [
+        "당신은 가만히 미소 지으며, 저 수많은 빛점 어딘가에 있을 블리스와 안키타를 떠올립니다. ",
+        "당신은 가만히 웃습니다. 저 별들 중 하나, 그 어딘가에 있을 블리스와 안키타를 떠올리며. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "띄어쓰기 오류('이 쪽을' -> '이쪽을')와 '가만히' 반복을 정리하고, 원문에 없는 문장('이 쪽을 바라보고 있겠죠. 당신은 가만히 읊조립니다.')을 원문 의미에 맞게 정돈했습니다."
+    },
+    {
+      "uid": "story:root/2/MoritzDrinks/11",
+      "en": "To the next cycle. ",
+      "ko_orig": "또 다시, 다음 사이클을 향해. ",
+      "proposed": "또다시, 다음 사이클을 향해. ",
+      "alternatives": [
+        "또다시, 다음 사이클을 향해. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "부사 '또다시'의 띄어쓰기 오류를 교정했습니다."
+    }
+  ]
+}

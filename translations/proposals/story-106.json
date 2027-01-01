@@ -1,0 +1,235 @@
+{
+  "batch_id": "story-106",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:20:01Z",
+  "items": [
+    {
+      "uid": "story:root/2/PetrBait/0",
+      "en": "Petr stands back from the railing. \"Who invited you, Sleeper? Who said you could come here? You think because the Hearthers decided to name you their errand boy we have to put up with you?\"",
+      "ko_orig": "페터가 난간에서 돌아섭니다. \"누가 널 초대했는데, 슬리퍼? 누가 너보고 와달라고 했어? 불꽃의 사람들이 너보고 가서 심부름꾼이나 하라고 했다는 이유로 우리가 널 받아줄 것 같아?\"",
+      "proposed": "페터가 난간에서 물러섭니다. \"누가 널 초대했는데, 슬리퍼? 누가 너보고 오라고 했어? 엠버의 불꽃 사람들이 널 심부름꾼으로 삼았다고 해서 우리가 널 참아줘야 할 것 같아?\"",
+      "alternatives": [
+        "페터가 난간에서 물러섭니다. \"누가 널 초대했는데, 슬리퍼? 누가 너보고 오라고 했어? 엠버의 불꽃 사람들이 널 심부름꾼으로 삼았다고 해서 우리가 널 받아줘야 할 것 같아?\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "awkward"
+      ],
+      "reason": "확정 용어집에 따라 단독 사용된 Hearth 계열 표기 '불꽃의 사람들'을 '엠버의 불꽃 사람들'로 통일하고, 'stands back'('물러섭니다')과 'put up with you'('참아줘야 할 것 같아?') 및 구어체 어순을 원문에 맞게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/PetrBait/6",
+      "en": "He slumps back against the railing. His eyes closed once more.",
+      "ko_orig": "그는 난간에 몸을 푹 파묻고 또 눈을 감습니다.",
+      "proposed": "그는 난간에 힘없이 기대어 다시 눈을 감습니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'난간에 몸을 푹 파묻고'는 대상(난간)과의 결합이 부자연스러워 'slumps back against the railing'의 의미를 살려 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/PetrTired/0/2",
+      "en": "\"I'm tired of the empty paternalism of Hearth. I'm tired of the paranoid whining of the crews. I'm tired of endless cycles that look the same, smell the same, feel the same.\"",
+      "ko_orig": "\"불꽃이 겉치레해대는 그 공허한 온정주의도, 지긋지긋하게 푸념만 해대는 선원들도, 조금도 달라지는 것 없이 계속 반복 중인 이 똑같은 사이클들도...\"",
+      "proposed": "\"엠버의 불꽃의 공허한 온정주의도, 지긋지긋하게 푸념만 해대는 선원들도, 똑같아 보이고 똑같은 냄새가 나고 똑같이 느껴지는 이 끝없는 사이클들도...\"",
+      "alternatives": [
+        "\"엠버의 불꽃의 공허한 온정주의도, 편집증적으로 푸념만 해대는 선원들도, 똑같아 보이고 똑같은 냄새에 똑같이 느껴지는 끝없는 사이클들도...\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "awkward"
+      ],
+      "reason": "확정 용어집에 따라 단독 사용된 'Hearth'를 '불꽃'에서 '엠버의 불꽃'으로 통일하고, 어색한 표현 '겉치레해대는'을 정리했으며 원문의 감각 반복('look the same, smell the same, feel the same')을 반영했습니다."
+    },
+    {
+      "uid": "story:root/2/PetrTired/0/4",
+      "en": "\"I'm tired of running, of hiding. Of fixing EVERY SHITTY THING that breaks out here!\"",
+      "ko_orig": "\"도망치고, 숨는 것도... 여길 좀먹는 빌어먹을 것들을 하나씩 처리하는 것까지도!\"",
+      "proposed": "\"도망치고, 숨는 것도... 여기서 고장 나는 빌어먹을 것들을 죄다 고치는 것까지도!\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "원문 'fixing EVERY SHITTY THING that breaks out here'는 페터가 기계공학 교사 출신이라는 점과 연결되는 표현이므로 '좀먹는 것들을 처리하는'보다 '고장 나는 것들을 고치는'으로 옮기는 것이 정확합니다."
+    },
+    {
+      "uid": "story:root/2/PetrTired/0/22",
+      "en": "\"Don't take it out on me.\"",
+      "ko_orig": "\"내 탓으로 돌리지 마.\"",
+      "proposed": "\"나한테 화풀이하지 마.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'Don't take it out on me'는 '내 탓으로 돌리지 마'가 아니라 '나한테 화풀이하지 마'라는 뜻으로, 직전 페터의 분노 폭발 맥락에 맞는 표현입니다."
+    },
+    {
+      "uid": "story:root/2/PetrTired/0/26/c-0/0",
+      "en": "Petr nods. \"I'm sorry, Sleeper.\" He sighs. \"Something is... I don't feel OK. Just tired, I think. Really tired.\"",
+      "ko_orig": "페터가 끄덕입니다. \"미안해, 슬리퍼.\" 그가 한숨을 푹 쉽니다. \"뭔가… 기분이 좋지 않아서 그래. 그냥 피곤해서, 정말 피곤해서...\"",
+      "proposed": "페터가 끄덕입니다. \"미안해, 슬리퍼.\" 그가 한숨을 푹 쉽니다. \"뭔가... 기분이 좋지 않아서 그래. 그냥 피곤해서, 정말 피곤해서...\"",
+      "alternatives": [
+        "페터가 끄덕입니다. \"미안해, 슬리퍼.\" 그가 한숨을 푹 쉽니다. \"뭔가... 괜찮지 않아. 그냥 피곤한 것 같아. 정말 피곤해.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "style"
+      ],
+      "reason": "한 문장 안에서 비표준 유니코드 말줄임표 '…'와 ASCII '...'가 혼용되어 있어 폰트 charset 준수를 위해 '...'로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/PetrGone/2",
+      "en": "The traffic of the axis rumbles on as you watch, under an endlessly shining sun. The same air recycled through all of these lungs, the same dust gathering speck by speck on the windows.",
+      "ko_orig": "항성의 빛 아래 난민선들이 바삐 오갑니다. 문득 느낍니다. 페터의 말을요. 영원히 빛날 것만 같은 항성, 당신이 들이쉬는 똑같은 공기, 변함 없이 창가에 켜켜이 내려앉은 먼지들... 변함 없는 사이클들을요.",
+      "proposed": "항성의 빛 아래 난민선들이 바삐 오갑니다. 문득 느낍니다. 페터의 말을요. 영원히 빛날 것만 같은 항성, 당신이 들이쉬는 똑같은 공기, 변함없이 창가에 켜켜이 내려앉은 먼지들... 변함없는 사이클들을요.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류 '변함 없이'/'변함 없는'을 표준 표기인 '변함없이'/'변함없는'으로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/Leave/2",
+      "en": "Petr didn't look like he wanted to be disturbed, but as you climb through the docking tunnel towards the departing ship, you can't help but glance back.",
+      "ko_orig": "이제 막 출발하는 셔틀로 타려는데, 문득 멀리에서 페터가 보입니다. 방해받고 싶지 않은 것처럼 보였기에, 당신은 그저 그 모습을 바라봅니다.",
+      "proposed": "이제 막 출발하는 셔틀을 타려는데, 문득 멀리에서 페터가 보입니다. 방해받고 싶지 않은 것처럼 보였기에, 당신은 그저 그 모습을 바라봅니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "조사 오류 '셔틀로 타려는데'를 '셔틀을 타려는데'로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/PetrArgumentScene3/0/26/c-2/0",
+      "en": "Petr smiles. \"Don't be so nervous.\" ",
+      "ko_orig": "페터가 미소를 짓습니다. \"걱정돼?\" ",
+      "proposed": "페터가 미소를 짓습니다. \"그렇게 긴장하지 마.\" ",
+      "alternatives": [
+        "페터가 미소를 짓습니다. \"너무 걱정하지 마.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'Don't be so nervous.'는 평서형 만류인데 기존 번역 '걱정돼?'는 의문문으로 뉘앙스가 달라집니다. 원문에 맞게 수정하고 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/PetrThanks/0/2",
+      "en": "\"You know, on Song, I was a teacher.\" He glances at you, anticipating a response.",
+      "ko_orig": "\"있잖아, 나 노래에서는 교사였어.\" 페터가 당신의 반응을 기다리며 흘끗 바라봅니다.",
+      "proposed": "\"있잖아, 나 엠버의 노래에서는 교사였어.\" 페터가 당신의 반응을 기다리며 흘끗 바라봅니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 단독 사용된 위성 고유명사 'Song'을 '노래'에서 '엠버의 노래'로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/PetrTeacher/0/0",
+      "en": "\"Mechanical engineering. It's an essential subject on a moon where a single mechanical failure could mean the deaths of hundreds.\" He looks at the ground. \"The heat, the atmosphere, the radiation. All of it is hostile to us.\"",
+      "ko_orig": "\"기계공학. 꼭 필요한 과목이었지. 뭐 하나만 고장나도 수백 명의 목숨이 허망하게 사라지는 곳에선 말이야.\" 그가 땅을 내려다봅니다. \"열기, 대기, 방사능. 인간에게 뭐 하나라도 친화적이질 않은 환경이었지.\"",
+      "proposed": "\"기계공학. 꼭 필요한 과목이었지. 뭐 하나만 고장 나도 수백 명의 목숨이 허망하게 사라지는 곳에선 말이야.\" 그가 땅을 내려다봅니다. \"열기, 대기, 방사능. 우리에게 뭐 하나 친화적인 게 없는 환경이었지.\"",
+      "alternatives": [
+        "\"기계공학. 꼭 필요한 과목이었지. 뭐 하나만 고장 나도 수백 명의 목숨이 허망하게 사라지는 곳에선 말이야.\" 그가 땅을 내려다봅니다. \"열기, 대기, 방사능. 어느 하나도 인간에게 우호적이지 않은 환경이었지.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "띄어쓰기('고장나도' -> '고장 나도')를 교정하고 어색한 구문 '인간에게 뭐 하나라도 친화적이질 않은'을 원문('hostile to us')에 맞게 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/PetrTeacher/0/2",
+      "en": "\"My students knew this. Their work, their training, was respected. As long as they were careful, and respected Song themselves, they could have their choice of colony placements. They were always in demand.\"",
+      "ko_orig": "\"내 학생들도 그 사실을 알았어. 그들의 기술과 훈련은 존중받았지. 조심해서 일하고 노래를 소중히 여기는 한, 원하는 개척지에 배치될 수도 있었어. 기술자는 언제나 필요한 존재였으니까.\"",
+      "proposed": "\"내 학생들도 그 사실을 알았어. 그들의 기술과 훈련은 존중받았지. 조심해서 일하고 엠버의 노래를 소중히 여기는 한, 원하는 개척지에 배치될 수도 있었어. 기술자는 언제나 필요한 존재였으니까.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 단독 사용된 위성 고유명사 'Song'을 '노래'에서 '엠버의 노래'로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/PetrTeacher/0/4",
+      "en": "\"That meant I was respected, surrounded by friends and colleagues. Always able to call in favors, and repay them like-for-like.\" He frowns. \"Song colonies are small, close-knit. We look after our own.\"",
+      "ko_orig": "\"그래서 나도 존중받으며 친구들과 동료들에 둘러싸여 있었지. 필요할 땐 서로 도움을 청하고, 받은 만큼 돌려줄 수 있었어.\" 페터가 눈살을 찌푸립니다. \"노래의 개척지는 작고 서로 가까웠어. 우리는 서로를 보살폈지.\"",
+      "proposed": "\"그래서 나도 존중받으며 친구들과 동료들에 둘러싸여 있었지. 필요할 땐 서로 도움을 청하고, 받은 만큼 돌려줄 수 있었어.\" 페터가 눈살을 찌푸립니다. \"엠버의 노래의 개척지는 작고 서로 가까웠어. 우리는 서로를 보살폈지.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 단독 사용된 위성 고유명사 'Song'을 '노래'에서 '엠버의 노래'로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/PetrTeacher/0/6",
+      "en": "\"When the flux events started hitting, colonies went dark overnight. We all knew what those kinds of failures meant. Like always, we lost more people than any of the other moons.\"",
+      "ko_orig": "\"흐름이 덮치기 시작하자 개척지들이 하룻밤 사이에 암흑에 잠겼어. 그런 고장이 무슨 뜻인지는 우리 모두 알고 있었지. 늘 그랬듯 다른 어떤 위성보다도 많은 사람을 잃었어.\"",
+      "proposed": "\"플럭스 현상이 덮치기 시작하자 개척지들이 하룻밤 사이에 암흑에 잠겼어. 그런 고장이 무슨 뜻인지는 우리 모두 알고 있었지. 늘 그랬듯 다른 어떤 위성보다도 많은 사람을 잃었어.\"",
+      "alternatives": [
+        "\"플럭스 사태가 덮치기 시작하자 개척지들이 하룻밤 사이에 암흑에 잠겼어. 그런 고장이 무슨 뜻인지는 우리 모두 알고 있었지. 늘 그랬듯 다른 어떤 위성보다도 많은 사람을 잃었어.\"",
+        "\"플럭스가 덮치기 시작하자 개척지들이 하룻밤 사이에 암흑에 잠겼어. 그런 고장이 무슨 뜻인지는 우리 모두 알고 있었지. 늘 그랬듯 다른 어떤 위성보다도 많은 사람을 잃었어.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "용어집 확정 표기('Low Flux' = '플럭스 부족')와의 일관성을 위해 'flux events'의 '흐름'을 '플럭스 현상'으로 통일 제안합니다."
+    },
+    {
+      "uid": "story:root/2/PetrTeacher/0/8",
+      "en": "He balls his hands into tight fists. \"Not a single one of my students left Song.\"",
+      "ko_orig": "페터가 두 손을 꽉 움켜쥡니다. \"내 제자들은 단 한 명도 노래를 떠나지 않았어.\"",
+      "proposed": "페터가 두 손을 꽉 움켜쥡니다. \"내 제자들은 단 한 명도 엠버의 노래를 떠나지 않았어.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 단독 사용된 위성 고유명사 'Song'을 '노래'에서 '엠버의 노래'로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/PetrTeacher/0/10",
+      "en": "\"Our future was cut off, just like that. My future.\" He flexes his hands. \"What am I out here? What use am I? Song is a fading memory, and the systems we built there are useless outside its orbit.\"",
+      "ko_orig": "\"그렇게 우리 미래가 끊긴 거야. 내 미래도.\" 페터가 두 손을 폅니다. \"여기서 난 대체 뭘 할 수 있지? 무슨 쓸모가 있을까? 노래는 희미해져 가는 기억이고, 그곳에 우리가 구축한 시스템도 노래의 궤도를 벗어나면 아무 쓸모가 없어.\"",
+      "proposed": "\"그렇게 우리 미래가 끊긴 거야. 내 미래도.\" 페터가 두 손을 폅니다. \"여기서 난 대체 뭘 할 수 있지? 무슨 쓸모가 있을까? 엠버의 노래는 희미해져 가는 기억이고, 그곳에 우리가 구축한 시스템도 그 궤도를 벗어나면 아무 쓸모가 없어.\"",
+      "alternatives": [
+        "\"그렇게 우리 미래가 끊긴 거야. 내 미래도.\" 페터가 두 손을 폅니다. \"여기서 난 대체 뭘 할 수 있지? 무슨 쓸모가 있을까? 엠버의 노래는 희미해져 가는 기억이고, 그곳에 우리가 구축한 시스템도 엠버의 노래의 궤도를 벗어나면 아무 쓸모가 없어.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 단독 사용된 'Song'을 '엠버의 노래'로 통일하고, 같은 문장 안의 중복은 자연스럽게 '그 궤도'로 받았습니다."
+    },
+    {
+      "uid": "story:root/2/PetrTeacher/0/12",
+      "en": "\"How am I supposed to move on from here?\" He looks at you, eyes steely gray and glinting.",
+      "ko_orig": "\"여기서 뭘 해야 앞으로 나아갈 수 있는 걸까?\" 그가 당신을 바라봅니다. 회색빛의 눈에 생기가 차 있습니다.",
+      "proposed": "\"여기서 뭘 해야 앞으로 나아갈 수 있는 걸까?\" 그가 당신을 바라봅니다. 강철 같은 회색빛 눈이 번뜩입니다.",
+      "alternatives": [
+        "\"여기서 뭘 해야 앞으로 나아갈 수 있는 걸까?\" 그가 당신을 바라봅니다. 강철빛 회색 눈이 번뜩입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "'eyes steely gray and glinting'은 단호하고 날카로운 빛을 묘사하는 표현이므로 '생기가 차 있습니다'보다 '강철 같은 회색빛 눈이 번뜩입니다'가 원문 뉘앙스에 가깝습니다."
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "batch_id": "story-094",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:19:12Z",
+  "items": [
+    {
+      "uid": "story:root/2/MeetingEsheCaught/0/6",
+      "en": "Peake is explaining something forcefully as Eshe stares out into the middle distance, hunched over. She suddenly spots you.",
+      "ko_orig": "등을 구부리고 앉은 채 먼 곳을 바라보는 에쉬에게, 피크가 그녀의 주의를 끌려고 노력하며 뭔가를 열심히 설명하고 있습니다. 그러다 에쉬가 당신을 발견합니다.",
+      "proposed": "등을 구부리고 앉은 채 먼 곳을 바라보는 에쉬에게 피크가 뭔가를 열심히 설명하고 있습니다. 그러다 에쉬가 당신을 발견합니다.",
+      "alternatives": [
+        "등을 구부리고 앉은 채 먼 곳을 바라보는 에쉬에게 피크가 뭔가를 힘주어 설명하고 있습니다. 그러다 에쉬가 갑자기 당신을 발견합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'explaining something forcefully'에 '그녀의 주의를 끌려고 노력하며'(MeetingEsheSaved/0/6의 표현)가 잘못 섞여 들어간 부분을 원문에 맞게 정리했습니다."
+    },
+    {
+      "uid": "story:root/2/MeetingEsheCaught/0/11",
+      "en": "Peake stops and glances between the two of you, the tension rising.",
+      "ko_orig": "피크가 당신 둘 사이에 흐르는 긴장감을 느끼고 멈춥니다.",
+      "proposed": "피크가 멈춰 서서 두 사람 사이를 번갈아 바라봅니다. 긴장감이 감돕니다.",
+      "alternatives": [
+        "피크가 멈춰 서서 긴장감이 고조되는 두 사람 사이를 번갈아 바라봅니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'glances between the two of you, the tension rising'의 번갈아 바라보는 동작과 긴장감 고조 묘사가 누락되어 보완했습니다."
+    },
+    {
+      "uid": "story:root/2/MeetingEsheCaught/0/15",
+      "en": "\"Maybe if you'd flown better...\"",
+      "ko_orig": "\"네가 더 잘 도망쳤다면...\"",
+      "proposed": "\"네가 조종을 더 잘했다면...\"",
+      "alternatives": [
+        "\"네가 더 잘 날았다면...\"",
+        "\"네가 더 잘 도망쳤다면...\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'flown better'는 우주선을 더 잘 조종했다면이라는 의미이므로 '도망쳤다면'보다 원문에 가깝습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeSumUp/0/0",
+      "en": "Peake looks nervous. \"It HAS worked out.\" They appeal to you. \"The flux event knocked the entire cordon system offline. The flotilla is free and Havenage are backing off.\"",
+      "ko_orig": "피크는 불안한 표정입니다. \"그래도 잘 풀렸어.\" 당신을 바라보며 호소합니다. \"흐름 때문에 봉쇄선 시스템이 완전히 먹통이 됐어. 난민선단은 자유로워졌고 해븐에이지도 물러서고 있어.\"",
+      "proposed": "피크는 불안한 표정입니다. \"그래도 잘 풀렸어.\" 당신을 바라보며 호소합니다. \"흐름 때문에 경계선 시스템 전체가 먹통이 됐어. 난민선단은 자유로워졌고 해븐에이지도 물러서고 있어.\"",
+      "alternatives": [
+        "피크는 불안한 표정입니다. \"그래도 잘 풀렸어.\" 당신을 바라보며 호소합니다. \"흐름 때문에 경계선 시스템이 완전히 먹통이 됐어. 난민선단은 자유로워졌고 해븐에이지도 물러서고 있어.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 배치 내 다른 7곳에서 'cordon'을 '경계선'으로 번역하고 있어, 여기만 '봉쇄선'으로 표기된 불일치를 '경계선'으로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeSumUp/0/14/c-0/0",
+      "en": "\"That's what the refugees are calling it.\" Peake explains. \"Apparently that's what they called it when it started happening around Ember.\"",
+      "ko_orig": "\"난민들이 그렇게 부르더라.\" 피크가 설명합니다. \"정확히는, 엠버에서 처음 발생했을 때부터 그렇게 불리기 시작했어.\"",
+      "proposed": "\"난민들이 그렇게 부르더라.\" 피크가 설명합니다. \"듣자 하니 엠버 주변에서 처음 발생했을 때부터 그렇게 불렸다더라고.\"",
+      "alternatives": [
+        "\"난민들이 그렇게 부르더라.\" 피크가 설명합니다. \"엠버 주변에서 처음 일어났을 때부터 그렇게 불렀다나 봐.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'Apparently'는 전문(추측·전해 들은 말) 표현이지 '정확히는'이 아닙니다."
+    },
+    {
+      "uid": "story:root/2/ClarityQuestion/0/12/c-1/3",
+      "en": "\"The flux is some kind of disruptive wave that only affects electrical systems.\" Peake chips in. \"So when it hit the flotilla everything went haywire. The ships are far less well screened than the Eye, so they took the brunt of the wave.\"",
+      "ko_orig": "\"흐름은 전기 시스템만 파괴하는 일종의 파동 같은 거야.\" 피크가 덧붙입니다. \"그래서 그걸 맞았을 때 난민선단은 모든 게 말 그대로 망가졌지. 난민선들의 시스템은 눈의 것보다 방어 장치가 약해서, 파도를 정면으로 맞았나봐.\"",
+      "proposed": "\"흐름은 전기 시스템만 파괴하는 일종의 파동 같은 거야.\" 피크가 덧붙입니다. \"그래서 그걸 맞았을 때 난민선단은 모든 게 말 그대로 망가졌지. 난민선들의 시스템은 엘린의 눈의 것보다 방어 장치가 약해서, 파동을 정면으로 맞았나 봐.\"",
+      "alternatives": [
+        "\"흐름은 전기 시스템만 파괴하는 일종의 파동 같은 거야.\" 피크가 덧붙입니다. \"그래서 그걸 맞았을 때 난민선단은 모든 게 말 그대로 망가졌지. 난민선들의 시스템은 엘린의 눈보다 방어 장치가 약해서, 파동을 정면으로 맞았나 봐.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "typo"
+      ],
+      "reason": "확정 용어집에 따라 'the Eye'를 '눈' 대신 '엘린의 눈'으로 통일하고, 띄어쓰기('맞았나봐' -> '맞았나 봐')를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/EsheSummary/0",
+      "en": "\"The crisis continues,\" Eshe sighs, \"the cordon may be down, but this brings a whole other set of problems.\" ",
+      "ko_orig": "\"위기는 끝나지 않았어.\" 에쉬가 한숨을 쉽니다, \"경계선은 무너졌지만, 대신 다른 온갖 문제가 터지고 있어.\" ",
+      "proposed": "\"위기는 끝나지 않았어.\" 에쉬가 한숨을 쉽니다. \"경계선은 무너졌지만, 대신 다른 온갖 문제가 터지고 있어.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "종결어미 뒤 쉼표('쉽니다,')를 마침표('쉽니다.')로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/HavenageHaveWeapons/2",
+      "en": "Eshe doesn't respond. Tell you what? You stare at her back, waiting for a response. ",
+      "ko_orig": "에쉬는 등을 돌린 자세 그대로 아무 말도 하지 않습니다. 뭘 말인 건가요? 당신은 에쉬가 무언가 말을 꺼내기를 가만히 기다립니다. ",
+      "proposed": "에쉬는 등을 돌린 자세 그대로 아무 말도 하지 않습니다. 무슨 말인 건가요? 당신은 에쉬가 무언가 말을 꺼내기를 가만히 기다립니다. ",
+      "alternatives": [
+        "에쉬는 아무 말도 하지 않습니다. 뭘 말하라는 건가요? 당신은 에쉬의 등을 바라보며 대답을 기다립니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "비문/오탈자('뭘 말인 건가요?')를 '무슨 말인 건가요?'로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/HavenageHaveWeapons/7",
+      "en": "Eshe turns, her arms folded tightly across her chest. She goes to start and then stops. You can see the anger in her eyes, but you realize it is not directed at you, or at anyone else. She is angry with herself. ",
+      "ko_orig": "에쉬가 돌아서더니 가슴 앞에서 팔짱을 꽉 낍니다. 무언가 말하려다가 멈춥니다. 눈에 분노가 서려 있지만 그 감정은 당신도, 다른 누구도 향하지 않습니다. 에쉬는 자기 자신에게 화가 난 것입니다. ",
+      "proposed": "에쉬가 돌아서더니 가슴 앞에서 팔짱을 꽉 낍니다. 무언가 말하려다가 멈춥니다. 눈에 분노가 서려 있지만 그 감정은 당신에게도, 다른 누구에게도 향하지 않습니다. 에쉬는 자기 자신에게 화가 나 있습니다. ",
+      "alternatives": [
+        "에쉬가 돌아서더니 가슴 앞에서 팔짱을 꽉 낍니다. 무언가 말하려다가 멈춥니다. 눈에 분노가 서려 있지만 그 감정은 당신에게도, 다른 누구에게도 향하지 않습니다. 에쉬는 자기 자신에게 화가 난 겁니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "조사 누락('당신도, 다른 누구도 향하지')을 바로잡고 번역투('화가 난 것입니다.')를 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/HavenageHaveWeapons/10",
+      "en": "\"I.. brought weapons to the flotilla.\" She pauses. \"And now Havenage has them.\" ",
+      "ko_orig": "\"난… 난민선단에 무기를 가져갔어.\" 에쉬가 숨을 들이쉽니다. \"그리고 이젠 해븐에이지가 그걸 가지고 있고.\" ",
+      "proposed": "\"난... 난민선단에 무기를 가져갔어.\" 에쉬가 숨을 들이쉽니다. \"그리고 이젠 해븐에이지가 그걸 가지고 있고.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "consistency"
+      ],
+      "reason": "폰트 charset 및 배치 내 문장부호 일관성을 위해 비표준 유니코드 말줄임표('…')를 ASCII '...'로 변경했습니다."
+    },
+    {
+      "uid": "story:root/2/HavenageHaveWeapons/16/1/b/1",
+      "en": "You suddenly remember the sleek crates that were tucked into the bay, marked with a yellow sigil. The ones Eshe told you were just supplies.",
+      "ko_orig": "문득 노란 폭발 위험 문장이 부착되어 있던 상자가 떠오릅니다. 에쉬가 당신에게, 그냥 보급품일 뿐이라고 했던 그거요.",
+      "proposed": "문득 화물칸 구석에 있던, 노란 문양이 찍힌 상자들이 떠오릅니다. 에쉬가 당신에게 그냥 보급품일 뿐이라고 했던 그 상자들입니다.",
+      "alternatives": [
+        "문득 화물칸에 밀어 넣어 두었던, 노란 문양이 그려진 매끈한 상자들이 떠오릅니다. 에쉬가 그냥 보급품일 뿐이라고 했던 바로 그 상자들입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "원문 'yellow sigil'에 없는 '폭발 위험'이라는 과잉 해석을 덜어내고, 2인칭 나레이션 어투에 맞지 않는 구어체 종결('그거요.')을 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/EsheQuestioningWeapons/0/12/c-0/0",
+      "en": "\"I was thinking that if the cordon wasn't going to be lifted the refugees would need something to change that.\" She stares at you defiantly. \"Would you rather they just stayed quiet and died like good citizens?\" ",
+      "ko_orig": "\"경계선이 철거되지 않는다면, 뭔가 그걸 바꿀 수 있는 게 필요하다고 생각했어.\" 그녀가 당신을 저돌적으로 바라봅니다. \"그 사람들이, 그냥 얌전히 선량한 시민으로 죽어야 했다고 하기라도 할 거야?\" ",
+      "proposed": "\"경계선이 철거되지 않는다면, 뭔가 그걸 바꿀 수 있는 게 필요하다고 생각했어.\" 그녀가 당신을 도발적으로 바라봅니다. \"그 사람들이 그냥 얌전히 선량한 시민으로 죽어야 했다고 말하려는 거야?\" ",
+      "alternatives": [
+        "\"경계선이 철거되지 않는다면, 뭔가 그걸 바꿀 수 있는 게 필요하다고 생각했어.\" 그녀가 당신을 반항적으로 바라봅니다. \"그 사람들이 그냥 얌전히 선량한 시민처럼 죽어야 했다고 말하려는 거야?\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "원문 'defiantly'는 '저돌적으로'보다 '도발적으로/반항적으로'가 자연스럽고, '하기라도 할 거야?'를 자연스러운 어조로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeonHavenage/2",
+      "en": "\"I wouldn't put it past them to use them to take the cordon back by force.\" Eshe glares. \"They are scared and losing control. In my experience that's when institutions do dangerous things.\" ",
+      "ko_orig": "\"경계선을 힘으로라도 복구하려고, 그걸 쓰지 않을 거라는 확신이 없어.\" 에쉬가 눈빛을 불태웁니다. \"공포에 질려 있고, 통제권을 잃는 중이니까. 내 경험에 따르면, 이런 상황에서 생존 본능이 가장 위험한 짓을 저질러 왔으니까.\" ",
+      "proposed": "\"경계선을 힘으로 되찾으려고 그걸 쓰더라도 놀랄 일은 아니야.\" 에쉬가 눈빛을 불태웁니다. \"공포에 질려 있고, 통제권을 잃는 중이니까. 내 경험상, 기관들은 바로 이런 상황에서 가장 위험한 짓을 저질러 왔거든.\" ",
+      "alternatives": [
+        "\"경계선을 힘으로 되찾으려고 그걸 쓴다고 해도 이상할 게 없어.\" 에쉬가 노려봅니다. \"공포에 질려 있고, 통제권을 잃고 있으니까. 내 경험상 기관이란 원래 그럴 때 가장 위험한 짓을 저지르는 법이야.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'institutions'(기관/조직)를 '생존 본능'으로 오역한 심각한 오류를 수정하고, 앞 문장의 직역투 이중부정('쓰지 않을 거라는 확신이 없어')을 자연스럽게 고쳤습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeonHavenage/5",
+      "en": "\"Whether that's true, we can't do anything about it right now, Eshe, short of marching into the yards at the other end of the Eye and taking them back.\"",
+      "ko_orig": "\"그럴 수도 있지만 지금 우리가 할 수 있는 일은 없어, 에쉬. 굳이 정거장 반대편 조선소까지 쳐들어가서 무기를 되찾아 오지 않는 한은 말이야.\"",
+      "proposed": "\"그럴 수도 있지만 지금 우리가 할 수 있는 일은 없어, 에쉬. 굳이 엘린의 눈 반대편 조선소까지 쳐들어가서 무기를 되찾아 오지 않는 한은 말이야.\"",
+      "alternatives": [
+        "\"그럴 수도 있지만 지금 우리가 할 수 있는 일은 없어, 에쉬. 굳이 엘린의 눈 반대편 조선소까지 쳐들어가서 무기를 되찾아 오지 않는 한은 말이야.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 'the Eye'를 '정거장' 대신 '엘린의 눈'으로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/MeetingEsheSaved/0/8",
+      "en": "\"Sleeper.\" Eshe nods. \"Incredible work back there.\" She smiles. \"Sorry I couldn't wait for you and Peake, but the moment I saw the cordon go down I had to get in here.\" ",
+      "ko_orig": "\"슬리퍼.\" 에쉬가 끄덕입니다. \"뒤에서 잘해줬어.\" 그녀가 미소를 보입니다. \"너랑 피크를 못 기다려서 미안해, 하지만 경계선이 무너지고 있는 걸 보니 기다릴 수가 없었어.\" ",
+      "proposed": "\"슬리퍼.\" 에쉬가 끄덕입니다. \"아까 거기서 정말 대단했어.\" 그녀가 미소를 보입니다. \"너랑 피크를 못 기다려서 미안해, 하지만 경계선이 무너지고 있는 걸 보니 기다릴 수가 없었어.\" ",
+      "alternatives": [
+        "\"슬리퍼.\" 에쉬가 끄덕입니다. \"방금 전엔 정말 잘해줬어.\" 그녀가 미소를 보입니다. \"너랑 피크를 못 기다려서 미안해, 하지만 경계선이 무너지는 걸 보니 바로 들어가야만 했어.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'Incredible work back there'의 'back there'는 시간·상황상 '아까 거기서/방금 전'을 뜻하는데 '뒤에서'로 직역한 부분을 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/MeetingEsheSaved/0/13",
+      "en": "\"To be honest...\" Peake adds, \"I can't believe it. The flux event knocked the entire cordon system offline. The flotilla is free and Havenage are backing off.\" Peake smiles at you. \"You must be our good luck charm.\"",
+      "ko_orig": "\"솔직히는...\" 피크가 덧붙입니다. \"믿을 수가 없어. 흐름이 경계선의 모든 시스템을 비활성화시켰고, 난민선들은 자유가 된 반면 해븐에이지는 쫓겨났어.\" 피크가 당신에게 웃어보입니다. \"네가 우리 행운을 몰고 다니는 것 같네.\"",
+      "proposed": "\"솔직히는...\" 피크가 덧붙입니다. \"믿을 수가 없어. 흐름이 경계선의 모든 시스템을 비활성화시켰고, 난민선단은 자유가 된 반면 해븐에이지는 물러서고 있어.\" 피크가 당신에게 웃어 보입니다. \"네가 우리에게 행운을 몰고 다니는 것 같네.\"",
+      "alternatives": [
+        "\"솔직히는...\" 피크가 덧붙입니다. \"믿을 수가 없어. 흐름 때문에 경계선 시스템 전체가 먹통이 됐어. 난민선단은 자유로워졌고 해븐에이지는 물러서고 있어.\" 피크가 당신에게 웃어 보입니다. \"네가 우리에게 행운을 몰고 다니나 봐.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "'backing off'(물러서고 있어)를 '쫓겨났어'로 과잉 의역한 부분과 띄어쓰기('웃어보입니다' -> '웃어 보입니다'), 조사('우리 행운을' -> '우리에게 행운을')를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/MeetingEsheSaved/0/27/c-0/0",
+      "en": "\"That's what the refugees are calling it.\" Peake explains. \"Apparently that's what they called it when it started happening around Ember.\"",
+      "ko_orig": "\"난민들이 그렇게 부르더라.\" 피크가 설명합니다. \"정확히는, 엠버에서 처음 발생했을 때부터 그렇게 불리기 시작했어.\"",
+      "proposed": "\"난민들이 그렇게 부르더라.\" 피크가 설명합니다. \"듣자 하니 엠버 주변에서 처음 발생했을 때부터 그렇게 불렸다더라고.\"",
+      "alternatives": [
+        "\"난민들이 그렇게 부르더라.\" 피크가 설명합니다. \"엠버 주변에서 처음 일어났을 때부터 그렇게 불렀다나 봐.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'Apparently'를 '정확히는'으로 오역한 부분을 PeakeSumUp/0/14/c-0/0과 동일하게 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/ClarityQuestion2/0/12/c-1/3",
+      "en": "\"The flux is some kind of disruptive wave that only affects electrical systems.\" Peake chips in. \"So when it hit the flotilla everything went haywire. The ships are far less well screened than the Eye, so they took the brunt of the wave.\"",
+      "ko_orig": "\"흐름은 전기 시스템만 파괴하는 일종의 파동 같은 거야.\" 피크가 덧붙입니다. \"그래서 그걸 맞았을 때 난민선단은 모든 게 말 그대로 망가졌지. 난민선들의 시스템은 눈의 것보다 방어 장치가 약해서, 파동을 정면으로 맞았나봐.\"",
+      "proposed": "\"흐름은 전기 시스템만 파괴하는 일종의 파동 같은 거야.\" 피크가 덧붙입니다. \"그래서 그걸 맞았을 때 난민선단은 모든 게 말 그대로 망가졌지. 난민선들의 시스템은 엘린의 눈의 것보다 방어 장치가 약해서, 파동을 정면으로 맞았나 봐.\"",
+      "alternatives": [
+        "\"흐름은 전기 시스템만 파괴하는 일종의 파동 같은 거야.\" 피크가 덧붙입니다. \"그래서 그걸 맞았을 때 난민선단은 모든 게 말 그대로 망가졌지. 난민선들의 시스템은 엘린의 눈보다 방어 장치가 약해서, 파동을 정면으로 맞았나 봐.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "typo"
+      ],
+      "reason": "확정 용어집에 따라 'the Eye'를 '눈' 대신 '엘린의 눈'으로 통일하고, 띄어쓰기('맞았나봐' -> '맞았나 봐')를 교정했습니다."
+    }
+  ]
+}

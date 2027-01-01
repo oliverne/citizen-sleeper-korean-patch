@@ -1,0 +1,215 @@
+{
+  "batch_id": "story-077",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:18:28Z",
+  "items": [
+    {
+      "uid": "story:root/2/Dendrites/0/0",
+      "en": "She leans closer to the screen. \"But you see those branches? They remind me of dendrites, of neurons.\" She rubs her eyes. \"Which is frankly ridiculous.\"",
+      "ko_orig": "리코가 화면으로 몸을 기울입니다. \"이 가지들 보이죠? 신경세포의 가지돌기, 수상돌기가 생각나지 않아요?\" 그녀가 눈을 비빕니다. \"솔직히 말도 안 되는 소리지만요.\"",
+      "proposed": "리코가 화면으로 몸을 기울입니다. \"이 가지들 보이죠? 가지돌기나 신경세포가 생각나지 않아요?\" 그녀가 눈을 비빕니다. \"솔직히 말도 안 되는 소리지만요.\"",
+      "alternatives": [
+        "리코가 화면으로 몸을 기울입니다. \"이 가지들 보이죠? 수상돌기나 신경세포가 생각나지 않아요?\" 그녀가 눈을 비빕니다. \"솔직히 말도 안 되는 소리지만요.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'of dendrites, of neurons'는 '가지돌기(수상돌기), 신경세포'인데 기존 번역은 '신경세포의 가지돌기, 수상돌기'로 동의어를 중복 나열해 어색하고 원문과 어긋남."
+    },
+    {
+      "uid": "story:root/2/Dendrites/0/2",
+      "en": "You look back at the crown on the table as Riko fusses over the scans, and you suddenly realize what it reminds you of.",
+      "ko_orig": "리코가 화면에 빠지려고 하는 통에, 당신은 내려놓았던 왕관 쪽으로 무심코 시선을 돌립니다. 그러자, 갑자기 무언가 떠오릅니다.",
+      "proposed": "리코가 스캔 결과에 매달려 있는 동안, 당신은 탁자 위 왕관을 다시 바라봅니다. 그러다 문득 그것이 무엇을 닮았는지 깨닫습니다.",
+      "alternatives": [
+        "리코가 스캔 자료에 열중하는 동안, 당신은 탁자 위 왕관을 다시 바라봅니다. 그러다 문득 그것이 무엇을 닮았는지 깨닫습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'화면에 빠지려고 하는 통에'는 'fusses over the scans'의 번역으로 어색함. 원문 의미와 자연스러운 나레이션 톤에 맞게 다듬음."
+    },
+    {
+      "uid": "story:root/2/InterfaceCrown/0/19",
+      "en": "You are no longer pushed, no longer blocked and buffeted by the swarm, by the storm. Instead it flows around you. You move, and it parts, letting you pass. ",
+      "ko_orig": "그 흐름, 폭풍들은 더 이상 당신을 밀치고 가로막지 않습니다. 입자들은 그저 당신의 주위를 메운 채로, 가만히 흐를 뿐입니다. ",
+      "proposed": "당신은 더 이상 무리와 폭풍에 밀리거나 가로막히지 않습니다. 대신 그것은 당신 주위로 흐르고, 당신이 움직이면 갈라지며 길을 열어 줍니다. ",
+      "alternatives": [
+        "무리와 폭풍은 더 이상 당신을 밀치거나 가로막지 않습니다. 대신 당신의 주위를 감싸며 흐르고, 당신이 움직이면 갈라지며 길을 열어 줍니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 'You move, and it parts, letting you pass.'가 누락되고 '가만히 흐를 뿐입니다'로 의역됨. 후행 공백 보존."
+    },
+    {
+      "uid": "story:root/2/GardenerWantsYou/0/0",
+      "en": "\"There was some disagreement...\" continues Gardener, as if you were picking up on a long held conversation. \"...with the others. They felt you were a danger. But they are always cautious, especially the fungi, they like old loam, known knowns, wide and stable networks.\" ",
+      "ko_orig": "\"저번에 왔을 땐 마찰이 좀 있었더군...\" 가드너는 오래 기다려왔던 대화를 계속하듯 말합니다. \"저들이 널 위험한 존재로 간주해서 그래. 특히 영양가 많은 땅과 넓고 안정적인 네트워크를 좋아하는 곰팡이들은 더 신중하게 굴지.\" ",
+      "proposed": "\"마찰이 좀 있었거든...\" 가드너는 오래 이어 온 대화를 다시 꺼내듯 말합니다. \"저들이 널 위험한 존재로 봐서 그래. 특히 곰팡이들은 오래된 흙과 이미 아는 것들, 넓고 안정적인 네트워크를 좋아해서 늘 신중하게 굴지.\" ",
+      "alternatives": [
+        "\"의견 충돌이 좀 있었거든...\" 가드너는 오래 이어 온 대화를 다시 꺼내듯 말합니다. \"저들이 널 위험한 존재로 봐서 그래. 특히 곰팡이들은 오래된 흙과 익숙한 것들, 넓고 안정적인 네트워크를 좋아해서 늘 신중하게 굴지.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문에 없는 '저번에 왔을 땐'이 덧붙었고, 'old loam, known knowns'가 '영양가 많은 땅'으로 축약·누락됨. 'long held conversation'의 뉘앙스도 보완함. 후행 공백 보존."
+    },
+    {
+      "uid": "story:root/2/GardenerWantsYou/0/11",
+      "en": "\"I don't understand.\"",
+      "ko_orig": "\"무슨 말인지 모르겠군.\"",
+      "proposed": "\"무슨 말인지 모르겠어.\"",
+      "alternatives": [
+        "\"무슨 말인지 모르겠는데.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 씬의 다른 플레이어 대사(\"만나고 싶었어.\", \"넌 누구지?\", \"곰팡이들이 신중하다고?\")는 해체 반말인데 여기만 '모르겠군.'으로 어투가 튐."
+    },
+    {
+      "uid": "story:root/2/MushroomAudience/0/14",
+      "en": "\"You made more crowns?\"",
+      "ko_orig": "\"왕관을 더 만들었었다고?\"",
+      "proposed": "\"왕관을 더 만들었다고?\"",
+      "alternatives": [
+        "\"다른 왕관들도 만들었다고?\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "'만들었었다고?'는 불필요한 이중과거로 어색함."
+    },
+    {
+      "uid": "story:root/2/TheChorus/0",
+      "en": "Gardener stoops again. \"We are millions, and we grow. I hope you understand. I am unused to speaking to your kind, it has been... many cycles since my last conversation. I think it was with Chief Executive Trellick himself.\" ",
+      "ko_orig": "가드너가 다시 몸을 숙입니다. \"우리는 수백만이고, 계속 성장하고 있어. 이해해 주면 좋겠군. 자네 같은 존재와 대화해 본 지는... 아주 많은 사이클이 흘렀어. 마지막으로 대화를 나눈 건 아마 트렐릭 최고경영자 본인이었을 거야.\" ",
+      "proposed": "가드너가 다시 몸을 숙입니다. \"우리는 수백만이고, 계속 성장하고 있어. 이해해 주면 좋겠군. 너 같은 존재와 대화해 본 지는... 아주 많은 사이클이 흘렀어. 마지막으로 대화를 나눈 건 아마 트렐릭 최고경영자 본인이었을 거야.\" ",
+      "alternatives": [
+        "가드너가 다시 몸을 숙입니다. \"우리는 수백만이고, 계속 성장하고 있어. 이해해 주면 좋겠어. 너 같은 존재와 대화해 본 지는... 아주 많은 사이클이 흘렀어. 마지막으로 대화를 나눈 건 아마 트렐릭 최고경영자 본인이었을 거야.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "앞뒤 씬에서 가드너는 플레이어에게 줄곧 '네', '널', '네게도'(해라체)를 쓰는데 여기서만 '자네'가 쓰여 어투가 흔들림. 후행 공백 보존."
+    },
+    {
+      "uid": "story:root/2/TheChorus/12",
+      "en": "You turn away from Gardener for a moment, and look back at your body. A tiny, hairline thread connects it to you. You hear Riko's voice again, still asking, still checking in. ",
+      "ko_orig": "당신은 가드너를 등지고 당신의 몸을 바라봅니다. 얇은 스레드 하나가 당신과 당신의 몸 사이에 여전히 연결되어 있습니다. 갑자기 리코의 목소리가 들립니다. 여전히 당신을 향해 묻고 있습니다... ",
+      "proposed": "당신은 가드너를 등지고 당신의 몸을 바라봅니다. 머리카락처럼 가느다란 실 하나가 당신과 당신의 몸을 여전히 연결하고 있습니다. 갑자기 리코의 목소리가 들립니다. 여전히 당신을 향해 묻고 있습니다... ",
+      "alternatives": [
+        "당신은 가드너를 등지고 당신의 몸을 바라봅니다. 가느다란 실 하나가 당신과 당신의 몸을 여전히 잇고 있습니다. 갑자기 리코의 목소리가 들립니다. 여전히 당신을 향해 묻고 있습니다... "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "원문 'hairline thread'는 컴퓨터 스레드가 아니라 물리적 은유인 '실'을 뜻함. 후속 문장('pinch the thread', 'Break the thread', 'Follow the thread')과 함께 '실'로 통일해야 함. 후행 공백 보존."
+    },
+    {
+      "uid": "story:root/2/TheChorus/33",
+      "en": "If you break that thread you will be free. Free to dissolve here, to grow strange and beautiful among a million others. ",
+      "ko_orig": "그 가느다란 스레드를 끊으면 자유로워집니다. 이곳에 스며들어 수백만의 존재 사이에서 기묘하고 아름다운 형태로 자라날 수 있을 겁니다. ",
+      "proposed": "그 가느다란 실을 끊으면 자유로워집니다. 이곳에 스며들어 수백만의 존재 사이에서 기묘하고 아름다운 형태로 자라날 수 있을 겁니다. ",
+      "alternatives": [
+        "그 실을 끊으면 자유로워집니다. 이곳에 스며들어 수백만의 존재 사이에서 기묘하고 아름다운 형태로 자라날 수 있을 겁니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "'thread' 오역('스레드' -> '실'). 같은 씬 내 용어 통일. 후행 공백 보존."
+    },
+    {
+      "uid": "story:root/2/TheChorus/36",
+      "en": "If you follow it, if you squeeze Riko's hand you will wake up, back in that dying body, with all the pain and warmth that entails. ",
+      "ko_orig": "하지만 지금 스레드를 따라간다면, 리코의 손을 쥔다면, 저 죽어가는 몸으로 돌아가게 될 겁니다. 고통과, 따스함이 공존하는 저 세계로요. ",
+      "proposed": "하지만 지금 그 실을 따라간다면, 리코의 손을 쥔다면, 저 죽어가는 몸으로 돌아가게 될 겁니다. 고통과, 따스함이 공존하는 저 세계로요. ",
+      "alternatives": [
+        "하지만 지금 그 실을 따라가서 리코의 손을 쥔다면, 저 죽어가는 몸으로 돌아가게 될 겁니다. 고통과 따스함이 공존하는 저 세계로요. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "'thread' 오역('스레드' -> '실'). 같은 씬 내 용어 통일. 후행 공백 보존."
+    },
+    {
+      "uid": "story:root/2/ConsiderChoice/0/2",
+      "en": "Break the thread.",
+      "ko_orig": "스레드를 끊습니다.",
+      "proposed": "실을 끊습니다.",
+      "alternatives": [
+        "실을 끊는다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "'thread' 오역('스레드' -> '실'). 기존 존댓말 어투 유지하며 용어 통일."
+    },
+    {
+      "uid": "story:root/2/ConsiderChoice/0/8",
+      "en": "Follow the thread.",
+      "ko_orig": "스레드를 따라갑니다.",
+      "proposed": "실을 따라갑니다.",
+      "alternatives": [
+        "실을 따라간다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "'thread' 오역('스레드' -> '실'). 기존 존댓말 어투 유지하며 용어 통일."
+    },
+    {
+      "uid": "story:root/2/ConsiderChoice/0/12/c-0/0",
+      "en": "You reach down and pinch the thread. The finality of this moment descends on you. ",
+      "ko_orig": "당신은 더듬더듬 스레드를 붙잡습니다. 돌이킬 수 없는 마지막 선택을 내려야 할 때입니다. ",
+      "proposed": "당신은 손을 뻗어 그 실을 집어 듭니다. 돌이킬 수 없는 마지막 선택을 내려야 할 때입니다. ",
+      "alternatives": [
+        "당신은 손을 뻗어 그 실을 꼭 집어 듭니다. 돌이킬 수 없는 마지막 선택의 순간이 내려앉습니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'thread' 오역('스레드' -> '실') 및 'reach down and pinch'의 의미를 정확히 반영('더듬더듬 붙잡습니다' -> '손을 뻗어 집어 듭니다'). 후행 공백 보존."
+    },
+    {
+      "uid": "story:root/2/ConsiderChoice/0/12/c-1/0",
+      "en": "Your eyes track the thread across the whirling dark, back to your body. This choice, you realize, will not be presented again.  ",
+      "ko_orig": "당신은 아득한 어둠 너머 스레드가 연결된 당신의 몸을 다시 한번 바라봅니다. 이 선택의 기회는, 다시 찾아오지 않을 겁니다.  ",
+      "proposed": "당신은 소용돌이치는 어둠 너머, 그 실이 연결된 당신의 몸을 바라봅니다. 이 선택의 기회는 다시 찾아오지 않을 겁니다.  ",
+      "alternatives": [
+        "당신은 아득한 어둠 너머 그 실이 연결된 당신의 몸을 다시 한번 바라봅니다. 이 선택의 기회는, 다시 찾아오지 않을 겁니다.  "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "'thread' 오역('스레드' -> '실') 및 'whirling dark' 직역 보완. 후행 공백 2개 보존."
+    }
+  ]
+}

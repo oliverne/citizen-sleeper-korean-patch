@@ -1,0 +1,126 @@
+{
+  "batch_id": "story-092",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:19:06Z",
+  "items": [
+    {
+      "uid": "story:root/2/EsheTroubled/0/8",
+      "en": "\"OK. Well... seeing as they didn't catch you, perhaps they will lift it. They know the flotilla poses no danger now. And if they can account for the extra load on the life support...\"",
+      "ko_orig": "\"그래, 음… 널 못 붙잡았으니, 어쩌면 경계선을 철거할지도 모르지. 난민선들이 아무런 위험도 되지 못한다는 걸 알았을 수도 있고. 눈의 생명 유지 시스템의 가용량이 충분하다고 여겨지면 말이야...\"",
+      "proposed": "\"그래, 음... 널 못 붙잡았으니, 어쩌면 경계선을 철거할지도 모르지. 난민선들이 아무런 위험도 되지 못한다는 걸 알았을 수도 있고. 엘린의 눈 생명 유지 시스템의 가용량이 충분하다고 여겨지면 말이야...\"",
+      "alternatives": [
+        "\"그래, 음... 널 못 붙잡았으니, 어쩌면 격리를 풀어줄지도 모르지. 난민선들이 아무런 위험도 되지 못한다는 걸 알았을 수도 있고. 생명 유지 시스템이 추가 부담을 감당할 수 있다면 말이야...\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "typo"
+      ],
+      "reason": "확정 용어집에 따라 단독 지칭 '눈'을 '엘린의 눈'으로 통일하고(이중 조사 '의' 제거), 비표준 말줄임표 '…'를 ASCII '...'로 교체했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeOutNow/12",
+      "en": "What wave is rushing through the system, and when will it reach the Eye?",
+      "ko_orig": "그들이 움직이도록 만든 그 변화의 흐름은 언제 눈에 다다를까요? 그리고 그건 도대체 무엇인 거죠?",
+      "proposed": "그들이 움직이도록 만든 그 변화의 흐름은 언제 엘린의 눈에 다다를까요? 그리고 그건 도대체 무엇인 거죠?",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 'the Eye'를 단독 '눈' 대신 '엘린의 눈'으로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/HeleneMovesOn/7/1/b/2",
+      "en": " \"She managed to smuggle some supplies through, but we couldn't trace them, the refugees had already hidden them by the time we arrived.\"",
+      "ko_orig": " \"그녀는 보급품 사이에 뭔가를 밀수해왔어요. 하지만 추적이 불가능했고, 우리가 도착했을 땐 이미 난민들이 그걸 꽁꽁 숨겼더군요.\"",
+      "proposed": " \"그녀는 보급품을 좀 몰래 들여보냈어요. 하지만 추적이 불가능했고, 우리가 도착했을 땐 이미 난민들이 그걸 꽁꽁 숨겼더군요.\"",
+      "alternatives": [
+        " \"그녀는 보급품 일부를 몰래 들여보냈어요. 하지만 추적이 불가능했고, 우리가 도착했을 땐 이미 난민들이 그걸 꽁꽁 숨겼더군요.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'smuggle some supplies through'는 격리망을 뚫고 보급품을 몰래 들여보냈다는 뜻이며, '보급품 사이에 뭔가를 밀수해왔다'는 오역입니다. 선행 공백을 유지했습니다."
+    },
+    {
+      "uid": "story:root/2/FlotillaWorries/0/0",
+      "en": "\"I'm worried, Sleeper, about what is happening in there, but after recent events cordon security are keeping the place locked down tighter than ever. No one can get in.\"",
+      "ko_orig": "\"그 쪽에서 무슨 일이 일어나고 있을지가 걱정돼요, 슬리퍼. 하지만 지난 사건 이후로 보안 부서에서 격리를 더 튼튼하게 강화하고 있어요. 그 누구도 오갈 수 없을 정도로요.\"",
+      "proposed": "\"그쪽에서 무슨 일이 일어나고 있을지가 걱정돼요, 슬리퍼. 하지만 지난 사건 이후로 경계선 경비대에서 격리를 더 튼튼하게 강화하고 있어요. 그 누구도 들어갈 수 없을 정도로요.\"",
+      "alternatives": [
+        "\"그쪽에서 무슨 일이 일어나고 있을지가 걱정돼요, 슬리퍼. 하지만 지난 사건 이후로 경계선 경비대에서 격리를 더욱 강화하고 있어요. 그 누구도 들어갈 수 없을 정도로요.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "consistency"
+      ],
+      "reason": "띄어쓰기 오류 '그 쪽'을 '그쪽'으로 교정하고, 앞선 씬(HeleneScene2)과 맞춰 'cordon security'를 '경계선 경비대'로 통일했으며, 'get in'을 '들어갈 수'로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/FlotillaWorries/0/2",
+      "en": "\"Meanwhile the hardline councilors are preaching in the chamber as we speak. It's a deadlock, and I don't know when it will loosen its grip.\" Helene walks a little away and turns back. \"I wish I had better news, Sleeper, but we knew this was coming.\"",
+      "ko_orig": "\"강경파의 의원들은 우리가 우려했던 대로 자기들의 논리를 더 떠들어대고 있고요. 이 교착 상태가, 언제쯤 해소될 지도 전혀 모르겠어요.\" 헬렌이 조금 물러납니다. \"좋은 소식을 가져오고 싶었지만… 슬리퍼, 우린 이럴 거란 걸 알고 있었잖아요.\"",
+      "proposed": "\"강경파의 의원들은 우리가 우려했던 대로 자기들의 논리를 더 떠들어대고 있고요. 이 교착 상태가, 언제쯤 해소될지도 전혀 모르겠어요.\" 헬렌이 조금 물러납니다. \"좋은 소식을 가져오고 싶었지만... 슬리퍼, 우린 이럴 거란 걸 알고 있었잖아요.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류 '해소될 지도'를 '해소될지도'로 교정하고, 비표준 말줄임표 '…'를 ASCII '...'로 교체했습니다."
+    },
+    {
+      "uid": "story:root/2/HeleneLeaves/2",
+      "en": "You think of the people of the flotilla. Helene is right, people don't abandon their homes for nothing. What wave is rushing through the system, and when will it reach the Eye?",
+      "ko_orig": "당신은 난민들을 생각해봅니다. 헬렌의 말이 맞습니다. 아무 이유도 없이 고향을 버리는 사람은 그리 흔하지 않습니다. 그들이 움직이도록 만든 그 변화의 흐름은 언제 눈에 다다를까요? 그리고 그건 도대체 무엇인 거죠?",
+      "proposed": "당신은 난민들을 생각해봅니다. 헬렌의 말이 맞습니다. 아무 이유도 없이 고향을 버리는 사람은 그리 흔하지 않습니다. 그들이 움직이도록 만든 그 변화의 흐름은 언제 엘린의 눈에 다다를까요? 그리고 그건 도대체 무엇인 거죠?",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 'the Eye'를 단독 '눈' 대신 '엘린의 눈'으로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/HeleneLeaves/6",
+      "en": "But the silence keeps you both quiet, and she walks off down the corridor, a nod the only farewell she offers.",
+      "ko_orig": "침묵이 계속 되자, 헬렌은 작별 인사로 그저 고개를 끄덕여보이고 멀어집니다.",
+      "proposed": "침묵이 계속되자, 헬렌은 작별 인사로 그저 고개를 끄덕여 보이고 멀어집니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류 '계속 되자' -> '계속되자', '끄덕여보이고' -> '끄덕여 보이고'를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/HeleneLeaves/8",
+      "en": "You hoped that speaking to her might ease the knot of worry in your chest, but it remains there, reminding you of Eshe, of the refugees, and of the wait ahead. ",
+      "ko_orig": "헬렌이 말해준 게 당신의 안에 깊숙이 자리잡은 걱정들로 배배 꼬인 매듭을 풀어줬으면 좋았겠지만, 바뀐 건 아무것도 없습니다. 에쉬, 난민들, 눈을 향해 달려오는 어떤 흐름... 여전히 모든 게 그대로입니다. ",
+      "proposed": "헬렌이 말해준 게 당신의 안에 깊숙이 자리 잡은 걱정들로 배배 꼬인 매듭을 풀어줬으면 좋았겠지만, 바뀐 건 아무것도 없습니다. 에쉬, 난민들, 엘린의 눈을 향해 달려오는 어떤 흐름... 여전히 모든 게 그대로입니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "typo"
+      ],
+      "reason": "확정 용어집에 따라 단독 지칭 '눈'을 '엘린의 눈'으로 통일하고 띄어쓰기 '자리잡은' -> '자리 잡은'을 교정했습니다. 후행 공백을 유지했습니다."
+    },
+    {
+      "uid": "story:root/2/HeleneLeaves/20",
+      "en": "Not this time. For now, the Eye remains closed to those that need it. ",
+      "ko_orig": "최소한, 지금은 아닙니다. 당장 눈이 절실한 사람들에게, 눈은 굳건히 문을 걸어 잠그고 있습니다. ",
+      "proposed": "최소한, 지금은 아닙니다. 당장 이곳이 절실한 사람들에게, 엘린의 눈은 굳건히 문을 걸어 잠그고 있습니다. ",
+      "alternatives": [
+        "최소한, 지금은 아닙니다. 당장 엘린의 눈이 절실한 사람들에게, 그 문은 굳건히 잠겨 있습니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 'the Eye'를 '엘린의 눈'으로 통일하되 한 문장 내 반복을 피하기 위해 앞쪽을 '이곳이'로 처리했습니다. 후행 공백을 유지했습니다."
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "batch_id": "story-125",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:21:17Z",
+  "items": [
+    {
+      "uid": "story:root/2/Connected/0/30/c-0/0",
+      "en": "Peake nods slowly and closes their eyes. They go to speak but the words fail them. ",
+      "ko_orig": "피크가 천천히 끄덕이더니 눈을 감습니다. 뭔가 말해보려 하지만 마음이 잘 따라주질 않는 듯합니다. ",
+      "proposed": "피크가 천천히 끄덕이더니 눈을 감습니다. 뭔가 말하려 하지만 말이 잘 나오지 않는 듯합니다. ",
+      "alternatives": [
+        "피크가 천천히 끄덕이더니 눈을 감습니다. 뭔가 말하려 하지만 입이 떨어지지 않는 듯합니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'the words fail them'을 '마음이 잘 따라주질 않는 듯합니다'로 의역해 의미가 다소 어긋납니다."
+    },
+    {
+      "uid": "story:root/2/Connected/0/30/c-1/0",
+      "en": "Peake looks concerned. They close their eyes. They go to speak but the words fail them.",
+      "ko_orig": "피크가 불안한 얼굴로 눈을 감습니다. 뭔가 말해보려 하지만 마음이 잘 따라주질 않는 듯합니다.",
+      "proposed": "피크가 불안한 얼굴로 눈을 감습니다. 뭔가 말하려 하지만 말이 잘 나오지 않는 듯합니다.",
+      "alternatives": [
+        "피크가 불안한 얼굴로 눈을 감습니다. 뭔가 말하려 하지만 입이 떨어지지 않는 듯합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'the words fail them'을 '마음이 잘 따라주질 않는 듯합니다'로 의역해 의미가 다소 어긋납니다. 앞선 c-0/0 분기와도 표현을 맞춥니다."
+    },
+    {
+      "uid": "story:root/2/PeakeRunstoEshe/0/2",
+      "en": "Before you can speak they have turned away and are moving back up the passageway, back towards the entrance.",
+      "ko_orig": "당신이 뭐라 말을 꺼내기도 전에 피크가 등을 돌려 당신들이 왔던 통로로 걸어갑니다.",
+      "proposed": "당신이 뭐라 말을 꺼내기도 전에 피크가 등을 돌려 입구 쪽 통로로 되돌아갑니다.",
+      "alternatives": [
+        "당신이 말을 꺼내기도 전에 피크가 등을 돌려 왔던 통로를 따라 입구 쪽으로 되돌아갑니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문의 'back towards the entrance'(입구 쪽으로 되돌아가는 방향) 정보가 누락되었습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeGoneBaby/0/2",
+      "en": "You take out the slate Peake gave you and turn on the torch. The wires all around look like pale roots in the harsh light, and you turn away from them. They are Gardener's now. ",
+      "ko_orig": "당신은 피크가 준 태블릿을 꺼내 손전등을 켭니다. 강한 빛 아래 주변의 전선들이 창백한 뿌리처럼 보입니다. 당신은 그들에게서 등을 돌립니다. 이제 모두 가드너의 것이니까요. ",
+      "proposed": "당신은 피크가 준 태블릿을 꺼내 손전등을 켭니다. 강한 빛 아래 주변의 전선들이 창백한 뿌리처럼 보입니다. 당신은 그 전선들에서 등을 돌립니다. 이제 모두 가드너의 것이니까요. ",
+      "alternatives": [
+        "당신은 피크가 준 태블릿을 꺼내 손전등을 켭니다. 강한 빛 아래 주변의 전선들이 창백한 뿌리처럼 보입니다. 당신은 거기서 등을 돌립니다. 이제 모두 가드너의 것이니까요. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'them'은 직전 문장의 전선들(the wires)을 가리키는데 '그들에게서'로 사람처럼 번역되어 어색합니다."
+    },
+    {
+      "uid": "story:root/2/PeakeGoneBaby/0/35/c-0/0",
+      "en": "\"I understand you are angry. That is a reasonable reaction.\" He pushes his glasses up his nose. \"I only ask that you continue in the spirit of being reasonable and allow me to state my case.\" ",
+      "ko_orig": "\"화가 났다는 건 이해합니다. 당연한 반응이지요.\" 그가 안경을 코 위로 밀어 올립니다. \"다만 앞으로도 합리적으로 판단해 주시길 바랍니다. 제 입장을 설명할 기회를 주십시오.\" ",
+      "proposed": "\"화가 났다는 건 이해하네. 당연한 반응이지.\" 그가 안경을 코 위로 밀어 올립니다. \"다만 앞으로도 합리적인 태도를 유지해 내 입장을 설명할 기회를 주게.\" ",
+      "alternatives": [
+        "\"화가 났다는 건 이해합니다. 당연한 반응이지요.\" 그가 안경을 코 위로 밀어 올립니다. \"다만 앞으로도 합리적으로 판단해 주시길 바랍니다. 제 입장을 설명할 기회를 주십시오.\" ",
+        "\"화가 난 건 이해하네. 당연한 반응이지.\" 그가 안경을 코 위로 밀어 올립니다. \"다만 앞으로도 이성적인 태도를 유지해 줬으면 하네. 내 입장을 설명하게 해 주게.\" "
+      ],
+      "confidence": "low",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 씬(PeakeGoneBaby/0/14)과 이후 모든 씬에서 캐스터는 '자네', '~네', '~해' 등 하게체/반말을 쓰는데 이 두 선택지 분기만 하십시오체('이해합니다', '주십시오')로 급변합니다. 화자 어투 통일 여부에 대한 확인이 필요합니다."
+    },
+    {
+      "uid": "story:root/2/PeakeGoneBaby/0/35/c-1/0",
+      "en": "\"Good, good, questions are good.\" He pushes his glasses up his nose. \"I am more than happy to answer any you may have.\" ",
+      "ko_orig": "\"좋습니다, 좋아요. 질문은 언제든 환영입니다.\" 그가 안경을 코 위로 밀어 올립니다. \"궁금한 게 있다면 무엇이든 기꺼이 답하겠습니다.\" ",
+      "proposed": "\"좋네, 좋아. 질문은 언제든 환영이지.\" 그가 안경을 코 위로 밀어 올립니다. \"궁금한 게 있다면 무엇이든 기꺼이 답하겠네.\" ",
+      "alternatives": [
+        "\"좋습니다, 좋아요. 질문은 언제든 환영입니다.\" 그가 안경을 코 위로 밀어 올립니다. \"궁금한 게 있다면 무엇이든 기꺼이 답하겠습니다.\" ",
+        "\"좋네, 좋아. 질문은 좋은 거지.\" 그가 안경을 코 위로 밀어 올립니다. \"궁금한 게 있다면 뭐든 기꺼이 답해 주지.\" "
+      ],
+      "confidence": "low",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 씬(PeakeGoneBaby/0/14)과 이후 모든 씬에서 캐스터는 하게체/반말을 쓰는데 이 분기만 하십시오체/해요체로 급변합니다. 화자 어투 통일 여부에 대한 확인이 필요합니다."
+    },
+    {
+      "uid": "story:root/2/CastorCase/0/15/c-0/0",
+      "en": "You stop, giving Castor his opportunity. ",
+      "ko_orig": "당신은 잠시 멈춰서서 캐스터에게 기회를 줍니다. ",
+      "proposed": "당신은 잠시 멈춰 서서 캐스터에게 기회를 줍니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류 교정 ('멈춰서서' -> '멈춰 서서')."
+    },
+    {
+      "uid": "story:root/2/CastorEnd/3",
+      "en": "You push past, ignoring him, and his voice fades. The last you see of him is his slow nod, perhaps a mark of resignation, or just another deferential gesture aimed at manipulating your response. It doesn't matter either way, you are done with him. ",
+      "ko_orig": "당신은 그 말들을 무시하고 캐스터를 지나칩니다. 캐스터의 목소리가 사그라듭니다. 스쳐지나갈 때, 캐스터가 천천히 고개를 끄덕이는 것만이 마지막으로 본 모습입니다. 포기의 의미일까요. 아니면 당신의 반응을 교묘하게 유도하려는 또 다른 수작일지도요. 뭐든 이젠 됐습니다. 그와는 이제 끝입니다. ",
+      "proposed": "당신은 그 말들을 무시하고 캐스터를 지나칩니다. 캐스터의 목소리가 사그라듭니다. 스쳐 지나갈 때, 캐스터가 천천히 고개를 끄덕이는 것만이 마지막으로 본 모습입니다. 포기의 의미일까요? 아니면 당신의 반응을 교묘하게 유도하려는 또 다른 수작일지도요. 뭐든 이젠 됐습니다. 그와는 이제 끝입니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기('스쳐지나갈' -> '스쳐 지나갈') 및 의문문 문장부호('포기의 의미일까요.' -> '?') 교정."
+    },
+    {
+      "uid": "story:root/2/CastorsCase/0/23",
+      "en": "\"And I go free?\"",
+      "ko_orig": "\"그 다음 저는 자유고요?\"",
+      "proposed": "\"그다음 저는 자유고요?\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "맞춤법 띄어쓰기 오류 교정 ('그 다음'은 한 단어 '그다음')."
+    },
+    {
+      "uid": "story:root/2/CastorChoice/0/15/c-1/0",
+      "en": "Castor takes of their glasses and polishes them. \"Disappointing.\" You begin to leave. ",
+      "ko_orig": "캐스터가 조용히 말합니다. \"실망스럽군.\" 당신은 자리를 뜹니다. ",
+      "proposed": "캐스터가 안경을 벗어 닦습니다. \"실망스럽군.\" 당신은 자리를 뜹니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "원문 'Castor takes of[off] their glasses and polishes them.'의 행동 묘사가 누락되고 '조용히 말합니다.'로 대체되어 있습니다. 동일 원문인 CastorsCase/0/27/c-0/0 번역과도 일치시킵니다."
+    },
+    {
+      "uid": "story:root/2/CastorAccept/12",
+      "en": "You try to steady your thoughts as you head towards the cordon, Peake and the flotilla in the forefront of your mind. ",
+      "ko_orig": "당신은 걸음을 옮기며, 우선은 피크와 난민선단을 생각하려 노력합니다. ",
+      "proposed": "당신은 피크와 난민선단을 떠올리며 생각을 추스른 채 경계선으로 향합니다. ",
+      "alternatives": [
+        "당신은 피크와 난민선단을 머릿속에 떠올리며 생각을 추스르고 경계선으로 향합니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문의 'steady your thoughts'(생각을 추스르다)와 'head towards the cordon'(경계선으로 향하다) 의미가 누락되어 단순화되었습니다."
+    }
+  ]
+}

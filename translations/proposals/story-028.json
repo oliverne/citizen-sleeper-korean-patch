@@ -1,0 +1,170 @@
+{
+  "batch_id": "story-028",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:15:43Z",
+  "items": [
+    {
+      "uid": "story:root/2/SabineIntterupts/0/27/c-0/0",
+      "en": "Sabine pauses, thrown off for a moment by your renunciation. ",
+      "ko_orig": "당신의 부정에 사빈이 잠시 넋을 잃습니다. ",
+      "proposed": "당신의 부정에 사빈이 잠시 당황해 멈칫합니다. ",
+      "alternatives": [
+        "당신의 부정에 사빈이 잠시 당황해 멈칫합니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'thrown off'는 가볍게 당황하거나 흔들리는 의미인데 '넋을 잃습니다'는 과장된 의역이라 문맥에 어색합니다."
+    },
+    {
+      "uid": "story:root/2/ConflictSab/0/0",
+      "en": "Sabine reaches Rabiah as she rises and whips the baton around to meet her throat. Both freeze, Sabine holding the baton out, the end shaking a little, and Rabiah fixed in place in front of it, leaning away from its sparking tip. ",
+      "ko_orig": "사빈이 몸을 일으켜 라비아에게 접근하더니 봉을 휘둘러 목을 겨눕니다. 두 사람 모두 굳어 버립니다. 사빈이 내민 봉 끝은 조금씩 떨리고, 라비아는 불꽃이 튀는 끝을 피하려 상체를 뒤로 젖힌 채 멈춰 있습니다. ",
+      "proposed": "라비아가 몸을 일으킬 때 사빈이 다가가 봉을 휘둘러 목을 겨눕니다. 두 사람 모두 굳어 버립니다. 사빈이 내민 봉 끝은 조금씩 떨리고, 라비아는 불꽃이 튀는 끝을 피하려 상체를 뒤로 젖힌 채 멈춰 있습니다. ",
+      "alternatives": [
+        "라비아가 몸을 일으킬 때 사빈이 다가가 봉을 휘둘러 목을 겨눕니다. 두 사람 모두 굳어 버립니다. 사빈이 내민 봉 끝은 조금씩 떨리고, 라비아는 불꽃이 튀는 끝을 피하려 상체를 뒤로 젖힌 채 멈춰 있습니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'Sabine reaches Rabiah as she rises'에서 일어서는 주체는 라비아인데 기존 번역은 사빈이 몸을 일으키는 것으로 주체를 반대로 오역했습니다."
+    },
+    {
+      "uid": "story:root/2/SilentSab/0",
+      "en": "\"How does it feel, Rabiah, to be the one at a disadvantage for once?\" Sabine asks, trembling with anger. ",
+      "ko_orig": "\"어때요, 라비아? 불리한 입장에 서보니까요?\" 분노를 주체하지 못해 떨며 사빈이 말합니다. ",
+      "proposed": "\"한 번쯤 불리한 입장에 서 보니 어때요, 라비아?\" 사빈이 분노로 떨며 묻습니다. ",
+      "alternatives": [
+        "\"한 번쯤 불리한 입장에 서 보니 어때요, 라비아?\" 사빈이 분노로 떨며 묻습니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "'서보니까요?'의 띄어쓰기 오류와 중복 의문 어미('어때요... 서보니까요?')를 바로잡고, 누락된 'for once'의 뉘앙스를 반영했습니다."
+    },
+    {
+      "uid": "story:root/2/YannickSab/0",
+      "en": "\"Your debt is with Yannick,\" Rabiah stutters, \"don't be a fool. This crusade will be your end.\"",
+      "ko_orig": "\"네 채무는 야닉과의 일이야.\" 라비아가 더듬더듬 말합니다. \"멍청하게 굴지 마, 이 성전이 결국 널 끝장내고 말 거다.\"",
+      "proposed": "\"네 채무는 야닉과의 일이야.\" 라비아가 더듬더듬 말합니다. \"멍청하게 굴지 마. 이 싸움이 결국 널 끝장내고 말 거야.\"",
+      "alternatives": [
+        "\"네 채무는 야닉과의 일이야.\" 라비아가 더듬더듬 말합니다. \"멍청하게 굴지 마. 이 싸움이 결국 널 끝장내고 말 거야.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "consistency"
+      ],
+      "reason": "앞선 SilentRab/3에서 'this foolish crusade'를 '무모한 싸움'으로 번역했는데 여기서는 직역투인 '이 성전'으로 표기해 일관성과 자연스러움이 떨어집니다."
+    },
+    {
+      "uid": "story:root/2/YannickSab/2",
+      "en": "Sabine grits their teeth, and for a moment you think they are about to touch the baton to Rabiah's exposed throat. But slowly, deliberately, they press the tip downard, forcing Rabiah to recoil back onto the stool. Sabine drops their arm to their side, but does not turn the baton off. ",
+      "ko_orig": "사빈이 이를 갑니다. 당신은 사빈이 그녀의 목에다 봉을 톡 댈 것이라고 생각합니다. 그러나 사빈은 봉을 신중하게, 서서히 내립니다. 사빈은 라비아를 의자에 다시 앉도록 밀어붙입니다. 그런 후 사빈은 봉을 자기 옆 바닥에 내려놓지만, 여전히 전원은 끄지 않습니다. ",
+      "proposed": "사빈이 이를 갑니다. 잠시 당신은 사빈이 드러난 라비아의 목에 봉을 가져다 댈 것이라고 생각합니다. 하지만 사빈은 신중하고 천천히 봉 끝을 아래로 내리며 라비아를 의자 쪽으로 물러나게 합니다. 그러고는 팔을 옆으로 내리지만, 봉의 전원은 여전히 끄지 않습니다. ",
+      "alternatives": [
+        "사빈이 이를 갑니다. 잠시 당신은 사빈이 드러난 라비아의 목에 봉을 가져다 댈 것이라고 생각합니다. 하지만 사빈은 신중하고 천천히 봉 끝을 아래로 내리며 라비아를 의자 쪽으로 물러나게 합니다. 그러고는 팔을 옆으로 내리지만, 봉의 전원은 여전히 끄지 않습니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'drops their arm to their side'(팔을 옆으로 내린다)를 '봉을 자기 옆 바닥에 내려놓지만'으로 오역했으며, '톡 댈 것'이라는 가벼운 표현과 '사빈은'의 반복도 어색합니다."
+    },
+    {
+      "uid": "story:root/2/JointConvoSab/0/12/c-0/0",
+      "en": "They both look at you, each still catching their breath, as if they had forgotten about your presence. ",
+      "ko_orig": "그들이 여전히 숨을 가삐 쉬면서 당신을 바라봅니다. 둘 다 당신의 존재를 잊고 있었던 것 같습니다. ",
+      "proposed": "두 사람이 여전히 숨을 고르며 당신을 바라봅니다. 당신이 곁에 있었다는 걸 까맣게 잊었던 모양입니다. ",
+      "alternatives": [
+        "두 사람이 여전히 숨을 고르며 당신을 바라봅니다. 당신이 곁에 있었다는 걸 까맣게 잊었던 모양입니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "awkward"
+      ],
+      "reason": "같은 씬의 JointConvoRab/0/12/c-1/0과 동일한 원문인데 번역 톤이 다르고, '숨을 가삐 쉬면서'보다 JointConvoRab 쪽 번역이 훨씬 자연스러우므로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/JointConvoSab/0/12/c-1/0",
+      "en": "They both look at you, each still catching their breath, as if they had forgotten about your presence. ",
+      "ko_orig": "그들이 여전히 숨을 가삐 쉬면서 당신을 바라봅니다. 둘 다 당신의 존재를 잊고 있었던 것 같습니다. ",
+      "proposed": "두 사람이 여전히 숨을 고르며 당신을 바라봅니다. 당신이 곁에 있었다는 걸 까맣게 잊었던 모양입니다. ",
+      "alternatives": [
+        "두 사람이 여전히 숨을 고르며 당신을 바라봅니다. 당신이 곁에 있었다는 걸 까맣게 잊었던 모양입니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "awkward"
+      ],
+      "reason": "같은 씬의 JointConvoRab/0/12/c-1/0과 동일한 원문인데 번역 톤이 다르고, '숨을 가삐 쉬면서'보다 JointConvoRab 쪽 번역이 훨씬 자연스러우므로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/SabineSpeaks/10",
+      "en": "\"When I came here, from Essen-Arp,\" they glance at you, gauging your reaction, \"it was Yannick who was one of the first to support me. To look after me. I should have known then, but I was naive... and afraid.\" ",
+      "ko_orig": "\"에센 아르프로부터, 여기에 왔을 때요.\" 사빈은 당신의 반응을 주시하면서 말합니다. \"처음으로 날 도와준 건, 돌봐준 건 야닉이었어요. 그때 알아차려야 했었지만, 전 순진했고... 겁에 질려 있었어요.\" ",
+      "proposed": "\"에센 아르프를 떠나 여기에 왔을 때요.\" 사빈이 당신의 반응을 살피며 말합니다. \"가장 먼저 저를 도와주고 돌봐 준 사람은 야닉이었어요. 그때 알아차렸어야 했는데, 전 순진했고... 겁에 질려 있었어요.\" ",
+      "alternatives": [
+        "\"에센 아르프를 떠나 여기에 왔을 때요.\" 사빈이 당신의 반응을 살피며 말합니다. \"가장 먼저 저를 도와주고 돌봐 준 사람은 야닉이었어요. 그때 알아차렸어야 했는데, 전 순진했고... 겁에 질려 있었어요.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "awkward",
+        "consistency"
+      ],
+      "reason": "사빈의 존댓말 대사 중 '날'이 섞여 어투가 흔들리며, '에센 아르프로부터'와 '알아차려야 했었지만' 같은 번역투/중복 과거형을 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/SabineSpeaks/13",
+      "en": "Sabine turns to you. \"Sleeper.\" They take a breath. \"I know that I should have told you I worked for Essen-Arp long ago, but I thought you would abandon me. And you are my final friend.\" ",
+      "ko_orig": "사빈이 당신을 향해 돌아섭니다. \"슬리퍼.\" 사빈이 심호흡을 합니다. \"오래 전이라도, 에센 아르프에서 일했었다고 당신에게 말해야 했었지만, 당신이 절 버릴 거라고 생각했어요. 당신은 제게 남은 마지막 친구예요.\" ",
+      "proposed": "사빈이 당신을 향해 돌아섭니다. \"슬리퍼.\" 사빈이 심호흡을 합니다. \"진작에 에센 아르프에서 일했었다고 말했어야 했는데, 당신이 절 버릴 거라고 생각했어요. 당신은 제게 남은 마지막 친구예요.\" ",
+      "alternatives": [
+        "사빈이 당신을 향해 돌아섭니다. \"슬리퍼.\" 사빈이 심호흡을 합니다. \"진작에 에센 아르프에서 일했었다고 말했어야 했는데, 당신이 절 버릴 거라고 생각했어요. 당신은 제게 남은 마지막 친구예요.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'should have told you ... long ago'를 '오래 전이라도'로 번역해 의미가 틀어진 오역이며, '말해야 했었지만'도 중복 표현으로 어색합니다."
+    },
+    {
+      "uid": "story:root/2/SabineSpeaks/40",
+      "en": "Sabine produces a slate. \"It’s all here, thousands of hours of usage data, failure rates, error dumps. These are un-tested implants Rabiah, they could short-out, fail, cause cascading failures across a person's body...\" ",
+      "ko_orig": "사빈이 태블릿을 꺼냅니다. \"전부 이 안에 있어요. 수천 시간 동안의 사용 기록, 고장률과 덤프 파일. 라비아, 그 임플란트들은 전부 다 검증되지 않은 물건들이에요. 단락되거나, 고장나거나, 신체 전반에 걷잡을 수 없는 연쇄 작용을 일으킬지도 모르고...\" ",
+      "proposed": "사빈이 태블릿을 꺼냅니다. \"전부 이 안에 있어요. 수천 시간 동안의 사용 기록, 고장률과 오류 덤프까지요. 라비아, 그 임플란트들은 검증되지 않은 물건들이에요. 합선되거나 고장 나서 신체 전반에 연쇄 고장을 일으킬지도 모르고...\" ",
+      "alternatives": [
+        "사빈이 태블릿을 꺼냅니다. \"전부 이 안에 있어요. 수천 시간 동안의 사용 기록, 고장률과 오류 덤프까지요. 라비아, 그 임플란트들은 검증되지 않은 물건들이에요. 합선되거나 고장 나서 신체 전반에 연쇄 고장을 일으킬지도 모르고...\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "'고장나거나' 띄어쓰기 오류를 교정하고, 'error dumps'(오류 덤프)와 'cascading failures'(연쇄 고장)의 의미를 더 정확히 살렸습니다."
+    },
+    {
+      "uid": "story:root/2/JointConvoRab/0/12/c-0/0",
+      "en": "They both look at you, each still catching their breath, as if they had forgotten about your presence. ",
+      "ko_orig": "그들이 여전히 숨을 가삐 쉬면서 당신을 바라봅니다. 둘 다 당신의 존재를 잊고 있었던 것 같습니다. ",
+      "proposed": "두 사람이 여전히 숨을 고르며 당신을 바라봅니다. 당신이 곁에 있었다는 걸 까맣게 잊었던 모양입니다. ",
+      "alternatives": [
+        "두 사람이 여전히 숨을 고르며 당신을 바라봅니다. 당신이 곁에 있었다는 걸 까맣게 잊었던 모양입니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "awkward"
+      ],
+      "reason": "같은 씬 바로 다음 분기인 JointConvoRab/0/12/c-1/0과 동일한 원문인데 번역이 달라 어투 일관성을 위해 통일했습니다."
+    }
+  ]
+}

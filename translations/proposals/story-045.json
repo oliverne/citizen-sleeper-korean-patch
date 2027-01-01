@@ -1,0 +1,126 @@
+{
+  "batch_id": "story-045",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:16:19Z",
+  "items": [
+    {
+      "uid": "story:root/2/FrancisMissing/0/0",
+      "en": "\"He was supposed to be back from Etienne's up in the Greenway by now. Back with our girolle...\" She leans against the tank. \"It seems like he's got lost again. Or joined the Hypha commune.\"",
+      "ko_orig": "\"그린웨이에서 에티엔이랑 이야기 마치는 대로, 꾀꼬리버섯주 챙겨서 바로 돌아온다더니...\" 그녀가 탱크에 기댑니다. \"또 길을 잃었나봐. 아니면 드디어 하이파 공동체에 가입했거나.\"",
+      "proposed": "\"지금쯤 그린웨이 에티엔네에서 꾀꼬리버섯주를 챙겨 돌아왔어야 하는데...\" 그녀가 탱크에 기댑니다. \"또 길을 잃었나 봐. 아니면 하이파 공동체에 가입했거나.\"",
+      "alternatives": [
+        "\"지금쯤 그린웨이 에티엔네에서 꾀꼬리버섯주 챙겨서 돌아왔어야 하는데...\" 그녀가 탱크에 기댑니다. \"또 길을 잃었나 봐. 아니면 하이파 공동체에 가입했거나.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "원문에 없는 '이야기 마치는 대로', '드디어'를 덜어내고, 띄어쓰기 오류('잃었나봐' -> '잃었나 봐')를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/FrancisMissing/0/2",
+      "en": "\"We need that girolle. There's four other bars near here, and the spacers sure as hell don't come to The Overlook for the ambience.\" She looks through the open door to check if anyone can hear her.",
+      "ko_orig": "\"우린 그 꾀꼬리버섯주가 필요해. 비슷한 바가 여기 네 개나 더 있고, 스페이서들이 오버룩에 오는 이유가 고급스러워서라는 이유는 죽어도 아니라고 장담할 수 있거든.\" 그녀는 문득 열린 문 쪽을 쳐다봅니다. 누가 듣고 있는 사람이 있나 싶었는지요.",
+      "proposed": "\"우린 그 꾀꼬리버섯주가 필요해. 이 근처에 바가 네 개나 더 있고, 스페이서들이 분위기 때문에 오버룩에 오는 건 절대 아니거든.\" 그녀가 열린 문 쪽을 살핍니다. 누가 듣고 있지는 않은지 확인하는 겁니다.",
+      "alternatives": [
+        "\"우린 그 꾀꼬리버섯주가 필요해. 근처에 바가 네 개나 더 있고, 스페이서들이 분위기 때문에 오버룩에 오는 건 죽어도 아니거든.\" 그녀가 열린 문 쪽을 쳐다보며 누가 듣고 있지는 않은지 확인합니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "awkward",
+        "mistranslation",
+        "style"
+      ],
+      "reason": "'이유가 고급스러워서라는 이유는'의 중복 표현 및 'ambience(분위기)' 오역을 수정하고, 나레이션 어투('~요' -> '~니다')를 일관되게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/TalaattheTank/0",
+      "en": "She turns back to the tank. \"This is going to be great,\" she says to herself. You look at the dented tank and the bare room. At least she has vision.",
+      "ko_orig": "그녀가 또 탱크 쪽으로 돌아섭니다. \"이거, 끝내줄 거야.\" 그녀가 혼잣말을 합니다. 당신은 텅 빈 방에 덩그러니 놓인 탱크를 바라봅니다. 최소한 그녀는 명확한 목표를 가지고 있으니까요.",
+      "proposed": "그녀가 다시 탱크 쪽으로 돌아섭니다. \"이거, 끝내줄 거야.\" 그녀가 혼잣말을 합니다. 당신은 텅 빈 방에 놓인 찌그러진 탱크를 바라봅니다. 그래도 그녀에게는 비전이 있긴 합니다.",
+      "alternatives": [
+        "그녀가 다시 탱크 쪽으로 돌아섭니다. \"이거, 끝내줄 거야.\" 그녀가 혼잣말을 합니다. 당신은 찌그러진 탱크와 텅 빈 방을 바라봅니다. 최소한 그녀에겐 비전이 있습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "누락된 'dented(찌그러진)'를 살리고, 나레이션 톤에 어긋나는 '~으니까요' 종결을 '~습니다'로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/TalaScene2/0/20/c-0/0",
+      "en": "Tala smiles, \"I think I've got most of it covered between the food factories in the Lowend and the farm stacks on the Greenway.\"",
+      "ko_orig": "탈라가 미소짓습니다. \"대부분은 로우엔드에 있는 생산장들이랑 그린웨이 농장 스택에서 조달할 수 있을 거야.\"",
+      "proposed": "탈라가 미소 짓습니다. \"대부분은 로우엔드에 있는 식량 공장들이랑 그린웨이 농장 스택에서 조달할 수 있을 거야.\"",
+      "alternatives": [
+        "탈라가 미소 짓습니다. \"대부분은 로우엔드에 있는 식량 공장들이랑 그린웨이의 농장 스택에서 조달할 수 있을 거야.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "띄어쓰기 오류('미소짓습니다' -> '미소 짓습니다')를 교정하고 'food factories'를 '식량 공장들'로 정확히 옮겼습니다."
+    },
+    {
+      "uid": "story:root/2/TalasMushVision/0/0",
+      "en": "Tala puts a hand on the still. \"We made a still, we set all this up? How hard can growing mushrooms be? They don't need light, they barely need soil. We can do this.\" She pauses. \"Or at least we could, if we had something to grow them from.\"",
+      "ko_orig": "탈라가 증류기에 손을 얹습니다. \"증류기도 만들어냈는데, 버섯쯤 재배하는 게 얼마나 어렵겠어? 빛도 필요없어, 흙도 거의 필요없어. 식은죽먹기라니까.\" 그녀가 잠깐 생각합니다. \"물론 처음에 심을 뭔가는 필요하겠네.\"",
+      "proposed": "탈라가 증류기에 손을 얹습니다. \"증류기도 만들어냈는데, 버섯쯤 재배하는 게 얼마나 어렵겠어? 빛도 필요 없어, 흙도 거의 필요 없어. 식은 죽 먹기라니까.\" 그녀가 잠깐 생각합니다. \"물론 처음에 심을 뭔가는 필요하겠네.\"",
+      "alternatives": [
+        "탈라가 증류기에 손을 얹습니다. \"증류기도 만들어냈는데, 버섯쯤 재배하는 게 얼마나 어렵겠어? 빛도 필요 없어, 흙도 거의 필요 없어. 할 수 있다니까.\" 그녀가 잠깐 생각합니다. \"물론 처음에 심을 뭔가는 필요하겠네.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류('필요없어' -> '필요 없어', '식은죽먹기' -> '식은 죽 먹기')를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/GetMeSpores/0/0",
+      "en": "\"And you... are the perfect person to get me those spores.\" She nods rapidly. \"Think about it! You built the still, you are great with plants, you know the Eye like the back of your hand... need I go on?\"",
+      "ko_orig": "\"그러니까 너는… 그 포자들을 구해오기에 딱 완벽한 사람이라는 거지.\" 그녀가 고개를 주억거립니다. \"너 스스로를 돌아봐! 증류기를 만들었고, 농사와 식물이라면 전문가에다, 눈을 손바닥 보듯 꿰고 있지... 계속 말해볼까?\"",
+      "proposed": "\"그러니까 너는... 그 포자들을 구해오기에 딱 완벽한 사람이라는 거지.\" 그녀가 고개를 주억거립니다. \"너 스스로를 돌아봐! 증류기를 만들었고, 농사와 식물이라면 전문가에다, 엘린의 눈을 손바닥 보듯 꿰고 있지... 계속 말해볼까?\"",
+      "alternatives": [
+        "\"그러니까 너는... 그 포자들을 구해오기에 딱 완벽한 사람이라는 거지.\" 그녀가 고개를 주억거립니다. \"생각해 봐! 증류기를 만들었고, 식물도 잘 다루고, 엘린의 눈을 손바닥 보듯 꿰고 있지... 계속 말해볼까?\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 'the Eye'를 단독 '눈'이 아닌 '엘린의 눈'으로 통일하고, 유니코드 말줄임표('…')를 ASCII('...')로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/TalaisDone/4",
+      "en": "And want to or not, you really have to agree.",
+      "ko_orig": "속으로 어떻게 생각하든, 동의할 수밖에, 어떻게 하겠어요.",
+      "proposed": "원하든 원치 않든, 당신은 동의할 수밖에 없습니다.",
+      "alternatives": [
+        "원하든 원치 않든, 동의할 수밖에 없습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "나레이션 톤을 깨고 어색한 구어체('동의할 수밖에, 어떻게 하겠어요.')를 원문 의미에 맞는 건조한 2인칭 '~습니다' 문체로 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/TalaScene3/0/7",
+      "en": "\"It's ready.\" She is grinning from ear to ear.",
+      "ko_orig": "\"준비됐어.\" 입이 거의 귀에 걸렸네요.",
+      "proposed": "\"준비됐어.\" 그녀의 입이 거의 귀에 걸려 있습니다.",
+      "alternatives": [
+        "\"준비됐어.\" 그녀는 입이 귀에 걸릴 듯 웃고 있습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "consistency"
+      ],
+      "reason": "씬 내 다른 나레이션 문장들과 일관되도록 '~네요' 종결을 '~습니다'로 통일했습니다."
+    }
+  ]
+}

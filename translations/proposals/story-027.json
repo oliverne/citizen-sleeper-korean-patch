@@ -1,0 +1,126 @@
+{
+  "batch_id": "story-027",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:15:41Z",
+  "items": [
+    {
+      "uid": "story:root/2/YataganHistory/0/2",
+      "en": "Rabiah meets your eye. \"The collapse didn't just happen here, on this station. When Solheim collapsed, the entire system felt it. Colonies were abandoned, The moons of Ember and Cinder suddenly gained independence overnight. Some took advantage, some tried to hold it together, some fled.\"",
+      "ko_orig": "라비아가 당신의 눈을 바라봅니다. \"붕괴는 단지 여기의 일만은 아니었어. 솔하임이 붕괴했을 때, 시스템 전체에 그 영향이 퍼졌지. 개척지들은 버려졌고, 엠버와 신더의 위성은 하룻밤 사이에 갑자기 독립하게 되었지. 몇 명은 이득을 챙겼고, 또 몇은 손아귀에서 새어나가는 모래를 그러쥐려 애썼고, 마지막 몇은 달아나 버렸어.\"",
+      "proposed": "라비아가 당신의 눈을 바라봅니다. \"붕괴는 여기, 이 정거장에서만 일어난 일은 아니었어. 솔하임이 붕괴했을 때, 성계 전체가 그 여파를 느꼈지. 개척지들은 버려졌고, 엠버와 신더의 위성은 하룻밤 사이에 갑자기 독립하게 되었지. 일부는 이득을 챙겼고, 일부는 상황을 붙잡으려 애썼고, 일부는 달아나 버렸어.\"",
+      "alternatives": [
+        "라비아가 당신의 눈을 바라봅니다. \"붕괴는 여기, 이 정거장에서만 일어난 일은 아니었어. 솔하임이 붕괴했을 때 성계 전체가 그 여파를 느꼈지. 개척지들은 버려졌고, 엠버와 신더의 위성은 하룻밤 사이에 갑자기 독립했어. 어떤 이들은 이득을 챙겼고, 어떤 이들은 질서를 붙잡으려 애썼고, 또 어떤 이들은 달아나 버렸어.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'system'은 우주 성계 맥락이므로 '성계'가 정확하며, 'hold it together'를 '손아귀에서 새어나가는 모래를 그러쥐려 애썼고'로 과도하게 의역한 부분과 '몇 명은 / 또 몇은 / 마지막 몇은'의 어색한 호응을 원문에 맞게 정리했습니다."
+    },
+    {
+      "uid": "story:root/2/YataganHistory/0/4",
+      "en": "\"The Eye became a refuge, and Erlin, to his credit, extended an open hand to everyone. But many within his organization disagreed, and those new arrivals weren't as simple to corral as they hoped.\" Rabiah leads you through a small market hall, busy with small stalls and traders.",
+      "ko_orig": "\"눈은 피난처가 되었고, 엘린은 자기가 책임을 지고 모두를 위해 정거장을 개방했지. 하지만 연합 내에 수많은 사람들은 그 결정을 반대했어. 거기다가, 이민자들은 연합에서 바라는 대로 고분고분하게 굴지도 않았고.\" 라비아가 가판들과 상인들로 붐비는 작은 시장의 중심으로 당신을 이끕니다.",
+      "proposed": "\"엘린의 눈은 피난처가 되었고, 엘린은 자기가 책임을 지고 모두를 위해 정거장을 개방했지. 하지만 연합 내의 많은 사람들은 그 결정을 반대했어. 게다가 이민자들은 연합에서 바라는 대로 고분고분하게 굴지도 않았고.\" 라비아가 가판대와 상인들로 붐비는 작은 시장 안으로 당신을 이끕니다.",
+      "alternatives": [
+        "\"엘린의 눈은 피난처가 되었고, 엘린은 자기가 책임을 지고 모두에게 열린 손길을 내밀었지. 하지만 연합 내의 많은 사람들은 그 결정을 반대했고, 새로 온 사람들은 그들이 바라는 대로 다루기 쉽지 않았어.\" 라비아가 가판대와 상인들로 붐비는 작은 시장 안으로 당신을 이끕니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "awkward"
+      ],
+      "reason": "확정 용어집에 따라 단독 지칭 'The Eye'('눈은')를 '엘린의 눈은'으로 통일했습니다. 아울러 어색한 조사 '연합 내에 수많은 사람들은'과 '작은 시장의 중심으로'('market hall')를 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/YataganHistory/0/14",
+      "en": "\"Where do I come into this?\"",
+      "ko_orig": "\"그럼 저는 이 일과 무슨 관련이 있죠?\"",
+      "proposed": "\"그럼 난 이 일과 무슨 관련이 있지?\"",
+      "alternatives": [
+        "\"그럼 난 여기서 무슨 역할이지?\"",
+        "\"그럼 제가 이 일과 무슨 관련이 있죠?\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 씬(YataganHistory) 내 인접 선택지('\"사빈은 어디 있지?\"') 및 이후 모든 라비아 대화의 주인공 선택지가 반말로 통일되어 있어, 홀로 존댓말로 번역된 어투를 일관되게 맞췄습니다."
+    },
+    {
+      "uid": "story:root/2/RabiahProposal2/0/16/c-0/0",
+      "en": "\"Many on the Eye are, Sleeper. I am sorry, but we must ask that our debts are paid in full.\" ",
+      "ko_orig": "\"눈에 있는 사람들은 거의 다 그래, 슬리퍼. 미안하지만, 우리한테 진 빚은 분명히 돌려받아야 해.\" ",
+      "proposed": "\"엘린의 눈에 있는 많은 사람들이 그래, 슬리퍼. 미안하지만, 우리한테 진 빚은 분명히 돌려받아야 해.\" ",
+      "alternatives": [
+        "\"엘린의 눈에 있는 많은 사람들이 그래, 슬리퍼. 미안하지만, 우리는 진 빚을 전부 돌려받아야 해.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "mistranslation"
+      ],
+      "reason": "확정 용어집에 따라 'the Eye'('눈에')를 '엘린의 눈에'로 통일하고, 'Many'를 '거의 다'로 과장한 부분을 '많은 사람들이'로 바로잡았습니다. 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/MoreSabineQuestions/0/12/c-1/0",
+      "en": "Rabiah sighs. \"That is your right. I only wished to explain our actions. To speak for Yatagan.\" ",
+      "ko_orig": "라비아가 한숨을 쉽니다. \"넌 그럴 권리가 있어, 난 단지 야타간에 대해서 네게 말해주고 싶었을 뿐이야.\" ",
+      "proposed": "라비아가 한숨을 쉽니다. \"넌 그럴 권리가 있어. 난 단지 우리의 행동을 설명하고, 야타간을 대변하고 싶었을 뿐이야.\" ",
+      "alternatives": [
+        "라비아가 한숨을 쉽니다. \"넌 그럴 권리가 있어. 난 단지 우리의 행동을 설명하고 싶었을 뿐이야. 야타간을 대신해서.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 'explain our actions'와 'speak for Yatagan'의 의미가 누락·축약된 부분을 보완하고 쉼표로 이어진 두 문장을 분리했습니다. 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/RabiahFinalOffer/0",
+      "en": "You realize that Rabiah has led you in a loop, and together you both come back up a staircase to the walkway where you met.",
+      "ko_orig": "라비아가 당신을 데리고 한 바퀴를 돌았네요, 처음 내려왔던 계단으로 당신들은 되돌아옵니다.",
+      "proposed": "라비아가 당신을 데리고 한 바퀴를 돌았다는 걸 깨닫습니다. 두 사람은 함께 계단을 올라 처음 만났던 보행로로 되돌아옵니다.",
+      "alternatives": [
+        "라비아가 당신을 데리고 한 바퀴를 돌았다는 걸 깨닫습니다. 두 사람은 함께 계단을 올라 처음 만났던 보행로로 돌아옵니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "style",
+        "consistency"
+      ],
+      "reason": "2인칭 건조한 서술체(~ㅂ니다)를 유지해야 하는 나레이션에 구어체 어미('돌았네요')와 쉼표 연결이 섞여 있어 톤을 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/RabiahScene2/0/4",
+      "en": "This time you meet inside Rabiah's office, although now that you've seen it, office seems like the wrong term.",
+      "ko_orig": "이번에는 라비아의 사무실에서 만나기로 했습니다. 이제 막 처음 본 거긴 하지만, 아무래도 사무실이라는 건 잘못된 단어 선택인 것 같은데요.",
+      "proposed": "이번에는 라비아의 사무실 안에서 만납니다. 막상 직접 보고 나니, 사무실이라는 말은 어울리지 않는 것 같습니다.",
+      "alternatives": [
+        "이번에는 라비아의 사무실 안에서 만납니다. 막상 보고 나니, 사무실이라는 말은 어울리지 않아 보입니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "style",
+        "consistency"
+      ],
+      "reason": "2인칭 서술체(~ㅂ니다) 나레이션에 갑작스럽게 구어체 어미('같은데요')가 쓰여 톤이 흔들리는 부분을 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/RabiahStillConcerned/0/18/c-0/0",
+      "en": "Rabiah sighs. \"Then you have learned nothing, despite all that time spent among us.\"",
+      "ko_orig": "라비아가 한숨을 쉽니다. \"그렇게 말하는 걸 보니 우리들 사이에서 그렇게 시간을 보냈는데, 아무것도 배운 게 없네.\"",
+      "proposed": "라비아가 한숨을 쉽니다. \"우리 사이에서 그토록 시간을 보냈는데도, 아무것도 배운 게 없네.\"",
+      "alternatives": [
+        "라비아가 한숨을 쉽니다. \"그토록 우리 사이에서 시간을 보냈는데도, 아무것도 배운 게 없네.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'그렇게 말하는 걸 보니 ... 그렇게 시간을 보냈는데'에서 '그렇게'가 연속 반복되어 어색한 문장을 간결하고 자연스럽게 다듬었습니다."
+    }
+  ]
+}

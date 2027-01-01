@@ -1,0 +1,129 @@
+{
+  "batch_id": "story-095",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:19:08Z",
+  "items": [
+    {
+      "uid": "story:root/2/SongHaveWeapons/2",
+      "en": "Eshe doesn't respond. Tell you what? You stare at her back, waiting for a response. ",
+      "ko_orig": "에쉬는 등을 돌린 자세 그대로 아무 말도 하지 않습니다. 뭘 말인 건가요? 당신은 에쉬가 무언가 말을 꺼내기를 가만히 기다립니다. ",
+      "proposed": "에쉬는 등을 돌린 자세 그대로 아무 말도 하지 않습니다. 뭘 말하라는 걸까요? 당신은 에쉬가 무언가 말을 꺼내기를 가만히 기다립니다. ",
+      "alternatives": [
+        "에쉬는 등을 돌린 자세 그대로 아무 말도 하지 않습니다. 무슨 말일까요? 당신은 에쉬가 무언가 말을 꺼내기를 가만히 기다립니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "'뭘 말인 건가요?'는 비문으로 어색합니다. 원문 'Tell you what?'의 맥락에 맞게 '뭘 말하라는 걸까요?'로 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/EsheQuestioningWeapons2/0/12/c-0/0",
+      "en": "\"I was thinking that if the cordon wasn't going to be lifted the refugees would need something to change that.\" She stares at you defiantly. \"Would you rather they just stayed quiet and died like good citizens?\" ",
+      "ko_orig": "\"경계선이 철거되지 않는다면, 뭔가 그걸 바꿀 수 있는 게 필요하다고 생각했어.\" 그녀가 당신을 저돌적으로 바라봅니다. \"그 사람들이, 그냥 얌전히 선량한 시민으로 죽어야 했다고 하기라도 할 거야?\" ",
+      "proposed": "\"경계선이 철거되지 않는다면, 뭔가 그걸 바꿀 수 있는 게 필요하다고 생각했어.\" 그녀가 당신을 도전적으로 바라봅니다. \"그 사람들이 그냥 얌전히 선량한 시민처럼 죽었어야 한다고 말할 셈이야?\" ",
+      "alternatives": [
+        "\"경계선이 철거되지 않는다면, 뭔가 그걸 바꿀 수 있는 게 필요하다고 생각했어.\" 그녀가 당신을 반항적으로 바라봅니다. \"그 사람들이 그냥 얌전히 선량한 시민처럼 죽어야 했다고 말할 거야?\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'defiantly'는 '저돌적으로'보다 '도전적으로'가 자연스럽고, '죽어야 했다고 하기라도 할 거야?'도 어색하여 자연스러운 구어체로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeInteruptsWeapons/0/14/c-0/3",
+      "en": "Peake sighs. \"I didn't know a thing about them. Which is why Eshe is going to be the one to find them and bring them back.\"",
+      "ko_orig": "피크가 한숨을 쉽니다. \"난 그런 줄은 몰랐어. 그래서 에쉬가 그걸 찾아서 회수하려고 하는 거겠지.\"",
+      "proposed": "피크가 한숨을 쉽니다. \"난 그런 줄은 몰랐어. 그래서 에쉬가 직접 찾아서 되찾아올 거야.\"",
+      "alternatives": [
+        "피크가 한숨을 쉽니다. \"난 그런 줄은 몰랐어. 그래서 에쉬가 찾아서 회수할 거야.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "원문은 에쉬가 책임지고 회수할 것임을 단언하는 표현이며 바로 다음 분기('에쉬가 찾아서, 회수할 거야.')와도 어조가 맞도록 추측성 어미('하는 거겠지')를 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/FluxInvestigation/0/0",
+      "en": "\"I want to understand the flux, Sleeper, to study it.\" Peake's eyes light up. \"This thing is changing the entire system, causing problems across the inner system, driving refugees off Ember's moons, and now it's here.\"",
+      "ko_orig": "\"난 흐름를 이해하고 연구하고 싶어, 슬리퍼.\" 피크의 눈이 반짝입니다. \"이 현상이 항성계 전체를 바꾸고 있어. 내부 항성계 곳곳에 문제를 일으키고, 엠버의 위성 주민들을 난민으로 몰아냈지. 그런데 이제 여기까지 왔어.\"",
+      "proposed": "\"난 흐름을 이해하고 연구하고 싶어, 슬리퍼.\" 피크의 눈이 반짝입니다. \"이 현상이 항성계 전체를 바꾸고 있어. 내부 항성계 곳곳에 문제를 일으키고, 엠버의 위성 주민들을 난민으로 몰아냈지. 그런데 이제 여기까지 왔어.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "받침 있는 명사 뒤 목적격 조사 오타('흐름를' -> '흐름을')를 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/FluxInvestigation/0/13",
+      "en": "\"Perhaps together we can find something that might point us to what the flux is, and where it comes from.\"",
+      "ko_orig": "\"우리가 함께라면 흐름은 어디서 왔는지, 또 흐름은 무엇인지에 대한 단서를 찾을 수 있을지도 몰라.\"",
+      "proposed": "\"우리가 함께라면 흐름이 무엇인지, 또 어디서 왔는지에 대한 단서를 찾을 수 있을지도 몰라.\"",
+      "alternatives": [
+        "\"우리가 함께라면 흐름이 어디서 왔는지, 또 무엇인지에 대한 단서를 찾을 수 있을지도 몰라.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'흐름은 ... 또 흐름은 ...'으로 반복된 주격/보조사 어순을 자연스럽게 다듬고 원문 어순(what, where)에 맞췄습니다."
+    },
+    {
+      "uid": "story:root/2/EndSetupEshe/0",
+      "en": "Eshe looks indignant. \"Don't waste too much time chasing ghosts, Sleeper. There are people on this flotilla that need any help they can get.\" ",
+      "ko_orig": "에쉬가 다소 화난 표정으로 덧붙입니다. \"허울 없는 걸 찾는다고 너무 시간을 버리진 마, 슬리퍼. 여전히 저기 있는 난민들한텐 도움이 절실하니까.\" ",
+      "proposed": "에쉬가 다소 화난 표정으로 덧붙입니다. \"실체도 없는 걸 쫓느라 너무 시간을 버리진 마, 슬리퍼. 여전히 저기 있는 난민들한텐 도움이 절실하니까.\" ",
+      "alternatives": [
+        "에쉬가 다소 화난 표정으로 덧붙입니다. \"허상을 쫓느라 너무 시간을 버리진 마, 슬리퍼. 여전히 저기 있는 난민들한텐 도움이 절실하니까.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'chasing ghosts'를 '허울 없는 걸 찾는다고'로 옮겨 의미가 어색합니다. 문맥에 맞게 '실체도 없는 걸 쫓느라'로 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/WalkWithSolGood/5/1/b/1",
+      "en": "You pass a makeshift kitchen, steaming pots on heating elements, a restless queue collecting meals. \"That algae that came through isn't exactly a full meal, but with what we have here we've been able to make it work.\" You see a ladle of a greenish stew dished out. \"The color is something, isn't it?\" Sol smiles.",
+      "ko_orig": "당신들은 이야기를 나누며 계속 걸어갑니다. 지나가는 길에 있는 간이 주방에서는 전열기 위에 놓인 냄비에서 김이 모락모락 피어오르고 있고, 그 앞에 길게 늘어선 사람들이 줄이 빨리 줄어들기를 안절부절 기다리고 있습니다. \"자네들이 가져온 알개만 가지고 온전히 차려먹기엔 좀 모자라지만, 우리가 가지고 있는 다른 식량들이랑 잘 조합할 수 있더군.\" 조리원이 냄비에서 국자로 한 가득 초록빛 스튜를 퍼냅니다. \"빛깔이 참 묘하지 않나?\" 솔이 미소를 보입니다.",
+      "proposed": "당신들은 이야기를 나누며 계속 걸어갑니다. 지나가는 길에 있는 간이 주방에서는 전열기 위에 놓인 냄비에서 김이 모락모락 피어오르고 있고, 그 앞에 길게 늘어선 사람들이 줄이 빨리 줄어들기를 안절부절 기다리고 있습니다. \"자네들이 가져온 해조류만 가지고 온전히 차려먹기엔 좀 모자라지만, 우리가 가지고 있는 다른 식량들이랑 잘 조합할 수 있더군.\" 조리원이 냄비에서 국자로 한가득 초록빛 스튜를 퍼냅니다. \"빛깔이 참 묘하지 않나?\" 솔이 미소를 보입니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "typo"
+      ],
+      "reason": "확정 용어집에 따라 '알개'(algae)를 '해조류'로 통일하고, 띄어쓰기 오류('한 가득' -> '한가득')를 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/WalkWithSolGood/19/1/b/5",
+      "en": "\"If Havenage were expecting an exodus from the flotilla, the flux event has put a stop to that.\" Sol stretches. \"Some have crossed to the Eye, but many just to gather salvage or score a hot meal.\"",
+      "ko_orig": "\"해븐에이지가 난민선단 사람들이 대거 정거장으로 몰려올까 봐 걱정했다면 흐름 때문에 그런 일은 멈춘 셈이지.\" 솔이 몸을 폅니다. \"정거장으로 건너간 사람도 있지만 대부분은 고철을 구하거나 따뜻한 식사를 한 끼 얻으러 갔을 뿐이야.\"",
+      "proposed": "\"해븐에이지가 난민선단 사람들이 대거 정거장으로 몰려올까 봐 걱정했다면 흐름 때문에 그런 일은 멈춘 셈이지.\" 솔이 몸을 폅니다. \"엘린의 눈으로 건너간 사람도 있지만 대부분은 고철을 구하거나 따뜻한 식사를 한 끼 얻으러 갔을 뿐이야.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 원문 'the Eye'를 '정거장' 대신 '엘린의 눈'으로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/WalkWithSolGood/20/1/b/3",
+      "en": "The elevator jerks into life. \"If Havenage were expecting an exodus from the flotilla, the flux event has put a stop to that.\" Sol stretches. \"Some have crossed to the Eye, but many just to gather salvage or score a hot meal.\"",
+      "ko_orig": "엘리베이터가 덜컹거리며 움직이기 시작합니다. \"해븐에이지가 난민선단 사람들이 대거 정거장으로 몰려올까 봐 걱정했다면 흐름 때문에 그런 일은 멈춘 셈이지.\" 솔이 몸을 폅니다. \"정거장으로 건너간 사람도 있지만 대부분은 고철을 구하거나 따뜻한 식사를 한 끼 얻으러 갔을 뿐이야.\"",
+      "proposed": "엘리베이터가 덜컹거리며 움직이기 시작합니다. \"해븐에이지가 난민선단 사람들이 대거 정거장으로 몰려올까 봐 걱정했다면 흐름 때문에 그런 일은 멈춘 셈이지.\" 솔이 몸을 폅니다. \"엘린의 눈으로 건너간 사람도 있지만 대부분은 고철을 구하거나 따뜻한 식사를 한 끼 얻으러 갔을 뿐이야.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 원문 'the Eye'를 '정거장' 대신 '엘린의 눈'으로 통일했습니다."
+    }
+  ]
+}

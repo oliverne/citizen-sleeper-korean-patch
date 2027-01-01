@@ -1,0 +1,159 @@
+{
+  "batch_id": "story-081",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:18:31Z",
+  "items": [
+    {
+      "uid": "story:root/2/EsheExplains/0/0",
+      "en": "\"We're not so used to fresh produce.\" Eshe is securing crates as she speaks, and doesn't look up. \"Hawthorn doesn't have much in the way of farming.\"",
+      "ko_orig": "\"우린 신선품은 별로 익숙하지가 않아서.\" 에쉬가 상자들을 정리하면서 돌아보지도 않고 말합니다 \"산사나무에선 농사를 지을 방법이 별로 없거든.\"",
+      "proposed": "\"우린 신선 식품엔 별로 익숙하지가 않아서.\" 에쉬가 상자들을 정리하면서 돌아보지도 않고 말합니다. \"산사나무에선 농사를 지을 방법이 별로 없거든.\"",
+      "alternatives": [
+        "\"우린 신선품은 별로 익숙하지가 않아서.\" 에쉬가 상자들을 정리하면서 돌아보지도 않고 말합니다. \"산사나무에선 농사를 지을 방법이 별로 없거든.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'말합니다 \"' 사이에 마침표가 누락되었습니다. '신선품은'도 '신선 식품엔'으로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/EsheLeans/0/0",
+      "en": "Eshe leans back against the crate she was securing. \"We are going to need more than a few mushrooms if we want to help those refugees though.\"",
+      "ko_orig": "에쉬가 정리 중이었던 상자에  기댑니다. \"어쨌든, 난민들을 돕고 싶다면 이 버섯 몇 개보단 더 많이 가져와야 할 거야.\"",
+      "proposed": "에쉬가 정리 중이었던 상자에 기댑니다. \"어쨌든, 난민들을 돕고 싶다면 이 버섯 몇 개보단 더 많이 가져와야 할 거야.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'상자에  기댑니다'의 중복 공백을 단일 공백으로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/EsheLeans/0/14/c-0/5",
+      "en": "\"Sorry,\" she looks at Peake, \"I know this isn't on you.\" ",
+      "ko_orig": "\"미안.\" 그녀가 피크의 시선을 느끼고 말합니다. \"너랑 상관 없는 일인데.\" ",
+      "proposed": "\"미안.\" 그녀가 피크의 시선을 느끼고 말합니다. \"너랑 상관없는 일인데.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'상관 없는'을 맞춤법 표준 표기인 '상관없는'으로 붙여 썼습니다."
+    },
+    {
+      "uid": "story:root/2/EsheSetup/0/0",
+      "en": "Eshe stands and walks over to the mushrooms you brought, placing them into a small container with care. \"The problem isn't just getting supplies, it's getting them through to the ships.\"",
+      "ko_orig": "에쉬가 당신이 가져온 버섯이 담긴 상자 쪽으로 가서, 더 작은 용기에 그걸 조심스레 담습니다. \"보급품을 구해오는 것보다, 그걸 어떻게 경계선 반대편으로 가지고 가냐가 더 문제야.\"",
+      "proposed": "에쉬가 당신이 가져온 버섯이 담긴 상자 쪽으로 가서, 더 작은 용기에 그걸 조심스레 담습니다. \"보급품을 구해오는 것뿐만 아니라, 그걸 난민선까지 전해주는 게 문제야.\"",
+      "alternatives": [
+        "에쉬가 당신이 가져온 버섯이 담긴 상자 쪽으로 가서, 더 작은 용기에 그걸 조심스레 담습니다. \"보급품을 구해오는 것보다, 그걸 어떻게 경계선 너머 난민선까지 전해주느냐가 더 문제야.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'isn't just getting supplies, it's getting them through to the ships'는 보급품 확보뿐 아니라 전달 자체가 문제라는 뜻입니다. 기존 '~보다'는 비교 뉘앙스로 의미를 살짝 바꿉니다."
+    },
+    {
+      "uid": "story:root/2/RefugeesExplain/0/12/c-0/0",
+      "en": "Peake jumps in. \"The Eye has a closed-loop life support system, just like any orbital installation. Any unfamiliar illness, or significantly increased strain on life support could cause a cascading collapse in its systems.\" ",
+      "ko_orig": "피크가 말합니다. \"다른 궤도형 시설들이 그렇듯, 눈의 생명 유지 시스템도 폐쇄형이야. 대비되지 않은 병균이 외부로부터 유입되거나, 생명 유지 시스템에 과부하가 걸리면 한꺼번에 무너져내릴 가능성도 있어.\" ",
+      "proposed": "피크가 말합니다. \"다른 궤도형 시설들이 그렇듯, 엘린의 눈 생명 유지 시스템도 폐쇄형이야. 대비되지 않은 병균이 외부로부터 유입되거나, 생명 유지 시스템에 과부하가 걸리면 한꺼번에 무너져 내릴 가능성도 있어.\" ",
+      "alternatives": [
+        "피크가 말합니다. \"다른 궤도형 시설들이 그렇듯, 엘린의 눈의 생명 유지 시스템도 폐쇄형이야. 대비되지 않은 병균이 외부로부터 유입되거나, 생명 유지 시스템에 과부하가 걸리면 한꺼번에 무너져 내릴 가능성도 있어.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "확정 용어집에 따라 단독 'The Eye'는 '엘린의 눈'으로 통일해야 합니다('눈의' -> '엘린의 눈'). 아울러 '무너져내릴'을 '무너져 내릴'로 띄어 썼습니다."
+    },
+    {
+      "uid": "story:root/2/RefugeesExplain/0/12/c-0/3",
+      "en": "Eshe scoffs. \"Are we making excuses for these bureaucrats now?\"",
+      "ko_orig": "에쉬가 코웃음을 칩니다. \"그럴 듯한 변명거리 납셨네.\"",
+      "proposed": "에쉬가 코웃음을 칩니다. \"이젠 관료들 편들면서 변명까지 해주는 거야?\"",
+      "alternatives": [
+        "에쉬가 코웃음을 칩니다. \"그럴듯한 변명거리 납셨네.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'Are we making excuses for these bureaucrats now?'의 '관료들을 두둔한다'는 의미가 기존 번역에서 생략되었습니다."
+    },
+    {
+      "uid": "story:root/2/RefugeesExplain/0/12/c-0/8",
+      "en": "\"But these people aren't 'an increased strain', they are living people.\" ",
+      "ko_orig": "\"하지만 그 사람들은 '과부하'같은 게 아냐. 살아 있는 생명이라고.\" ",
+      "proposed": "\"하지만 그 사람들은 '과부하' 같은 게 아냐. 살아 있는 생명이라고.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'과부하'와 의존명사 '같은' 사이의 띄어쓰기 오류를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/RefugeesExplain/0/12/c-1/0",
+      "en": "Peake looks at Eshe, waiting for her lead, but Eshe doesn't flinch. ",
+      "ko_orig": "피크가 에쉬 쪽을 바라보지만 에쉬는 그저 가만히 앉아 있습니다. ",
+      "proposed": "피크가 에쉬의 눈치를 보지만, 에쉬는 눈 하나 깜짝하지 않습니다. ",
+      "alternatives": [
+        "피크가 에쉬의 반응을 살피지만 에쉬는 눈 하나 깜짝하지 않습니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문은 'waiting for her lead, but Eshe doesn't flinch.'입니다. 앞 씬(EsheSetup)에서 에쉬가 일어서서 움직였으므로 '앉아 있습니다'는 문맥상 오역입니다."
+    },
+    {
+      "uid": "story:root/2/EsheSendOff/0/21/c-1/0",
+      "en": "Peake looks nervously at Eshe. They were hoping for something more concrete. ",
+      "ko_orig": "피크가 불안한 눈초리로 에쉬를 바라봅니다. ",
+      "proposed": "피크가 불안한 눈초리로 에쉬를 바라봅니다. 좀 더 확실한 대답을 기대했던 모양입니다. ",
+      "alternatives": [
+        "피크가 불안한 눈초리로 에쉬를 바라봅니다. 좀 더 구체적인 답을 기대하고 있었습니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 두 번째 문장 'They were hoping for something more concrete.'가 통째로 누락되어 보완했습니다."
+    },
+    {
+      "uid": "story:root/2/HelpDetailsEshe/0/5",
+      "en": "She ignores them. \"For food, things could be tricky. Those mushrooms are delicious, I'm sure, but no way we can get enough volume to feed a flotilla. However, I saw an algae stack on the way over. If we can get access...\"",
+      "ko_orig": "에쉬는 그 말을 무시합니다. \"식량은 좀 까다로울 거야. 버섯은 분명 맛있겠지만 난민선단 전부를 먹일 만큼 구할 수는 없어. 그런데 오면서 조류 배양 시설을 봤거든. 거기에 접근할 수만 있다면...\"",
+      "proposed": "에쉬는 그 말을 무시합니다. \"식량은 좀 까다로울 거야. 버섯은 분명 맛있겠지만 난민선단 전부를 먹일 만큼 구할 수는 없어. 그런데 오면서 해조류 배양 시설을 봤거든. 거기에 접근할 수만 있다면...\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "확정 용어집에 따라 'algae'는 '해조류'로 통일해야 합니다('조류' -> '해조류')."
+    },
+    {
+      "uid": "story:root/2/HelpDetailsEshe/0/10",
+      "en": "\"I didn't say steal.\" She stares at them indignantly. \"If we can get access, we can work the stack, harvest some algae for the flotilla. Those stacks churn out vast quantities in short timescales.\"",
+      "ko_orig": "\"훔친다고는 안 했어!\" 에쉬가 발끈합니다. \"접근만 할 수 있다면 그 농장 구역에서 직접 조류를 생산해서 난민선단에 줄 수 있어. 그곳에서는 짧은 시간에 엄청난 양을 생산하거든.\"",
+      "proposed": "\"훔친다고는 안 했어!\" 에쉬가 발끈합니다. \"접근만 할 수 있다면 그 배양 시설에서 직접 일해서 난민선단에 보낼 해조류를 수확할 수 있어. 그곳에서는 짧은 시간에 엄청난 양을 생산하거든.\"",
+      "alternatives": [
+        "\"훔친다고는 안 했어!\" 에쉬가 발끈합니다. \"접근만 할 수 있다면 그 배양 시설에서 직접 해조류를 생산해서 난민선단에 줄 수 있어. 그곳에서는 짧은 시간에 엄청난 양을 생산하거든.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "확정 용어집에 따라 'algae'를 '해조류'로 통일하고, 직전 대사와 용어를 맞추어 '농장 구역'을 '배양 시설'로 통일했습니다."
+    }
+  ]
+}

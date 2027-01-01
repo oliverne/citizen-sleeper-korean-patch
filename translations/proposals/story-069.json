@@ -1,0 +1,210 @@
+{
+  "batch_id": "story-069",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:17:41Z",
+  "items": [
+    {
+      "uid": "story:root/2/BrightSideBliss/0/0",
+      "en": "Moritz closes up the crates and starts moving them. \"It isn't that bad Bliss. It's a step in the right direction.\" He glances at you, looking for backup. ",
+      "ko_orig": "모리츠가 상자를 들어 옮기기 시작합니다. \"그리 나쁘지 않아, 블리스. 내 생각엔 잘 된 것 같아.\" 그가 도와달라는 표정으로 당신을 바라봅니다. ",
+      "proposed": "모리츠가 상자를 닫고 옮기기 시작합니다. \"그리 나쁘지 않아, 블리스. 좋은 방향으로 한 걸음 내디딘 거야.\" 그가 거들어 달라는 표정으로 당신을 바라봅니다. ",
+      "alternatives": [
+        "모리츠가 상자를 닫고 옮기기 시작합니다. \"그리 나쁘지 않아, 블리스. 그래도 한 걸음 나아간 거야.\" 그가 거들어 달라는 표정으로 당신을 바라봅니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 'closes up the crates'(상자를 닫고)가 누락되었고, 'step in the right direction'과 'looking for backup'의 뉘앙스를 자연스럽게 살림."
+    },
+    {
+      "uid": "story:root/2/BrightSideBliss/0/15/c-0/0",
+      "en": "Bliss sighs. \"Looks like I went into business with a couple of wannabe farmers.\" She laughs. \"Prove me wrong then. Show me this is a windfall.\" She kicks away towards the new, patched together terminal. \"Until then I'll be working on how to keep this place open.\"",
+      "ko_orig": "블리스가 한숨을 쉽니다. \"그래, 내가 어쩌다보니 열성적인 예비 농부 듀오에 끼게 된 모양이네.\" 그녀가 웃음을 터뜨립니다. \"그럼 내 말이 틀렸다는 걸 빨리 증명해봐. 이게 오히려 행운인 거라고 말이야.\" 그녀가 새로 사서 설치한 터미널을 향해 날아갑니다. \"그 전까지 난 여길 어떻게든 유지할 궁리나 하고 있을 테니까.\"",
+      "proposed": "블리스가 한숨을 쉽니다. \"그래, 내가 어쩌다 보니 예비 농부 둘하고 동업을 하게 된 모양이네.\" 그녀가 웃음을 터뜨립니다. \"그럼 내 말이 틀렸다는 걸 증명해 봐. 이게 횡재라는 걸 보여 주라고.\" 그녀가 여기저기 이어 붙인 새 터미널을 향해 몸을 밀어 날아갑니다. \"그 전까지 난 여길 어떻게든 유지할 궁리나 하고 있을 테니까.\"",
+      "alternatives": [
+        "블리스가 한숨을 쉽니다. \"그래, 내가 어쩌다 보니 예비 농부 둘과 동업을 하게 된 모양이네.\" 그녀가 웃음을 터뜨립니다. \"그럼 내 말이 틀렸다는 걸 증명해 봐. 이게 행운이라는 걸 보여 주라고.\" 그녀가 여기저기 이어 붙인 새 터미널을 향해 몸을 밀어 날아갑니다. \"그 전까지 난 여길 어떻게든 유지할 궁리나 하고 있을 테니까.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency",
+        "typo"
+      ],
+      "reason": "'the new, patched together terminal'은 '새로 사서 설치한 터미널'이 아닌 '여기저기 이어 붙인 새 터미널'(다음 씬 `BlissJob2Scene1/0/4` 표기와 통일)이며, '어쩌다보니' 띄어쓰기를 교정함."
+    },
+    {
+      "uid": "story:root/2/BrightSideBliss/0/15/c-1/0",
+      "en": "\"Not great,\" Bliss repeats. \"Well that's a change from absolutely dire at least.\" She waves Moritz away. \"You have my blessing. Sell away.\" She kicks away towards the new, patched together terminal. \"Until then I'll be working on how to keep this place open.\"",
+      "ko_orig": "\"별로지.\" 블리스가 당신의 말을 따라합니다. \"그래, 뭐. 어쨌든 빈털터리보단 낫다고 쳐.\" 그녀가 모리츠에게 가보라며 손짓합니다. \"팔아치워. 어떻게든.\" 그녀가 새로 사서 설치한 터미널을 향해 날아갑니다. \"그 전까지 난 여길 어떻게든 유지할 궁리나 하고 있을 테니까.\"",
+      "proposed": "\"별로지.\" 블리스가 당신의 말을 따라 합니다. \"그래, 뭐. 적어도 최악인 것보단 낫다고 쳐.\" 그녀가 모리츠에게 가 보라며 손짓합니다. \"마음대로 해. 팔아치워.\" 그녀가 여기저기 이어 붙인 새 터미널을 향해 몸을 밀어 날아갑니다. \"그 전까지 난 여길 어떻게든 유지할 궁리나 하고 있을 테니까.\"",
+      "alternatives": [
+        "\"별로지.\" 블리스가 당신의 말을 따라 합니다. \"그래, 뭐. 그래도 최악은 아니라는 거지.\" 그녀가 모리츠에게 가 보라며 손짓합니다. \"허락해 줄게. 마음껏 팔아.\" 그녀가 여기저기 이어 붙인 새 터미널을 향해 몸을 밀어 날아갑니다. \"그 전까지 난 여길 어떻게든 유지할 궁리나 하고 있을 테니까.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency",
+        "typo"
+      ],
+      "reason": "'the new, patched together terminal' 오역을 다음 씬과 일관되게 '여기저기 이어 붙인 새 터미널'로 수정하고, 'absolutely dire'(최악)의 의미를 정확히 옮김. '따라 합니다', '가 보라며' 띄어쓰기도 교정."
+    },
+    {
+      "uid": "story:root/2/EndSceneMoritzThanks/0",
+      "en": "Moritz mouths a \"thank you\" and goes back to moving the crates. You’d better be on your way too. ",
+      "ko_orig": "모리츠가 당신을 향해 입을 뻐끔거립니다. \"고마워.\" 그리고는 다시 상자를 옮기기 시작합니다. 당신도 일단 나가서 해야 할 다른 일을 하는 게 좋겠군요. ",
+      "proposed": "모리츠가 입 모양으로 \"고마워\"라고 말하고는 다시 상자를 옮기기 시작합니다. 당신도 슬슬 자리를 뜨는 게 좋겠군요. ",
+      "alternatives": [
+        "모리츠가 입술을 움직여 \"고마워\"라고 말하고는 다시 상자를 옮기기 시작합니다. 당신도 슬슬 자리를 뜨는 게 좋겠군요. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'mouths a \"thank you\"'를 '입을 뻐끔거립니다'로 옮긴 표현이 다소 어색하여 '입 모양으로 ... 말하고는'으로 윤문함."
+    },
+    {
+      "uid": "story:root/2/BlissJob2Scene1/0/4",
+      "en": "Moritz is at the new patched together terminal, trying to secure a chunk of casing, as you re-enter the bay. \"If you are looking for Bliss you just missed her,\" he calls out, without looking up, \"She slipped out the moment she got back in.\"",
+      "ko_orig": "당신이 화물칸에 다시 들어서자 모리츠는 여기저기 이어 붙인 새 터미널 앞에서 외장 부품을 고정하려 애쓰고 있습니다. \"블리스 찾는 거면 한발 늦었어.\" 그는 고개도 들지 않고 외칩니다. \"돌아오자마자 다시 나갔거든.\"",
+      "proposed": "당신이 도크에 다시 들어서자 모리츠는 여기저기 이어 붙인 새 터미널 앞에서 외장 부품을 고정하려 애쓰고 있습니다. \"블리스 찾는 거면 한발 늦었어.\" 그는 고개도 들지 않고 외칩니다. \"돌아오자마자 다시 나갔거든.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "같은 챕터의 다른 씬들(`MoritzWorking`, `MoreAboutMoritz`, `MoritzExplains2` 등)에서는 'the bay'를 모두 '도크'로 통일하여 사용하고 있어 '화물칸'을 '도크'로 통일함."
+    },
+    {
+      "uid": "story:root/2/MoritzWorking/0/14/c-1/0",
+      "en": "He frowns. \"I don't think so, but she isn't hiding that from anyone.\" ",
+      "ko_orig": "그가 얼굴을 찌푸립니다. \"아닌 것 같아. 그치만 굳이 괜찮은 척 하려 하진 않아.\" ",
+      "proposed": "그가 얼굴을 찌푸립니다. \"아닌 것 같아. 그치만 굳이 괜찮은 척하려 하진 않아.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'척 하려'의 보조용언 띄어쓰기를 '척하려'로 교정함."
+    },
+    {
+      "uid": "story:root/2/WorkingonMoritz/0/8",
+      "en": "\"Maybe we should give up.\"",
+      "ko_orig": "\"포기해야 할까봐.\"",
+      "proposed": "\"포기해야 할까 봐.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'할까봐'의 띄어쓰기를 '할까 봐'로 교정함."
+    },
+    {
+      "uid": "story:root/2/WorkingonMoritz/0/12/c-0/0",
+      "en": "He meets your eye. \"Like what? She's had a rough time of it, I thought you of all people would understand that.\" He runs a hand through his hair. \"Sorry, didn't mean to be.\" He smiles. \"Bliss is a good one. She gave me a chance. I owe her.\" ",
+      "ko_orig": "그가 당신을 빤히 바라봅니다. \"그렇냐니, 대체 뭐가? 블리스는 그냥 힘든 시간을 보내고 있는 것뿐이야. 너까지, 모두들 그걸 좀 이해해주려고 하질 않아.\" 그가 머리를 문지릅니다. \"음, 세게 말하려던 건 아닌데 미안해.\" 그가 미소를 짓습니다. \"블리스는 좋은 사람이야. 나한테 기회를 줬었기도 하고. 빚을 진 셈이지.\" ",
+      "proposed": "그가 당신을 빤히 바라봅니다. \"그렇냐니, 대체 뭐가? 블리스는 힘든 시간을 보내고 있어. 다른 사람도 아닌 너는 그걸 이해해 줄 줄 알았는데.\" 그가 머리를 쓸어 넘깁니다. \"미안, 그럴 뜻은 아니었어.\" 그가 미소를 짓습니다. \"블리스는 좋은 사람이야. 나한테 기회를 줬거든. 빚을 진 셈이지.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'I thought you of all people would understand that.'(다른 사람도 아닌 너는 이해해 줄 줄 알았는데)를 '너까지, 모두들 이해해주려고 하질 않아'로 오역한 부분을 바로잡고 어조를 자연스럽게 다듬음."
+    },
+    {
+      "uid": "story:root/2/WorkingonMoritz/0/12/c-1/0",
+      "en": "He meets your eye. \"Go ahead. This place is all Bliss has, and me.\" He runs a hand through his hair. \"Let's just say she helped me out, so I'm going nowhere. He smiles. \"Bliss is a good one. I owe her.\" ",
+      "ko_orig": "그가 당신과 눈을 맞춥니다. \"계속해. 여기엔 블리스와 내가 가진 모든 게 있어.\" 그가 머리카락을 쓸어 넘깁니다. \"블리스가 날 도와줬다고만 해 두지. 그러니 난 어디에도 안 갈 거야.\" 그가 웃습니다. \"블리스는 좋은 사람이야. 그 애한테 빚을 졌지.\" ",
+      "proposed": "그가 당신과 눈을 맞춥니다. \"그러려면 해. 블리스가 가진 건 이곳뿐이야. 나도 그렇고.\" 그가 머리카락을 쓸어 넘깁니다. \"블리스가 날 도와줬다고만 해 두지. 그러니 난 어디에도 안 갈 거야.\" 그가 웃습니다. \"블리스는 좋은 사람이야. 그 애한테 빚을 졌지.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'This place is all Bliss has, and me.'를 '여기엔 블리스와 내가 가진 모든 게 있어'로 오역한 부분을 원문 의미에 맞게 교정하고, 포기하겠다는 말에 대한 'Go ahead.'를 자연스럽게 '그러려면 해.'로 수정함."
+    },
+    {
+      "uid": "story:root/2/MoreAboutMoritz/2",
+      "en": "He scratches the side of his head. \"So please, give it a shot. Make this one work. Otherwise there's not much I can do.\" He shakes his head. \"And I would hate not to pay back my debts.\"",
+      "ko_orig": "그가 머리를 긁적입니다. \"그러니까 부탁인데, 일을 성공시켜줘. 난 사실 할 수 있는 게 많지 않아.\" 그가 머리를 흔듭니다. \"빚을 못 갚은 채로 끝내긴 싫어.\"",
+      "proposed": "그가 머리를 긁적입니다. \"그러니까 부탁인데, 이번 일만은 성공시켜 줘. 안 그러면 내가 할 수 있는 게 많지 않아.\" 그가 머리를 흔듭니다. \"빚을 못 갚은 채로 끝내긴 싫어.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'Otherwise'(안 그러면)가 누락되었고 '성공시켜줘'의 띄어쓰기를 교정함."
+    },
+    {
+      "uid": "story:root/2/MoritzArgument/0/12/c-0/0",
+      "en": "\"I see how it is.\" He looks down. \"Look, she needs this to work out. I need this. You want to ignore that, fine. But don't pretend that it doesn't matter.\" ",
+      "ko_orig": "\"이해했어.\" 그가 고개를 떨어뜨립니다. \"슬리퍼, 블리스는 이걸 성공시켜야 해. 나도 마찬가지야. 네가 그런 거에 관심 없어도 뭐, 괜찮아. 그치만 실패하든 말든 상관 없다는 식으로 굴진 말아줘.\" ",
+      "proposed": "\"그런 식이구나.\" 그가 고개를 떨어뜨립니다. \"슬리퍼, 블리스는 이걸 성공시켜야 해. 나도 마찬가지야. 네가 그런 거에 관심 없어도 뭐, 괜찮아. 그치만 상관없다는 식으로 굴진 말아 줘.\" ",
+      "alternatives": [
+        "\"알았어, 그런 거였군.\" 그가 고개를 떨어뜨립니다. \"슬리퍼, 블리스는 이걸 성공시켜야 해. 나도 마찬가지야. 네가 신경 안 써도 뭐, 괜찮아. 그치만 상관없다는 식으로 굴진 말아 줘.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "'I see how it is.'의 뉘앙스를 '그런 식이구나.'로 살리고 '상관 없다', '말아줘' 띄어쓰기를 교정함."
+    },
+    {
+      "uid": "story:root/2/MoritzExplains2/0/14/c-1/0",
+      "en": "He frowns. \"I don't think so, but she isn't hiding that from anyone.\" ",
+      "ko_orig": "그가 얼굴을 찌푸립니다. \"아닌 것 같아. 그치만 굳이 괜찮은 척 하려 하진 않아.\" ",
+      "proposed": "그가 얼굴을 찌푸립니다. \"아닌 것 같아. 그치만 굳이 괜찮은 척하려 하진 않아.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'척 하려'의 띄어쓰기를 '척하려'로 교정함(`MoritzWorking/0/14/c-1/0`과 동일 문장)."
+    },
+    {
+      "uid": "story:root/2/WorkingonMoritz2/0",
+      "en": "\"Look, Bliss has had a rough time of it, I thought you of all people would understand that.\" He runs a hand through his hair. \"Sorry, didn't mean to be.\" He smiles. \"Bliss is a good one. She gave me a chance. I owe her.\"",
+      "ko_orig": "\"있잖아, 블리스는 그냥 힘든 시간을 보내고 있는 것뿐이야. 너뿐만 아니라, 모두들 그걸 이해해줬으면 좋겠어.\" 그가 머리를 문지릅니다. \"음, 좀 거칠게 말했네.\" 그가 미소를 짓습니다. \"블리스는 좋은 사람이야. 나한테 기회를 줬었기도 하고. 빚을 진 셈이지.\"",
+      "proposed": "\"있잖아, 블리스는 힘든 시간을 보내고 있어. 다른 사람도 아닌 너는 그걸 이해해 줄 줄 알았는데.\" 그가 머리를 쓸어 넘깁니다. \"미안, 그럴 뜻은 아니었어.\" 그가 미소를 짓습니다. \"블리스는 좋은 사람이야. 나한테 기회를 줬거든. 빚을 진 셈이지.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'I thought you of all people would understand that.'의 오역을 교정하고, 사과 표현('Sorry, didn't mean to be.')이 누락된 부분을 보완함."
+    },
+    {
+      "uid": "story:root/2/MoreAboutMoritz2/4",
+      "en": "Moritz stretches. \"I've gotta get back.\" He nods, and walks away. \"I'm out. See you up there.\"",
+      "ko_orig": "\"돌아가야겠어.\" 모리츠가 고개를 끄덕이고 사라집니다. \"도크에서 봐.\"",
+      "proposed": "모리츠가 기지개를 켭니다. \"돌아가야겠어.\" 그가 고개를 끄덕이고 사라집니다. \"갈게. 도크에서 봐.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문의 'Moritz stretches.'와 'I'm out.'이 누락되어 보완함."
+    },
+    {
+      "uid": "story:root/2/BlissJob3Scene1s/0/4",
+      "en": "The atmosphere in the airlock is euphoric. You and Bliss keep grinning at each other like idiots. Exhausted, blinded, sore and aching idiots.",
+      "ko_orig": "에어로크 안의 당신들에겐 도취된 듯한 느낌이 맴돕니다. 당신과 블리스는 서로 멍청이처럼 마주보고 실실 웃습니다. 지치고, 앞은 흐릿하고, 온몸은 저리고 쑤셔오는 중에도 말입니다.",
+      "proposed": "에어로크 안에는 도취된 듯한 분위기가 맴돕니다. 당신과 블리스는 바보처럼 서로 마주 보고 실실 웃습니다. 지치고, 눈앞이 흐릿하고, 온몸이 저리고 쑤시는데도 말입니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "'당신들에겐 도취된 듯한 느낌이 맴돕니다'의 번역투를 자연스럽게 다듬고 '마주 보고' 띄어쓰기를 교정함."
+    }
+  ]
+}

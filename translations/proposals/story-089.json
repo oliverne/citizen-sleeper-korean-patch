@@ -1,0 +1,201 @@
+{
+  "batch_id": "story-089",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:19:14Z",
+  "items": [
+    {
+      "uid": "story:root/2/HeleneOffer/0/0",
+      "en": "\"I know you think you are helping the flotilla, but you cannot do this. Right now, halfway along the ring, one of a countless series of debates are being held. These debates are to evaluate the potential harm that could be caused if the refugees of the flotilla are left to enter the station.\"",
+      "ko_orig": "\"당신이 난민선단을 돕고 있는 거라고 생각한다는 거 알아요. 하지만 당신은 그럴 수 없어요. 최소한 지금은요. 여기의 반대편, 저 쪽에서 끝도 없는 토론이 계속 되고 있어요. 난민들을 수용했을 때 발생할 수 있는 잠재적 위험을 파악하기 위한 토론이요.\"",
+      "proposed": "\"당신이 난민선단을 돕고 있다고 생각한다는 건 알아요. 하지만 그럴 순 없어요. 지금 링의 반대편에서는 수없이 이어지는 토론 중 하나가 열리고 있어요. 난민들을 수용했을 때 발생할 수 있는 잠재적 위험을 파악하기 위한 토론이요.\"",
+      "alternatives": [
+        "\"난민선단을 돕고 있다고 생각한다는 건 알아요. 하지만 이럴 수는 없어요. 지금 이 순간, 링의 반대편에서는 끝도 없는 토론 중 하나가 열리고 있어요. 난민들을 정거장에 들였을 때 발생할 수 있는 잠재적 위험을 평가하는 토론이요.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward",
+        "typo"
+      ],
+      "reason": "원문의 `Right now`는 뒷문장(토론 진행 중)에 걸리는데 기존 번역은 `최소한 지금은요.`로 앞문장에 붙여 의미가 어긋납니다. 아울러 `저 쪽에서`, `계속 되고` 띄어쓰기 오류를 함께 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/HeleneOffer/0/4",
+      "en": "\"If you are caught crossing the cordon, and breaching the quarantine, it will only strengthen the hardline councilors' case. Criminals who stole a ship from XPR undermining the security of the station?\" She shakes her head. \"It's exactly what they want.\"",
+      "ko_orig": "\"당신들이 경계선을 뚫다가 잡히는 날에는, 그저 강경파들의 논리를 강화시키는 일만 벌어질 뿐이에요. XPR의 우주선을 훔친 자가 정거장의 보안을 뚫으려고 시도하는 중범죄를 저지른다라...\" 그녀가 고개를 흔듭니다. \"그게 바로 그들이 원하는 류의 일이에요.\"",
+      "proposed": "\"당신들이 경계선을 넘어 격리를 뚫다가 잡히는 날에는, 강경파 의원들의 주장만 더 힘을 얻게 될 거예요. XPR에서 우주선을 훔친 범죄자들이 정거장의 보안을 위협한다?\" 그녀가 고개를 흔듭니다. \"그게 바로 그들이 원하는 일이에요.\"",
+      "alternatives": [
+        "\"당신들이 경계선을 넘어 격리를 뚫다가 잡히면, 강경파 의원들의 논리만 더 강화될 거예요. XPR의 우주선을 훔친 범죄자들이 정거장의 보안을 위협한다?\" 그녀가 고개를 흔듭니다. \"그게 바로 그들이 바라는 일이에요.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "`강화시키는`, `원하는 류의 일` 등 불필요한 번역투와 원문에 없는 `중범죄` 첨가를 덜어내고 원문 구조에 맞게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/HelpMeInstead/0/20/c-1/0",
+      "en": "She looks at you pleadingly. \"Let's change that, Sleeper.\"",
+      "ko_orig": "그녀가 간절한 시선으로 바라봅니다. \"그게 사실이었으면 좋겠네요, 슬리퍼.\"",
+      "proposed": "그녀가 간절한 시선으로 바라봅니다. \"이제부터 바꿔 봐요, 슬리퍼.\"",
+      "alternatives": [
+        "그녀가 간절한 시선으로 바라봅니다. \"그걸 바꿔 보죠, 슬리퍼.\"",
+        "그녀가 간절한 시선으로 바라봅니다. \"앞으로 서로 더 알아가죠, 슬리퍼.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "`Let's change that`은 앞선 대사(\"당신보단 많이 알아요.\")에 대한 응답으로 상황을 바꾸자는 뜻인데, 기존 번역 `\"그게 사실이었으면 좋겠네요\"`는 명백한 오역입니다."
+    },
+    {
+      "uid": "story:root/2/TheOfferHelene/0/0",
+      "en": "\"Why do you think the refugee flotilla came here now? Something is happening in the system, something is pushing people out of colonies and outposts that have survived since Solheim collapse. We need to be ready for whatever is coming. Ready to protect the Eye.\"",
+      "ko_orig": "\"왜 난민선단이 이 쪽으로 왔다고 생각해요? 시스템에서 뭔가가, 솔하임이 붕괴한 뒤에도 여전히 살고 있던 개척지와 전진 기지에서 사람들을 끌어낸 무언가가 있는 거예요. 뭐가 올 것이든 우리는 대비해야 해요. 눈을 지킬 준비를 해야 해요.\"",
+      "proposed": "\"왜 난민선단이 지금 이곳으로 왔다고 생각해요? 성계에서 무언가가 벌어지고 있어요. 솔하임 붕괴 이후에도 살아남은 개척지와 전진 기지에서 사람들을 몰아내고 있는 거죠. 무엇이 오든 우리는 대비해야 해요. 엘린의 눈을 지킬 준비를 해야 해요.\"",
+      "alternatives": [
+        "\"왜 난민선단이 지금 이쪽으로 왔다고 생각해요? 성계에서 무언가가 벌어지고 있어요. 솔하임 붕괴 이후에도 살아남은 개척지와 전진 기지에서 사람들을 밀어내고 있는 거예요. 무엇이 다가오든 우리는 대비해야 해요. 엘린의 눈을 지킬 준비를 해야 해요.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "typo",
+        "awkward"
+      ],
+      "reason": "확정 용어 `the Eye`를 `눈` 대신 `엘린의 눈`으로 통일해야 합니다. 또한 `이 쪽으로` 띄어쓰기 오류, `survived` 오역(`여전히 살고 있던` -> `살아남은`), 어색한 문장 구조를 바로잡았습니다."
+    },
+    {
+      "uid": "story:root/2/TheOfferHelene/0/4",
+      "en": "\"Forget this suicidal supply run with people you barely know. Help me fight for the Eye.\"",
+      "ko_orig": "\"당신이 잘 알지도 못 하는 사람들을 위해 자살 행위를 감행하는 건 그만 하고, 대신 나와 함께 눈을 지켜요.\"",
+      "proposed": "\"잘 알지도 못하는 사람들과 이런 자살 행위를 감행하는 건 그만하고, 대신 나와 함께 엘린의 눈을 지켜요.\"",
+      "alternatives": [
+        "\"잘 알지도 못하는 사람들과 함께하는 이 자살 행위 같은 보급 작전은 잊고, 대신 나와 함께 엘린의 눈을 위해 싸워요.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "typo"
+      ],
+      "reason": "확정 용어 `the Eye`를 `눈` 대신 `엘린의 눈`으로 통일해야 하며, `못 하는`, `그만 하고` 띄어쓰기 오류를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/TheOfferHelene/0/24/c-0/0",
+      "en": "\"If I expose the plan, it's the same as if it goes ahead and they are caught. Every way I look at it the Eye looks compromised, the quarantine justified. The hardliners get their scapegoat.\"",
+      "ko_orig": "\"그들의 계획을 제가 폭로하는 순간, 작전을 벌이다 잡힌 것과 똑같은 결과가 생길 거예요. 어떻게 해도 정거장의 보안이 뚫렸다는 사실만 부각되고 검역 조치가 정당해지겠죠. 강경파는 희생양을 얻을 테고요.\"",
+      "proposed": "\"그들의 계획을 제가 폭로하는 순간, 작전을 벌이다 잡힌 것과 똑같은 결과가 생길 거예요. 어떻게 봐도 엘린의 눈이 뚫린 것처럼 보이고, 격리 조치가 정당화되겠죠. 강경파는 희생양을 얻을 테고요.\"",
+      "alternatives": [
+        "\"그들의 계획을 제가 폭로하는 순간, 작전을 벌이다 잡힌 것과 똑같은 결과가 생길 거예요. 어떻게 해도 엘린의 눈이 위험해진 것처럼 보이고 격리 조치가 정당화되겠죠. 강경파는 희생양을 얻을 테고요.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "원문의 `the Eye`가 누락되어 확정 용어 `엘린의 눈`을 반영했고, 앞선 선택지(`격리 조치`)와 용어가 어긋나는 `검역 조치`를 `격리 조치`로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/TheOfferHelene/0/24/c-2/0",
+      "en": "Helene looks at you, hoping for some kind of response.",
+      "ko_orig": "헬렌이 당신을 바라봅니다.",
+      "proposed": "헬렌이 어떤 대답이라도 기대하는 듯 당신을 바라봅니다.",
+      "alternatives": [
+        "헬렌이 어떤 반응을 기대하는 듯 당신을 바라봅니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문의 `, hoping for some kind of response.` 부분이 통째로 누락되어 보완했습니다."
+    },
+    {
+      "uid": "story:root/2/StickWithPeake/2",
+      "en": "\"There was no ambush!\" Helene argues back. \"We are on the same side, I want what's best for the flotilla, and what she,\" Helene points towards the cordon, \"is doing will only bring more harm.\" ",
+      "ko_orig": "\"잠복 같은 게 아니었다니까요!\" 헬렌이 다시 소리칩니다. \"우린 같은 편이에요. 난 난민선단을 위한 최선을 생각하고 있는 것뿐이라고요. 그리고 그녀는.\" 헬렌이 경계선 쪽을 가리킵니다. \"그녀가 하려는 건 이 상황을 악화시키는 것뿐이고요.\" ",
+      "proposed": "\"기습 같은 게 아니었다니까요!\" 헬렌이 다시 소리칩니다. \"우린 같은 편이에요. 난 난민선단을 위한 최선을 생각하고 있는 것뿐이라고요. 그리고 그녀가...\" 헬렌이 경계선 쪽을 가리킵니다. \"그녀가 하려는 건 이 상황을 악화시키는 것뿐이고요.\" ",
+      "alternatives": [
+        "\"기습 같은 게 아니었다니까요!\" 헬렌이 다시 소리칩니다. \"우린 같은 편이에요. 난 난민선단을 위한 최선을 생각하고 있는 것뿐이라고요. 그리고 그녀가...\" 헬렌이 경계선 쪽을 가리킵니다. \"그녀가 하려는 건 상황을 악화시키는 것뿐이고요.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "typo"
+      ],
+      "reason": "직전 대사(`StickWithPeake/0`)에서 `ambushed`를 `기습했어`로 번역했는데 여기서는 `잠복`으로 받아 일관성이 깨집니다. 또한 문장이 끊어지는 `\"그리고 그녀는.\"`을 `\"그리고 그녀가...\"`로 자연스럽게 교정했습니다(후행 공백 보존)."
+    },
+    {
+      "uid": "story:root/2/StickWithHelene/0",
+      "en": "\"She is going for it, Sleeper. The ship is gone.\" Helene glances at Peake nervously. \"And they,\" she points at Peake, \"won't tell me anything, I found them up here watching.\" ",
+      "ko_orig": "\"그녀가 떠났어요, 슬리퍼. 우주선이 출발했어요.\" 헬렌이 피크 쪽을 불안한 표정으로 쳐다봅니다. \"그리고 이 사람은...\" 그녀가 피크를 가리킵니다. \"아무것도 말해주려 하지 않아요.\" ",
+      "proposed": "\"그녀가 떠났어요, 슬리퍼. 우주선이 출발했어요.\" 헬렌이 피크 쪽을 불안한 표정으로 쳐다봅니다. \"그리고 이 사람은...\" 그녀가 피크를 가리킵니다. \"아무것도 말해주려 하지 않아요. 여기서 지켜보고 있는 걸 겨우 찾았네요.\" ",
+      "alternatives": [
+        "\"그녀가 떠났어요, 슬리퍼. 우주선이 출발했어요.\" 헬렌이 피크 쪽을 불안한 표정으로 쳐다봅니다. \"그리고 이 사람은...\" 그녀가 피크를 가리킵니다. \"아무것도 말해주려 하지 않아요. 여기서 지켜보고 있는 걸 발견했어요.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문의 `I found them up here watching.` 문장이 완전히 누락되어 복원했습니다(후행 공백 보존)."
+    },
+    {
+      "uid": "story:root/2/StickWithHelene/3",
+      "en": "\"This is bad, Sleeper. When they are caught the hardliners will not miss the opportunity to consolidate their power.\" She looks at Peake. \"This childish crusade will only bring more harm.\" ",
+      "ko_orig": "\"좋지 않아요, 슬리퍼. 강경파는 자기네 입지를 강화할 기회를 절대 놓치지 않을 거예요.\" 그녀가 피크를 바라봅니다. \"이 순진한 고결함은 모든 걸 악화시킬 뿐이에요.\" ",
+      "proposed": "\"좋지 않아요, 슬리퍼. 저들이 붙잡히면 강경파는 자기네 입지를 강화할 기회를 절대 놓치지 않을 거예요.\" 그녀가 피크를 바라봅니다. \"이 철없는 정의감은 모든 걸 악화시킬 뿐이에요.\" ",
+      "alternatives": [
+        "\"좋지 않아요, 슬리퍼. 저들이 붙잡히면 강경파는 자기네 입지를 강화할 기회를 절대 놓치지 않을 거예요.\" 그녀가 피크를 바라봅니다. \"이 유치한 정의감은 모든 걸 악화시킬 뿐이에요.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "원문의 `When they are caught` 조건절이 누락되어 보완했고, `childish crusade`의 비판적 뉘앙스가 드러나도록 `순진한 고결함` 대신 `철없는 정의감`으로 다듬었습니다(후행 공백 보존)."
+    },
+    {
+      "uid": "story:root/2/ArgumentPeakandHelene/0/0",
+      "en": "\"If that is true, it is only because your own council is a corrupt and decrepit institution.\" Peake brims with anger. \"You should deal with your own organization before casting blame on us.\"",
+      "ko_orig": "\"그게 사실이라면, 그건 단지 당신네가 부패하고 낡아서 그런 거예요.\" 피크의 분노가 넘실거립니다. \"여기서 우리를 비난할 게 아니라, 당신네 인간들이랑 결론을 지었어야죠.\"",
+      "proposed": "\"그게 사실이라면, 그건 당신네 의회가 부패하고 낡아빠진 조직이기 때문이에요.\" 피크의 분노가 넘실거립니다. \"우리를 비난하기 전에 당신네 조직부터 바로잡았어야죠.\"",
+      "alternatives": [
+        "\"그게 사실이라면, 그건 당신네 의회가 부패하고 낡아빠진 조직이라서 그래요.\" 피크의 분노가 넘실거립니다. \"우리를 비난할 게 아니라 당신네 조직부터 처리했어야죠.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 `your own council`과 `deal with your own organization`이 과도하게 의역되어 문맥이 어색합니다. 직설적이고 날 선 어조로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeBackup/0",
+      "en": "Peake is right. Havenage's internal power struggles should be of no concern to us or the refugees. These supplies are needed, and if Havenage cannot provide them, then we will step into that gap.",
+      "ko_orig": "피크의 말이 맞습니다. 해븐에이지 내부에서의 다툼은 당신들이나 난민들과 아무런 연관도 없습니다. 그저 난민들은 보급품이 필요한 게 다입니다. 해븐에이지가 그걸 가져다주지 않겠다면, 당신들이 그걸 수행하겠다는 것뿐이고요.",
+      "proposed": "피크의 말이 맞습니다. 해븐에이지 내부의 권력 다툼은 우리나 난민들과 아무런 상관이 없습니다. 난민들에게는 보급품이 필요하고, 해븐에이지가 그걸 제공하지 못한다면 우리가 그 빈자리를 채울 뿐입니다.",
+      "alternatives": [
+        "피크의 말이 맞습니다. 해븐에이지 내부의 다툼은 우리나 난민들과 아무런 상관도 없습니다. 난민들에게는 보급품이 필요할 뿐이고, 해븐에이지가 그걸 주지 않겠다면 우리가 대신할 뿐입니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "주인공이 피크를 지지하는 시점의 서술인데 원문의 `us`와 `we`를 `당신들`로 오역하여 화자(주인공)를 제3자처럼 분리했습니다. `우리`로 바로잡고 문장을 간결하게 정리했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeBackup/7",
+      "en": "\"I owe them my service, and it is my duty to keep Havenage from spiraling into something that will no longer serve them. And I owe them,\" she points out to the flotilla, \"a system that will serve them, not the chaos of individual acts of charity.\" ",
+      "ko_orig": "\"저는 구성원들을 위해 일할 의무가 있어요. 해븐에이지가 더는 그들을 위해 봉사하지 않는 조직으로 타락하는 걸 막아야 하죠. 그리고 저 사람들에게도...\" 헬렌이 난민선단을 가리킵니다. \"개인의 제멋대로인 선행이 낳는 혼란이 아니라 모두를 위해 작동하는 체계를 제공할 책임이 있어요.\" ",
+      "proposed": "\"나는 구성원들을 위해 일할 의무가 있어요. 해븐에이지가 더는 그들을 위해 봉사하지 않는 조직으로 타락하는 걸 막아야 하죠. 그리고 저 사람들에게도...\" 헬렌이 난민선단을 가리킵니다. \"개인의 제멋대로인 선행이 낳는 혼란이 아니라 모두를 위해 작동하는 체계를 제공할 책임이 있어요.\" ",
+      "alternatives": [
+        "\"난 구성원들을 위해 일할 의무가 있어요. 해븐에이지가 더는 그들을 위해 봉사하지 않는 조직으로 타락하는 걸 막아야 하죠. 그리고 저 사람들에게도...\" 헬렌이 난민선단을 가리킵니다. \"개인의 제멋대로인 선행이 낳는 혼란이 아니라 모두를 위해 작동하는 체계를 제공할 책임이 있어요.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "바로 직전 대사(`PeakeBackup/4`)에서는 `내 동료들은 직접 나를 뽑아줬어요. 나는 결코 그럴 수 없어요.`로 `나`를 사용했는데 이어지는 대사에서 갑자기 `저는`으로 바뀌어 일관성이 흔들립니다(후행 공백 보존)."
+    }
+  ]
+}

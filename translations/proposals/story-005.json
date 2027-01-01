@@ -1,0 +1,127 @@
+{
+  "batch_id": "story-005",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:14:22Z",
+  "items": [
+    {
+      "uid": "story:root/2/BacktoWork/0/3",
+      "en": "Dragos comes to you a little later, when most of the plates were neatly sliced, ready to be taken to the dealers in the Bright Market. He looks at the pile of plates with his blank glassy eyes. ",
+      "ko_orig": "좀 시간이 지난 뒤, 드라고스가 당신에게 다가옵니다. 브라이트 시장 딜러들에게 가져갈 수 있도록 대부분의 강판들을 깨끗하게 잘라 정돈했을 때쯤에요. 그는 공허한 눈으로 강판 더미를 바라봅니다. ",
+      "proposed": "잠시 뒤, 대부분의 강판을 깔끔하게 잘라 브라이트 시장 딜러들에게 넘길 준비가 끝났을 때쯤 드라고스가 당신에게 다가옵니다. 그는 공허하고 유리 같은 눈으로 강판 더미를 바라봅니다. ",
+      "alternatives": [
+        "\"잠시 뒤, 대부분의 강판을 깔끔하게 잘라 브라이트 시장 딜러들에게 넘길 준비가 끝났을 때 드라고스가 당신에게 다가옵니다. 그는 공허하고 유리 같은 눈으로 강판 더미를 바라봅니다. \""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "`-ㅂ니다` 나레이션에서 `때쯤에요.`로 문체를 깨며 끊은 어색한 구문을 정리하고, 원문의 `glassy`(유리 같은) 묘사를 살렸습니다."
+    },
+    {
+      "uid": "story:root/2/BacktoWork/0/21",
+      "en": "\"We'll push back.\"",
+      "ko_orig": "\"이겨내보죠.\"",
+      "proposed": "\"맞서 보죠.\"",
+      "alternatives": [
+        "\"버텨 보죠.\"",
+        "\"반격해 보죠.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 `push back`은 단순히 어려움을 이겨내는 것이 아니라 압박이나 부당한 요구에 저항하고 맞선다는 의미입니다."
+    },
+    {
+      "uid": "story:root/2/DragosDoubleNegScene2/13",
+      "en": "You think of the unlikely series of events that led you to emerge from that container in this yard, half-frozen, body collapsing, unaware of everything. Perhaps you owed Dragos more than this. ",
+      "ko_orig": "이 처리장의 컨테이너에서, 거의 냉동된 채로, 무너져가는 몸으로, 아무것도 모른 채 깨어났던 순간부터 있었던 일련의 일들을 당신은 쭉 떠올려봅니다. 드라고스에게 진 빚은 당신이 생각하는 것보다 아마 꽤 많겠지요. ",
+      "proposed": "거의 얼어붙어 무너져 가는 몸으로, 아무것도 모른 채 이 처리장의 컨테이너에서 깨어나기까지 이어진 기막힌 일들을 떠올려 봅니다. 아마 당신은 드라고스에게 이보다 더 큰 빚을 졌을지도 모릅니다. ",
+      "alternatives": [
+        "\"거의 얼어붙어 무너져 가는 몸으로 아무것도 모른 채 이 처리장의 컨테이너에서 깨어나기까지 이어진 기막힌 일련의 일들을 떠올려 봅니다. 어쩌면 당신은 드라고스에게 이보다 더 큰 빚을 졌을지도 모릅니다. \""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 `events that led you to emerge`는 깨어나기까지의 일들인데 기존 번역(`깨어났던 순간부터 있었던`)은 시점이 반대로 되어 있으며, 쉼표가 과도한 번역투 문장입니다."
+    },
+    {
+      "uid": "story:root/2/DragosDoubleNegScene2/16",
+      "en": "Either way there's nothing for you here now, but you suspect Dragos hasn't given up quite so easily. After decades on the station it seems unlikely one misfortune would end his story. ",
+      "ko_orig": "여기에 당신이 있을 이유가 이제 더 이상 아무것도 없어 보이지만, 드라고스가 그렇게 쉽게 포기할 리 없다는 생각도 듭니다. 정거장에서 보낸 수십 년의 세월을 살아 남았는데, 이런 불운 단 하나가 그의 이야기를 끝장내다니요? ",
+      "proposed": "어느 쪽이든 이제 이곳에 당신을 위한 것은 없지만, 드라고스가 그리 쉽게 포기하지는 않았을 것 같습니다. 정거장에서 수십 년을 버텨 왔는데, 불운 한 번으로 그의 이야기가 끝날 리는 없으니까요. ",
+      "alternatives": [
+        "\"어찌 됐든 이제 이곳에 당신을 위한 것은 없지만, 드라고스가 그리 쉽게 포기할 것 같지는 않습니다. 정거장에서 보낸 세월이 수십 년인데, 불운 한 번으로 그의 이야기가 끝날 리는 없겠죠. \""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "`이제 더 이상 아무것도`의 중복 표현과 나레이션 톤에 맞지 않는 갑작스러운 반문(`끝장내다니요?`)을 건조한 2인칭 SF 톤으로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/DragosDoubleNegScene2/19",
+      "en": "You walk a circuit of the yard, hoping for something to emerge, some possibility of where Dragos might have gone. You find nothing. You take one last look at the yard, trying to shake off the sadness, and then slip out, to be greeted by the sudden cold of the empty passage. ",
+      "ko_orig": "당신은 처리장을 한 바퀴 돌아봅니다. 무언가 당신이 찾지 못한, 드라고스의 행적을 나타내 줄 단서를 기대하면서요. 하지만 아무것도 없습니다. 당신은 처리장을 마지막으로 한번 바라봅니다. 슬픔을 떨쳐 내려 노력하면서, 마침내 빠져나가자, 텅 빈 통로의 익숙한 한기가 갑작스레 더욱 차게만 느껴집니다. ",
+      "proposed": "드라고스가 어디로 갔는지 짐작할 만한 단서가 나오기를 바라며 처리장을 한 바퀴 돌아봅니다. 하지만 아무것도 찾지 못합니다. 슬픔을 떨쳐 내려 애쓰며 처리장을 마지막으로 한 번 돌아본 뒤 조용히 빠져나오자, 텅 빈 통로의 갑작스러운 한기가 당신을 맞습니다. ",
+      "alternatives": [
+        "\"드라고스가 어디로 갔는지 알려 줄 단서가 나오기를 바라며 처리장을 한 바퀴 돌아봅니다. 하지만 아무것도 없습니다. 슬픔을 떨쳐 내려 애쓰며 처리장을 마지막으로 한 번 바라본 뒤 빠져나오자, 텅 빈 통로의 갑작스러운 한기가 당신을 맞습니다. \""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "`기대하면서요.`의 어투 이탈과 과도한 쉼표 연결을 정리하고, 원문에 없는 `익숙한`·`더욱 차게만` 표현을 덜어냈습니다."
+    },
+    {
+      "uid": "story:root/2/WinterLightMonitor/6",
+      "en": "But you aren’t looking at the rose of the reactor. You are looking at a smaller, paler mark, one that might be easy to miss at first glance. It is thumbprint sized, and delicately placed over the control servos for the ship’s main external airlock.  ",
+      "ko_orig": "하지만 당신이 주목하는 것은 그 붉은 장미가 아닙니다. 처음 보면 놓치기 쉬운, 작고 옅은 흔적입니다. 엄지손가락만 한 그 자국은 우주선의 주 외부 에어록을 제어하는 서보 장치 바로 위에 선명하게 남아 있습니다.  ",
+      "proposed": "하지만 당신이 주목하는 것은 그 붉은 장미가 아닙니다. 처음 보면 놓치기 쉬운, 작고 옅은 흔적입니다. 엄지손가락만 한 그 자국은 우주선의 주 외부 에어록을 제어하는 서보 장치 바로 위에 정교하게 자리 잡고 있습니다.  ",
+      "alternatives": [
+        "\"하지만 당신이 주목하는 것은 그 붉은 장미가 아닙니다. 처음 보면 놓치기 쉬운, 작고 옅은 흔적입니다. 엄지손가락만 한 그 자국은 우주선의 주 외부 에어록을 제어하는 서보 장치 바로 위에 교묘하게 남겨져 있습니다.  \""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 `delicately placed`를 `선명하게 남아 있습니다`로 옮겨 앞 문장의 `작고 옅은 흔적`, `놓치기 쉬운`과 충돌합니다."
+    },
+    {
+      "uid": "story:root/2/WinterLightHistory/3",
+      "en": "From here the registry tells the story of a busy ship, one that rarely stayed on station for more than a few cycles, and often took on voyages that kept it away from the Eye for up to a hundred cycles. The Winter Light got little rest. ",
+      "ko_orig": "그 뒤로도 등록부는 이 부지런한 우주선의 역사를 보여줍니다. 한 정거장에 머물러 봤자 겨우 몇 사이클 정도에, 눈에서 다른 곳으로 백 사이클 정도의 항해를 하는 일도 잦았습니다. 윈터 라이트는 거의 쉴새없이 움직였네요. ",
+      "proposed": "그 뒤로도 등록부는 이 바쁜 우주선의 역사를 보여 줍니다. 정거장에 몇 사이클 이상 머무는 일이 드물었고, 최대 백 사이클 동안 엘린의 눈을 떠나 항해하는 일도 잦았습니다. 윈터 라이트는 거의 쉴 새 없이 움직였습니다. ",
+      "alternatives": [
+        "\"그 뒤로도 등록부는 바쁜 우주선의 역사를 보여 줍니다. 한 정거장에 몇 사이클 이상 머무는 일이 드물었고, 최대 백 사이클 동안 엘린의 눈을 떠나 항해하는 일도 잦았습니다. 윈터 라이트는 거의 쉴 새 없이 움직였습니다. \""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "typo",
+        "style"
+      ],
+      "reason": "확정 용어 `The Eye` → `엘린의 눈` 미준수(`눈에서`), 띄어쓰기 오류(`쉴새없이` → `쉴 새 없이`), 나레이션 문체 이탈(`움직였네요.`)을 함께 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/DragosLeaveAlone/0/14/c-0/0",
+      "en": "Dragos freezes, suddenly angry. \"What did you say?\" He pushes past you to look at the terminal, at the list. He shakes his head. \"So what? Aren’t all of you trying to escape? You are lucky it was you that made it out alive, not them.\" He folds his arms indignantly.",
+      "ko_orig": "드라고스가 순간 얼어붙더니, 더 거칠게 화냅니다. \"지금 뭐라고 했나?\" 그가 당신을 밀치고 터미널에 떠 있는 리스트를 봅니다. 그가 머리를 또 흔듭니다. \"그래서 뭐 어쩌라고? 자네들 중 열이면 열 전부 도망칠 생각만 하고 있던 거 아니었나? 그래서 자네는 살아남을 만큼 운이 좋았고, 나머지는 아닌 거야. 그게 다라고.\" 그가 성난 채로 팔짱을 낍니다.",
+      "proposed": "드라고스가 순간 얼어붙더니 갑자기 화를 냅니다. \"지금 뭐라고 했나?\" 그가 당신을 밀치고 터미널의 목록을 확인합니다. 드라고스가 고개를 젓습니다. \"그래서 뭐 어쩌라고? 자네들 전부 도망치려던 거 아니었나? 그들이 아니라 자네가 살아서 빠져나온 게 운이 좋았던 거지.\" 그가 분개하며 팔짱을 낍니다.",
+      "alternatives": [
+        "\"드라고스가 순간 얼어붙더니 갑자기 화를 냅니다. \\\"지금 뭐라고 했나?\\\" 그가 당신을 밀치고 터미널의 목록을 바라봅니다. 그리고 고개를 젓습니다. \\\"그래서 뭐 어쩌라고? 자네들 전부 도망치려던 거 아니었나? 그들이 아니라 자네가 살아서 빠져나온 게 운이 좋았던 거지.\\\" 그가 분개하며 팔짱을 낍니다.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "consistency"
+      ],
+      "reason": "원문에 없는 `더 거칠게`, `또` 표현을 정리하고, 같은 씬의 `WinterLightSummary` 표기(`목록`)와 `DragosLeaveAlone/0/14/c-1/0`의 문체(`갑자기 화를 냅니다`)에 맞춰 다듬었습니다."
+    }
+  ]
+}

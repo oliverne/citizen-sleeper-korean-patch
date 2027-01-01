@@ -1,0 +1,153 @@
+{
+  "batch_id": "story-101",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:19:54Z",
+  "items": [
+    {
+      "uid": "story:root/2/PeakeVirus/0/9",
+      "en": "Then you notice it, the movement, the thin threads cross from one stain to another. As you watch you notice that the movement only ever happens in your peripheral vision, as if this thing, this shadow, knows it is being watched.",
+      "ko_orig": "그때 당신의 눈에도 보입니다. 한쪽에서 다른 쪽으로 가느다란 스레드가 흘러들어가는 게요. 당신이 그다지 집중하고 있지 않던, 시야의 가장자리에서요. 마치 당신들이 보고 있는 걸 알고 몰래 그러기라도 하는 것처럼요.",
+      "proposed": "그때 움직임이 눈에 들어옵니다. 한쪽 얼룩에서 다른 쪽으로 가느다란 실 가닥들이 건너가고 있습니다. 지켜보다 보면 그 움직임이 시야의 가장자리에서만 일어난다는 걸 깨닫게 됩니다. 마치 이 그림자가 지켜보고 있다는 걸 아는 것처럼요.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'As you watch'를 '그다지 집중하고 있지 않던'으로 왜곡했고, 서술부의 '~게요/~가장자리에서요/~처럼요' 어미가 반복되어 어색하므로 원문에 가깝고 자연스러운 문체로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeVirus/0/17",
+      "en": "\"The flux isn't what is attacking the systems. It is the siege weapon. A Trojan horse. Then this thing takes over.\" Peake sits back in their chair.",
+      "ko_orig": "\"흐름은 공성 무기, 트로이의 목마, 그런 거였던 거야. 그리고 그림자가...\" 피크가 의자에 기댑니다.",
+      "proposed": "\"흐름은 시스템을 공격하는 게 아니야. 공성 무기, 트로이의 목마였던 거지. 그리고 이 그림자가 장악하는 거야.\" 피크가 의자 등받이에 몸을 기댑니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문의 핵심 대사('The flux isn't what is attacking the systems', 'Then this thing takes over')가 축약·누락되어 있어 의미를 온전히 살렸습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeVirus/0/23",
+      "en": "\"And it's already on the Eye.\"",
+      "ko_orig": "\"이미 눈에 깊숙이 침투했어.\"",
+      "proposed": "\"그리고 이미 엘린의 눈에 깊숙이 침투했어.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집 기준에 따라 단독 'the Eye'를 '눈'에서 '엘린의 눈'으로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeVirus/0/28",
+      "en": "\"Shit.\" Peake isn't listening. \"This is bad. We have to take this to someone.\" Peake looks desperately at you.",
+      "ko_orig": "\"빌어먹을.\" 피크는 그 말을 듣지 못한 듯 합니다. \"상황이 좋지 않아. 누구에게든 이걸 말해줘야 해.\" 피크가 절망적인 표정으로 당신을 바라봅니다.",
+      "proposed": "\"빌어먹을.\" 피크는 그 말을 듣지 못한 듯합니다. \"상황이 좋지 않아. 누구에게든 이걸 말해줘야 해.\" 피크가 절망적인 표정으로 당신을 바라봅니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "맞춤법(붙여쓰기) 교정: '듯 합니다.' -> '듯합니다.'"
+    },
+    {
+      "uid": "story:root/2/DontRush/15/1/b/1",
+      "en": "\"We tell Havenage they are likely to react badly, and if we tell Sol I doubt he'll take it well either. If you can calm the situation in the flotilla... then we can choose.\"",
+      "ko_orig": "\"아직도 헬렌이랑 해븐에이지가 진창에서 허우적대는 걸 보면, 아무래도 이걸 말해줘도 그다지 좋은 일이 일어날 것 같진 않고. 솔한테 말한다 해도 귀담아 들을지… 난민선단의 상황이 좀 안정된다면 다를지도 모르지.\"",
+      "proposed": "\"아직도 헬렌이랑 해븐에이지가 진창에서 허우적대는 걸 보면, 아무래도 이걸 말해줘도 그다지 좋은 일이 일어날 것 같진 않고. 솔한테 말한다 해도 잘 받아들일지... 난민선단의 상황이 좀 안정된다면 그때 선택할 수 있을 거야.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "비표준 말줄임표 '…'를 ASCII '...'로 통일하고, 'take it well'을 '귀담아 들을지'보다 자연스러운 '잘 받아들일지'로, 후반부 'then we can choose'의 의미를 원문에 맞게 보완했습니다."
+    },
+    {
+      "uid": "story:root/2/DontRush/18",
+      "en": "\"You are too twisted up in this Peake.\" Eshe says quietly. \"This is not our place. We don't owe...\" ",
+      "ko_orig": "\"넌 너무 깊이 파고들었어, 피크.\" 에쉬가 조용히 말합니다. \"여긴 우리랑 상관 없는 곳이야. 여기는...\" ",
+      "proposed": "\"넌 너무 깊이 파고들었어, 피크.\" 에쉬가 조용히 말합니다. \"여긴 우리랑 상관없는 곳이야. 여기는...\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "맞춤법(붙여쓰기) 교정: '상관 없는' -> '상관없는' (후행 공백 보존)."
+    },
+    {
+      "uid": "story:root/2/DontRush/32",
+      "en": "You stop in a corridor and take a breath, putting a hand on a rumbling metal wall. ",
+      "ko_orig": "당신은 통로에 멈춰서서 덜덜 떨리는 선체를 부여잡고 심호흡을 합니다. ",
+      "proposed": "당신은 통로에 멈춰 서서 덜덜 떨리는 선체를 부여잡고 심호흡을 합니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "맞춤법(띄어쓰기) 교정: '멈춰서서' -> '멈춰 서서' (후행 공백 보존)."
+    },
+    {
+      "uid": "story:root/2/DontRush/35",
+      "en": "For now, the Eye keeps spinning. For now. ",
+      "ko_orig": "어쨌든, 지금 당장은, 눈은 여전히 회전하고 있습니다. ",
+      "proposed": "어쨌든 지금 당장은, 엘린의 눈은 여전히 회전하고 있습니다. 지금 당장은요. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집 기준에 따라 단독 'the Eye'를 '엘린의 눈'으로 통일하고, 원문 말미의 반복('For now.')을 살렸습니다 (후행 공백 보존)."
+    },
+    {
+      "uid": "story:root/2/AkiScene1/0/10",
+      "en": "\"Beautiful, isn't it.\" The remark comes from another figure standing at the viewing window, so quietly that you hadn't noticed them. Did they just arrive, or were they here before you were? Their cloth-swaddled form reveals little. ",
+      "ko_orig": "\"멋지지 않아?\" 거기 있는 줄도 몰랐던 한 사람이, 그 온실에 대한 감상을 전합니다. 조용히 서 있어서 눈치를 못 챘나, 아니면 방금 막 온 건가 모르겠네요. 옷들로 거의 온 몸을 꽁꽁 싸맨 모습이라 옆얼굴조차 잘 보이질 않습니다. ",
+      "proposed": "\"멋지지 않아?\" 거기 있는 줄도 몰랐던 한 사람이, 그 온실에 대한 감상을 전합니다. 조용히 서 있어서 눈치를 못 챘나, 아니면 방금 막 온 건가 모르겠네요. 옷들로 거의 온몸을 꽁꽁 싸맨 모습이라 옆얼굴조차 잘 보이질 않습니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "맞춤법(붙여쓰기) 교정: '온 몸을' -> '온몸을' (후행 공백 보존)."
+    },
+    {
+      "uid": "story:root/2/AkiEmerges/0/10",
+      "en": "\"I live on the Eye.\"",
+      "ko_orig": "\"난 눈에 살아.\"",
+      "proposed": "\"난 엘린의 눈에 살아.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집 기준에 따라 단독 'the Eye'를 '눈'에서 '엘린의 눈'으로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/AkiExplainSomething/0/16/c-0/0",
+      "en": "Aki waves a hand. \"Asleep, mostly. It is night on Step and so it is night here.\" She rubs her shoulders. \"At least for those of us who can sleep.\"",
+      "ko_orig": "아키가 손을 흔들며 말합니다. \"잠들었지, 대부분은. 걸음의 시간으로 지금은 밤이고, 그래서 여기도 밤인 셈이니.\" 그녀가 어깨를 문지릅니다. \"최소한 잘 수 있는 사람들만이라도.\"",
+      "proposed": "아키가 손을 흔들며 말합니다. \"잠들었지, 대부분은. 엠버의 걸음 시간으로 지금은 밤이고, 그래서 여기도 밤인 셈이니.\" 그녀가 어깨를 문지릅니다. \"최소한 잘 수 있는 사람들만이라도.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집 기준에 따라 단독 'Step'을 '걸음'에서 '엠버의 걸음'으로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/AkiExplainSomething/0/16/c-1/0",
+      "en": "Aki squints. \"That is a broad question. And I am not in the mood to recount the history of this ship, or Step.\"",
+      "ko_orig": "아키가 눈살을 찌푸립니다. \"광범위한 질문이네. 이 우주선이든, 걸음이든 역사를 되짚어줄 기분은 아니라서.\"",
+      "proposed": "아키가 눈살을 찌푸립니다. \"광범위한 질문이네. 이 우주선이든, 엠버의 걸음이든 역사를 되짚어줄 기분은 아니라서.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집 기준에 따라 단독 'Step'을 '걸음'에서 '엠버의 걸음'으로 통일했습니다."
+    }
+  ]
+}

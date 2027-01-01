@@ -1,0 +1,127 @@
+{
+  "batch_id": "story-006",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:14:27Z",
+  "items": [
+    {
+      "uid": "story:root/2/DragosNegScene4End/0/10",
+      "en": "\"What if they come for me?\"",
+      "ko_orig": "\"누군가가 절 찾아온다면요?\"",
+      "proposed": "\"만약 그 사람들이 절 찾아온다면요?\"",
+      "alternatives": [
+        "\"그 사람들이 절 찾아온다면요?\"",
+        "\"그자들이 절 찾아온다면요?\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "awkward"
+      ],
+      "reason": "원문의 'they'는 직전 대사의 배와 선원들을 죽인 범인을 가리키며, 바로 이어지는 드라고스의 대사도 '그 사람들을'로 받으므로 '누군가가'보다 '그 사람들이'로 잇는 편이 문맥과 일관성이 더 자연스럽습니다."
+    },
+    {
+      "uid": "story:root/2/DragosEndEnd/0",
+      "en": "In the dark Dragos headset glints, and you wish for a moment you could see his eyes, and meet them. Maybe then he would understand.",
+      "ko_orig": "어둠 속에서 드라고스의 헤드셋이 반짝입니다. 문득 그의 눈을 보고 눈을 맞출 수 있다면 좋겠다는 생각이 듭니다. 그렇다면 당신을 이해해 줄지도 모릅니다.",
+      "proposed": "어둠 속에서 드라고스의 헤드셋이 반짝입니다. 문득 그의 눈을 마주할 수 있다면 좋겠다는 생각이 듭니다. 그러면 당신을 이해해 줄지도 모릅니다.",
+      "alternatives": [
+        "어둠 속에서 드라고스의 헤드셋이 반짝입니다. 문득 그의 눈을 직접 마주할 수 있다면 좋겠다는 생각이 듭니다. 그러면 그도 당신을 이해해 줄지도 모릅니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'눈을 보고 눈을 맞출'에서 '눈을'이 중복되어 어색합니다. 간결하게 다듬고 문장 연결을 자연스럽게 조정했습니다."
+    },
+    {
+      "uid": "story:root/2/DragosOfficeChat/0/0",
+      "en": "\"The shipyards told me they'd be here soon, then they’ll hand over the chits and we are set.\" He writes something with a stylus on his slate then shuts it off. \"Of course we should talk about a bonus.\"",
+      "ko_orig": "\"조선소에서 곧 올 거라고 말했네. 그들한테 칫만 받으면 이 일도 마무리군.\" 그는 태블릿에 스타일러스로 무언가 쓰고 난 후 그것을 꺼 버립니다. \"물론 보너스 이야기는 해야지.\"",
+      "proposed": "\"조선소에서 곧 올 거라고 말했네. 거기서 칫만 받으면 이 일도 마무리군.\" 그는 태블릿에 스타일러스로 무언가 적고는 꺼 버립니다. \"물론 보너스 이야기는 해야지.\"",
+      "alternatives": [
+        "\"조선소에서 곧 올 거라고 말했네. 칫만 받으면 이 일도 마무리군.\" 그는 태블릿에 스타일러스로 무언가 적더니 곧 꺼 버립니다. \"물론 보너스 이야기는 해야지.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'그들한테', '쓰고 난 후 그것을' 등 대명사와 번역투 표현을 덜어내어 한국어 어순과 대사 호흡을 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/TakeDragosBonus/0/0",
+      "en": "Dragos presses the chits into your hand. \"I've done well by you, and you've returned the favor.\" He straightens up and clears his throat, and you realize he has prepared what he is about to say.",
+      "ko_orig": "드라고스가 칫들을 당신의 손에 쥐어줍니다. \"내가 자네에게 준 만큼, 자네도 내 일을 잘 해줬네.\" 그는 몸을 펴고 목을 가다듬습니다. 그가 이 말들을 계속 준비해 왔었다는 게 느껴집니다.",
+      "proposed": "드라고스가 칫들을 당신의 손에 쥐여 줍니다. \"나는 자네를 도왔고, 자네도 그만큼 내게 보답했지.\" 그는 자세를 바로잡고 목을 가다듬습니다. 그가 할 말을 미리 준비해 두었다는 걸 깨닫습니다.",
+      "alternatives": [
+        "드라고스가 칫을 당신의 손에 쥐여 줍니다. \"나는 자네를 도왔고, 자네도 그만큼 내게 보답했지.\" 그는 몸을 펴고 목을 가다듬습니다. 그가 이 말을 미리 준비해 두었다는 걸 깨닫습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "awkward"
+      ],
+      "reason": "DragosPartWays/0/0의 동일 원문('I've done well by you, and you've returned the favor.') 번역과 표현을 통일하고, '쥐어줍니다' 띄어쓰기 및 이중 과거('준비해 왔었다는') 번역투를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/TakeDragosBonus/0/4",
+      "en": "\"You stay in the container as long as you need, but the yard is done with you.\" He turns away to his terminal.",
+      "ko_orig": "\"컨테이너에는 원하는 대로 머물러도 좋네만, 처리장은 이제 자네와는 안녕이야.\" 그는 터미널 쪽으로 몸을 돌립니다.",
+      "proposed": "\"컨테이너에는 원하는 만큼 머물러도 좋네만, 이 처리장에서 자네가 할 일은 끝났어.\" 그는 터미널 쪽으로 몸을 돌립니다.",
+      "alternatives": [
+        "\"컨테이너에는 원하는 만큼 머물러도 좋네만, 처리장 일은 이제 끝이야.\" 그는 터미널 쪽으로 몸을 돌립니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'자네와는 안녕이야'는 원문('the yard is done with you')의 단호하고 건조한 뉘앙스에 비해 가볍게 들리며, '원하는 대로'보다 '원하는 만큼'이 'as long as you need'에 더 정확합니다."
+    },
+    {
+      "uid": "story:root/2/TakeDragosBonus/0/18/c-0/0",
+      "en": "\"Don’t press me, Sleeper. This is for your own good.\"",
+      "ko_orig": "\"자세히 묻지 말게, 슬리퍼. 자네를 위한 거기도 하니까.\"",
+      "proposed": "\"캐묻지 말게, 슬리퍼. 자네를 위한 일이기도 하니까.\"",
+      "alternatives": [
+        "\"더는 묻지 말게, 슬리퍼. 다 자네를 위한 일이니까.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'자세히 묻지 말게'보다 '캐묻지 말게'가 'Don't press me'의 어감을 더 잘 살리며, '거기도 하니까'보다 '일이기도 하니까'가 자연스럽습니다."
+    },
+    {
+      "uid": "story:root/2/DragosSpellsItOut/4",
+      "en": "\"Go on.\" He turns and walks back to the office. \"That’s it,\" he shouts, and goes inside.",
+      "ko_orig": "\"떠나게.\" 그는 뒤돌아 사무실로 걸어 갑니다. \"그게 다야.\" 그는 소리치고, 안으로 사라져버립니다.",
+      "proposed": "\"떠나게.\" 그는 뒤돌아 사무실로 걸어갑니다. \"그게 다야.\" 그렇게 소리치고 안으로 들어가 버립니다.",
+      "alternatives": [
+        "\"떠나게.\" 그는 뒤돌아 사무실로 걸어갑니다. \"그게 다야.\" 그가 소리치고는 안으로 들어갑니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "합성 동사 '걸어갑니다'의 띄어쓰기 오류와 보조용언 '사라져버립니다' 띄어쓰기 오류를 교정하고, 'goes inside'의 의미에 맞게 '들어가 버립니다'로 다듬었으며, '그는' 반복과 불필요한 쉼표를 정리했습니다."
+    },
+    {
+      "uid": "story:root/2/DragosSpellsItOut/6",
+      "en": "The silence hangs in the air and you leave, with your pockets filled with clinking chits, and a strangely hollow feeling in your chest.",
+      "ko_orig": "침묵만이 자리잡고, 당신은 그 침묵을 등진 채 떠납니다. 주머니 속에서 칫들이 짤랑거립니다. 가슴 속은 어쩐지 텅 빈 것 같은데도요.",
+      "proposed": "침묵만이 자리 잡고, 당신은 그 침묵을 등진 채 떠납니다. 주머니 속에서 칫들이 짤랑거립니다. 가슴속은 어쩐지 텅 빈 것만 같습니다.",
+      "alternatives": [
+        "침묵만이 자리 잡고, 당신은 그 침묵을 등진 채 떠납니다. 주머니 속에서 칫들이 짤랑거립니다. 가슴속에는 어쩐지 텅 빈 느낌만이 남습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "consistency",
+        "style"
+      ],
+      "reason": "'자리잡고'→'자리 잡고', '가슴 속은'→'가슴속은' 띄어쓰기 오류를 교정하고, 일관된 나레이션 하십시오체('~니다')에 어긋나는 구어체 종결('~같은데도요.')을 바로잡았습니다."
+    }
+  ]
+}

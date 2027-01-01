@@ -1,0 +1,185 @@
+{
+  "batch_id": "story-029",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:15:52Z",
+  "items": [
+    {
+      "uid": "story:root/2/YannickTransition/0/2",
+      "en": "\"Well OK then.\" Yannick tucks his hands into his pockets. \"Go on.\" ",
+      "ko_orig": "\"좋아, 그래서?\" 야닉이 주머니에 그의 손을 쑤셔넣습니다. \"계속하게.\" ",
+      "proposed": "\"좋아, 그래서?\" 야닉이 주머니에 손을 쑤셔 넣습니다. \"계속하게.\" ",
+      "alternatives": [
+        "\"좋아, 그래서?\" 야닉이 주머니에 손을 찔러 넣습니다. \"계속하게.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "불필요한 소유격 번역투('그의 손을') 제거 및 '쑤셔 넣습니다' 띄어쓰기 교정."
+    },
+    {
+      "uid": "story:root/2/YannickTransition/0/5",
+      "en": "\"I'd like to recommend them to your ward.\" A tiny pause. \"They have shown themselves to be a capable ally here on the spokeside, but we have more than enough to run our territories. I hear the main block is proving more difficult.\"",
+      "ko_orig": "\"장로님 구역에 슬리퍼를 추천하고 싶습니다.\" 라비아가 잠시 말을 멈춥니다. \"이쪽 방사형 구역에서는 믿을 만한 동료라는 걸 증명했어요. 하지만 저희 구역을 관리할 인력은 이미 충분하거든요. 중앙 구역은 상황이 더 어렵다고 들었습니다.\"",
+      "proposed": "\"그쪽 구역에 슬리퍼를 추천하고 싶습니다.\" 라비아가 잠시 말을 멈춥니다. \"이쪽 방사형 구역에서는 믿을 만한 동료라는 걸 증명했어요. 하지만 저희 구역을 관리할 인력은 이미 충분하거든요. 중앙 구역은 상황이 더 어렵다고 들었습니다.\"",
+      "alternatives": [
+        "\"당신 구역에 슬리퍼를 추천하고 싶습니다.\" 라비아가 잠시 말을 멈춥니다. \"이쪽 방사형 구역에서는 믿을 만한 동료라는 걸 증명했어요. 하지만 저희 구역을 관리할 인력은 이미 충분하거든요. 중앙 구역은 상황이 더 어렵다고 들었습니다.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "consistency"
+      ],
+      "reason": "원문 'your ward'에 없는 '장로님' 호칭은 같은 씬 이후 라비아가 야닉을 '얀'이라 부르는 것과 어조상 불일치하며 어색함."
+    },
+    {
+      "uid": "story:root/2/YannickTransition/0/7",
+      "en": "Yannick leans forward, slowly. \"It's a mess, Raby.\" He waits, his tinted glasses shimmering despite the lack of light in the unit. \"I can use them,\" he suddenly decides. ",
+      "ko_orig": "야닉이 느리게, 몸을 앞으로 굽힙니다. \"난장판이지, 라비.\" 방 안의 빛에, 선글라스가 반짝입니다. 그는 가만히 지켜보다 말합니다. \"좋아, 쓸만하군.\" 그가 갑작스레 결정합니다. ",
+      "proposed": "야닉이 천천히 몸을 앞으로 숙입니다. \"난장판이지, 라비.\" 그는 잠시 기다립니다. 방 안에 빛이 부족한데도 선글라스가 반짝입니다. \"쓸 만하군.\" 그가 갑작스레 결정합니다. ",
+      "alternatives": [
+        "야닉이 천천히 몸을 앞으로 숙입니다. \"난장판이지, 라비.\" 그는 잠시 기다립니다. 방 안이 어두운데도 선글라스가 반짝입니다. \"쓸 만하군.\" 그가 갑작스레 결정합니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'despite the lack of light in the unit'이 '방 안의 빛에'로 정반대 오역됨. '느리게,'의 부자연스러운 쉼표와 '쓸만하군' 띄어쓰기도 교정."
+    },
+    {
+      "uid": "story:root/2/YannickTransition/0/27/c-0/0",
+      "en": "\"Hm.\" Yannick nods his head as if listening to music. \"OK then.\" You suddenly are unsure if he is talking to you. ",
+      "ko_orig": "\"흠.\" 야닉이 노래를 듣기라도 하는듯 고개를 끄덕입니다. \"그럼 좋아.\" 당신은 그가 누구를 향해 말하고 있는지 고민합니다. ",
+      "proposed": "\"흠.\" 야닉이 노래를 듣기라도 하는 듯 고개를 끄덕입니다. \"그럼 좋아.\" 갑자기 그가 당신에게 말하는 건지 확신할 수 없습니다. ",
+      "alternatives": [
+        "\"흠.\" 야닉이 노래를 듣기라도 하는 듯 고개를 끄덕입니다. \"그럼 좋아.\" 갑자기 그가 당신에게 말하는 건지 알 수 없어집니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'하는듯' 띄어쓰기 교정 및 'unsure if he is talking to you'의 오역('누구를 향해 말하고 있는지 고민합니다') 수정."
+    },
+    {
+      "uid": "story:root/2/SabineScene4c/6",
+      "en": "The same small recorder, stuck to a different wall this time. Written across the fluorescent tape is that familiar word. 'Sleeper.' You grab it quickly.",
+      "ko_orig": "똑같은 소형 녹음기, 이번엔 다른 벽에 붙어있지만요. 반짝이는 테이프에는 익숙한 단어 하나가 써져 있습니다. '슬리퍼.' 당신은 그걸 재빨리 잡아챕니다.",
+      "proposed": "똑같은 소형 녹음기, 이번엔 다른 벽에 붙어 있지만요. 형광 테이프에는 익숙한 단어 하나가 적혀 있습니다. '슬리퍼.' 당신은 그걸 재빨리 잡아챕니다.",
+      "alternatives": [
+        "똑같은 소형 녹음기, 이번엔 다른 벽에 붙어 있지만요. 형광 테이프에는 익숙한 단어 하나가 쓰여 있습니다. '슬리퍼.' 당신은 그걸 재빨리 잡아챕니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "'붙어있지만요' 띄어쓰기, 이중 피동 '써져 있습니다'를 '적혀 있습니다'로 교정, 'fluorescent tape'를 '형광 테이프'로 정확히 번역."
+    },
+    {
+      "uid": "story:root/2/SabineScene4c/14",
+      "en": "Sabine continues. \"The data suggests there's some relay, processing the implant data and sending it to Essen-Arp, but we can't lock down its position.\"",
+      "ko_orig": "사빈이 계속 합니다. \"데이터를 분석해보면 임플란트에서 보내는 데이터와 에센 아르프 사이 중계기가 있는 듯해요. 하지만 위치는 특정할 수가 없군요.\"",
+      "proposed": "사빈이 계속합니다. \"데이터를 분석해 보면 임플란트 데이터를 처리해 에센 아르프로 보내는 중계기가 있는 듯해요. 하지만 위치는 특정할 수가 없군요.\"",
+      "alternatives": [
+        "사빈이 계속합니다. \"데이터를 분석해 보면 임플란트에서 보내는 데이터를 처리해 에센 아르프로 보내는 중계기가 있는 듯해요. 하지만 위치는 특정할 수가 없군요.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "'계속 합니다'/'분석해보면' 띄어쓰기 교정 및 'processing the implant data and sending it to Essen-Arp'의 원문 의미 명확화."
+    },
+    {
+      "uid": "story:root/2/RabiahScene4/0/6",
+      "en": "\"She's been like this since...\" Sabine doesn't finish the sentence. They are sitting on a stool looking at the terminal in the corner, searching through the Essen-Arp data you pulled all those cycles ago. ",
+      "ko_orig": "\"계속 저러는 중이에요. 그때 이후로...\" 사빈이 말을 흐립니다. 사빈은 의자에 앉아서 구석에 있는 터미널을 들여다보고 있습니다. 당신이 몇 사이클 전에 줬었던 에센 아르프의 데이터를 뒤져보면서요. ",
+      "proposed": "\"그때 이후로 계속 저러는 중이에요...\" 사빈이 말을 흐립니다. 사빈은 의자에 앉아서 구석에 있는 터미널을 들여다보고 있습니다. 당신이 몇 사이클 전에 빼내 온 에센 아르프 데이터를 뒤져보면서요. ",
+      "alternatives": [
+        "\"그때 이후로 계속 저러는 중이에요...\" 사빈이 말을 흐립니다. 사빈은 의자에 앉아서 구석에 있는 터미널을 들여다보고 있습니다. 당신이 몇 사이클 전에 가져온 에센 아르프 데이터를 뒤져보면서요. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "이중 과거 '줬었던'을 덜어내고 원문 'pulled'에 가까운 '빼내 온'으로 다듬음."
+    },
+    {
+      "uid": "story:root/2/RabiahScene4/0/21/c-0/0",
+      "en": "\"Just angry. We all are. But you have to remember she knew Yannick for a long time.\" Sabine glances nervously at Rabiah, \"What Essen-Arp did...\" ",
+      "ko_orig": "\"그냥 화난 것뿐이에요. 사실 우리 모두 다 그렇죠. 하지만 라비아는 야닉과 오래 전부터 알고 지냈었으니까요.\" 사빈이 라비아를 걱정스레 바라봅니다. \"에센 아르프가 또...\" ",
+      "proposed": "\"그냥 화난 것뿐이에요. 사실 우리 모두 다 그렇죠. 하지만 라비아는 야닉을 오래전부터 알고 지냈으니까요.\" 사빈이 라비아를 걱정스레 바라봅니다. \"에센 아르프가 한 짓을...\" ",
+      "alternatives": [
+        "\"그냥 화난 것뿐이에요. 사실 우리 모두 다 그렇죠. 하지만 라비아는 야닉을 오래전부터 알고 지냈으니까요.\" 사빈이 라비아를 걱정스레 바라봅니다. \"에센 아르프가 저지른 짓을...\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "원문 'What Essen-Arp did...'가 '에센 아르프가 또...'로 오역됨. '오래 전부터' 띄어쓰기와 '지냈었으니까요' 이중 과거도 교정."
+    },
+    {
+      "uid": "story:root/2/RabiahScene4/0/21/c-1/0",
+      "en": "\"I'm well Sleeper, happy to no longer be hunted.\" They smile. \"Yatagan has plenty to deal with, and without Yannick... I'm free.\" They glance nervously at Rabiah. ",
+      "ko_orig": "\"전 괜찮아요, 슬리퍼. 더 이상 쫓기지 않게 되어서라도요.\" 사빈이 웃어보입니다. \"야타간과는 잘 얘기해 봐야죠. 야닉이 없으니… 저는 자유예요.\" 사빈이 라비아를 걱정스레 바라봅니다. ",
+      "proposed": "\"전 괜찮아요, 슬리퍼. 더 이상 쫓기지 않게 되었으니까요.\" 사빈이 웃어 보입니다. \"야타간도 처리할 일이 산더미고, 야닉도 없으니... 저는 자유예요.\" 사빈이 라비아를 걱정스레 바라봅니다. ",
+      "alternatives": [
+        "\"전 괜찮아요, 슬리퍼. 더 이상 쫓기지 않게 되어서 기뻐요.\" 사빈이 웃어 보입니다. \"야타간도 수습할 일이 많고, 야닉도 없으니... 저는 자유예요.\" 사빈이 라비아를 걱정스레 바라봅니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'Yatagan has plenty to deal with'가 '야타간과는 잘 얘기해 봐야죠'로 오역됨. '웃어보입니다' 띄어쓰기 교정 및 유니코드 말줄임표를 ASCII '...'로 정리."
+    },
+    {
+      "uid": "story:root/2/RabiahJoins/0",
+      "en": "Rabiah stops punching, and in the silence you can hear her breathing hard. Sabine looks over at her, and you sense something between them. You realise you haven't seen them together since they tried to kill each other in this same unit. A lot has changed since then.",
+      "ko_orig": "라비아가 샌드백 때리기를 멈추고, 거칠게 숨을 내쉬는 소리만이 들립니다. 사빈이 그녀 쪽을 바라보는데, 당신은 그제야 생각해냅니다. 바로 이 사무실에서, 이 두 명이 서로를 죽이겠다고 든 이후로, 둘 모두를 동시에 다시 보는 게 처음이네요. 그때 이후로 많은 것이 변했군요.",
+      "proposed": "라비아가 샌드백 때리기를 멈추고, 침묵 속에 거칠게 숨을 내쉬는 소리만 들립니다. 사빈이 그녀 쪽을 바라보고, 당신은 둘 사이에 흐르는 무언가를 느낍니다. 바로 이 방에서 두 사람이 서로를 죽이려 든 이후로, 함께 있는 걸 보는 건 처음이라는 걸 깨닫습니다. 그때 이후로 많은 것이 변했군요.",
+      "alternatives": [
+        "라비아가 샌드백 두드리기를 멈추고, 침묵 속에 거칠게 숨을 내쉬는 소리만 들립니다. 사빈이 그녀 쪽을 바라보는데, 당신은 둘 사이의 묘한 기류를 느낍니다. 바로 이 방에서 둘이 서로를 죽이려 든 이후로, 함께 있는 모습을 보는 건 처음이라는 걸 깨닫습니다. 그때 이후로 많은 것이 변했군요."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "누락된 'and you sense something between them.' 보완, 부자연스러운 '죽이겠다고 든'을 '죽이려 든'으로 교정."
+    },
+    {
+      "uid": "story:root/2/RabiahJoins/4",
+      "en": "\"I don't know why he let them in.\" Rabiah throws a few more punches. \"But it's a lesson. Don't let them in.\" Another flurry. \"Yatagan shouldn't deal with corporations. And we never will again.\" She spits.",
+      "ko_orig": "\"야닉이 왜 놈들을 받아들였는지 모르겠어.\" 라비아가 샌드백에 주먹을 몇 차례 더 꽂습니다. \"그래도 교훈은 얻었지. 기업을 우리 안으로 끌어들여선 안 된다는 거야.\" 다시 연타가 이어집니다. \"야타간은 기업들과 거래하면 안 돼. 다시는 안 할 거야.\"",
+      "proposed": "\"야닉이 왜 놈들을 받아들였는지 모르겠어.\" 라비아가 샌드백에 주먹을 몇 차례 더 꽂습니다. \"그래도 교훈은 얻었지. 놈들을 들여선 안 된다는 거야.\" 다시 연타가 이어집니다. \"야타간은 기업들과 거래하면 안 돼. 다시는 안 할 거야.\" 그녀가 침을 뱉습니다.",
+      "alternatives": [
+        "\"야닉이 왜 놈들을 받아들였는지 모르겠어.\" 라비아가 샌드백에 주먹을 몇 차례 더 꽂습니다. \"그래도 교훈은 얻었지. 기업을 우리 안으로 끌어들여선 안 된다는 거야.\" 다시 연타가 이어집니다. \"야타간은 기업들과 거래하면 안 돼. 다시는 안 할 거야.\" 그녀가 침을 뱉습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 끝 문장 'She spits.' 번역 누락 보완."
+    },
+    {
+      "uid": "story:root/2/DieTime/0",
+      "en": "She comes away from the bag. \"At least Yannick's death has been treated as natural. There's a chance we come back from this, that Yatagan can hold on. But there are opportunists trying to take control.\"",
+      "ko_orig": "그녀가 샌드백을 뒤로 합니다. \"최소한 야닉의 사인은 자연사로 처리되었어. 우리한텐 이 상황을 극복해낼 찬스가 아직 있고, 야타간도 유지될 수 있을 거야. 하지만, 혼란을 틈타 주도권을 잡아채려는 기회주의자들도 사방에 있어.\"",
+      "proposed": "그녀가 샌드백에서 물러납니다. \"적어도 야닉의 사인은 자연사로 처리됐어. 이 상황을 극복해 낼 기회가 아직 있고, 야타간도 버텨낼 수 있을 거야. 하지만 주도권을 쥐려는 기회주의자들도 있어.\"",
+      "alternatives": [
+        "그녀가 샌드백을 뒤로합니다. \"최소한 야닉의 사인은 자연사로 처리됐어. 이 상황을 극복해 낼 기회가 아직 있고, 야타간도 버텨 낼 수 있을 거야. 하지만 혼란을 틈타 주도권을 잡으려는 기회주의자들도 있어.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'찬스'를 '기회'로 순화하고 '뒤로 합니다'/'극복해낼' 띄어쓰기 및 문체를 자연스럽게 정리."
+    }
+  ]
+}

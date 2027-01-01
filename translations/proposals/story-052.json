@@ -1,0 +1,186 @@
+{
+  "batch_id": "story-052",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:17:04Z",
+  "items": [
+    {
+      "uid": "story:root/2/HunterScene2/0/4",
+      "en": "A glimmer in the dark catches your eye, as the orb of Hunter's head appears in the distance. It is looking for you.",
+      "ko_orig": "멀리 어둠 속에서 헌터의 머리가 일렁입니다. 당신을 찾고 있습니다.",
+      "proposed": "어둠 속 반짝이는 빛이 시선을 사로잡고, 저 멀리 헌터의 둥근 머리가 나타납니다. 당신을 찾고 있습니다.",
+      "alternatives": [
+        "멀리 어둠 속에서 반짝이는 빛이 시선을 사로잡습니다. 헌터의 둥근 머리가 모습을 드러냅니다. 당신을 찾고 있습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 'A glimmer in the dark catches your eye'와 'the orb of Hunter's head' 묘사가 누락·축약되어 있어 복원했습니다."
+    },
+    {
+      "uid": "story:root/2/HunterScene2/0/18/c-1/0",
+      "en": "You slip down into the ghostly structures of the Eye, a feeling like passing through a cloud as their data structures deform and reform around you. ",
+      "ko_orig": "당신은 건물의 환영을 파고 들어갑니다. 당신이 흩어놓은 데이터들이 다시 주위에 모여들어, 꼭 구름을 지나는 듯합니다. ",
+      "proposed": "당신은 엘린의 눈의 유령 같은 구조물들 속으로 미끄러져 들어갑니다. 데이터 구조가 당신 주위에서 일그러졌다 다시 형성되어, 꼭 구름을 지나는 듯한 느낌이 듭니다. ",
+      "alternatives": [
+        "당신은 엘린의 눈의 유령 같은 구조물 속으로 미끄러져 들어갑니다. 주위 데이터 구조가 일그러졌다 다시 형성되어 꼭 구름을 지나는 듯합니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "mistranslation"
+      ],
+      "reason": "확정 용어인 'the Eye' -> '엘린의 눈'이 기존 번역에서 누락되었습니다. 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/AnotherGlimmer/0/6",
+      "en": "\"Entity. Submit to enquiry.\" Hunter reaches for you, in that unpleasantly familiar way, its waving threads creating a cage.",
+      "ko_orig": "\"개체. 질의에 응하라.\" 헌터가 구불거리는 스레드들로 울타리를 만들어 좁혀옵니다.",
+      "proposed": "\"개체. 질의에 응하라.\" 헌터가 불쾌할 정도로 낯익은 방식으로 당신을 향해 뻗어 옵니다. 흔들리는 스레드들이 당신을 가둘 우리를 만듭니다.",
+      "alternatives": [
+        "\"개체. 질의에 응하라.\" 헌터가 그 불쾌할 정도로 낯익은 방식으로 다가옵니다. 흔들리는 스레드들이 우리를 만듭니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 'in that unpleasantly familiar way' 묘사와 'cage(우리)' 뉘앙스가 생략·약화되어 있어 보완했습니다."
+    },
+    {
+      "uid": "story:root/2/EscapeTheHunter/0",
+      "en": "You push through, clearing the threads. \"Entity. Hold for processing,\" comes the scream from behind, but you are already gliding away, back to your anchor, your body.",
+      "ko_orig": "마침내 당신은 스레드들을 물리치고 빠져나옵니다. \"개체. 질의 진행 중.\" 끔찍한 비명이 울려퍼지지만 당신은 뒤도 돌아보지 않고 도망칩니다.",
+      "proposed": "마침내 당신은 스레드들을 헤치고 빠져나옵니다. \"개체. 처리를 위해 대기하라.\" 뒤에서 비명이 울려 퍼지지만, 당신은 이미 미끄러지듯 닻이 있는 몸으로 돌아가고 있습니다.",
+      "alternatives": [
+        "마침내 당신은 스레드들을 물리치고 빠져나옵니다. \"개체. 처리를 위해 대기하라.\" 뒤에서 비명이 울려 퍼지지만, 당신은 이미 미끄러지듯 닻, 곧 몸으로 돌아가고 있습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'Hold for processing'을 '질의 진행 중'으로 오역했고, '울려퍼지지만' 띄어쓰기 오류('울려 퍼지지만') 및 원문 말미의 'back to your anchor, your body' 누락을 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/HunterScene3/0/6",
+      "en": "\"Entity, submit.\" Hunter's strange head bobs in your vision. \"Your ally in the sealed dock cannot save you.\"",
+      "ko_orig": "\"개체. 응답.\" 헌터의 머리가 당신 앞에 갑자기 슥 나타납니다. \"잠긴 도크, 너의 동맹. 소용 없다.\"",
+      "proposed": "\"개체. 응답.\" 헌터의 머리가 당신 앞에 갑자기 슥 나타납니다. \"잠긴 도크, 너의 동맹. 소용없다.\"",
+      "alternatives": [
+        "\"개체. 응답하라.\" 헌터의 머리가 당신 앞에 갑자기 슥 나타납니다. \"잠긴 도크, 너의 동맹. 소용없다.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "표준 맞춤법상 '소용없다'는 한 단어로 붙여 씁니다."
+    },
+    {
+      "uid": "story:root/2/HunterScene3/0/10",
+      "en": "The threads squeeze and you lose any sympathy you might have had. You must escape.",
+      "ko_orig": "실이 옥죄어옵니다. 잠깐이나마 들었던 한심한 걱정이 순식간에 사라집니다. 일단 도망쳐야 합니다.",
+      "proposed": "스레드가 옥죄어옵니다. 잠깐이나마 품었던 동정심이 순식간에 사라집니다. 탈출해야 합니다.",
+      "alternatives": [
+        "스레드가 옥죄어옵니다. 잠깐이나마 들었던 동정심이 순식간에 사라집니다. 일단 도망쳐야 합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "mistranslation"
+      ],
+      "reason": "같은 헌터 씬들에서 'threads'를 '스레드'로 통일해 왔으므로 '실'을 '스레드'로 맞추고, 'sympathy'를 '한심한 걱정' 대신 원문에 가까운 '동정심'으로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/EscapeTheHunter222/0",
+      "en": "As you slip away you realize you have to find a way to deal with Hunter once and for all. This is getting too dangerous.",
+      "ko_orig": "당신은 헌터를 내버려두고 도망칩니다. 점점 더 위험해지고 있군요. 어떻게든 조만간 끝을 보아야만 합니다.",
+      "proposed": "당신은 도망치며 헌터를 단번에 끝장낼 방법을 찾아야 한다는 사실을 깨닫습니다. 점점 너무 위험해지고 있습니다.",
+      "alternatives": [
+        "당신은 미끄러지듯 빠져나가며 헌터를 단번에 처리할 방법을 찾아야겠다고 깨닫습니다. 점점 너무 위험해지고 있습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'내버려두고 도망칩니다'는 원문('As you slip away you realize...')과 어감이 어긋나고, '위험해지고 있군요'는 2인칭 나레이션 톤에서 살짝 튀어 문체를 정돈했습니다."
+    },
+    {
+      "uid": "story:root/2/KillerTrackerScene1/9",
+      "en": "You freeze, hoping it will pass you by, hoping that it will not simply slice through you like air.",
+      "ko_orig": "당신은 꼼짝도 하지 않고 그 칼날이 자신을 통과하지 않고 그대로 지나가기를 간절히 바랍니다.",
+      "proposed": "당신은 꼼짝도 하지 않고 그 칼날이 당신을 허공처럼 베고 지나가지 않기를, 그대로 스쳐 지나가기를 간절히 바랍니다.",
+      "alternatives": [
+        "당신은 꼼짝도 하지 않고 그 칼날이 자신을 허공처럼 가르고 지나가지 않기를, 그저 스쳐 지나가기를 간절히 바랍니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "기존 번역 '통과하지 않고 그대로 지나가기를'은 의미가 모순되어 읽힙니다. 'slice through you like air'의 의미를 살려 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/KillerTrackerScene2/9",
+      "en": "You freeze, hoping it will pass you by, hoping that it will not simply slice through you like air.",
+      "ko_orig": "당신은 꼼짝도 하지 않고 그 칼날이 자신을 통과하지 않고 그대로 지나가기를 간절히 바랍니다.",
+      "proposed": "당신은 꼼짝도 하지 않고 그 칼날이 당신을 허공처럼 베고 지나가지 않기를, 그대로 스쳐 지나가기를 간절히 바랍니다.",
+      "alternatives": [
+        "당신은 꼼짝도 하지 않고 그 칼날이 자신을 허공처럼 가르고 지나가지 않기를, 그저 스쳐 지나가기를 간절히 바랍니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "KillerTrackerScene1/9와 동일한 문장으로, 기존 '통과하지 않고 그대로 지나가기를'의 의미 모순을 동일하게 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/GardenerScene1/25",
+      "en": "Then you see them, a figure, turned away, the only bright spot in the dark river. You push closer through the storm. ",
+      "ko_orig": "그러다가 무언가 보입니다. 이 검은 강에서 유일한 밝은 어떤 형체가요. 당신은 물결을 헤치고 그 쪽으로 나아갑니다. ",
+      "proposed": "그러다가 무언가 보입니다. 이 검은 강에서 유일하게 빛나는, 등을 돌린 형체가요. 당신은 폭풍을 헤치고 그쪽으로 나아갑니다. ",
+      "alternatives": [
+        "그러다가 무언가 보입니다. 이 검은 강에서 유일하게 밝은, 등을 돌린 형체가요. 당신은 폭풍을 헤치고 그쪽으로 나아갑니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'그 쪽으로' 띄어쓰기 오류('그쪽으로')와 '유일한 밝은 어떤 형체가요'의 어색한 수식 구조를 교정하고 누락된 'turned away(등을 돌린)'를 반영했습니다. 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/GardenerScene1/30",
+      "en": "You watch, silent, as they stoop and reach down. In their hand is a dark shape, and with twisted fingers they press it down into the loam of data beneath them, pushing it through this trembling soil.",
+      "ko_orig": "당신은 그들이 몸을 굽혀 손을 내미는 모습을 말없이 바라봅니다. 손에는 검은 형체가 들려 있습니다. 뒤틀린 손가락이 그것을 발아래의 데이터 흙에 눌러 심고, 떨리는 토양 깊숙이 밀어 넣습니다.",
+      "proposed": "당신은 그 형체가 몸을 굽혀 손을 뻗는 모습을 말없이 바라봅니다. 손에는 검은 물체가 들려 있습니다. 뒤틀린 손가락이 그것을 발아래의 데이터 흙에 눌러 심고, 떨리는 토양 깊숙이 밀어 넣습니다.",
+      "alternatives": [
+        "당신은 그 존재가 몸을 굽혀 아래로 손을 뻗는 모습을 말없이 바라봅니다. 손에는 검은 물체가 들려 있습니다. 뒤틀린 손가락이 그것을 발아래의 데이터 흙에 눌러 심고, 떨리는 토양 깊숙이 밀어 넣습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "awkward"
+      ],
+      "reason": "앞뒤 문장에서는 가드너를 '형체' 단수로 지칭하는데 이 문장만 '그들이'로 번역되어 복수처럼 읽힙니다. 같은 대상을 일관되게 지칭하고 '형체' 중복을 피하도록 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/GardenerScene1/40",
+      "en": "It is cold, but it thrums with energy. You look towards the path of the figure but they are long gone. ",
+      "ko_orig": "차갑지만, 에너지가 뿜어져 나오는 게 느껴집니다. 형체가 사라진 곳을 바라보지만 당연히 이미 사라진지 오래입니다. ",
+      "proposed": "차갑지만, 에너지가 뿜어져 나오는 게 느껴집니다. 형체가 간 방향을 바라보지만 이미 사라진 지 오래입니다. ",
+      "alternatives": [
+        "차갑지만, 에너지가 뿜어져 나오는 게 느껴집니다. 형체가 사라진 곳을 바라보지만 이미 사라진 지 오래입니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "의존명사 띄어쓰기 오류('사라진지' -> '사라진 지')를 교정하고 '사라진' 반복을 정리했습니다. 후행 공백을 보존했습니다."
+    }
+  ]
+}

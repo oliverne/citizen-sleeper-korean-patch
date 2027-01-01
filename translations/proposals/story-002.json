@@ -1,0 +1,155 @@
+{
+  "batch_id": "story-002",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:14:26Z",
+  "items": [
+    {
+      "uid": "story:root/2/CycleScene3/0/6",
+      "en": "Between the threads you see bright shapes, caches of shimmering light beneath transparent crystal forms. You follow the path of a thread across the ring, through these forms, then leap off into the void.",
+      "ko_orig": "다시 스레드 사이로 밝은 형상들이 보입니다. 투명한 결정체 아래에 반짝이는 빛의 저장소가 있습니다. 당신은 고리를 가로지르는 스레드의 경로를 따라 결정체들을 통과한 뒤 허공으로 뛰어듭니다.",
+      "proposed": "스레드 사이로 밝은 형상들이 보입니다. 투명한 결정체 아래에 반짝이는 빛의 저장소가 있습니다. 당신은 고리를 가로지르는 스레드의 경로를 따라 결정체들을 통과한 뒤 허공으로 뛰어듭니다.",
+      "alternatives": [
+        "스레드 사이로 밝은 형상들이 보입니다. 투명한 결정체 아래에 반짝이는 빛의 저장소가 있습니다. 당신은 고리를 가로지르는 스레드의 경로를 따라 결정체들을 통과한 뒤 허공으로 뛰어듭니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문('Between the threads you see bright shapes...')에 없는 '다시'가 앞 문장에서 잘못 이어져 들어갔으므로 삭제합니다."
+    },
+    {
+      "uid": "story:root/2/TheFirst/4",
+      "en": "The first thread leads out, away from the station, into the inky black. Someone out there is tracking you, hunting you, following the thread to you. They are in a ship, and the ship is approaching ever closer with each cycle.",
+      "ko_orig": "첫 번째 스레드는 정거장의 반대 방향, 멀리 잉크처럼 검은 영역으로 향합니다. 저곳의 누군가가 스레드를 쫓아, 당신을 추적하고 사냥하려고 합니다. 그들은 우주선 안에 있습니다. 우주선은 매 사이클마다 당신에게 더욱 가까이 다가옵니다.",
+      "proposed": "첫 번째 스레드는 정거장의 반대 방향, 멀리 잉크처럼 검은 영역으로 향합니다. 저곳의 누군가가 스레드를 따라, 당신을 추적하고 사냥하려고 합니다. 그들은 우주선 안에 있습니다. 우주선은 사이클마다 당신에게 더욱 가까이 다가옵니다.",
+      "alternatives": [
+        "첫 번째 스레드는 정거장에서 멀어져 잉크처럼 검은 영역으로 향합니다. 저곳의 누군가가 스레드를 따라 당신을 추적하고 사냥하고 있습니다. 그들은 우주선 안에 있습니다. 우주선은 사이클마다 당신에게 더욱 가까이 다가옵니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'매 사이클마다'는 의미가 겹치는 중첩 표현이므로 '사이클마다'로 고치고, '스레드를 쫓아'는 경로를 따라오는 문맥에 맞게 '스레드를 따라'로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/CycleScene4/4",
+      "en": "But you also feel something else as you get up, thumb the power stud of the stove and begin to boil the water, like every morning.",
+      "ko_orig": "하지만 일어나서 여느 아침처럼 난로의 전원 버튼을 누르고 물을 끓이기 시작하자, 또 다른 감각이 밀려옵니다.",
+      "proposed": "하지만 일어나서 여느 아침처럼 스토브의 전원 버튼을 누르고 물을 끓이기 시작하자, 또 다른 감각이 밀려옵니다.",
+      "alternatives": [
+        "하지만 일어나서 여느 아침처럼 화구의 전원 버튼을 누르고 물을 끓이기 시작하자, 또 다른 감각이 밀려옵니다.",
+        "하지만 일어나서 여느 아침처럼 버너의 전원 버튼을 누르고 물을 끓이기 시작하자, 또 다른 감각이 밀려옵니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "아침에 물을 끓이는 용도의 'stove'를 보온용 '난로'로 오역했습니다. '스토브'가 정확합니다."
+    },
+    {
+      "uid": "story:root/2/CycleScene4/6",
+      "en": "You feel something has lifted, something that has been hanging over you since you arrived on this station.",
+      "ko_orig": "당신이 정거장에 도착한 이래로 계속 당신을 짓누르던 무언가가, 사라져버린 기분입니다.",
+      "proposed": "당신이 정거장에 도착한 이래로 계속 당신을 짓누르던 무언가가 사라져 버린 기분입니다.",
+      "alternatives": [
+        "당신이 정거장에 도착한 이래로 계속 당신을 짓누르던 무언가가 걷힌 기분입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "consistency"
+      ],
+      "reason": "배치 내 다른 문장('달아나 버리지', '굳어 버려')과 맞춤법 띄어쓰기 기준을 맞춰 '사라져 버린'으로 띄어 쓰고, 주어 뒤의 불필요한 쉼표를 제거했습니다."
+    },
+    {
+      "uid": "story:root/2/NeverMetSabineSaved/0/20/c-1/0",
+      "en": "You produce a sound. It isn't a word.",
+      "ko_orig": "당신은 무언가 소리를 내지만, 그걸 말이라고 할 수는 없겠습니다.",
+      "proposed": "당신은 무언가 소리를 내지만, 그걸 말이라고 할 수는 없습니다.",
+      "alternatives": [
+        "당신은 무언가 소리를 내지만, 말은 되지 않습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "consistency"
+      ],
+      "reason": "원문('It isn't a word.')의 단정적이고 건조한 나레이션 어조에 맞춰 추측형 '없겠습니다.'를 '없습니다.'로 통일합니다."
+    },
+    {
+      "uid": "story:root/2/GoodSpeaker/0",
+      "en": "\"Good.\" The figure comes into focus, they are leaning over you. \"Your friend, Dragos, was it? Brought you to me. You should be glad they did.\" You feel disconnected, strange, as if they are speaking with someone else, in another room. \"I have managed to stabilize you, for now. Try to sit, please.\"",
+      "ko_orig": "\"좋아요.\" 흐릿하던 인물의 모습이 또렷해집니다. 상대는 당신 위로 몸을 숙이고 있습니다. \"드라고스라는 친구가 있었죠? 그 사람이 당신을 데려왔어요. 정말 다행이에요.\" 당신은 마치 그가 다른 방에 있는 다른 사람에게 이야기하는 듯, 이상하게 동떨어진 기분을 느낍니다. \"일단 상태는 안정시켰어요. 자, 앉아 보시겠어요?\"",
+      "proposed": "\"좋아요.\" 흐릿하던 인물의 모습이 또렷해집니다. 상대는 당신 위로 몸을 숙이고 있습니다. \"드라고스라는 친구, 맞죠? 그 사람이 당신을 데려왔어요. 데려와 줘서 정말 다행이에요.\" 당신은 마치 상대가 다른 방에 있는 다른 사람에게 이야기하는 듯, 이상하게 동떨어진 기분을 느낍니다. \"일단 상태는 안정시켰어요. 자, 앉아 보시겠어요?\"",
+      "alternatives": [
+        "\"좋아요.\" 흐릿하던 인물의 모습이 또렷해집니다. 상대는 당신 위로 몸을 숙이고 있습니다. \"당신 친구, 드라고스라고 했던가요? 그 사람이 당신을 데려왔어요. 정말 다행인 줄 아세요.\" 당신은 마치 상대가 다른 방에 있는 다른 사람에게 이야기하는 듯, 이상하게 동떨어진 기분을 느낍니다. \"일단 상태는 안정시켰어요. 자, 앉아 보시겠어요?\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "원문에서 성중립 대명사('they')를 쓴 사빈을 직전 문장('상대는')과 달리 '그가'로 지칭한 부분을 '상대가'로 통일했습니다. 또한 'Your friend, Dragos, was it?'을 과거형처럼 들리는 '있었죠?' 대신 '맞죠?'로 자연스럽게 다듬고, 'You should be glad they did.'의 뉘앙스를 살렸습니다."
+    },
+    {
+      "uid": "story:root/2/MetSabineSaved1/0/20/c-1/0",
+      "en": "You produce a sound. It isn't a word.",
+      "ko_orig": "당신은 무언가 소리를 내지만, 그걸 말이라고 할 수는 없겠습니다.",
+      "proposed": "당신은 무언가 소리를 내지만, 그걸 말이라고 할 수는 없습니다.",
+      "alternatives": [
+        "당신은 무언가 소리를 내지만, 말은 되지 않습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "consistency"
+      ],
+      "reason": "원문('It isn't a word.')의 건조한 나레이션 어조에 맞춰 추측형 '없겠습니다.'를 '없습니다.'로 통일합니다(NeverMetSabineSaved·MetSabineSaved2 동일 라인과 일관성 유지)."
+    },
+    {
+      "uid": "story:root/2/GoodSpeaker1/0/0",
+      "en": "\"Good.\" Sabine comes into focus, they are leaning over you. \"Your friend, Dragos, was it? Brought you to me. You should be glad they did.\" You feel disconnected, strange, as if they are speaking with someone else, in another room.",
+      "ko_orig": "\"좋아요.\" 흐릿하던 사빈의 모습이 또렷해집니다. 사빈은 당신 위로 몸을 숙이고 있습니다. \"드라고스라는 친구가 있었죠? 그 사람이 당신을 데려왔어요. 정말 다행이에요.\" 당신은 마치 사빈이 다른 방에 있는 다른 사람에게 이야기하는 듯, 이상하게 동떨어진 기분을 느낍니다.",
+      "proposed": "\"좋아요.\" 흐릿하던 사빈의 모습이 또렷해집니다. 사빈은 당신 위로 몸을 숙이고 있습니다. \"드라고스라는 친구, 맞죠? 그 사람이 당신을 데려왔어요. 데려와 줘서 정말 다행이에요.\" 당신은 마치 사빈이 다른 방에 있는 다른 사람에게 이야기하는 듯, 이상하게 동떨어진 기분을 느낍니다.",
+      "alternatives": [
+        "\"좋아요.\" 흐릿하던 사빈의 모습이 또렷해집니다. 사빈은 당신 위로 몸을 숙이고 있습니다. \"당신 친구, 드라고스라고 했던가요? 그 사람이 당신을 데려왔어요. 정말 다행인 줄 아세요.\" 당신은 마치 사빈이 다른 방에 있는 다른 사람에게 이야기하는 듯, 이상하게 동떨어진 기분을 느낍니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "consistency"
+      ],
+      "reason": "'GoodSpeaker/0'과 동일하게 '드라고스라는 친구가 있었죠?'를 자연스러운 확인 표현인 '드라고스라는 친구, 맞죠?'로 통일하고 'You should be glad they did.'의 뉘앙스를 보강했습니다."
+    },
+    {
+      "uid": "story:root/2/GoodSpeaker1/0/18",
+      "en": "\"I'm the test case?\"",
+      "ko_orig": "\"나한테 시험해보는 거야?\"",
+      "proposed": "\"나한테 시험해 보는 거야?\"",
+      "alternatives": [
+        "\"내가 실험 대상이야?\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "consistency"
+      ],
+      "reason": "배치 내 보조용언 띄어쓰기('따져 보거나', '돌려 봅니다')와 일관되게 '시험해 보는'으로 띄어 씁니다."
+    },
+    {
+      "uid": "story:root/2/MetSabineSaved2/0/20/c-1/0",
+      "en": "You produce a sound. It isn't a word.",
+      "ko_orig": "당신은 무언가 소리를 내지만, 그걸 말이라고 할 수는 없겠습니다.",
+      "proposed": "당신은 무언가 소리를 내지만, 그걸 말이라고 할 수는 없습니다.",
+      "alternatives": [
+        "당신은 무언가 소리를 내지만, 말은 되지 않습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "consistency"
+      ],
+      "reason": "원문('It isn't a word.')의 건조한 나레이션 어조에 맞춰 추측형 '없겠습니다.'를 '없습니다.'로 통일합니다(NeverMetSabineSaved·MetSabineSaved1 동일 라인과 일관성 유지)."
+    }
+  ]
+}

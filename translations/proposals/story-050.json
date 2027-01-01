@@ -1,0 +1,207 @@
+{
+  "batch_id": "story-050",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:17:09Z",
+  "items": [
+    {
+      "uid": "story:root/2/NavigatorScene3/0/7",
+      "en": "Navigator is beside you, their sphere casting light into the strange darkness here. This is not how a mainframe should look, a center, a point of connection.",
+      "ko_orig": "침침한 어둠 속에서 옆에 있는 내비게이터의 머리가 빛을 냅니다. 모든 연결의 중심점이어라고 할 만한 메인프레임 치고는 좀 이상하군요.",
+      "proposed": "기묘한 어둠 속에서 옆에 있는 내비게이터의 구체가 빛을 냅니다. 모든 연결의 중심점이라고 할 만한 메인프레임치고는 좀 이상하군요.",
+      "alternatives": [
+        "\"기묘한 어둠 속에서 곁에 있는 내비게이터의 구체가 빛을 냅니다. 모든 연결의 중심점이라 할 만한 메인프레임치고는 모습이 이상합니다.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "'중심점이어라고' 명백한 오타 및 '메인프레임 치고는' 띄어쓰기 오류 교정. 'strange darkness'와 'their sphere'도 원문에 맞게 수정."
+    },
+    {
+      "uid": "story:root/2/NavigatorScene3/0/9",
+      "en": "The object in front of you is severed, cut off, a rootless, branchless tree; only the trunk remains.",
+      "ko_orig": "앞에 있는 메인프레임은 몸통만 남은 채 가지가 다 쳐내진 휑뎅그레한 나무 같은 모습입니다.",
+      "proposed": "앞에 있는 물체는 잘리고 끊겨, 뿌리도 가지도 없이 줄기만 남은 나무 같은 모습입니다.",
+      "alternatives": [
+        "\"앞에 있는 물체는 잘리고 끊겨, 뿌리도 가지도 없이 몸통만 남은 나무 같은 모습입니다.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 'severed, cut off, a rootless, branchless tree; only the trunk remains'를 더 정확하고 자연스럽게 옮기고 생소한 표현('휑뎅그레한')을 다듬음."
+    },
+    {
+      "uid": "story:root/2/KillerisBlind/0/2",
+      "en": "Then it appears again, elsewhere, gliding once more, searching.",
+      "ko_orig": "그러더니 어디선가 다시 날아와서는 또 주위를 날아다니며 수색합니다.",
+      "proposed": "그러더니 다른 곳에 다시 나타나, 무언가를 찾듯 다시 미끄러지며 수색합니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'날아와서는 또 주위를 날아다니며'의 동어 반복을 줄이고 'elsewhere, gliding'의 의미를 자연스럽게 살림."
+    },
+    {
+      "uid": "story:root/2/KillerAppears/0/27/c-0/0",
+      "en": "\"Unclear. This protocol has been running for decades, well past its operational limit.\" Navigator's suns dull as they drop their voice to a whisper. \"This may give us an advantage over the protocol.\"",
+      "ko_orig": "\"잘 모르겠군. 저 프로토콜은 수십 년동안 작동해 왔고 연한을 이미 초과했으니 무슨 일이든 생길 법도 하지만.\" 내비게이터가 말소리를 줄이자 항성도 빛이 옅어집니다. \"어쨌든 우리한텐 분명한 이점이야.\"",
+      "proposed": "\"잘 모르겠어. 이 프로토콜은 수십 년 동안 작동해 왔고, 운용 한계를 한참 초과했어.\" 내비게이터가 목소리를 속삭임으로 낮추자 항성도 빛이 옅어집니다. \"그래도 덕분에 우리가 프로토콜보다 유리한 입장에 설 수 있을지 몰라.\"",
+      "alternatives": [
+        "\"잘 모르겠군. 이 프로토콜은 수십 년 동안 작동해 왔고, 운용 한계를 한참 초과했어.\" 내비게이터가 목소리를 속삭임으로 낮추자 항성도 빛이 옅어집니다. \"그래도 우리가 프로토콜보다 유리한 입장에 설 수 있을지 몰라.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "'수십 년동안' 띄어쓰기 오류 교정, 원문에 없는 덧붙임 정리, 같은 씬 내 내비게이터의 반말 어투('~어', '~야') 일관성 통일."
+    },
+    {
+      "uid": "story:root/2/KillerCuts/0/0",
+      "en": "You flinch as the silent Killer appears closer and glides past you, its empty sockets open wide. ",
+      "ko_orig": "어느 새 킬러가 조용히 다가와 당신 옆에 있어서 당신은 움찔 놀랍니다. 빈 소켓이 활짝 열려 있습니다. ",
+      "proposed": "소리 없는 킬러가 더 가까이 나타나 옆을 미끄러지듯 스쳐 지나가자, 당신은 움찔 놀랍니다. 텅 빈 소켓이 활짝 열려 있습니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'어느 새' 띄어쓰기 오류 교정, '당신 옆에 있어서 당신은'의 중복 표현 해소 및 'glides past you' 반영. (후행 공백 보존)"
+    },
+    {
+      "uid": "story:root/2/KillerCuts/0/3",
+      "en": "You turn to Navigator and notice something strange. Their orrery of spheres is collapsing. The orbits, usually round and even, are decaying. The spheres are following spiral paths, condensing on a central point.",
+      "ko_orig": "내비게이터 쪽을 돌아봅니다. 뭔가 이상합니다. 항성계가 무너지고 있습니다. 둥글고 균일한 원을 유지하던 궤도가 수축하는 게 보입니다. 구체들은 나선을 그리며 중앙으로 빨려들어갑니다.",
+      "proposed": "내비게이터 쪽을 돌아봅니다. 뭔가 이상합니다. 항성계가 무너지고 있습니다. 둥글고 균일한 원을 유지하던 궤도가 수축하는 게 보입니다. 구체들은 나선을 그리며 중앙으로 빨려 들어갑니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'빨려들어갑니다' 띄어쓰기 오류 교정('빨려 들어갑니다')."
+    },
+    {
+      "uid": "story:root/2/KillerCuts/0/5",
+      "en": "Navigator is noticing it too. They go to shift their position, to better direct the spheres, but they cannot. Whatever is drawing the orrery together is holding them in place. They look at you, suddenly desperate, frantic.",
+      "ko_orig": "내비게이터도 그 사실을 알아챕니다. 구체들을 더 잘 조종하려 위치를 바꾸려 하지만 움직일 수 없습니다. 행성 모형을 끌어당기는 무언가가 내비게이터까지 붙잡아 둔 것입니다. 내비게이터가 갑자기 절박하고 다급한 눈길로 당신을 바라봅니다.",
+      "proposed": "내비게이터도 그 사실을 알아챕니다. 구체들을 더 잘 다루기 위해 위치를 바꾸려 하지만 움직일 수 없습니다. 항성계를 끌어당기는 무언가가 내비게이터까지 붙잡아 둔 것입니다. 내비게이터가 갑자기 절박하고 다급한 눈길로 당신을 바라봅니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "consistency"
+      ],
+      "reason": "'조종하려 위치를 바꾸려'의 어미 반복을 줄이고, 직전 문단(KillerCuts/0/3)의 'orrery' 번역어('항성계')와 용어 일관성 통일."
+    },
+    {
+      "uid": "story:root/2/NavigatorScene4a/4",
+      "en": "Navigator is beside you, and you both watch as the branches flash and twist like forked lightning, until they recede and fade.",
+      "ko_orig": "당신은 내비게이터의 옆에 서서 브랜치들이 마치 갈라진 번개처럼 번쩍이다가, 마침내 희미해지는 걸 함께 바라봅니다.",
+      "proposed": "당신은 내비게이터의 옆에 서서 가지들이 마치 갈라진 번개처럼 번쩍이며 뒤틀리다가, 마침내 사그라지며 희미해지는 걸 함께 바라봅니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "앞 씬(KillerClosest/5, 7)에서 'branches'를 '가지'로 번역한 것과 일관성을 맞추고 'twist', 'recede'를 반영."
+    },
+    {
+      "uid": "story:root/2/NavigatorScene4a/6",
+      "en": "Killer flickers across the scene, blindly flailing as the system breaks down. They thrash as they blink in and out all around, parts of them disappearing with each return until only the blade-like head remains, and then that too is broken. ",
+      "ko_orig": "거기 있는 킬러는, 눈이 먼 채로, 시스템이 망가진 채로 마구 날뛰며 사방을 후려치고 있습니다. 그렇게 부딪칠 때마다 조각나다가, 마침내 칼날 모양의 머리밖에 남지 않게 되고, 그 머리마저 곧 산산조각나고 맙니다. ",
+      "proposed": "시스템이 무너지자 킬러는 눈이 먼 채 사방에 깜박이며 나타나 마구 날뛰고 있습니다. 다시 나타날 때마다 몸의 일부가 사라지다가, 마침내 칼날 모양의 머리만 남고, 그마저 곧 산산조각 나고 맙니다. ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "typo",
+        "awkward"
+      ],
+      "reason": "'산산조각나고' 띄어쓰기 교정, '채로... 채로' 반복 정리, 'blink in and out ... with each return' 오역('부딪칠 때마다') 수정. (후행 공백 보존)"
+    },
+    {
+      "uid": "story:root/2/NavigatorScene4b/0/4",
+      "en": "Navigator is beside you, and you both look out at the perfect ring that encircled you both, woven from the data branches that once fed the mainframe.",
+      "ko_orig": "당신은 내비게이터의 옆에 서서 메인프레임에 전원을 공급하던 브랜치들이, 이제는 서로 얽히고 얽혀 만든 완벽한 원형을 함께 바라봅니다.",
+      "proposed": "당신은 내비게이터의 옆에 서서 한때 메인프레임에 양분을 대던 데이터 가지들이 엮여 두 사람을 둘러싼 완벽한 원형을 함께 바라봅니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "mistranslation"
+      ],
+      "reason": "앞 씬(KillerClosest/5, 7)의 'branches' 번역어('가지')와 통일하고 'encircled you both'의 공간 묘사를 반영."
+    },
+    {
+      "uid": "story:root/2/NavigatorScene4b/0/6",
+      "en": "You see a glint along its edge, and that familiar blade-like head rises to the surface, like the cresting fin of a shark, and then slips into the loop again. ",
+      "ko_orig": "꼭 물위로 떠오른 상어의 지느러미처럼, 가장자리에서 킬러의 친숙한 칼날 모양의 머리가 잠시 솟아올랐다가 루프 속으로 가라앉기를 반복합니다. ",
+      "proposed": "가장자리가 번쩍이더니, 물 위로 솟구치는 상어의 지느러미처럼 친숙한 칼날 모양의 머리가 떠올랐다가 다시 루프 속으로 미끄러져 들어갑니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'물위로' 띄어쓰기 오류 교정 및 원문('glint along its edge ... slips into the loop again')의 동작을 정확히 반영. (후행 공백 보존)"
+    },
+    {
+      "uid": "story:root/2/NavigatorScene4b/0/32/c-1/0",
+      "en": "\"You are naive. They are a killer by nature. Look what they did to their own home.\" Navigator gazes into the darkness.",
+      "ko_orig": "\"순진하네. 저건, 천부적으로 저렇게 만들어진 존재야. 자기 집에다 저질러놓은 이 파국을 보라고.\" 내비게이터의 항성이 어두워집니다.",
+      "proposed": "\"순진하네. 저건 본래부터 킬러로 만들어진 존재야. 자기 집에다 저질러 놓은 이 파국을 보라고.\" 내비게이터가 어둠 속을 응시합니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "지문 'Navigator gazes into the darkness.'가 '내비게이터의 항성이 어두워집니다.'로 명백히 오역됨. '저질러놓은' 띄어쓰기 함께 교정."
+    },
+    {
+      "uid": "story:root/2/NavigatorScene4b/0/32/c-2/0",
+      "en": "\"But is the Killer a being or a system? The question remains.\" Navigator gazes into the darkness.",
+      "ko_orig": "\"생명체라, 단지 시스템이라고 말할 수는 없는 걸까? 여전히 답할 수 없는 질문이지만.\" 내비게이터의 항성이 어두워집니다.",
+      "proposed": "\"하지만 킬러는 생명체일까, 아니면 시스템일까? 여전히 남는 질문이지.\" 내비게이터가 어둠 속을 응시합니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "지문 'Navigator gazes into the darkness.'가 '내비게이터의 항성이 어두워집니다.'로 명백히 오역됨. 대사도 원문 질문 뉘앙스에 맞게 다듬음."
+    },
+    {
+      "uid": "story:root/2/NavigatorExplains/0/2",
+      "en": "\"At some point they cut away their own ability to see, to sense, to taste, to speak. And yet they kept cutting, until only those three threads remained, from millions that once thrummed here. Only their blindness, and chance, kept them from making those final three, fatal cuts.\"",
+      "ko_orig": "\"어느 순간 킬러는 스스로의 시각, 촉각, 청각 따위의 모든 걸 스스로 없애버렸을 거야. 수백만 개의 스레드에서, 단 세 개만이 남을 때까지 계속 그걸 잘라내면서 말이야. 그 감각이 사라진 덕분에, 그리고 우연 덕분에, 마지막 세 개의 스레드만이 치명적인 죽음을 유예시킨 채 살아남았었겠지.\"",
+      "proposed": "\"어느 순간 그들은 스스로 볼 능력과 감각, 맛을 느끼고 말할 능력까지 잘라 냈어. 그러고도 계속 잘랐지. 한때 이곳을 울리던 수백만 개의 스레드 중 단 세 개만 남을 때까지. 눈이 멀었다는 사실과 우연만이 그 마지막 세 가닥까지 잘라 버리는 치명적인 실수를 막았어.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "NavigatorScene4a/15와 완전히 동일한 원문이나 'taste, speak'가 '촉각, 청각'으로 오역되고 '살아남았었겠지' 등 추측성 어조가 과도하게 들어감. 4a/15의 정확한 번역과 통일."
+    },
+    {
+      "uid": "story:root/2/NavigatorExplains/0/24/c-2/0",
+      "en": "Navigator looks at the loop and shudders, \"If they can suffer, that recursive prison will certainly induce it.\"",
+      "ko_orig": "내비게이터가 루프를 보더니 몸을 부르르 떱니다. \"고통을 느낄 수 있다면, 분명히 저 되풀이되는 감옥이 선사해주긴 하겠지.\"",
+      "proposed": "내비게이터가 루프를 보더니 몸을 부르르 떱니다. \"고통을 느낄 수 있다면, 저 되풀이되는 감옥이 분명 그 고통을 선사해 주긴 하겠지.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'선사해주긴' 띄어쓰기 오류 교정 및 목적어 보완으로 문장을 자연스럽게 다듬음."
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "batch_id": "story-008",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:14:26Z",
+  "items": [
+    {
+      "uid": "story:root/2/AnkhitaShipmindDivert/0/0",
+      "en": "Hums and groans grow and fall as you pass, you reach out and touch the ship gently. You've started to grow an attachment to Amber. Ankhita glances at you, \"Something up, Sleeper?\"",
+      "ko_orig": "당신이 지나가면서 웅웅거리는 고통에 찬 신음 같은 것이 커졌다가 가라앉기를 반복합니다. 당신은 손을 내밀어 선체에 부드럽게 얹습니다. 당신도 앰버에 정이 들고 있는 모양입니다. 안키타가 당신을 흘긋 봅니다. \"왜 그래?\"",
+      "proposed": "당신이 지나가자 웅웅거림과 신음 소리가 커졌다가 가라앉기를 반복합니다. 당신은 손을 내밀어 선체에 부드럽게 얹습니다. 어느새 앰버에 정이 들고 있는 모양입니다. 안키타가 당신을 흘긋 봅니다. \"무슨 일 있어, 슬리퍼?\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문에 없는 '고통에 찬'을 덧붙이고 호칭 'Sleeper'가 누락됨. '지나가면서 ... 같은 것이'의 번역투를 자연스럽게 다듬음."
+    },
+    {
+      "uid": "story:root/2/AnkhitaShipmindDivert/0/10",
+      "en": "\"Thinking about the Eye.\"",
+      "ko_orig": "\"눈에 대해서 생각했어.\"",
+      "proposed": "\"엘린의 눈에 대해서 생각했어.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어 기준에 따라 단독 'The Eye'는 '눈'이 아니라 '엘린의 눈'으로 통일해야 함."
+    },
+    {
+      "uid": "story:root/2/AnkhitaShipmindDivert/0/20/c-1/0",
+      "en": "\"...and your place on it?\" She gives you a rare smile, \"I can get that, I know it has to be hard for you here.\" She pauses, \"I sure as hell don't know what I'm doing here.\"",
+      "ko_orig": "\"...그리고 이 눈에서 네가 있을 곳은 어디인가에 대해서도?\" 그녀가 보기 드문 미소를 보입니다. \"무슨 느낌인지 알지. 여기서, 너한테 그게 얼마나 힘든 일인지 알 것 같아.\" 그녀가 말을 멈춥니다. \"사실, 나도 내가 여기서 무슨 병신짓을 하고 있는 건지 잘 모르겠으니까.\"",
+      "proposed": "\"...그리고 엘린의 눈에서 네가 있을 곳에 대해서도?\" 그녀가 보기 드문 미소를 보입니다. \"무슨 느낌인지 알지. 여기서, 너한테 그게 얼마나 힘든 일인지 알 것 같아.\" 그녀가 말을 멈춥니다. \"사실, 나도 내가 여기서 대체 뭘 하고 있는 건지 전혀 모르겠으니까.\"",
+      "alternatives": [
+        "\"...그리고 거기서 네가 있을 곳에 대해서도?\" 그녀가 보기 드문 미소를 보입니다. \"무슨 느낌인지 알지. 여기서, 너한테 그게 얼마나 힘든 일인지 알 것 같아.\" 그녀가 말을 멈춥니다. \"사실, 나도 내가 여기서 대체 뭘 하고 있는 건지 전혀 모르겠으니까.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "mistranslation"
+      ],
+      "reason": "'이 눈에서'는 확정 용어 '엘린의 눈'과 어긋나며 의미가 모호함. 'sure as hell'을 '병신짓'으로 과하게 번역한 표현도 원문 어조에 맞게 순화함."
+    },
+    {
+      "uid": "story:root/2/AnkhitaShipmind2/0/2",
+      "en": "\"There's no way around it,\" she starts out of nowhere, \"we need a new shipmind.\"",
+      "ko_orig": "\"이젠 뭐, 더 할 수 있는 것도 없지.\" 그녀가 허공을 보며 말합니다. \"우린 새 쉽마인드 하나가 필요해.\"",
+      "proposed": "\"어쩔 수 없지.\" 그녀가 불쑥 말을 꺼냅니다. \"우린 새 쉽마인드가 필요해.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'she starts out of nowhere'(갑자기/불쑥 말을 꺼낸다)를 '그녀가 허공을 보며 말합니다'로 오역함."
+    },
+    {
+      "uid": "story:root/2/AnkhitaShipmind2/0/16/c-1/0",
+      "en": " \"Scrap freighter, Ort exchange... hell, find one in The Overlook bathroom. Doesn't matter where, just matters that we get one.\" ",
+      "ko_orig": " \"폐우주선이나, 쓰레기 거래소... 빌어먹을, 하다못해 오버룩 욕실이라도 있기만 하다면 뭔 상관이야. 어쨌든 구하기만 하면 돼. \" ",
+      "proposed": " \"폐우주선이나, 쓰레기 거래소... 빌어먹을, 하다못해 오버룩 욕실이라도 있기만 하다면 뭔 상관이야. 어쨌든 구하기만 하면 돼.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "닫는 따옴표 앞의 불필요한 공백('돼. \" ')을 제거하고 선행/후행 공백을 원문과 동일하게 유지함."
+    },
+    {
+      "uid": "story:root/2/AnkhitaScene2End/2",
+      "en": "You slip out of the galley and head back towards the main lock. As you do, Amber growls and creaks like a caged animal. You reach a hand out to calm her.",
+      "ko_orig": "당신은 갤리를 빠져나와 메인 로크로 향합니다. 앰버가 우리에 갇힌 동물처럼 울부짖으며 낑낑댑니다. 당신은 앰버를 진정시키기 위해 그녀에게 다시 손을 얹습니다.",
+      "proposed": "당신은 식당을 빠져나와 메인 로크로 향합니다. 그사이 앰버가 우리에 갇힌 동물처럼 으르렁거리며 삐걱거립니다. 당신은 앰버를 진정시키려고 손을 내밀어 얹습니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "awkward"
+      ],
+      "reason": "같은 안키타 씬들에서 'galley'를 '식당'으로 번역하고 있어 '갤리'를 통일함. 원문에 없는 '다시'를 덜어내고 번역투를 다듬음."
+    },
+    {
+      "uid": "story:root/2/AnkhitaNegScene2/0/4",
+      "en": "Ankhita is sat on a pile of hull plates outside the outer lock of the Ambergris when you approach.",
+      "ko_orig": "당신이 봤을 때, 안키타가 앰버그리스 밖에 쌓아 놓은 강판 더미 위에 앉아 있었습니다.",
+      "proposed": "당신이 다가가자 안키타가 앰버그리스 외부 에어록 밖 강판 더미 위에 앉아 있습니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "mistranslation"
+      ],
+      "reason": "나레이션의 현재 시제 통일('앉아 있었습니다' -> '앉아 있습니다') 및 'when you approach'('당신이 봤을 때' -> '당신이 다가가자')를 정확히 옮김."
+    },
+    {
+      "uid": "story:root/2/AnkhitaNegScene2/0/6",
+      "en": "\"I can't lose her.\" Ankhita doesn't look at you. Instead she stares out of the windows of the connecting bridge, at the dark beyond.",
+      "ko_orig": "\"난 이 아이를 보낼 수 없어.\" 안키타는 당신을 쳐다보지 않습니다. 대신 그녀는 어둠 너머 다리를 물끄러미 바라봅니다.",
+      "proposed": "\"난 이 아이를 잃을 수 없어.\" 안키타는 당신을 쳐다보지 않습니다. 대신 연결 다리 창밖의 어둠을 물끄러미 바라봅니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'stares out of the windows of the connecting bridge, at the dark beyond'를 '어둠 너머 다리를 바라본다'로 오역함. 연결 다리의 창문을 통해 바깥 어둠을 보는 묘사임."
+    },
+    {
+      "uid": "story:root/2/AnkhitaNegScene2/0/20/c-0/0",
+      "en": "She barely registers your statement, but she turns to you. ",
+      "ko_orig": "그녀는 당신이 한 말을 알아듣지 못한 것 같습니다. 그래도 그녀는 당신 쪽을 돌아봅니다. ",
+      "proposed": "그녀는 당신의 말을 겨우 알아차린 듯합니다. 그래도 당신 쪽으로 고개를 돌립니다. ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'barely registers'는 말을 이해하지 못했다는 뜻이 아니라 신경을 쓰지 않거나 겨우 알아차린다는 뉘앙스임. 후행 공백 유지."
+    },
+    {
+      "uid": "story:root/2/AnkhitaScrap/2",
+      "en": "\"Doesn't matter if it's hull grade or not, these are emergency repairs. Patch and seal, move on, just like in combat.\"",
+      "ko_orig": "\"선체용이든 뭐든 상관없어. 급하니까. 급한 불을 끄는 것만 생각해.\"",
+      "proposed": "\"선체용이든 뭐든 상관없어. 응급 수리니까. 전투 중일 때처럼 때우고 막고 다음으로 넘어가는 거야.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'emergency repairs'와 'Patch and seal, move on, just like in combat.'의 '전투 중일 때처럼'이라는 핵심 뉘앙스가 생략됨."
+    },
+    {
+      "uid": "story:root/2/AnkhitaScrap/4",
+      "en": "\"And I will be the one to do it. You don't touch a torch.\" She softens a little. \"Let's just get this done.\"",
+      "ko_orig": "\"전부 다 내가 할 테니까, 넌 토치에 손도 대지 마.\" 그녀가 조금 누그러집니다. \"이제 가.\"",
+      "proposed": "\"전부 다 내가 할 테니까, 넌 토치에 손도 대지 마.\" 그녀가 조금 누그러집니다. \"어서 끝내 버리자.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'Let's just get this done.'을 '이제 가.'로 번역하여 의미가 달라짐."
+    },
+    {
+      "uid": "story:root/2/AnkhitaInstallation/0/0",
+      "en": "Ankhita bangs on the galley wall, \"Hear that Amber? The Sleeper got you a new shipmind!\" The sound echoes down the ship's passages. You have to admit, being in a small space with Ankhita when she's this excited is a little intimidating.",
+      "ko_orig": "안키타가 식당의 벽을 칩니다. \"앰버, 슬리퍼가 널 위해 새로운 쉽마인드를 가져 왔어!\" 목소리가 복도를 따라 쩌렁쩌렁 울립니다. 인정해야겠군요. 안키타가 들떠있을 때 좁은 공간에 같이 있는 건 좀... 위협적인데요.",
+      "proposed": "안키타가 식당 벽을 탕탕 칩니다. \"들었지, 앰버? 슬리퍼가 새 쉽마인드를 구해 왔어!\" 목소리가 복도를 따라 쩌렁쩌렁 울립니다. 인정해야겠군요. 안키타가 들떠 있을 때 좁은 공간에 같이 있는 건 좀... 위협적인데요.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "띄어쓰기 오류('가져 왔어' -> '가져왔어', '들떠있을' -> '들떠 있을')를 교정하고 'Hear that Amber?'의 호응을 살림."
+    },
+    {
+      "uid": "story:root/2/MeetAshton/0/14/c-1/0",
+      "en": "\"That big rift in the station, you can't cross it without the Founder's Ferry.\" She leans back in her seat. ",
+      "ko_orig": "\"정거장 사이에 있는 긴 단층. 파운더스 페리를 타지 않고는 지날 수 없지.\" 그녀가 등받이에 몸을 기댑니다. ",
+      "proposed": "\"정거장 사이의 큰 단층이야. 창시자의 페리를 타지 않고는 건널 수 없지.\" 그녀가 등받이에 몸을 기댑니다. ",
+      "alternatives": [
+        "\"정거장 사이의 큰 단층이야. 파운더스 페리를 타지 않고는 건널 수 없지.\" 그녀가 등받이에 몸을 기댑니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "같은 씬(MeetAshton/0/0)에서 'Founder's Gap'을 '창시자의 틈'으로 번역했으므로 'Founder's Ferry'도 '창시자의 페리'로 통일함. 후행 공백 유지."
+    },
+    {
+      "uid": "story:root/2/SpacerHelp/0/2",
+      "en": "\"Looks suspicious, he hasn't said a word since the theft, and anyone wanting to hide out might head to the Greenway and go to ground.\" She flexes. \"He won't get far though, there's no real docks out there, only a couple of jetties in the Wastes.\"",
+      "ko_orig": "\"꽤 수상하지. 그 절도 사건 이후로 한 마디 말도 없었던 데다, 숨으려고 드는 놈들은 대개 그린웨이에 처박히려고 하니까.\" 그녀가 몸을 수그립니다. \"멀리 가진 못했을 거야. 그린웨이에는 실질적인 도크라고 할 만한 건 하나도 없고, 폐허에 부두 두 개만 달랑 있을 뿐이거든.\"",
+      "proposed": "\"꽤 수상하지. 그 절도 사건 이후로 한마디도 없었던 데다, 숨으려는 놈들은 대개 그린웨이에 처박히니까.\" 그녀가 어깨를 풉니다. \"멀리 가진 못했을 거야. 거기엔 제대로 된 도크가 없고, 폐허에 부두 두 개만 달랑 있을 뿐이거든.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'She flexes.'를 '몸을 수그립니다'로 오역함(근육/어깨를 푸는 동작). '한 마디'의 붙여쓰기('한마디')도 교정함."
+    }
+  ]
+}

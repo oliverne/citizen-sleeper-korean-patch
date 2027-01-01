@@ -1,0 +1,204 @@
+{
+  "batch_id": "story-058",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:17:02Z",
+  "items": [
+    {
+      "uid": "story:root/2/Transfixed/0/18/c-1/0",
+      "en": "You lurch back through the crowd, shoving the angry workers aside, and grab Lem by his arm. ",
+      "ko_orig": "당신은 앞으로 넘어지듯이 사람들을 마구 밀치고, 간신히 렘의 팔을 붙잡습니다. ",
+      "proposed": "당신은 휘청이며 군중 사이를 뒤로 밀고 들어가 화난 노동자들을 제치고, 렘의 팔을 붙잡습니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "`lurch back`을 '앞으로 넘어지듯이'로 반대로 오역했고 `the angry workers`가 누락되었습니다."
+    },
+    {
+      "uid": "story:root/2/Leaving/0",
+      "en": "You lead Lem and Mina out, shoving people aside. As you do, you hear the sound of scuffles emerging at the front of the crowd, of metal canisters bouncing off the Shipyard walls. You keep your head down and walk away, the sound of Aster reading off the Ciphers echoing above the chaos like some strange mantra.",
+      "ko_orig": "당신은 몰려드는 사람들을 마구 파헤치고 렘과 미나를 이끌어 뒤로 갑니다. 앞쪽에서 싸움이 벌어지는 듯한 소리가 들리더니, 조선소 벽에 깡통이 수도 없이 날아듭니다. 당신은 고개를 숙이고 서둘러 빠져나옵니다. 소란스러운 중에도 애스터가 쉬지 않고 외는 번호들이 꼭 혼란을 잠재울 주문이라도 되는 것처럼 울려퍼집니다.",
+      "proposed": "당신은 사람들을 밀치며 렘과 미나를 이끌고 밖으로 나갑니다. 그러는 사이 군중 앞쪽에서 몸싸움 소리와 금속 통이 조선소 벽에 부딪히는 소리가 들립니다. 당신은 고개를 숙인 채 걸어 나옵니다. 혼란 위로 애스터가 암호 번호를 읽는 목소리가 기묘한 주문처럼 울려 퍼집니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward",
+        "typo"
+      ],
+      "reason": "`사람들을 마구 파헤치고`는 어색한 표현이며, `like some strange mantra`를 '혼란을 잠재울 주문'으로 과역했습니다. `울려퍼집니다` 띄어쓰기 오류도 있고, 같은 맥락의 `LeaveAlone/0` 표현('암호 번호', '울려 퍼집니다')과도 일치시켰습니다."
+    },
+    {
+      "uid": "story:root/2/Push/3",
+      "en": "You aren't in control any more, the crowd moves you. You see the fear on the faces of security as they are backed against the wall. One of them backs into the display they wheeled out for Aster's speech and it falls, smashing across the floor. ",
+      "ko_orig": "더 이상 당신이 앞으로 가려고 하지 않아도, 뒤에서 사람들이 끝도 없이 밀고 옵니다. 벽까지 뒷걸음질친 요원 중 하나가 애스터의 연설이 나오고 있던 스크린을 실수로 건드리자, 바닥에 쾅 하는 소리와 함께 엎어집니다. ",
+      "proposed": "더 이상 통제할 수 없습니다. 군중이 당신을 떠밉니다. 벽까지 밀린 보안 요원들의 얼굴에 두려움이 어린 것이 보입니다. 그중 하나가 애스터의 연설용 스크린에 뒷걸음질치다 부딪히자, 스크린이 바닥으로 쾅 넘어지며 부서집니다. ",
+      "alternatives": [
+        "더 이상 통제할 수 없습니다. 군중이 당신을 밀어붙입니다. 벽까지 몰린 보안 요원들의 얼굴에 공포가 서려 있습니다. 그중 하나가 애스터의 연설을 위해 끌어다 놓은 스크린에 뒷걸음질치며 부딪히자, 스크린이 바닥으로 쓰러져 산산조각 납니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "`You see the fear on the faces of security`와 `smashing across the floor`의 뉘앙스가 누락되어 보완했습니다."
+    },
+    {
+      "uid": "story:root/2/Push/10",
+      "en": "Projectiles fly from swung arms, and one catches you in the back of the head, you stumble forward and are pushed aside.  ",
+      "ko_orig": "뒤에서 사람들이 던지는 깡통이 쉴새없이 날아듭니다. 하나가 당신 머리에 맞아서 당신은 앞으로 비틀거립니다.  ",
+      "proposed": "휘두른 팔들에서 투사체가 날아와 그중 하나가 당신의 뒤통수를 가격합니다. 당신은 앞으로 비틀거리다 한쪽으로 밀려납니다.  ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "`쉴새없이` 띄어쓰기 오류('쉴 새 없이')가 있으며, `in the back of the head`와 `are pushed aside`가 누락되었습니다."
+    },
+    {
+      "uid": "story:root/2/Push/13",
+      "en": "The blur intensifies, and you stumble, spinning between bodies until you fall out of one side of the crowd and slam into a wall. ",
+      "ko_orig": "시야가 점점 흐려지고, 당신은 몸을 비틀며 사람들 사이를 비틀거리다가 군중의 한쪽으로 밀려 나와 벽에 세게 부딪힙니다. ",
+      "proposed": "시야가 점점 흐려지고, 당신은 사람들 사이를 비틀거리며 빙글빙글 돌다가 군중 한쪽으로 밀려 나와 벽에 세게 부딪힙니다. ",
+      "alternatives": [
+        "시야가 점점 흐려지고, 당신은 사람들 사이를 비틀거리며 휩쓸리다가 군중 한쪽으로 튕겨 나와 벽에 세게 부딪힙니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "`몸을 비틀며 ... 비틀거리다가`의 어근 반복을 줄이고 `spinning`의 의미를 살렸습니다."
+    },
+    {
+      "uid": "story:root/2/Push/16",
+      "en": "You catch your breath there, and watch as the crowd pushes forward and back against the Shipyard wall. Suddenly the anger fades and fear takes its place. The crowd beats itself once more against the wall.",
+      "ko_orig": "당신은 숨을 가눕니다. 조선소 벽까지 다다른 사람들은 뒤로 밀고 나가려, 다른 사람들은 앞으로 다가오려 하는 통에 완전히 전쟁통이 따로 없습니다. 분노는 사라지고, 공포만이 자리잡아 있습니다.",
+      "proposed": "당신은 그곳에서 숨을 고르며 군중이 조선소 벽을 향해 밀고 당기는 모습을 지켜봅니다. 갑자기 분노가 가라앉고 공포가 그 자리를 대신합니다. 군중은 다시 한번 벽을 향해 몸을 던집니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "`숨을 가눕니다`는 어휘 오용('숨을 고릅니다')이며 `자리잡아` 띄어쓰기 오류도 있습니다. 마지막 문장 `The crowd beats itself once more against the wall.`이 누락되었고 원문에 없는 '전쟁통' 표현이 과도하게 덧붙었습니다."
+    },
+    {
+      "uid": "story:root/2/Push/19",
+      "en": "It's time to go. You limp away, head down, as the security sirens sound out, a signal for the coming violence.",
+      "ko_orig": "가야 할 때입니다. 당신은 절뚝거리면서 고개를 숙인 채 서둘러 빠져나옵니다. 뒤를 보니 보안 경보가 마구 울리고 있습니다. 곧 난리가 나겠군요...",
+      "proposed": "가야 할 때입니다. 당신은 고개를 숙이고 절뚝거리며 빠져나옵니다. 보안 경보가 울려 퍼집니다. 곧 폭력이 터져 나오리라는 신호입니다.",
+      "alternatives": [
+        "가야 할 때입니다. 보안 경보가 울려 퍼지는 가운데 당신은 고개를 숙이고 절뚝거리며 빠져나옵니다. 곧 폭력이 터져 나오리라는 신호입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "style"
+      ],
+      "reason": "`Leaving/4`, `LeaveAlone/3`의 동일 문구(`곧 폭력이 터져 나오리라는 신호입니다.`)와 어조를 통일했습니다. 기존 '곧 난리가 나겠군요...'는 건조한 SF 나레이션 톤에서 벗어납니다."
+    },
+    {
+      "uid": "story:root/2/LemMinaScene3/0/4",
+      "en": "There's no answer when you buzz Lem's unit, but the door is open. You push the door and find Mina, sitting in the middle of the floor, playing with Bun-Bun. ",
+      "ko_orig": "초인종을 눌러도 아무 대답이 없습니다. 하지만 문이 열려 있어서 밀고 들어가보니 미나만 바닥 한가운데에 덩그러니 앉아 있습니다. 번번를 가지고 놀면서요. ",
+      "proposed": "초인종을 눌러도 아무 대답이 없습니다. 하지만 문이 열려 있어서 밀고 들어가 보니 미나만 바닥 한가운데에 덩그러니 앉아 있습니다. 번번을 가지고 놀면서요. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "`번번를`은 명백한 조사 오류입니다('번번'의 받침이 있으므로 '번번을'). `들어가보니` 띄어쓰기도 함께 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/WheresDaddy/0/12/c-0/0",
+      "en": "\"Bun-Bun is sad,\" says Mina, nodding the toy's head in agreement. \"Like Daddy.\" ",
+      "ko_orig": "\"번번는 슬퍼.\" 번번의 고개를 끄덕거리며 미나가 대답합니다. \"아빠처럼.\" ",
+      "proposed": "\"번번은 슬퍼.\" 번번의 고개를 끄덕거리며 미나가 대답합니다. \"아빠처럼.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "`번번는`은 명백한 조사 오류입니다('번번'의 받침이 있으므로 '번번은')."
+    },
+    {
+      "uid": "story:root/2/CheckLemsUnit/0/0",
+      "en": "You look around the unit. It is a mess, dishes and glasses on the side, some of Mina's clothes piled up in a corner. Mina is sitting by her bag, which is spilled out across the floor, her drawing slate cracked and dark.",
+      "ko_orig": "당신은 집 안을 둘러봅니다. 개판이군요. 그릇들은 테이블에 그대로 놓여 있고, 미나의 옷들은 한쪽 구석에 대충 쌓여 있습니다. 가방 안의 내용물은 쏟아져 있고 미나는 그 가방 위에 그냥 앉아 있습니다. 미나가 그림을 그리던 태블릿에는 금이 가 있습니다.",
+      "proposed": "당신은 집 안을 둘러봅니다. 엉망입니다. 그릇과 잔이 한쪽에 그대로 놓여 있고, 미나의 옷들은 한쪽 구석에 쌓여 있습니다. 미나는 내용물이 바닥에 쏟아진 가방 옆에 앉아 있고, 그림을 그리던 태블릿은 금이 간 채 꺼져 있습니다.",
+      "alternatives": [
+        "당신은 집 안을 둘러봅니다. 엉망진창입니다. 그릇과 잔이 한쪽에 놓여 있고, 미나의 옷 몇 벌이 한쪽 구석에 쌓여 있습니다. 미나는 내용물이 바닥에 쏟아진 가방 옆에 앉아 있고, 그림을 그리던 태블릿에는 금이 가 꺼져 있습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "`by her bag`을 '가방 위에'로 오역했습니다('가방 옆에'). 또한 `개판이군요.`는 나레이션 어조에 어울리지 않는 속어입니다."
+    },
+    {
+      "uid": "story:root/2/CheckLemsUnit/0/15/c-1/0",
+      "en": "You sit down beside Mina and she turns away, taking Bun-Bun with her. ",
+      "ko_orig": "당신은 미나의 옆에 앉지만, 미나는 번번를 끌어당기며 돌아 앉습니다. ",
+      "proposed": "당신은 미나의 옆에 앉지만, 미나는 번번을 끌어당기며 돌아앉습니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "`번번를`은 명백한 조사 오류이며('번번을'), `돌아 앉습니다`는 붙여 써야 합니다('돌아앉습니다')."
+    },
+    {
+      "uid": "story:root/2/CheckLemsUnit/0/15/c-1/3",
+      "en": "But after a little while she turns back, and you play together. She insists you both Bun-Bun on a 'trip away', dragging the stuffed rabbit across counters and surfaces. You've just started to look at fixing Mina's cracked slate when Lem enters.",
+      "ko_orig": "그래도 조금만 기다리자, 미나는 금방 다시 당신 쪽으로 돌아 앉습니다. 당신 둘은 함께 놀면서 시간을 보냅니다. 미나가 여행 놀이를 하고 싶어 해서, 당신은 번번를 데리고 여기저기 열심히 방을 걸어다닙니다. 그러다가 금이 간 태블릿을 한번 살펴보려고 할 때 마침 렘이 들어옵니다.",
+      "proposed": "그래도 조금만 기다리자, 미나는 금방 다시 당신 쪽으로 돌아앉습니다. 당신 둘은 함께 놀면서 시간을 보냅니다. 미나가 여행 놀이를 하고 싶어 해서, 당신은 번번을 데리고 여기저기 열심히 방을 걸어 다닙니다. 그러다가 금이 간 태블릿을 한번 살펴보려고 할 때 마침 렘이 들어옵니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "`번번를`은 명백한 조사 오류이며('번번을'), `돌아 앉습니다`('돌아앉습니다')와 `걸어다닙니다`('걸어 다닙니다') 띄어쓰기도 함께 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/LemExplains/0/2",
+      "en": "\"Havenage say they didn't know that was what they were going to use to make the draw, and who knows, maybe Celis pulled the wool over their eyes. But what does it matter? All those hours in the yards for a hand-to-mouth wage and nothing else.\" He slams his hand down on the sofa.",
+      "ko_orig": "\"해븐에이지에도 물어봤어. 추첨을 어떤 식으로 진행하는지는 자기들도 전혀 몰랐다고 하더라. 누가 알겠어. 셀리스가 속였는지, 해븐에이지가 모른체하는 건지. 뭔 상관이야? 죽어라 일해서 하루 벌어 하루 먹고 사는 게 다였고, 이제 남은 건 아무것도 없는데.\" 그가 소파 위로 힘없이 손을 떨어뜨립니다.",
+      "proposed": "\"해븐에이지에도 물어봤어. 추첨을 어떤 식으로 진행하는지는 자기들도 전혀 몰랐다고 하더라. 누가 알겠어. 셀리스가 속였는지, 해븐에이지가 모른 체하는 건지. 뭔 상관이야? 죽어라 일해서 하루 벌어 하루 먹고 사는 게 다였고, 이제 남은 건 아무것도 없는데.\" 그가 소파를 세게 내려칩니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "`He slams his hand down on the sofa.`를 '힘없이 손을 떨어뜨립니다'로 정반대 뉘앙스로 오역했습니다. `모른체하는` 띄어쓰기 오류('모른 체하는')도 함께 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/LemGivesUp/0/14/c-0/0",
+      "en": "\"I missed you these past few cycles. I missed that optimism.\"",
+      "ko_orig": "\"네가 그립더라. 그 낙관주의까지 포함해서.\"",
+      "proposed": "\"지난 몇 사이클 동안 네가 그립더라. 그 낙관주의까지 포함해서.\"",
+      "alternatives": [
+        "\"지난 몇 사이클 동안 네가 그립더라. 그 낙관주의도.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문의 `these past few cycles`가 번역에서 누락되었습니다."
+    },
+    {
+      "uid": "story:root/2/LemGivesUp/0/14/c-1/0",
+      "en": "\"Good for you. You get yourself on that ship, I won't stop you.\"",
+      "ko_orig": "\"잘됐네. 자네라도 저 배에 올라타. 난 말리지 않을 테니까.\"",
+      "proposed": "\"잘됐네. 너라도 저 배에 올라타. 난 말리지 않을 테니까.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 씬 내내 렘이 주인공에게 '너/네가'를 사용하고 있는데 이 줄만 갑자기 '자네라도'로 흔들립니다. '너라도'로 통일했습니다."
+    }
+  ]
+}

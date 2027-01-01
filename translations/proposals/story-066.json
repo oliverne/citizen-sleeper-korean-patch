@@ -1,0 +1,154 @@
+{
+  "batch_id": "story-066",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:17:44Z",
+  "items": [
+    {
+      "uid": "story:root/2/BlissStakes/0/0",
+      "en": "She keeps working, twisting aside pipes with care. \"There we are!\" Bliss pulls her hand from deep inside the unit and out it comes, clutching a lumpen cube, scorched black.",
+      "ko_orig": "그녀가 조심스럽게 파이프를 계속 옆으로 치워냅니다. \"찾았다!\" 블리스가 손을 유닛 안으로 깊숙이 집어넣더니, 새까맣게 타 버린 커다란 육면체를 끌어냅니다.",
+      "proposed": "그녀가 조심스럽게 파이프를 비틀어 제치며 작업을 이어 갑니다. \"찾았다!\" 블리스가 손을 유닛 안으로 깊숙이 집어넣더니, 새까맣게 타 버린 울퉁불퉁한 육면체를 끌어냅니다.",
+      "alternatives": [
+        "그녀가 조심스럽게 파이프를 비틀어 제치며 계속 작업합니다. \"찾았다!\" 블리스가 손을 유닛 안으로 깊숙이 집어넣더니, 새까맣게 그을린 뭉툭한 육면체를 끌어냅니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "\"twisting aside pipes with care\"를 \"옆으로 치워냅니다\"로 옮긴 부분이 어색하고, \"lumpen cube\"는 크기가 아니라 울퉁불퉁하고 뭉툭한 형태를 뜻하므로 \"울퉁불퉁한 육면체\"가 원문에 더 정확합니다."
+    },
+    {
+      "uid": "story:root/2/AdmissionofWeirdness/0/0",
+      "en": "Bliss settles herself against the unit and looks off into the distance. \"I guess I look pretty stupid. Here I am asking any random passer-by to be my business partner. No offense.\" She manages a smile.",
+      "ko_orig": "블리스가 유닛에 기대어 멀리로 시선을 돌립니다. \"나 좀 멍청해 보이겠지. 지나가는 사람보고 들어오라고 한 다음에, 파트너 하는 거 어떻냐고 묻고 있잖아. 나쁜 의도는 없었어.\" 그녀가 씁쓸하게 웃습니다.",
+      "proposed": "블리스가 유닛에 기대어 멀리로 시선을 돌립니다. \"나 좀 멍청해 보이겠지. 지나가는 아무나 붙잡고 동업자가 되자고 묻고 있잖아. 나쁜 의도는 없었어.\" 그녀가 애써 웃음을 짓습니다.",
+      "alternatives": [
+        "블리스가 유닛에 기대어 멀리로 시선을 돌립니다. \"나 좀 멍청해 보이겠지. 지나가는 사람 보고 동업자가 되는 게 어떻냐고 묻고 있잖아. 나쁜 의도는 없었어.\" 그녀가 씁쓸하게 웃습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "원문에 없는 \"들어오라고 한 다음에\"가 덧붙어 있고 \"사람보고\"의 띄어쓰기가 어긋나 있어, \"any random passer-by\"의 뉘앙스를 살려 간결하게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/FinalThoughtsBliss/0",
+      "en": "Bliss goes back to working on the unit. \"Look, it's no pressure. You find the money or you find someone who has, or you just forget the whole thing. Up to you.\" She gestures for you to help her refit the casing, and you both slot it back into place.",
+      "ko_orig": "블리스가 다시 일하기 위해 유닛 쪽으로 숙입니다. \"음, 그래도 네 마음대로 하면 돼. 칫을 가져오든, 칫을 가진 누군가를 찾든, 아니면 그냥 지금 이 이야기 다 잊어 버려도 되고. 정말이야.\" 그녀가 외판을 조립하게 도와달라는 시늉을 합니다. 당신들은 함께 그걸 다시 짜맞춥니다.",
+      "proposed": "블리스가 다시 일하려고 유닛 쪽으로 몸을 숙입니다. \"음, 부담 가질 필요는 없어. 칫을 가져오든, 칫을 가진 누군가를 찾든, 아니면 그냥 이 이야긴 다 잊어버리든 네 마음대로 해.\" 그녀가 외판 조립을 도와 달라는 시늉을 합니다. 두 사람은 함께 외판을 제자리에 끼워 맞춥니다.",
+      "alternatives": [
+        "블리스가 다시 작업하려고 유닛 쪽으로 몸을 숙입니다. \"음, 너무 부담 갖지 마. 칫을 구하든, 칫을 가진 사람을 찾든, 아니면 그냥 이 일은 다 잊어버리든 네 마음대로 해.\" 그녀가 외판을 다시 끼우는 걸 도와 달라는 시늉을 합니다. 두 사람은 함께 외판을 제자리에 맞춥니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "\"it's no pressure\"의 뉘앙스를 살리고, \"잊어 버려도\" 띄어쓰기와 \"당신들은 함께 그걸 다시 짜맞춥니다\"의 번역투를 자연스럽게 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/FinalThoughtsBliss/4",
+      "en": "You kick away from the bay, propelling yourself back to the handholds at the entrance. You slip out with a wave, and as you do someone slips back in.",
+      "ko_orig": "당신은 선착장을 발로 밀어 내며 입구의 손잡이 쪽으로 몸을 날립니다. 손을 흔들고 밖으로 빠져나오는 순간, 다른 누군가가 안으로 들어갑니다.",
+      "proposed": "당신은 도크를 발로 밀어 내며 입구의 손잡이 쪽으로 몸을 날립니다. 손을 흔들고 밖으로 빠져나오는 순간, 다른 누군가가 안으로 들어갑니다.",
+      "alternatives": [
+        "당신은 작업장을 발로 밀어 내며 입구의 손잡이 쪽으로 몸을 날립니다. 손을 흔들고 밖으로 빠져나오는 순간, 다른 누군가가 안으로 들어갑니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 블리스의 공간(\"bay\")을 뒤이어 나오는 BlissJob1Scene1s/0/4, 0/8에서는 \"도크\"로 옮기고 있어 용어를 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/MoritzScene1/0/4",
+      "en": "\"Hey\" A quiet voice greets you as you leave. \"Sleeper. It's me.\"",
+      "ko_orig": "\"거기.\" 당신이 떠나려는데 목소리 하나가 조용히 부르는 소리가 들립니다. \"슬리퍼. 나야.\"",
+      "proposed": "\"거기.\" 당신이 떠나려는데 조용한 목소리가 당신을 부릅니다. \"슬리퍼. 나야.\"",
+      "alternatives": [
+        "\"거기.\" 당신이 떠나려는데 조용히 부르는 목소리가 들립니다. \"슬리퍼. 나야.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "\"목소리 하나가 조용히 부르는 소리가 들립니다\"에서 \"목소리\"와 \"소리가\"가 중복되어 어색합니다."
+    },
+    {
+      "uid": "story:root/2/MoritzIntro4/0/0",
+      "en": "Moritz stands there for a little while, unsure if the message is delivered.",
+      "ko_orig": "당신이 제대로 이해했는지 확신을 못 하는지 모리츠가 가만히 서 있습니다.",
+      "proposed": "모리츠는 말이 제대로 전해졌는지 확신이 서지 않는 듯 잠시 가만히 서 있습니다.",
+      "alternatives": [
+        "전달이 제대로 됐는지 확신이 없는 듯 모리츠가 잠시 가만히 서 있습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "기존 문장의 \"이해했는지 확신을 못 하는지\"처럼 \"-는지\"가 연달아 쓰여 문장이 부자연스럽습니다."
+    },
+    {
+      "uid": "story:root/2/MoritzIntro4/0/14/c-0/0",
+      "en": "\"Cool cool cool.\" He looks around, \"Bliss just likes me to do a thorough job, y'know.\" He rubs his hands together before burying them in his jacket pockets. ",
+      "ko_orig": "\"좋아, 좋아, 좋아.\" 그가 주위를 둘러봅니다. \"블리스는 맨날 나보고 일을 좀 철저하게 하라고 하니까, 알지?\" 그가 자켓 주머니에 손을 넣으려다 양손을 마주 비빕니다. ",
+      "proposed": "\"좋아, 좋아, 좋아.\" 그가 주위를 둘러봅니다. \"블리스는 맨날 나보고 일을 좀 철저하게 하라고 하니까, 알지?\" 그가 양손을 마주 비빈 뒤 재킷 주머니에 깊숙이 넣습니다. ",
+      "alternatives": [
+        "\"좋아, 좋아, 좋아.\" 그가 주위를 둘러봅니다. \"블리스는 맨날 나보고 일을 좀 철저하게 하라고 하니까, 알지?\" 그가 양손을 마주 비빈 뒤 재킷 주머니에 찔러 넣습니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "\"rubs his hands together before burying them in his jacket pockets\"는 양손을 마주 비빈 다음 주머니에 넣는 동작인데, 기존 번역은 순서가 뒤바뀌고 \"넣으려다\"로 오역되었습니다. \"자켓\"도 표준 외래어 표기 \"재킷\"으로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/MoritzIntro4/0/14/c-1/0",
+      "en": "\"Alright, no need to be like that.\"  He rubs his hands together before burying them in his jacket pockets. ",
+      "ko_orig": "\"알았어, 그렇게 말할 건 없잖아.\" 그가 자켓 주머니에 손을 넣으려다 양손을 마주 비빕니다. ",
+      "proposed": "\"알았어, 그렇게 말할 건 없잖아.\" 그가 양손을 마주 비빈 뒤 재킷 주머니에 깊숙이 넣습니다. ",
+      "alternatives": [
+        "\"알았어, 그렇게 말할 건 없잖아.\" 그가 양손을 마주 비빈 뒤 재킷 주머니에 찔러 넣습니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "\"rubs his hands together before burying them in his jacket pockets\"는 양손을 마주 비빈 다음 주머니에 넣는 동작인데, 기존 번역은 순서가 뒤바뀌고 \"넣으려다\"로 오역되었습니다. \"자켓\"도 표준 외래어 표기 \"재킷\"으로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/BlissJob1Scene1s/0/6",
+      "en": "\"Nicely done Sleeper, we cleared that contract no problem.\" She stretches. \"Once we are back in the bay we can check if the payment has come through and divide it up.\" She stretches, \"Feels good!\"",
+      "ko_orig": "\"잘했어, 슬리퍼. 이번 계약은 문제없이 끝냈네.\" 블리스가 기지개를 켭니다. \"화물칸으로 돌아가면 대금이 들어왔는지 확인해서 나눠 갖자.\" 블리스가 다시 몸을 쭉 폅니다. \"기분 좋네!\"",
+      "proposed": "\"잘했어, 슬리퍼. 이번 계약은 문제없이 끝냈네.\" 블리스가 기지개를 켭니다. \"도크로 돌아가면 대금이 들어왔는지 확인해서 나눠 갖자.\" 블리스가 다시 몸을 쭉 폅니다. \"기분 좋네!\"",
+      "alternatives": [
+        "\"잘했어, 슬리퍼. 이번 계약은 문제없이 끝냈네.\" 블리스가 기지개를 켭니다. \"도크로 돌아가면 대금이 들어왔는지 확인해서 나눠 갖자.\" 블리스가 다시 기지개를 켭니다. \"기분 좋네!\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "mistranslation"
+      ],
+      "reason": "바로 앞뒤 줄(BlissJob1Scene1s/0/4, 0/8)에서 같은 단어 \"bay\"를 \"도크\"로 옮겼으나 이 줄만 \"화물칸\"으로 오역/혼용되어 있습니다."
+    },
+    {
+      "uid": "story:root/2/BlissJob1Scene1s/0/22/c-0/0",
+      "en": "Moritz looks over his shoulder. \"Sleeper.\" He spins a wrench in his hand. \"Looked like clean work out there.\" He nods respectfully. ",
+      "ko_orig": "모리츠가 뒤돌아봅니다. \"슬리퍼.\" 그가 들고 있던 렌치를 흔들어보입니다. \"잘된 것 같네.\" 수고했다는 뜻으로 고개를 끄덕이면서요. ",
+      "proposed": "모리츠가 뒤돌아봅니다. \"슬리퍼.\" 그가 손에 든 렌치를 돌려 보입니다. \"잘된 것 같네.\" 그가 수고했다는 듯 고개를 끄덕입니다. ",
+      "alternatives": [
+        "모리츠가 뒤돌아봅니다. \"슬리퍼.\" 그가 손에 든 렌치를 빙글 돌립니다. \"잘된 것 같네.\" 그가 경의를 표하듯 고개를 끄덕입니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "\"spins a wrench\"는 흔드는 것이 아니라 돌리는 동작이며, 서술 문장이 \"~면서요.\"로 끝나 앞뒤 나레이션 어투(\"~합니다.\")와 어긋납니다."
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "batch_id": "story-123",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:21:29Z",
+  "items": [
+    {
+      "uid": "story:root/2/RikoTour/0/0",
+      "en": "Riko limps over to you. She holds out a hand. \"How about you take me on a tour?\" ",
+      "ko_orig": "리코가 당신을 향해 허리를 조금 숙이고 손을 내밉니다. \"날 데리고 한 바퀴 돌아주지 않을래요?\" ",
+      "proposed": "리코가 당신에게 절뚝거리며 다가와 손을 내밉니다. \"저를 데리고 한 바퀴 돌아주지 않을래요?\" ",
+      "alternatives": [
+        "리코가 당신에게 절뚝거리며 다가와 손을 내밉니다. \"저 좀 데리고 한 바퀴 구경시켜 줄래요?\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'limps over to you'는 '절뚝거리며 다가오다'라는 뜻인데 '허리를 조금 숙이고'로 오역되었습니다."
+    },
+    {
+      "uid": "story:root/2/RikoTour/0/3",
+      "en": "You take Riko's hand and walk her around the hybrid dusthouse. You show her how the stepsilk knots help provide a strong base for fungal and lichal growths, and how the dust mixes with the spores. You show her the different species of step tubers, and the way they feed the soil with nutrients that help herbaceous Greenway plants thrive. She nods along, her eyes bright with ideas. ",
+      "ko_orig": "리코의 손을 잡고 두 종류의 식물이 함께 자라는 사막실을 둘러봅니다. 걸음비단의 매듭이 균류와 지의류가 자랄 단단한 기반이 되고 모래가 포자와 섞이는 모습을 보여 줍니다. 이어 걸음의 다양한 덩이식물을 가리키며 그 식물들이 땅에 양분을 보태 그린웨이의 초본식물이 자라도록 돕는 과정을 설명합니다. 리코는 새로운 생각에 눈을 반짝이며 고개를 끄덕입니다. ",
+      "proposed": "리코의 손을 잡고 두 종류의 식물이 함께 자라는 사막실을 둘러봅니다. 걸음비단의 매듭이 균류와 지의류가 자랄 단단한 기반이 되고 먼지가 포자와 섞이는 모습을 보여 줍니다. 이어 엠버의 걸음의 다양한 덩이식물을 가리키며 그 식물들이 땅에 양분을 보태 그린웨이의 초본식물이 자라도록 돕는 과정을 설명합니다. 리코는 새로운 생각에 눈을 반짝이며 고개를 끄덕입니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 위성 고유명사 단독 사용 'Step'을 '엠버의 걸음'으로 통일하고, 'dust'는 같은 배치의 'AkiFinalSeq/0'과 맞춰 '먼지'로 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/RikoTour/0/6",
+      "en": "She stops after a while, and gestures for you to sit together. \"I know something is happening with the Eye, Sleeper.\" She looks out at the plants. \"We all felt the flux event hit and everyone is talking about what's next.\" ",
+      "ko_orig": "잠시 후 리코가 멈춰 서더니 같이 앉자고 손짓합니다. \"슬리퍼, 엘린의 눈에 무슨 일이 벌어지고 있다는 건 알아요.\" 그녀가 식물들을 바라봅니다. \"흐름이 닥쳤다는 건 모두 느꼈고, 이제 다들 앞으로 무슨 일이 벌어질지 이야기하고 있죠.\" ",
+      "proposed": "잠시 후 리코가 멈춰 서더니 같이 앉자고 손짓합니다. \"슬리퍼, 엘린의 눈에 무슨 일이 벌어지고 있다는 건 알아요.\" 그녀가 식물들을 바라봅니다. \"플럭스가 닥쳤다는 건 모두 느꼈고, 이제 다들 앞으로 무슨 일이 벌어질지 이야기하고 있죠.\" ",
+      "alternatives": [
+        "잠시 후 리코가 멈춰 서더니 같이 앉자고 손짓합니다. \"슬리퍼, 엘린의 눈에 무슨 일이 벌어지고 있다는 건 알아요.\" 그녀가 식물들을 바라봅니다. \"플럭스 현상이 닥쳤다는 건 모두 느꼈고, 이제 다들 앞으로 무슨 일이 벌어질지 이야기하고 있죠.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "용어집에서 Flux는 '플럭스'로 표기하므로 '흐름'을 '플럭스'로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/RikoTour/0/12",
+      "en": "\"What you have done here, what Aki and the other Step refugees have done here, is incredible. A whole new ecosystem, built from the strange, artificial, changed remains of two worlds.\"  ",
+      "ko_orig": "\"당신이 이곳에서 해낸 일, 아키와 다른 걸음의 난민들이 해낸 일은 놀라워요. 서로 다른 두 세계에서 남겨진 낯설고 인공적으로 변형된 것들로 완전히 새로운 생태계를 만들었잖아요.\"  ",
+      "proposed": "\"당신이 이곳에서 해낸 일, 아키와 다른 엠버의 걸음 난민들이 해낸 일은 놀라워요. 서로 다른 두 세계에서 남겨진 낯설고 인공적으로 변형된 것들로 완전히 새로운 생태계를 만들었잖아요.\"  ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 위성 고유명사 단독 사용 'Step'을 '엠버의 걸음'으로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/RikoTour/0/21",
+      "en": "\"The time I do have. That's time I want to spend on the Eye. In the Greenway. Watching things grow.\" She wipes her cheek. \"One day I'll lie in those fields and not get back up.\" She smiles, the tear tracks down both cheeks. \"And when the green takes me I'll be so glad.\"  ",
+      "ko_orig": "\"남은 시간을 나는 눈에서, 그린웨이에서 보내고 싶어요. 평생 함께해온 식물들이 자라는 걸 바라보면서요.\" 그녀가 뺨의 눈믈을 닦습니다. \"머지않아 그들 사이에 영원히 누울 때까지요.\" 그녀가 미소를 짓고, 눈물은 다시 흘러내립니다. \"초록에 몸을 맡기고, 나는 행복하게 눈을 감을 거예요.\"  ",
+      "proposed": "\"남은 시간을 나는 엘린의 눈에서, 그린웨이에서 보내고 싶어요. 평생 함께해온 식물들이 자라는 걸 바라보면서요.\" 그녀가 뺨의 눈물을 닦습니다. \"머지않아 그들 사이에 영원히 누울 때까지요.\" 그녀가 미소를 짓고, 눈물은 다시 흘러내립니다. \"초록에 몸을 맡기고, 나는 행복하게 눈을 감을 거예요.\"  ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "typo"
+      ],
+      "reason": "확정 용어집에 따라 단독 'the Eye'를 '엘린의 눈'으로 통일하고, 오타 '눈믈을'을 '눈물을'로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/RikoTour/0/26",
+      "en": "\"You could leave...\"",
+      "ko_orig": "\"떠나셔야 해요...\"",
+      "proposed": "\"떠나실 수도 있어요...\"",
+      "alternatives": [
+        "\"같이 떠나실 수도 있어요...\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'You could leave...'는 가능성을 조심스레 제시하는 표현인데 '떠나셔야 해요'는 의무나 강권으로 번역되어 뉘앙스가 달라집니다."
+    },
+    {
+      "uid": "story:root/2/RikoTour/0/36/c-0/0",
+      "en": "Riko nods. \"You know, Sleeper. When you get to my age you stop thinking about what you could do, and try to better understand why it is you act as you do. I know I will stay. I just need to understand it.\" ",
+      "ko_orig": "리코가 끄덕입니다. \"알고 있을 거예요, 슬리퍼. 내 나이쯤 되면 뭘 할 수 있는지보단, 왜 그렇게 할 건지를 생각해본다는걸요. 난 여기 머무를 거였어요. 다만 그 이유를 찾고 싶었을 뿐이에요.\" ",
+      "proposed": "리코가 끄덕입니다. \"알고 있을 거예요, 슬리퍼. 내 나이쯤 되면 뭘 할 수 있는지보단, 왜 그렇게 행동하는지를 더 깊이 생각해 보게 된다는 걸요. 난 여기 머무를 거예요. 다만 그 이유를 이해하고 싶었을 뿐이에요.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "띄어쓰기 오류('생각해본다는걸요.')와 'I know I will stay.'의 어색한 과거형 번역('머무를 거였어요.')을 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/RikoClubheadsGift/0/0",
+      "en": "Riko smiles. \"We all have to get to know ourselves, Sleeper. To know what it is that drives us. I'm sure you'll decide to act in the manner you know. But you also have to ask yourself why it is so.\" She places a trembling hand on yours. \"Don't neglect that.\" ",
+      "ko_orig": "리코가 미소를 짓습니다. \"우리는 모두 스스로를 이해해야 해요, 슬리퍼. 무엇이 우리를 이끄는 원동력인지 말이에요. 당신이 그걸 잘 파악해서 결정을 내렸을 거라고 생각해요. 하지만, 왜 그래야 하는지도 항상 반문해보는 게 좋아요.\" 그녀가 당신의 팔에 떨리는 손을 얹습니다. \"부디 그걸 소홀히 하지 말아요.\" ",
+      "proposed": "리코가 미소를 짓습니다. \"우리는 모두 스스로를 이해해야 해요, 슬리퍼. 무엇이 우리를 이끄는 원동력인지 말이에요. 당신이 그걸 잘 파악해서 결정을 내릴 거라고 생각해요. 하지만, 왜 그래야 하는지도 항상 반문해 보는 게 좋아요.\" 그녀가 당신의 손에 떨리는 손을 얹습니다. \"부디 그걸 소홀히 하지 말아요.\" ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'on yours'는 앞의 'hand'를 받는 표현이므로 '팔에'를 '손에'로 수정하고, 시제('결정을 내릴 거라고') 및 띄어쓰기('반문해 보는')를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/RikoClubheadsGift/0/6",
+      "en": "She looks down at her feet. \"And if you don't, well maybe another Sleeper will benefit.\" She frowns. \"I can offer that at least.\" ",
+      "ko_orig": "그녀가 발치를 내려다봅니다. \"필요없다면, 혹시나 다른 슬리퍼들이라도 쓸 수 있지 않겠어요.\" 그녀가 얼굴을 찌푸립니다. \"해줄 수 있는 게 이거밖에 없네요.\" ",
+      "proposed": "그녀가 발치를 내려다봅니다. \"안 떠나신다면, 혹시나 다른 슬리퍼들이라도 쓸 수 있지 않겠어요.\" 그녀가 얼굴을 찌푸립니다. \"해줄 수 있는 게 이거밖에 없네요.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'And if you don't'는 직전 대사의 'If you go...'를 받아 '안 떠나신다면'이라는 뜻이며, 띄어쓰기 오류('필요없다면')도 함께 해소했습니다."
+    },
+    {
+      "uid": "story:root/2/RikoClubheadsGift/0/17",
+      "en": "\"I won't need them.\"",
+      "ko_orig": "\"저한텐 필요없을 거예요.\"",
+      "proposed": "\"저한텐 필요 없을 거예요.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류('필요없을' -> '필요 없을')를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/GardenerRiko/0/0",
+      "en": "Riko stands and limps over to a pile of mulch. She delicately takes the Clubheads out and beds them into the soil there, with precise, expert hands. ",
+      "ko_orig": "리코가 일어나 멀치들 쪽으로 몸을 숙입니다. 그녀는 섬세하고 능숙한 솜씨로 토양을 파내어 몽둥이버섯들을 심습니다. ",
+      "proposed": "리코가 일어나 멀치 더미 쪽으로 절뚝거리며 다가갑니다. 그녀는 섬세하고 능숙한 솜씨로 몽둥이버섯을 꺼내 그곳의 흙에 심습니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'limps over to a pile of mulch'가 '멀치들 쪽으로 몸을 숙입니다'로 오역되어 '절뚝거리며 다가갑니다'로 수정하고, '멀치들'을 '멀치 더미'로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/GardenerRiko/0/3",
+      "en": "\"You should go, Sleeper, I'll be a while.\" She calls back, not looking away from the job at hand. \"See you around.\" She says it casually, but there's a note of finality to her speech. ",
+      "ko_orig": "\"당신은 이제 가야겠죠, 슬리퍼. 난 여기 조금만 더 있을게요.\" 그녀가 버섯을 심으면서, 뒤돌아보지 않고 말합니다. \"또 만나요.\" 그녀는 여느때와 같이 인사하지만 그 목소리에 담긴 감정에서, 분명히 이 만남이 마지막임을 당신은 직감합니다. ",
+      "proposed": "\"당신은 이제 가야겠죠, 슬리퍼. 난 여기 조금만 더 있을게요.\" 그녀가 버섯을 심으면서, 뒤돌아보지 않고 말합니다. \"또 만나요.\" 그녀는 여느 때와 같이 인사하지만 그 목소리에 담긴 감정에서, 분명히 이 만남이 마지막임을 당신은 직감합니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류('여느때와' -> '여느 때와')를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/AkiFinalSeq/0",
+      "en": "You look around at the hybrid dusthouse. At how the stepsilk knots help provide a strong base for fungal and lichal growths, and how the dust mixes with the spores. How the different species of Step tubers feed the soil with nutrients that help herbaceous Greenway plants thrive. ",
+      "ko_orig": "두 식물이 어우러진 사막실을 둘러봅니다. 걸음비단의 매듭이 균류와 지의류가 자랄 튼튼한 기반을 마련하고, 먼지 속에 포자가 섞여 있습니다. 걸음의 덩이식물들이 토양에 양분을 공급해 그린웨이의 초본식물들이 무성하게 자랍니다. ",
+      "proposed": "두 식물이 어우러진 사막실을 둘러봅니다. 걸음비단의 매듭이 균류와 지의류가 자랄 튼튼한 기반을 마련하고, 먼지 속에 포자가 섞여 있습니다. 엠버의 걸음의 덩이식물들이 토양에 양분을 공급해 그린웨이의 초본식물들이 무성하게 자랍니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 위성 고유명사 단독 사용 'Step'을 '엠버의 걸음'으로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/AkiFinalSeq/3",
+      "en": "A garden is a kind of legacy, something that will be passed on to those who will come to tend it in times to come. You wonder who that will be. ",
+      "ko_orig": "이 정원은 유산처럼 시간이 흘러감에 따라 계속 물려지겠죠. 이곳을 돌보게 될 다음 세대는 어떤 사람들이 될까요. ",
+      "proposed": "정원은 일종의 유산으로, 앞으로 이곳을 돌보러 올 이들에게 계속 전해질 겁니다. 그 다음 세대는 어떤 사람들이 될지 궁금해집니다. ",
+      "alternatives": [
+        "정원은 일종의 유산으로, 앞으로 이곳을 돌보러 올 이들에게 물려지게 됩니다. 그 사람이 누구일지 궁금해집니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'물려지다'는 어색한 피동 표현이며 주변 나레이션의 -ㅂ니다/-습니다 체와 어투가 어긋나 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/LeaveDusthouse/0",
+      "en": "You turn and leave the dusthouse, cycling through the protective lock, back into the cool quiet of the ship. ",
+      "ko_orig": "당신은 사막실의 로크를 지나 다시 차가운 풍경의 선내로 돌아갑니다. ",
+      "proposed": "당신은 사막실의 로크를 지나 다시 서늘하고 고요한 선내로 돌아갑니다. ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'cool quiet'를 '차가운 풍경'으로 오역하여 '서늘하고 고요한'으로 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/RikoAKi3/0/0",
+      "en": "Aki sighs. \"The first of many goodbyes.\" She suddenly embraces you, wrapping you in her layers of rough cloth. She pulls back. \"I wish you a steady step. And a clear path.\" She smiles. \"A farewell from my world.\" ",
+      "ko_orig": "아키가 한숨을 쉽니다. \"수없이 기다리고 있을 작별 인사 중 첫번째네.\" 그녀가 두툼한 옷가지들 위로 당신을 끌어당겨 안아주고, 물러나 말합니다. \"앞길이 평온하길, 흔들림 없이 계속 나아가길 바라.\" 그녀가 미소를 짓습니다. \"우리, 여기 걸음에서 안녕을 빌어줄게.\" ",
+      "proposed": "아키가 한숨을 쉽니다. \"수없이 기다리고 있을 작별 인사 중 첫 번째네.\" 그녀가 두툼한 옷가지들 위로 당신을 끌어당겨 안아주고, 물러나 말합니다. \"앞길이 평온하길, 흔들림 없이 계속 나아가길 바라.\" 그녀가 미소를 짓습니다. \"우리, 여기 엠버의 걸음에서 안녕을 빌어줄게.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "typo"
+      ],
+      "reason": "확정 용어집에 따라 단독 사용 '걸음'을 '엠버의 걸음'으로 통일하고, 띄어쓰기 오류('첫번째네' -> '첫 번째네')를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/RikoAki4/0",
+      "en": "She nods and smiles one last warm smile, before turning and entering the dusthouse. You watch as she walks inside, Riko turning with a smile to greet her. She kneels beside the old botanist and you see her pointing to the clubheads, asking questions. ",
+      "ko_orig": "그녀는 마지막으로 따스한 미소를 짓고 돌아서서 더스트하우스로 들어갑니다. 리코가 웃으며 그녀를 맞이하는 모습이 보입니다. 그녀는 나이 든 식물학자 옆에 무릎을 꿇고 자실체들을 가리키며 무언가를 묻습니다. ",
+      "proposed": "그녀는 마지막으로 따스한 미소를 짓고 돌아서서 사막실로 들어갑니다. 리코가 웃으며 그녀를 맞이하는 모습이 보입니다. 그녀는 나이 든 식물학자 옆에 무릎을 꿇고 몽둥이버섯을 가리키며 무언가를 묻습니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "같은 시퀀스 내 다른 항목들과 일관되도록 '더스트하우스'를 '사막실'로, '자실체들'을 '몽둥이버섯'으로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/RikoAki4/3",
+      "en": "You are unable to hear them, but despite that you can easily imagine the measured, even tone, laced with excitement, that Riko is using to explain the clubheads, the Greenway, and much much more. ",
+      "ko_orig": "당연히 아무것도 들리지 않지만, 그들의 목소리가 금방이라도 들릴 듯이 생생하게 떠오릅니다. 아키의 정돈되고 차분한 목소리, 그린웨이와 식물에 관해서 설명할 때면 고조되는 리코의 음색이요. ",
+      "proposed": "아무것도 들리지 않지만, 흥분이 섞인 채 차분하고 정돈된 어조로 리코가 몽둥이버섯과 그린웨이, 그 밖의 온갖 것들을 설명하는 모습이 생생하게 떠오릅니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문은 리코의 'measured, even tone, laced with excitement' 하나를 묘사하는데, 기존 번역은 아키의 목소리와 리코의 음색으로 잘못 나누어 오역했습니다."
+    },
+    {
+      "uid": "story:root/2/RikoAki4/6",
+      "en": "You turn, leaving them to their conversation. Your step is light, despite the burdens you carry and the smile Riko and Aki were sharing is somehow still on your lips as you depart. ",
+      "ko_orig": "당신은 그들의 대화를 지켜보다 등을 돌려 걸어나옵니다. 무거운 책임감에도 불구하고 지금만큼은 가벼운 걸음으로요. 리코와 아키가 서로 대화를 나누며 보이고 있던 미소가, 당신의 입에도 저절로 피어납니다. ",
+      "proposed": "당신은 그들의 대화를 지켜보다 등을 돌려 걸어 나옵니다. 무거운 책임감에도 불구하고 지금만큼은 가벼운 걸음으로요. 리코와 아키가 서로 나누던 미소가 당신의 입가에도 저절로 피어납니다. ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "style"
+      ],
+      "reason": "띄어쓰기 오류('걸어나옵니다' -> '걸어 나옵니다')를 교정하고 문장을 간결하게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/AkiGoodbye/0/0",
+      "en": "You stand with Aki, gazing over the contents of the dusthouse, neither of you knowing what to say. You both sense the moment leaving you, and that sucks all the oxygen out of the room.  ",
+      "ko_orig": "당신과 아키는 나란히 서서 더스트하우스 안을 바라봅니다. 어느 쪽도 무슨 말을 해야 할지 모릅니다. 이 순간이 끝나 간다는 걸 둘 다 느끼고 있고, 그 사실이 방 안의 공기를 모조리 빨아들이는 것만 같습니다.  ",
+      "proposed": "당신과 아키는 나란히 서서 사막실 안을 바라봅니다. 어느 쪽도 무슨 말을 해야 할지 모릅니다. 이 순간이 끝나 간다는 걸 둘 다 느끼고 있고, 그 사실이 방 안의 공기를 모조리 빨아들이는 것만 같습니다.  ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "같은 시퀀스 내 다른 항목들과 일관되도록 '더스트하우스'를 '사막실'로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/AkiGoodbye/0/6",
+      "en": "She breaks the silence first, and you realize the moment is over. ",
+      "ko_orig": "먼저 침묵을 깨는 건 그녀입니다. ",
+      "proposed": "먼저 침묵을 깨는 건 그녀입니다. 그리고 그제야 이 순간이 끝났음을 깨닫습니다. ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 뒷부분 'and you realize the moment is over.'가 누락되어 보완했습니다."
+    },
+    {
+      "uid": "story:root/2/Aki12/0/0",
+      "en": "Aki sighs. \"The first of many goodbyes.\" She suddenly embraces you, wrapping you in her layers of rough cloth. She pulls back. \"I wish you a steady step. And a clear path.\" She smiles. \"A farewell from my world.\" ",
+      "ko_orig": "아키가 한숨을 쉽니다. \"수없이 기다리고 있을 작별 인사 중 첫번째네.\" 그녀가 두툼한 옷가지들 위로 당신을 끌어당겨 안아주고, 물러나 말합니다. \"앞길이 평온하길, 흔들림 없이 계속 나아가길 바라.\" 그녀가 미소를 짓습니다. \"우리, 여기 걸음에서 안녕을 빌어줄게.\" ",
+      "proposed": "아키가 한숨을 쉽니다. \"수없이 기다리고 있을 작별 인사 중 첫 번째네.\" 그녀가 두툼한 옷가지들 위로 당신을 끌어당겨 안아주고, 물러나 말합니다. \"앞길이 평온하길, 흔들림 없이 계속 나아가길 바라.\" 그녀가 미소를 짓습니다. \"우리, 여기 엠버의 걸음에서 안녕을 빌어줄게.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "typo"
+      ],
+      "reason": "RikoAKi3/0/0과 동일 문장. 확정 용어집에 따라 '엠버의 걸음'으로 통일하고 띄어쓰기 오류('첫번째네' -> '첫 번째네')를 교정했습니다."
+    }
+  ]
+}

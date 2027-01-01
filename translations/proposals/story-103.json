@@ -1,0 +1,190 @@
+{
+  "batch_id": "story-103",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:19:59Z",
+  "items": [
+    {
+      "uid": "story:root/2/AkiSorry/0/0",
+      "en": "You understand why this ship, why the refugees from Step, are so different: Their world was already dying when the flux arrived.",
+      "ko_orig": "왜 이 우주선만, 왜 걸음에서 온 난민들만 유독 다르게 느껴지는지 당신은 이해합니다. 그들의 세계는 흐름이 당도하기도 전에 이미 죽어 있었으니까요...",
+      "proposed": "왜 이 우주선만, 왜 엠버의 걸음에서 온 난민들만 유독 다르게 느껴지는지 당신은 이해합니다. 그들의 세계는 흐름이 당도하기도 전에 이미 죽어 있었으니까요.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 단독 표기 `걸음`(Step)을 `엠버의 걸음`으로 통일하고, 원문 마침표에 맞춰 불필요한 말줄임표(`...`)를 마침표(`.`)로 정리함."
+    },
+    {
+      "uid": "story:root/2/AkiSorry/0/4",
+      "en": "Aki interrupts your thoughts, rubbing her eyes. \"Not everyone left. There wasn't room to take all the people and fill the dusthouses. My parents, their friends and many others stayed.\" She sniffs. \"We carry the Step for them.\"",
+      "ko_orig": "아키가 눈을 비비며 당신의 생각을 끊습니다. \"모두 떠난 건 아니야. 사람을 전부 태우면서 사막실까지 채울 만한 공간은 없었어. 부모님과 부모님 친구들, 그리고 수많은 사람이 남았지.\" 아키가 코를 훌쩍입니다. \"우린 그 사람들 몫까지 걸음을 짊어지고 온 거야.\"",
+      "proposed": "아키가 눈을 비비며 당신의 생각을 끊습니다. \"모두 떠난 건 아니야. 사람을 전부 태우면서 사막실까지 채울 만한 공간은 없었어. 부모님과 부모님 친구들, 그리고 수많은 사람이 남았지.\" 아키가 코를 훌쩍입니다. \"우린 그 사람들 몫까지 엠버의 걸음을 짊어지고 온 거야.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 단독 표기 `걸음`(the Step)을 `엠버의 걸음`으로 통일함."
+    },
+    {
+      "uid": "story:root/2/AkiTasks/0/0",
+      "en": "\"I wanted you to understand the importance of these dusthouses, of what they contain.\" She leads you back out into the corridor. \"If the flux events continue to reach out to the Eye we need to build protections. To ensure their safety.\" Aki meets your eye.",
+      "ko_orig": "\"사막실, 그리고 그 안의 생명들은 더할 나위 없이 중요한 것들이야.\" 당신은 그녀와 통로를 따라 걷습니다. \"흐름이 계속 눈을 덮칠 거라면, 우린 보호책을 강구해야 해. 사막실을 지키기 위해서.\" 아키가 당신을 바라봅니다.",
+      "proposed": "\"사막실, 그리고 그 안의 생명들은 더할 나위 없이 중요한 것들이야.\" 당신은 그녀와 통로를 따라 걷습니다. \"흐름이 계속 엘린의 눈을 덮칠 거라면, 우린 보호책을 강구해야 해. 사막실을 지키기 위해서.\" 아키가 당신을 바라봅니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 단독 표기 `눈`(the Eye)을 `엘린의 눈`으로 통일함."
+    },
+    {
+      "uid": "story:root/2/AkiLeaves/0/0",
+      "en": "\"These dusthouses are already decaying, I have seen it.\" She stares into the dust. \"We had thought that they would last longer, but that last flux event...\"",
+      "ko_orig": "\"먼지실은 이미 망가지고 있는 중이야.\" 그녀가 뿌연 먼지 안을 바라봅니다. \"더 오래 갈 거라고 생각했지만, 마지막 흐름 이후로...\"",
+      "proposed": "\"사막실은 이미 망가지고 있는 중이야.\" 그녀가 뿌연 먼지 안을 바라봅니다. \"더 오래 갈 거라고 생각했지만, 마지막 흐름 이후로...\"",
+      "alternatives": [
+        "\"사막실은 이미 망가지고 있는 중이야.\" 그녀가 뿌연 먼지 안을 바라봅니다. \"더 오래 갈 거라고 생각했지만, 마지막 흐름 이후로...\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "같은 아키 씬 내에서 `dusthouses`가 대부분 `사막실`(7회)로 번역되어 있으나 이 문장만 `먼지실`로 표기되어 있어 `사막실`로 통일 제안함."
+    },
+    {
+      "uid": "story:root/2/HelperDust/0",
+      "en": "\"When you are ready we will begin the preparations for reinforcing the dusthouses. We need to be ready for the next flux event.\" Aki's eyes shine with the last of her tears.",
+      "ko_orig": "\"준비되면 더스트하우스를 보강할 작업을 시작하자. 다음 흐름 현상이 오기 전에 대비해야 해.\" 아키의 눈에 아직 채 마르지 않은 눈물이 반짝입니다.",
+      "proposed": "\"준비되면 사막실을 보강할 작업을 시작하자. 다음 흐름 현상이 오기 전에 대비해야 해.\" 아키의 눈에 아직 채 마르지 않은 눈물이 반짝입니다.",
+      "alternatives": [
+        "\"준비되면 사막실을 보강할 작업을 시작하자. 다음 흐름 현상이 오기 전에 대비해야 해.\" 아키의 눈에 아직 채 마르지 않은 눈물이 반짝입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "같은 아키 씬 내에서 `dusthouses`가 대부분 `사막실`로 번역되어 있으나 이 문장만 `더스트하우스`로 음차되어 있어 `사막실`로 통일 제안함."
+    },
+    {
+      "uid": "story:root/2/HelperDust/2",
+      "en": "\"I'm...\" She takes a breath. \"I will see you soon.\" Aki drifts away down the corridor, leaving you alone once more at the viewing window, watching the ragged, delicate traces of the moon known as Ember's Step.",
+      "ko_orig": "\"난...\" 그녀가 숨을 깊이 들이쉽니다. \"나중에 봐.\"  아키가 그 말을 남긴 후 떠나고 당신은 전망창 안의 풍경을, 흔적만 남은 걸음의 모습을 좀 더 바라보며 가만히 서 있습니다.",
+      "proposed": "\"난...\" 그녀가 숨을 깊이 들이쉽니다. \"나중에 봐.\" 아키가 그 말을 남긴 후 떠나고 당신은 전망창 안의 풍경을, 흔적만 남은 엠버의 걸음의 모습을 좀 더 바라보며 가만히 서 있습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "typo"
+      ],
+      "reason": "확정 용어집에 따라 단독 표기 `걸음`(Ember's Step)을 `엠버의 걸음`으로 통일하고, 따옴표 뒤 중복 공백을 하나로 정리함."
+    },
+    {
+      "uid": "story:root/2/AkiScene3/0/4",
+      "en": "You and Aki stand side by side at the viewing window in silence. The dust swirls and you glimpse the twisted root systems of the stepsilk through the ochre haze. After all these cycles you feel a strange connection to a world on which you have never set foot.",
+      "ko_orig": "당신과 아키는 나란히 서서, 조용히 전망창 안을 바라봅니다. 휘몰아치는 뿌연 모래 속에서, 걸음비단의 굵은 뿌리들이 언뜻언뜻 보입니다. 저 안에서 몇 사이클을 보냈을 뿐인데 기묘하게도, 당신은 발도 들여놓아본 적 없는 걸음이라는 세계와 깊게 연결된 듯한 감각을 느낍니다.",
+      "proposed": "당신과 아키는 나란히 서서, 조용히 전망창 안을 바라봅니다. 휘몰아치는 뿌연 모래 속에서, 걸음비단의 굵은 뿌리들이 언뜻언뜻 보입니다. 저 안에서 몇 사이클을 보냈을 뿐인데 기묘하게도, 당신은 발도 들여놓아본 적 없는 엠버의 걸음이라는 세계와 깊게 연결된 듯한 감각을 느낍니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "확정 용어집에 따라 위성 고유명사 단독 표기 `걸음`을 `엠버의 걸음`으로 통일함(`걸음비단`은 식물 복합명사이므로 유지)."
+    },
+    {
+      "uid": "story:root/2/AkiScene3/0/10",
+      "en": "\"The dusthouses look good.\"",
+      "ko_orig": "\"사막실도 이제 괜찮아보여.\"",
+      "proposed": "\"사막실도 이제 괜찮아 보여.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류 교정(`괜찮아보여` -> `괜찮아 보여`)."
+    },
+    {
+      "uid": "story:root/2/AkiSmile/0/22/c-1/0",
+      "en": "Aki is silent for a moment. \"Our practices, our lives require the materials, the patterns that Step provides. But if those practices remain unchanged while the universe around them shifts, aren't they already dead?\" She pauses. \"What is better, to preserve at all costs, or to allow things to be destroyed by change?\"",
+      "ko_orig": "아키는 잠시 침묵하다가 말합니다. \"우리 삶의 양식, 우리의 삶 자체는 걸음에서 기를 수 있는 것들, 걸음의 기후, 걸음 그 자체를 기반으로 한 것이었어. 하지만 우리를 둘러싼 모든 우주가 변하는데도 그대로 멈춰 있으려고, 지난 양식을 유지하려고 애쓰는 우리는 이미 죽은 거나 마찬가지 아닐까?\" 그녀가 멈췄다 덧붙입니다. \"뭐가 정답인 걸까, 슬리퍼. 어떤 대가를 치르더라도 머물러야 하는 걸까, 아니면 변화의 바람이 모든 걸 휩쓸도록 내버려둬야 할까?\"",
+      "proposed": "아키는 잠시 침묵하다가 말합니다. \"우리 삶의 양식, 우리의 삶 자체는 엠버의 걸음에서 기를 수 있는 것들, 엠버의 걸음의 기후, 엠버의 걸음 그 자체를 기반으로 한 것이었어. 하지만 우리를 둘러싼 모든 우주가 변하는데도 그대로 멈춰 있으려고, 지난 양식을 유지하려고 애쓰는 우리는 이미 죽은 거나 마찬가지 아닐까?\" 그녀가 멈췄다 덧붙입니다. \"뭐가 정답인 걸까, 슬리퍼. 어떤 대가를 치르더라도 머물러야 하는 걸까, 아니면 변화의 바람이 모든 걸 휩쓸도록 내버려둬야 할까?\"",
+      "alternatives": [
+        "아키는 잠시 침묵하다가 말합니다. \"우리 삶의 양식, 우리의 삶 자체는 엠버의 걸음에서 기를 수 있는 것들, 그곳의 기후, 그 위성 그 자체를 기반으로 한 것이었어. 하지만 우리를 둘러싼 모든 우주가 변하는데도 그대로 멈춰 있으려고, 지난 양식을 유지하려고 애쓰는 우리는 이미 죽은 거나 마찬가지 아닐까?\" 그녀가 멈췄다 덧붙입니다. \"뭐가 정답인 걸까, 슬리퍼. 어떤 대가를 치르더라도 머물러야 하는 걸까, 아니면 변화의 바람이 모든 걸 휩쓸도록 내버려둬야 할까?\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 단독 표기 `걸음`(Step)을 `엠버의 걸음`으로 통일함. 반복이 무거우면 대안 문장 검토 가능."
+    },
+    {
+      "uid": "story:root/2/AkiConsiders/0/2",
+      "en": "\"I'm grateful to you. For helping protect the dusthouses. For ensuring their slide into decay is delayed, even averted. But now I find myself at an impasse.\"",
+      "ko_orig": "\"그래, 다시 한 번 고마워. 사막실을 지켜줘서. 다가오는 파괴를 늦춰줘서, 어쩌면 막아줘서. 하지만… 지금 난 꼭 막다른 길에 처한 기분이야.\"",
+      "proposed": "\"그래, 다시 한 번 고마워. 사막실을 지켜줘서. 다가오는 파괴를 늦춰줘서, 어쩌면 막아줘서. 하지만... 지금 난 꼭 막다른 길에 처한 기분이야.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "비표준 유니코드 말줄임표(`…`, U+2026)를 폰트 표준 ASCII 말줄임표(`...`)로 교체함."
+    },
+    {
+      "uid": "story:root/2/AkiConsiders/0/4",
+      "en": "\"The stability of the dusthouses changes things, it makes me aware of how blinkered we have been.\" Aki stops to look at you, her posture somehow different.",
+      "ko_orig": "\"사막실이 안정을 되찾고 나니, 우리 시야가 얼마나 좁았는지를 문득 알게 되었어.\" 아키가 당신을 바라봅니다. 뭔가 묘하게 바뀐 듯하네요.",
+      "proposed": "\"사막실이 안정을 되찾고 나니, 우리 시야가 얼마나 좁았는지를 문득 알게 되었어.\" 아키가 당신을 바라봅니다. 자세가 어쩐지 달라진 듯합니다.",
+      "alternatives": [
+        "\"사막실이 안정을 되찾고 나니, 우리 시야가 얼마나 좁았는지를 문득 알게 되었어.\" 아키가 당신을 바라봅니다. 뭔가 묘하게 달라진 모습입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "style"
+      ],
+      "reason": "씬 전체 나레이션이 건조한 하십시오체(`~합니다/입니다`)를 쓰는데 이 문장만 `~네요`로 끝나 어투 일관성이 깨짐. 원문(`her posture somehow different`)의 의미를 살려 어투를 통일함."
+    },
+    {
+      "uid": "story:root/2/AkiConsiders/0/6",
+      "en": "\"If the ecosystems of Step, if its people, cannot grow to meet the future, why preserve it?\" She frowns. \"Are we just slaves to the preservation of what came before?\"",
+      "ko_orig": "\"걸음의 생태계와 주민들이 미래를 맞이할 만큼 성장할 수 없다면 무엇을 위해 그걸 보존하지?\" 아키가 눈살을 찌푸립니다. \"그저 과거의 것들을 지켜 내는 노예로 살아야 하는 걸까?\"",
+      "proposed": "\"엠버의 걸음의 생태계와 주민들이 미래를 맞이할 만큼 성장할 수 없다면 무엇을 위해 그걸 보존하지?\" 아키가 눈살을 찌푸립니다. \"그저 과거의 것들을 지켜 내는 노예로 살아야 하는 걸까?\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 단독 표기 `걸음`(Step)을 `엠버의 걸음`으로 통일함."
+    },
+    {
+      "uid": "story:root/2/AkisChange/0/2",
+      "en": "\"The Step. These people, this ship, should serve more than heritage, than history. They should serve the future.\" She takes a breath. \"There are those in the flotilla that need clothes, that need food. That can benefit from the gifts of the Step's ecosystem.\"",
+      "ko_orig": "\"걸음, 걸음의 사람들, 이 우주선, 이 모든 걸 과거로, 전통으로 남겨서는 안 돼. 우리 모두는 미래를 향해 나아가야 해.\" 그녀가 숨을 들이쉽니다. \"저기 난민선단에, 아직도 옷과 식량이 필요한 사람들이 많이 남아 있겠지. 여기 사막실에서 그들한테 도움이 될 걸 줄 수 있을 거야.\"",
+      "proposed": "\"엠버의 걸음, 엠버의 걸음의 사람들, 이 우주선, 이 모든 걸 과거로, 전통으로 남겨서는 안 돼. 우리 모두는 미래를 향해 나아가야 해.\" 그녀가 숨을 들이쉽니다. \"저기 난민선단에, 아직도 옷과 식량이 필요한 사람들이 많이 남아 있겠지. 여기 사막실에서 그들한테 도움이 될 걸 줄 수 있을 거야.\"",
+      "alternatives": [
+        "\"엠버의 걸음, 그곳의 사람들, 이 우주선, 이 모든 걸 과거로, 전통으로 남겨서는 안 돼. 우리 모두는 미래를 향해 나아가야 해.\" 그녀가 숨을 들이쉽니다. \"저기 난민선단에, 아직도 옷과 식량이 필요한 사람들이 많이 남아 있겠지. 여기 사막실에서 그들한테 도움이 될 걸 줄 수 있을 거야.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 단독 표기 `걸음`(The Step)을 `엠버의 걸음`으로 통일함."
+    },
+    {
+      "uid": "story:root/2/SolSent/0/0",
+      "en": "\"I know that Sol sent you.\" She smiles. \"You can tell him Aki, captain of the Wind's Long Shadow invites all the people of the flotilla to come.\"",
+      "ko_orig": "\"솔이 보냈어서 온 거 알고 있어.\" 그녀가 미소를 짓습니다. \"솔한테 윈즈 롱 섀도의 선장, 아키가 난민들이라면 누구든 환영할 거라고 전해줘.\"",
+      "proposed": "\"솔이 보내서 온 거 알고 있어.\" 그녀가 미소를 짓습니다. \"솔한테 윈즈 롱 섀도의 선장, 아키가 난민들이라면 누구든 환영할 거라고 전해줘.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "오탈자 및 비문(`보냈어서` -> `보내서`) 교정."
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "batch_id": "story-076",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:18:35Z",
+  "items": [
+    {
+      "uid": "story:root/2/AnotherRikoStory/0/0",
+      "en": "\"You aren't the first sleeper to come through here. Perhaps I should have mentioned that earlier.\" Riko's tone suddenly drops, changing the atmosphere in the lab immediately. \"I just thought...\" she pauses, thinking very carefully of how to continue, \"I just wanted you to trust us.\"",
+      "ko_orig": "\"여기에 온 슬리퍼가 당신이 처음은 아니에요. 예전에 말했어야 했을 것 같지만.\" 리코의 목소리가 갑자기 어두워지고, 연구실 내의 분위기도 무언가 바뀐 기분입니다. \"그냥 내 생각엔...\" 그녀는 말을 멈추고, 어떻게 말해야 할지 굉장히 신중하게 고민합니다. \"당신이 우리를 믿었으면 해요.\"",
+      "proposed": "\"여기에 온 슬리퍼가 당신이 처음은 아니에요. 좀 더 일찍 말했어야 했을 것 같지만.\" 리코의 목소리가 갑자기 가라앉고, 연구실 분위기도 단숨에 바뀝니다. \"그냥 내 생각엔...\" 그녀는 말을 멈추고, 어떻게 말해야 할지 굉장히 신중하게 고민합니다. \"당신이 우리를 믿어 주길 바랐어요.\"",
+      "alternatives": [
+        "\"여기에 온 슬리퍼가 당신이 처음은 아니에요. 좀 더 일찍 말했어야 했을지도 모르겠네요.\" 리코의 목소리가 갑자기 가라앉고, 연구실 분위기도 단숨에 바뀝니다. \"그냥 내 생각엔...\" 그녀는 말을 멈추고, 어떻게 말해야 할지 굉장히 신중하게 고민합니다. \"당신이 우리를 믿어 주길 바랐을 뿐이에요.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 `I just wanted you to trust us.`는 과거 시제이므로 `믿었으면 해요`보다 `믿어 주길 바랐어요`가 이전 침묵의 이유로서 문맥상 정확함. `earlier`도 `예전에`보다 `좀 더 일찍`이 자연스러움."
+    },
+    {
+      "uid": "story:root/2/RikoandtheSleeper/0/6",
+      "en": "\"Samples?\"",
+      "ko_orig": "\"샘플이라고요?\"",
+      "proposed": "\"시료라고요?\"",
+      "alternatives": [
+        "\"시료요?\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "직전 대사(`RikoandtheSleeper/0/2`)에서 `samples`를 `시료`로 번역했으므로 되묻는 대사도 `샘플`이 아닌 `시료`로 통일해야 함."
+    },
+    {
+      "uid": "story:root/2/RikoandtheSleeper/0/16/c-0/0",
+      "en": "\"You have to understand, I was curious, I didn't know what I was looking at. I just took a little of the damaged material, less than a thumbnail.\" She shifts her weight to her crutch. ",
+      "ko_orig": "\"이해해줬으면 해요. 난 호기심에 가득 차 있었고, 내가 누굴 상대하고 있는지도 몰랐거든요. 그냥 떨어져 나온 물질을 조금만 가져갔어요. 손톱보다 더 작을 만큼요.\" 그녀가 목발 쪽으로 무게중심을 옮깁니다. ",
+      "proposed": "\"이해해 줬으면 해요. 호기심에 가득 차 있었고, 뭘 보고 있는지도 몰랐거든요. 그냥 손상된 물질을 조금만 가져갔어요. 손톱보다 더 작을 만큼요.\" 그녀가 목발 쪽으로 무게중심을 옮깁니다. ",
+      "alternatives": [
+        "\"이해해 줬으면 해요. 난 호기심에 가득 차 있었고, 내가 뭘 보고 있는지도 몰랐거든요. 그냥 떨어져 나온 손상된 물질을 조금만 가져갔어요. 손톱보다 더 작을 만큼요.\" 그녀가 목발 쪽으로 무게중심을 옮깁니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "`what I was looking at`은 대상을 모르는 상황의 표현으로 `누굴 상대하고 있는지도`는 의역이 지나침. `damaged material`도 `손상된 물질`이 정확하며, `이해해줬으면` 띄어쓰기 교정."
+    },
+    {
+      "uid": "story:root/2/SleeperLeft/0/2",
+      "en": "She sits down heavily, the vial in her hand. \"When I saw you I wanted things to be different, I wanted to keep you here, rather than let you disappear into... wherever they ended up.\" She smiles to herself. \"Yes, I wanted to understand this place better, but I also wanted to help you.\"",
+      "ko_orig": "그녀가 털썩 앉습니다. 병을 여전히 든 채로요. \"당신을 봤을 때, 난 당신이 여기 있길 바랐어요. 그 슬리퍼가 어떤 끝을 맞이했든… 당신도 그렇게 훌쩍 사라지게 내버려두고 싶진 않았어요.\" 그녀가 가만히 웃습니다. \"난 그린웨이를 이해하고 싶었지만, 당신을 돕고 싶기도 했어요.\"",
+      "proposed": "그녀가 털썩 앉습니다. 병을 여전히 든 채로요. \"당신을 봤을 때, 난 당신이 여기 있길 바랐어요. 그 슬리퍼가 어떤 끝을 맞이했든... 당신도 그렇게 훌쩍 사라지게 내버려 두고 싶진 않았어요.\" 그녀가 가만히 웃습니다. \"난 그린웨이를 이해하고 싶었지만, 당신을 돕고 싶기도 했어요.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "비표준 유니코드 말줄임표 `…`를 폰트 호환성과 일관성을 위해 ASCII `...`로 교체하고, `내버려두고` 띄어쓰기를 `내버려 두고`로 교정."
+    },
+    {
+      "uid": "story:root/2/ClubhadStabExplain/0/4",
+      "en": "\"Just like that miraculous antidote that sprung from the mold, so too has this sprung from your presence here. The Greenway is speaking to you, it is welcoming you.\" She looks up. \"I know it sounds crazy, but I know it to be true. Here's the evidence.\"",
+      "ko_orig": "\"그 이끼에서 솟아났던 기적의 해독제처럼, 이 몽둥이버섯도 당신이 여기 있기 때문에 나타난 거예요. 그린웨이가 당신에게 말하고 있어요, 당신을 반기고 있고요.\" 그녀가 하늘을 올려다봅니다. \"미친 소리처럼 들린단 건 알지만, 이건 진실이에요. 여기에 그 증거가 있죠.\"",
+      "proposed": "\"그 곰팡이에서 솟아났던 기적의 해독제처럼, 이 몽둥이버섯도 당신이 여기 있기 때문에 나타난 거예요. 그린웨이가 당신에게 말하고 있어요, 당신을 반기고 있고요.\" 그녀가 고개를 듭니다. \"미친 소리처럼 들린단 건 알지만, 이건 진실이에요. 여기에 그 증거가 있죠.\"",
+      "alternatives": [
+        "\"그 곰팡이에서 솟아났던 기적의 해독제처럼, 이 몽둥이버섯도 당신이 여기 있기 때문에 나타난 거예요. 그린웨이가 당신에게 말하고 있어요, 당신을 반기고 있고요.\" 그녀가 위를 올려다봅니다. \"미친 소리처럼 들린단 건 알지만, 이건 진실이에요. 여기에 그 증거가 있죠.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "`mold`는 이끼(moss)가 아닌 `곰팡이`이며, 실내 연구실에서 `She looks up.`을 `하늘을 올려다봅니다`로 옮기는 것은 부적절함."
+    },
+    {
+      "uid": "story:root/2/ClubhadStabExplain/0/6",
+      "en": "\"And what I also know is it is no longer speaking to me. Even after decades here, I have never seen this kind of response. Not since the antidote so many cycles ago.\" She smiles, \"So I'm going to make you a deal.\"",
+      "ko_orig": "\"그리고 또, 그린웨이는 내게 더 이상 아무 말도 하지 않고요. 수십 년을 여기 있었지만, 난 당신이 겪은 것 같은 일은 겪지 못했어요. 한참 전의 그 해독제를 빼면요.\" 그녀가 미소를 보입니다. \"그래서, 당신에게 거래를 제안하고자 해요.\"",
+      "proposed": "\"그리고 또, 그린웨이는 내게 더 이상 아무 말도 하지 않고요. 수십 년을 여기 있었지만 이런 반응은 한 번도 본 적이 없어요. 한참 전의 그 해독제를 빼면요.\" 그녀가 미소를 보입니다. \"그래서 거래를 하나 제안하려고 해요.\"",
+      "alternatives": [
+        "\"그리고 또, 그린웨이는 내게 더 이상 아무 말도 하지 않고요. 수십 년을 여기 있었지만 이런 반응은 한 번도 본 적이 없어요. 한참 전의 그 해독제를 빼면요.\" 그녀가 미소를 보입니다. \"그래서 거래를 하나 제안할게요.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "`I have never seen this kind of response.`를 원문에 가깝게 다듬고, 번역투 표현인 `제안하고자 해요`를 자연스러운 구어체로 윤문."
+    },
+    {
+      "uid": "story:root/2/ClubhadStabExplain/0/8",
+      "en": "\"You bring me as many clubheads as you like, I'll extract the stabilizer and give it to you, freely. But you have to tell me what the Greenway says. You have to speak with it, to dig into it, to find what being is at the center of it. I've traveled as far as I can, I need you to do the rest. Can you do that?\"",
+      "ko_orig": "\"몽둥이버섯을 가져오면, 안정제를 만들어줄게요. 공짜로요. 하지만 그린웨이의 목소리를 내게 들려줘야 해요. 그린웨이와 대화하고, 파고 들어가서, 그 안에 대체 누가, 뭐가 있는지 내게 말해줘요. 난 최선을 다했고, 여기서부턴 당신의 영역인 것 같으니까요. 어때요?\"",
+      "proposed": "\"몽둥이버섯을 원하는 만큼 가져오면, 안정제를 추출해서 공짜로 줄게요. 하지만 그린웨이가 무슨 말을 하는지 내게 들려줘야 해요. 그린웨이와 대화하고, 파고들어가서, 그 중심에 어떤 존재가 있는지 찾아내 말해 줘요. 난 갈 수 있는 데까지 다 왔어요. 나머지는 당신이 해 줘야 해요. 해 줄 수 있나요?\"",
+      "alternatives": [
+        "\"몽둥이버섯을 가져오면, 안정제를 추출해서 공짜로 줄게요. 하지만 그린웨이가 무슨 말을 하는지 내게 들려줘야 해요. 그린웨이와 대화하고, 파고들어가서, 그 중심에 어떤 존재가 있는지 찾아내 말해 줘요. 난 할 수 있는 데까지 다 했어요. 나머지는 당신이 해 줘야 해요. 할 수 있나요?\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "`만들어줄게요`, `말해줘요`, `파고 들어가서` 띄어쓰기 교정 및 `I've traveled as far as I can, I need you to do the rest.`의 뉘앙스를 원문에 충실하게 보완."
+    },
+    {
+      "uid": "story:root/2/ClubhadStabExplain/0/22/c-1/0",
+      "en": "Riko waits for an answer, until she understands that one is not coming. \"I understand Sleeper. Go if you must. But please think of me if you find something, anything out there.\" She smiles weakly, \"You are welcome here any time.\"",
+      "ko_orig": "리코는 당신이 답하지 않을 거란 걸 느낄 때까지 기다립니다. \"이해해요, 슬리퍼. 꼭 그래야 한다면 떠나요. 하지만 뭔가 찾아낸다면, 어떤 것이라도 알아낸다면 내 생각을 해줘요.\" 그녀가 힘겹게 미소를 짓습니다. \"여긴 언제든 당신을 반길 거예요.\"",
+      "proposed": "리코는 당신이 답하지 않을 거란 걸 깨달을 때까지 기다립니다. \"이해해요, 슬리퍼. 꼭 그래야 한다면 떠나요. 하지만 뭔가 찾아낸다면, 어떤 것이라도 알아낸다면 내 생각을 해 줘요.\" 그녀가 힘겹게 미소를 짓습니다. \"여긴 언제든 당신을 반길 거예요.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "`understands`는 `느낄`보다 `깨달을`이 정확하며 `해줘요` 띄어쓰기를 `해 줘요`로 교정."
+    },
+    {
+      "uid": "story:root/2/LeavingRiko/0",
+      "en": "Riko falls silent. She looks smaller now, more fragile, and you realize how old she must be to have seen the collapse first hand.",
+      "ko_orig": "리코가 침묵에 빠집니다. 그녀는 더 작아보이고, 더 연약해보입니다. 문득 당신은 느낍니다. 붕괴가 있을 당시에 활동하고 있었다면, 그녀는 얼마나 나이를 먹은 걸까요.",
+      "proposed": "리코가 침묵에 빠집니다. 그녀는 더 작아 보이고, 더 연약해 보입니다. 문득 붕괴를 직접 목격했다면 그녀가 얼마나 나이가 많을지 실감하게 됩니다.",
+      "alternatives": [
+        "리코가 침묵에 빠집니다. 그녀는 더 작아 보이고, 더 연약해 보입니다. 붕괴를 직접 목격했을 정도라면 그녀가 얼마나 나이가 많을지 문득 실감하게 됩니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "`작아보이고`, `연약해보입니다` 띄어쓰기 교정 및 `seen the collapse first hand`의 의미를 `활동하고 있었다면` 대신 `직접 목격했다면`으로 정확하게 표현."
+    },
+    {
+      "uid": "story:root/2/RikoScene5/0/14",
+      "en": "It looks like a knotted twist of woody stems, a ring about the circumference of a human head, consisting of a single stalk at one side and a branched, woven network at the other.",
+      "ko_orig": "나무줄기를 꼬아 엮은 매듭인데요, 머리에 쓰는 링처럼 보입니다. 줄기에서 뻗어나간 곁가지들이 서로 엮이고 엮여 원을 그리며 한 바퀴를 돌아, 다시 원점에서 꼬여 있습니다.",
+      "proposed": "나무줄기를 꼬아 엮은 매듭 같은 모양으로, 사람 머리 둘레만 한 고리입니다. 한쪽은 단일 줄기이고 다른 한쪽은 가지를 치며 엮인 그물망을 이루고 있습니다.",
+      "alternatives": [
+        "나무줄기를 꼬아 엮은 매듭으로, 사람 머리 둘레만 한 고리 모양입니다. 한쪽은 단일 줄기이고, 다른 한쪽은 가지를 치며 엮인 그물망을 이루고 있습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "awkward"
+      ],
+      "reason": "2인칭 나레이션 중 갑자기 `~인데요` 구어체가 섞여 톤이 깨지므로 건조한 서술체로 통일하고 원문 묘사(`single stalk` / `branched, woven network`)를 정확히 살림."
+    },
+    {
+      "uid": "story:root/2/RikoExpressesSomething/0/0",
+      "en": "She places the object on the bench and shuffles to her analysis terminal, her face lit by its amber light in the dim corner of the lab.",
+      "ko_orig": "그녀가 왕관을 옆에 내려놓고 터미널 쪽으로 돌아 앉습니다. 화면에서 나오는 황색 빛으로 얼굴이 물듭니다.",
+      "proposed": "그녀가 왕관을 작업대에 내려놓고 어두운 연구실 구석의 분석 터미널 쪽으로 옮겨 갑니다. 화면에서 나오는 황색 빛으로 얼굴이 물듭니다.",
+      "alternatives": [
+        "그녀가 왕관을 작업대에 내려놓고 어두운 연구실 구석에 있는 분석 터미널로 몸을 끌어 이동합니다. 화면에서 나오는 황색 빛으로 얼굴이 물듭니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "`돌아 앉습니다` 띄어쓰기 교정 및 누락된 `bench`, `analysis terminal`, `dim corner of the lab` 묘사를 반영."
+    },
+    {
+      "uid": "story:root/2/RikoExpressesSomething/0/2",
+      "en": "\"Well it isn't exactly a plant anyway, not from what I can tell.\" She gives you a serious look. \"No leaves, no chloroplasts, just a series of filaments encased in cellulose walls.\"",
+      "ko_orig": "\"사실 엄밀히 말하면 식물이라고 보기도 어려워요. 제가 확인한 바로는요.\" 리코가 진지하게 바라봅니다. \"잎도 엽록체도 없고, 셀룰로스 벽에 싸인 실 모양의 섬유 조직뿐이에요.\"",
+      "proposed": "\"사실 엄밀히 말하면 식물이라고 보기도 어려워요. 제가 확인한 바로는요.\" 리코가 진지하게 바라봅니다. \"잎도 엽록체도 없고, 셀룰로스 벽에 싸인 필라멘트 다발뿐이에요.\"",
+      "alternatives": [
+        "\"사실 엄밀히 말하면 식물이라고 보기도 어려워요. 제가 확인한 바로는요.\" 리코가 진지하게 바라봅니다. \"잎도 엽록체도 없고, 셀룰로스 벽에 싸인 실 모양의 필라멘트뿐이에요.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "직후 선택지(`RikoExpressesSomething/0/6`)의 `\"필라멘트요?\"` 및 `MicroScoping/0/14/c-0/0`의 `필라멘트` 표기와 일치하도록 `실 모양의 섬유 조직` 대신 `필라멘트` 사용."
+    },
+    {
+      "uid": "story:root/2/RikoExpressesSomething/0/16/c-0/0",
+      "en": "\"See that's why I like you, Sleeper, you are so good at spotting the unusual details.\" She beckons you over, \"Look at this.\" ",
+      "ko_orig": "\"내가 이래서 당신이 좋아요. 이상한 점을 잘 찾더라니깐.\" 그녀가 당신에게 손짓합니다. \"이걸 한번 보세요.\" ",
+      "proposed": "\"내가 이래서 당신이 좋아요, 슬리퍼. 특이한 점을 참 잘 찾는다니까요.\" 그녀가 당신에게 손짓합니다. \"이걸 한번 보세요.\" ",
+      "alternatives": [
+        "\"내가 이래서 당신이 좋아요, 슬리퍼. 특이한 점을 잘 찾는다니까요.\" 그녀가 당신에게 손짓합니다. \"이걸 한번 보세요.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "typo"
+      ],
+      "reason": "리코의 존댓말(해요체) 어투 중 갑자기 `찾더라니깐` 반말·비표준 어미가 혼입되었으므로 `찾는다니까요`로 교정하고 누락된 호칭 `슬리퍼`를 복원."
+    },
+    {
+      "uid": "story:root/2/MicroScoping/0/10",
+      "en": "\"Metal?\"",
+      "ko_orig": "\"쇠?\"",
+      "proposed": "\"금속인가요?\"",
+      "alternatives": [
+        "\"금속이요?\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency",
+        "terminology"
+      ],
+      "reason": "`metal`은 철(`쇠`)에 한정되지 않는 `금속`이며, 직전 선택지(`\"와이어인가요?\"`)와 같은 해요체로 어투를 통일해야 함."
+    },
+    {
+      "uid": "story:root/2/MicroScoping/0/14/c-1/0",
+      "en": "\"In part, yes. They seem to contain metal, perhaps absorbed from the station itself.\" ",
+      "ko_orig": "\"부분적으로는, 맞아요. 철도 포함되어 있는 것 같거든요. 정거장에서 직접 흡수한 게 아닐까 싶네요.\" ",
+      "proposed": "\"부분적으로는 맞아요. 금속도 포함되어 있는 것 같거든요. 정거장에서 직접 흡수한 게 아닐까 싶네요.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "`metal`을 `철`이 아닌 `금속`으로 교정해 직전 선택지(`MicroScoping/0/10`)와 용어를 통일함."
+    }
+  ]
+}

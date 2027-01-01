@@ -1,0 +1,200 @@
+{
+  "batch_id": "story-046",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:16:30Z",
+  "items": [
+    {
+      "uid": "story:root/2/TalaOneMind/0/6",
+      "en": "She smiles. \"I haven't even tried it yet.\" You can see she is nervous.",
+      "ko_orig": "그녀가 미소짓습니다. \"나도 아직 안 마셔봤어.\" 불안해하고 있군요.",
+      "proposed": "그녀가 미소 짓습니다. \"나도 아직 안 마셔봤어.\" 불안해하고 있군요.",
+      "alternatives": [
+        "\"그녀가 미소를 짓습니다. \\\"나도 아직 안 마셔봤어.\\\" 불안해하고 있군요.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'미소짓습니다'는 '미소 짓습니다'로 띄어 써야 합니다."
+    },
+    {
+      "uid": "story:root/2/TalaOneMind/0/28",
+      "en": "\"Not bad actually.\"",
+      "ko_orig": "\"생각보다 나쁘진 않군.\"",
+      "proposed": "\"생각보다 나쁘진 않네.\"",
+      "alternatives": [
+        "\"생각보다 괜찮은데.\"",
+        "\"생각보다 나쁘지 않은데.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "이 씬의 주인공 대사가 전반적으로 부드러운 반말('~데', '~야', '~네')로 통일되어 있어 '~군' 어미를 맞추는 편이 자연스럽습니다."
+    },
+    {
+      "uid": "story:root/2/TalaDoubts/0/0",
+      "en": "\"Maybe this was a bad idea.\" She stands up. \"I don't know what I was thinking... I don't know anything about distilling.\"",
+      "ko_orig": "\"별로 좋은 생각은 아니었나봐.\" 그녀가 일어섭니다. \"내가 뭔 생각으로 이랬을까… 증류라곤 쥐뿔도 모르면서.\"",
+      "proposed": "\"별로 좋은 생각은 아니었나 봐.\" 그녀가 일어섭니다. \"내가 뭔 생각으로 이랬을까… 증류라곤 쥐뿔도 모르면서.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'아니었나봐'는 '아니었나 봐'로 띄어 써야 합니다."
+    },
+    {
+      "uid": "story:root/2/TalaSaving/0/0",
+      "en": "She sits back down. \"Sorry, I'm not trying to...\" She pauses, unsure what to say. \"This place means a lot to me. That's all.\"",
+      "ko_orig": "그녀가 다시 앉습니다. \"미안, 분위기 조지려던 건 아니고...\" 그녀가 뭐라 말할지 잠시 고민합니다. \"여긴 나한테 의미가 큰 곳이야. 그냥 그게 다야.\"",
+      "proposed": "그녀가 다시 앉습니다. \"미안, 분위기 망치려던 건 아니고...\" 그녀가 뭐라 말할지 잠시 고민합니다. \"여긴 나한테 의미가 큰 곳이야. 그냥 그게 다야.\"",
+      "alternatives": [
+        "\"그녀가 다시 앉습니다. \\\"미안, 괜히 이러려던 건 아니고...\\\" 그녀가 뭐라 말할지 잠시 고민합니다. \\\"여긴 나한테 의미가 큰 곳이야. 그냥 그게 다야.\\\"\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style"
+      ],
+      "reason": "원문은 \"I'm not trying to...\"로, 씬의 차분하고 솔직한 분위기에 비해 '조지려던'은 과도한 비속어입니다."
+    },
+    {
+      "uid": "story:root/2/DilutedTest/0/18/c-0/0",
+      "en": "Tala grins with her whole face, and that makes you smile too.",
+      "ko_orig": "탈라가 활짝 웃는 걸 보고 당신도 미소짓습니다.",
+      "proposed": "탈라가 활짝 웃는 걸 보고 당신도 미소 짓습니다.",
+      "alternatives": [
+        "\"탈라가 활짝 웃는 걸 보고 당신도 미소를 짓습니다.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'미소짓습니다'는 '미소 짓습니다'로 띄어 써야 합니다."
+    },
+    {
+      "uid": "story:root/2/DilutedTest/0/18/c-1/0",
+      "en": "She nods, and takes another sip. \"Damn good.\"",
+      "ko_orig": "그녀가 고개를 끄덕이고 한 모금을 더 마십니다. \"존나 맛있네.\"",
+      "proposed": "그녀가 고개를 끄덕이고 한 모금을 더 마십니다. \"진짜 맛있네.\"",
+      "alternatives": [
+        "\"그녀가 고개를 끄덕이고 한 모금을 더 마십니다. \\\"기막히게 맛있네.\\\"\"",
+        "\"그녀가 고개를 끄덕이고 한 모금을 더 마십니다. \\\"정말 맛있네.\\\"\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style"
+      ],
+      "reason": "원문 \"Damn good.\"에 비해 '존나'는 지나치게 거친 표현입니다."
+    },
+    {
+      "uid": "story:root/2/TalaOpensUp/0/0",
+      "en": "Tala looks up, at nothing in particular. \"My father opened this place you know,\" she says out of nowhere, a thought suddenly becoming words. \"It was his attempt at making a life for us, for my family, when we got to the Eye.\"",
+      "ko_orig": "탈라가 고개를 들어 허공을 바라봅니다. \"알지 모르겠지만, 여길 연 건 우리 아버지였어.\" 딱히 당신에게 말한다기보단, 머릿속의 생각을 그냥 입 밖으로 옮기는 듯합니다. \"제대로 된 삶을 꾸리기 위해 말이야. 우리 가족이 처음 눈에 도착했을 때였지.\"",
+      "proposed": "탈라가 고개를 들어 허공을 바라봅니다. \"알고 있을지 모르겠지만, 여길 연 건 우리 아버지였어.\" 딱히 당신에게 말한다기보단, 머릿속의 생각을 그냥 입 밖으로 옮기는 듯합니다. \"제대로 된 삶을 꾸리기 위해 말이야. 우리 가족이 처음 엘린의 눈에 도착했을 때였지.\"",
+      "alternatives": [
+        "\"탈라가 고개를 들어 허공을 바라봅니다. \\\"알는지 모르겠지만, 여길 연 건 우리 아버지였어.\\\" 딱히 당신에게 말한다기보단, 머릿속의 생각을 그냥 입 밖으로 옮기는 듯합니다. \\\"제대로 된 삶을 꾸리기 위해 말이야. 우리 가족이 처음 엘린의 눈에 도착했을 때였지.\\\"\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "awkward"
+      ],
+      "reason": "확정 용어집에 따라 단독 'the Eye'는 '엘린의 눈'으로 통일해야 하며, '알지 모르겠지만'도 어색해 '알고 있을지 모르겠지만'으로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/TalaOpensUp/0/14/c-1/0",
+      "en": "\"From Cinza, yeah, it's one of Ember's lesser moons.\" She takes a drink. \"I don't remember much, I was only tiny when we came.\"",
+      "ko_orig": "\"맞아, 신자에서 왔었지. 앰버의 비교적 작은 위성 중 하나야.\" 그녀가 술을 홀짝입니다. \"기억나는 건 그리 많지 않아. 난 기껏 해야 꼬맹이였거든.\"",
+      "proposed": "\"맞아, 신자에서 왔었지. 엠버의 비교적 작은 위성 중 하나야.\" 그녀가 술을 홀짝입니다. \"기억나는 건 그리 많지 않아. 난 기껏해야 꼬맹이였거든.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "typo"
+      ],
+      "reason": "확정 용어집 표기('엠버의 걸음/불꽃/노래')에 맞춰 '앰버'를 '엠버'로 통일하고, '기껏 해야'는 '기껏해야'로 붙여 써야 합니다."
+    },
+    {
+      "uid": "story:root/2/ImSorry/0/12/c-1/0",
+      "en": "\"Dead?\" She puts her glass down. \"My parents, yeah, but my brother is somewhere in the Starward Belt. Ran off with a salvage crew.\"",
+      "ko_orig": "\"죽은 거냐고?\" 그녀가 잔을 내려놓습니다. \"음, 부모님은 그렇지. 남동생은 스타워드 벨트 어딘가에서 인양꾼으로 일하고 있어.\"",
+      "proposed": "\"죽은 거냐고?\" 그녀가 잔을 내려놓습니다. \"음, 부모님은 그렇지. 하지만 남동생은 스타워드 벨트 어딘가에 있어. 인양 선원들과 함께 떠났거든.\"",
+      "alternatives": [
+        "\"죽은 거냐고?\" 그녀가 잔을 내려놓습니다. \"음, 부모님은 그렇지. 남동생은 스타워드 벨트 어딘가에 있어. 인양 선원들과 함께 도망쳤거든.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "원문 \"Ran off with a salvage crew.\"가 의역·축약되었으며, 바로 앞 선택지(c-0/0)의 동일 문장 번역과 일관성을 맞추는 편이 좋습니다."
+    },
+    {
+      "uid": "story:root/2/MoreStory/0/2",
+      "en": "\"And these past few cycles, when I've been in here, I've been thinking that I should rename the place.\" She looks at you. \"The Bantayan. What do you think?\"",
+      "ko_orig": "\"그리고 몇 사이클동안 여기 앉아서 생각해 봤는데, 이름을 바꿀까봐.\" 그녀가 당신을 바라봅니다. \"반타얀으로. 어때?\"",
+      "proposed": "\"그리고 몇 사이클 동안 여기 앉아서 생각해 봤는데, 이름을 바꿀까 봐.\" 그녀가 당신을 바라봅니다. \"반타얀으로. 어때?\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'사이클동안'과 '바꿀까봐'는 각각 '사이클 동안', '바꿀까 봐'로 띄어 써야 합니다."
+    },
+    {
+      "uid": "story:root/2/MoreStory/0/16/c-0/0",
+      "en": "She looks away. \"Me too.\" ",
+      "ko_orig": "그녀가 끄덕입니다. \"나도.\" ",
+      "proposed": "그녀가 시선을 돌립니다. \"나도.\" ",
+      "alternatives": [
+        "그녀가 눈을 피합니다. \"나도.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 \"She looks away.\"는 고개를 끄덕이는 동작이 아니라 시선을 돌리는(눈을 피하는) 동작이므로 오역입니다. 후행 공백은 유지했습니다."
+    },
+    {
+      "uid": "story:root/2/TalaOut/0/0",
+      "en": "Tala picks up her glass. \"That settles it then. To the Bantayan!\" You both clink your glasses and drink up.",
+      "ko_orig": "탈라가 잔을 집습니다. \"그럼 결정. 반타얀으로!\" 당신들은 잔을 부딪치고 쭉 들이킵니다.",
+      "proposed": "탈라가 잔을 집습니다. \"그럼 결정. 반타얀을 위하여!\" 당신들은 잔을 부딪치고 쭉 들이킵니다.",
+      "alternatives": [
+        "탈라가 잔을 집습니다. \"그럼 결정. 반타얀을 위해!\" 당신들은 잔을 부딪치고 쭉 들이킵니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "\"To the Bantayan!\"은 잔을 들어 건배하는 대사이므로 '반타얀으로!'보다 '반타얀을 위하여!'가 자연스럽습니다."
+    },
+    {
+      "uid": "story:root/2/TalaOut/0/2",
+      "en": "Tala hisses through her teeth. \"Still harsh.\" She laughs, then suddenly grabs your shoulder. \"Oh, Sleeper! I totally forgot\" She stumbles to her feet.",
+      "ko_orig": "탈라가 입김을 후 내뿜습니다. \"아직도 좀 거치네.\" 웃음을 터뜨리다가, 갑자기 그녀가 당신의 어깨를 붙잡습니다. \"이런, 슬리퍼! 완전히 까먹고 있었어!\" 그녀가 비틀거리면서 일어납니다.",
+      "proposed": "탈라가 이 사이로 씩 숨을 내뱉습니다. \"아직도 좀 거치네.\" 웃음을 터뜨리다가, 갑자기 그녀가 당신의 어깨를 붙잡습니다. \"이런, 슬리퍼! 완전히 까먹고 있었어!\" 그녀가 비틀거리면서 일어납니다.",
+      "alternatives": [
+        "탈라가 치아 사이로 숨을 들이킵니다. \"아직도 좀 거치네.\" 웃음을 터뜨리다가, 갑자기 그녀가 당신의 어깨를 붙잡습니다. \"이런, 슬리퍼! 완전히 까먹고 있었어!\" 그녀가 비틀거리면서 일어납니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "\"hisses through her teeth\"는 독한 술을 마신 뒤 이 사이로 소리를 내며 숨을 뱉거나 들이키는 묘사로, '입김을 후 내뿜습니다'와 어감이 다릅니다."
+    },
+    {
+      "uid": "story:root/2/TalaOut/0/8",
+      "en": "She doesn't give you time to respond. \"You can come make stuff here anytime, as long as you promise not to raid the mushroom farm, I need those for the girolle. I was thinking too that if things pick up we can start serving proper food at the Overloo… I mean the Bantayan.\" She laughs. \"Do you like it?\"",
+      "ko_orig": "탈라는 대답할 틈도 주지 않습니다. \"앞으로 여기서 언제든 요리해도 돼. 다만 버섯 농장만은 털지 않겠다고 약속해. 술을 만들 때 필요하거든. 장사가 잘되면 오버룩에서... 아니, 반타얀에서 제대로 된 음식도 팔 수 있겠지.\" 탈라가 웃습니다. \"마음에 들어?\"",
+      "proposed": "탈라는 대답할 틈도 주지 않습니다. \"앞으로 여기서 언제든 요리해도 돼. 다만 버섯 농장만은 털지 않겠다고 약속해. 꾀꼬리버섯주를 만들 때 필요하거든. 장사가 잘되면 오버룩에서... 아니, 반타얀에서 제대로 된 음식도 팔 수 있겠지.\" 탈라가 웃습니다. \"마음에 들어?\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집('girolle' 술 = '꾀꼬리버섯주')의 일관성을 반영해 '술'을 '꾀꼬리버섯주'로 구체화했습니다."
+    }
+  ]
+}

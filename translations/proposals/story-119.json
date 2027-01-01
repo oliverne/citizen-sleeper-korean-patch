@@ -1,0 +1,197 @@
+{
+  "batch_id": "story-119",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:20:32Z",
+  "items": [
+    {
+      "uid": "story:root/2/SolTired/0/0",
+      "en": "Sol waves away the thought. \"Don't listen to me.\" He gives you a sideways glance. \"Just a tired old man.\" He stretches. \"I have something to ask though.\"",
+      "ko_orig": "솔이 고개를 털어 자기 생각을 떨쳐냅니다. \"너무 귀 기울여 듣지 말게.\" 그가 당신을 흘긋 바라봅니다. \"지친 늙은이의 푸념일 뿐이니.\" 그가 허리를 쭉 폅니다. \"그치만 부탁하고 싶은 게 조금 있어.\"",
+      "proposed": "솔이 고개를 털어 자기 생각을 떨쳐냅니다. \"너무 귀 기울여 듣지 말게.\" 그가 당신을 흘긋 바라봅니다. \"지친 늙은이의 푸념일 뿐이니.\" 그가 허리를 쭉 폅니다. \"하지만 부탁할 게 좀 있네.\"",
+      "alternatives": [
+        "솔이 고개를 털어 자기 생각을 떨쳐냅니다. \"너무 귀 기울여 듣지 말게.\" 그가 당신을 흘긋 바라봅니다. \"지친 늙은이의 푸념일 뿐이니.\" 그가 허리를 쭉 폅니다. \"하지만 부탁하고 싶은 게 하나 있네.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "style"
+      ],
+      "reason": "솔의 말투가 앞 문장(하게체: '말게', '뿐이니')과 달리 마지막 문장만 반말('있어')로 흔들리며, '그치만'이 캐릭터 어투와 어울리지 않아 일관된 하게체로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/OtherShips/0/0",
+      "en": "\"With all these evacuees, well we need a change in plan.\" He shrugs. \"Pilgrim Seed can't do it alone, we need the others to help out.\"",
+      "ko_orig": "\"피난민들이 너무 많이 몰려서 계획을 변경할 필요가 생겼네.\" 그가 어깨를 으쓱입니다. \"필그림 시드로는 부족할 것이야. 다른 우주선들의 도움이 필요하네.\"",
+      "proposed": "\"피난민들이 너무 많이 몰려서 계획을 변경할 필요가 생겼네.\" 그가 어깨를 으쓱입니다. \"필그림 시드 혼자서는 부족할 걸세. 다른 우주선들의 도움이 필요하네.\"",
+      "alternatives": [
+        "\"피난민들이 너무 많이 몰려서 계획을 변경할 필요가 생겼네.\" 그가 어깨를 으쓱입니다. \"필그림 시드 혼자서는 부족해. 다른 우주선들의 도움이 필요하네.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "awkward"
+      ],
+      "reason": "솔의 하게체('생겼네', '필요하네')에 맞춰 어색한 문어투 '부족할 것이야.'를 '혼자서는 부족할 걸세.'로 자연스럽게 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/OtherShips/0/2",
+      "en": "\"We can carry them, house them, but that's all. Now, you settled down the folks from Ember's Step and they sent us supplies grown in those dusthouses of theirs. If we could get more...\" He nods to himself.",
+      "ko_orig": "\"사람들을 태우고 머물 곳을 마련할 수는 있어. 하지만 그게 전부야. 자네가 엠버의 걸음 사람들을 안정시킨 뒤 사막실에서 길러 낸 식량을 보내 줬지. 더 많이 확보할 수 있다면...\" 솔이 혼자 고개를 끄덕입니다.",
+      "proposed": "\"사람들을 태우고 머물 곳을 마련할 수는 있네. 하지만 그게 전부지. 자네가 엠버의 걸음 사람들을 안정시킨 뒤 사막실에서 길러 낸 식량을 보내 줬지. 더 많이 확보할 수 있다면...\" 솔이 혼자 고개를 끄덕입니다.",
+      "alternatives": [
+        "\"사람들을 태우고 머물 곳을 마련할 수는 있지. 하지만 그게 전부야. 자네가 엠버의 걸음 사람들을 안정시킨 뒤 사막실에서 길러 낸 식량을 보내 줬지. 더 많이 확보할 수 있다면...\" 솔이 혼자 고개를 끄덕입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "대사 초반의 반말('있어', '전부야')을 뒷문장('보내 줬지')과 솔의 기본 어투(하게체)에 맞게 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/OtherShips/0/4",
+      "en": "\"And then the Song crews.\" He rubs his chin. \"What we need from them is scouting and security. We don't need that docking access of theirs, but with some careful scavenging they could be our fleet.\"",
+      "ko_orig": "\"그리고 노래의 선원들에게는 정찰과 경비를 맡기면 되겠군.\" 솔이 턱을 문지릅니다. \"그들이 쓰는 접안 시설까지 필요한 건 아니야. 하지만 조금만 신중하게 함선을 확보하면 우리 선단의 전력이 되어 줄 수 있겠지.\"",
+      "proposed": "\"그리고 엠버의 노래 선원들에게는 정찰과 경비를 맡기면 되겠군.\" 솔이 턱을 문지릅니다. \"그들이 쓰는 접안 시설까지 필요한 건 아니야. 하지만 조금만 신중하게 함선을 확보하면 우리 선단의 전력이 되어 줄 수 있겠지.\"",
+      "alternatives": [
+        "\"그리고 엠버의 노래 선원들에게는 정찰과 경비를 맡기면 되겠군.\" 솔이 턱을 문지릅니다. \"그들이 쓰는 접안 시설까지 필요한 건 아니네. 하지만 조금만 신중하게 함선을 수습하면 우리 선단의 전력이 되어 줄 수 있겠지.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 단독 표기된 'Song(노래)'을 '엠버의 노래'로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/SolOutOut/0/0",
+      "en": "He climbs off the crate, his suit hissing as he does. \"Think of it this way, either way you won't have to deal with me much longer.\" He smiles his uneven smile. \"Unless of course you were planning to come along for the trip.\"",
+      "ko_orig": "그가 상자에서 내려오자, 슈트가 공기를 내뿜습니다. \"그런 식으로 생각하게, 이게 마지막 일이고 더 이상 내 부탁에 시달릴 일도 없을 테라고.\" 그가 살짝 미소를 보입니다. \"자네가 우리랑 함께 갈 생각이라면 아마 다르겠지만.\"",
+      "proposed": "그가 상자에서 내려오자, 슈트가 공기를 내뿜습니다. \"이렇게 생각하게. 어느 쪽이든 나를 상대할 날도 얼마 남지 않았네.\" 그가 비뚜름한 미소를 보입니다. \"물론 자네가 우리랑 함께 갈 생각이라면 얘기가 다르겠지만.\"",
+      "alternatives": [
+        "그가 상자에서 내려오자, 슈트가 공기를 내뿜습니다. \"이렇게 생각하게. 어느 쪽이든 내 부탁에 더 시달릴 일은 없을 걸세.\" 그가 비뚜름한 미소를 보입니다. \"물론 자네가 우리랑 함께 갈 생각이라면 얘기가 다르겠지만.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "기존 번역의 '없을 테라고'는 비문이며, 원문의 'either way you won't have to deal with me much longer'를 부정확하게 의역한 부분을 정확하고 자연스럽게 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/SolOutOut/0/20/c-1/0",
+      "en": "Sol nods. \"Lots to think about.\" He winks. \"Just don't let it get in your way.\"",
+      "ko_orig": "솔이 끄덕입니다. \"생각할 게 많겠지.\" 그가 윙크합니다. \"너무 흠뻑 빠지지만 말게.\"",
+      "proposed": "솔이 끄덕입니다. \"생각할 게 많겠지.\" 그가 윙크합니다. \"그 때문에 발목 잡히지만 말게.\"",
+      "alternatives": [
+        "솔이 끄덕입니다. \"생각할 게 많겠지.\" 그가 윙크합니다. \"그 일 때문에 방해받지만 말게.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'Just don't let it get in your way.'는 방해받거나 발목 잡히지 말라는 뜻인데 기존 번역('너무 흠뻑 빠지지만 말게')은 의미가 다른 오역이므로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/SolPurgeScene2/4",
+      "en": "They just keep coming. Perhaps the flux event scared enough people that they really believe the Eye will collapse. Perhaps they are sick of Havenage, of the council's infighting and the hardliners. Or perhaps they just want to take a chance at some new future, a place that is anywhere but here. ",
+      "ko_orig": "사람들은 끊임없이 몰려옵니다. 흐름이 사람들을 충분히 겁먹게 해서 정말 엘린의 눈이 무너질 거라고 믿게 된 것일까요? 해븐에이지와 의원들의 내분, 강경파에 진저리가 난 것일까요? 아니면 그냥 이곳이 아닌 다른 어딘가에서 새로운 미래를 시도하고 싶어서일까요? ",
+      "proposed": "사람들은 끊임없이 몰려옵니다. 흐름이 사람들을 워낙 겁먹게 해서 정말 엘린의 눈이 무너질 거라고 믿게 된 것일까요? 해븐에이지와 의원들의 내분, 강경파에 진저리가 난 것일까요? 아니면 그냥 이곳이 아닌 다른 어딘가에서 새로운 미래를 시도하고 싶어서일까요? ",
+      "alternatives": [
+        "사람들은 끊임없이 몰려옵니다. 흐름 사태에 겁을 먹은 사람들이 정말 엘린의 눈이 무너질 거라고 믿게 된 걸까요? 해븐에이지와 의원들의 내분, 강경파에 진저리가 난 것일까요? 아니면 그냥 이곳이 아닌 다른 어딘가에서 새로운 미래를 시도하고 싶어서일까요? "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'충분히 겁먹게 해서'의 직역투를 자연스러운 한국어 표현으로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/SolPurgeScene2/10",
+      "en": "You've been helping people, lifting bags, bringing in supplies, directing them to the berths you helped build. Some of them recoil from your touch, still unfamiliar with sleepers, others treat you with pity. Some with hate, snatching back their bags and storming off. ",
+      "ko_orig": "당신은 사람들을 계속 돕습니다. 가방을 들어주고, 보급품을 들여주고, 당신이 지은 선실으로 사람들을 안내합니다. 사람들은 여전히 슬리퍼를 어색해합니다. 누군가는 동정 어린 시선으로 바라봅니다. 또 누군가는 짙은 혐오를 드러내며 가방을 들어주려는 손길을 거칠게 뿌리칩니다. ",
+      "proposed": "당신은 사람들을 계속 돕습니다. 가방을 들어주고, 보급품을 들여주고, 당신이 지은 선실로 사람들을 안내합니다. 어떤 이들은 여전히 슬리퍼가 낯설어 당신의 손길에 움찔합니다. 누군가는 동정 어린 시선으로 바라봅니다. 또 누군가는 짙은 혐오를 드러내며 가방을 낚아채 떠나버립니다. ",
+      "alternatives": [
+        "당신은 사람들을 계속 돕습니다. 가방을 들어주고, 보급품을 옮겨주고, 당신이 함께 지은 선실로 안내합니다. 어떤 이들은 여전히 슬리퍼가 낯설어 당신의 손길에 움찔합니다. 누군가는 동정 어린 시선으로 바라봅니다. 또 누군가는 짙은 혐오를 드러내며 가방을 낚아채듯 되찾아 홱 떠나버립니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "조사 오류('선실으로' -> '선실로')를 수정하고, 누락된 원문 묘사('recoil from your touch', 'snatching back their bags and storming off')를 반영했습니다."
+    },
+    {
+      "uid": "story:root/2/LemMinaPurge/0/3",
+      "en": "Lem is lugging a set of heavy bags, weighed down by them, while Mina trails alongside, looking bored. They walk beside an older lady, and as she climbs out of the main bay they embrace. ",
+      "ko_orig": "렘은 무거운 가방 여러 개를 짊어진 채 허리를 푹 숙이고 있습니다. 부루퉁한 표정을 한 미나도 옆에 있습니다. 렘은 걷다가 메인 도크 입구에 서서 멈춰서서, 함꼐 걷고 있던 나이가 지긋한 할머니를 끌어안습니다. ",
+      "proposed": "렘은 무거운 가방 여러 개를 짊어진 채 허리를 푹 숙이고 있습니다. 지루한 표정의 미나가 그 뒤를 따릅니다. 그들은 나이가 지긋한 여인과 함께 걷다가, 그녀가 메인 도크 입구를 나갈 때 서로를 끌어안습니다. ",
+      "alternatives": [
+        "렘은 무거운 가방 여러 개를 짊어진 채 어깨가 축 처져 있습니다. 지루해 보이는 미나가 옆을 따라갑니다. 그들은 나이가 지긋한 여인과 함께 걷다가, 그녀가 메인 도크에서 빠져나갈 때 서로를 끌어안습니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "오탈자('함꼐' -> '함께')와 중복 표현('서서 멈춰서서')을 교정하고, 원문의 'looking bored' 및 동선 묘사에 맞게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/EstherYay/0/15/c-1/0",
+      "en": "Lem tenses a little. \"A lot of folks are. Strange times.\" ",
+      "ko_orig": "렘이 한숨을 쉽니다. \"모두들 그러네. 참 이상한 시대야.\" ",
+      "proposed": "렘이 살짝 긴장합니다. \"다들 그렇지. 참 이상한 시대야.\" ",
+      "alternatives": [
+        "렘이 살짝 긴장합니다. \"많은 사람들이 그러네. 참 이상한 시대야.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'Lem tenses a little.'을 '한숨을 쉽니다'로 오역한 부분과 'A lot of folks are.'('모두들 그러네')의 과장 번역을 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/LemNaive/0/0",
+      "en": "He shifts his weight. \"What do you think to it Sleeper? Is the flux going to take this place down? There's all kinds of crazy rumors flying around.\" He glances around. \"Some folks even said they are starting up the old KAN channel. But that's crazy right?\" ",
+      "ko_orig": "렘이 중심을 다른 발로 옮깁니다. \"어떻게 생각해, 슬리퍼? 흐름가 이곳을 무너뜨릴까? 온갖 말도 안 되는 소문이 돌더라고.\" 그가 주위를 둘러봅니다. \"옛날 KAN 채널을 다시 가동한다는 사람까지 있어. 그건 터무니없는 소리겠지?\" ",
+      "proposed": "렘이 중심을 다른 발로 옮깁니다. \"어떻게 생각해, 슬리퍼? 흐름이 이곳을 무너뜨릴까? 온갖 말도 안 되는 소문이 돌더라고.\" 그가 주위를 둘러봅니다. \"옛날 KAN 채널을 다시 가동한다는 사람까지 있어. 그건 터무니없는 소리겠지?\" ",
+      "alternatives": [
+        "렘이 중심을 다른 발로 옮깁니다. \"어떻게 생각해, 슬리퍼? 흐름이 이곳을 무너뜨릴까? 온갖 말도 안 되는 소문이 돌더라고.\" 그가 주위를 둘러봅니다. \"옛날 KAN 채널을 다시 가동한다는 말까지 있어. 그건 터무니없는 소리겠지?\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "받침 있는 명사 뒤의 조사 오류('흐름가' -> '흐름이')를 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/LemNaive/0/17",
+      "en": "\"It's true. The Eye's at risk.\"",
+      "ko_orig": "\"진짜야. 여긴 위험해.\"",
+      "proposed": "\"진짜야. 엘린의 눈이 위험해.\"",
+      "alternatives": [
+        "\"진짜야. 엘린의 눈이 위험하다고.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "mistranslation"
+      ],
+      "reason": "원문의 'The Eye'가 '여긴'으로 뭉뚱그려져 있어 확정 용어집 기준('엘린의 눈')에 맞게 복원했습니다."
+    },
+    {
+      "uid": "story:root/2/LemInnocent/0",
+      "en": "He gives you a sideways look, and you get the feeling he doesn't quite believe you. You remember that Lem used to be a corporate military contractor. You imagine he knows more about this system's history than he is letting on. ",
+      "ko_orig": "렘이 당신을 곁눈질로 슬쩍 바라봅니다. 당신의 말을 완전히 믿지 않는 느낌이네요. 렘이 예전에는 기업의 군인으로 일했었다는 걸 떠올립니다. 아무래도 렘은 자기가 드러내는 것보다 시스템의 역사들에 대해 훨씬 잘 알고 있을지도 모를 일이죠. ",
+      "proposed": "렘이 당신을 곁눈질로 슬쩍 바라봅니다. 당신의 말을 완전히 믿지 않는 눈치입니다. 렘이 예전에 기업의 군사 계약 직원으로 일했다는 사실이 떠오릅니다. 아무래도 그는 내색하는 것보다 이 항성계의 역사에 대해 훨씬 더 많이 알고 있을 것입니다. ",
+      "alternatives": [
+        "렘이 당신을 곁눈질로 슬쩍 바라봅니다. 당신의 말을 완전히 믿지 않는 눈치입니다. 당신은 렘이 예전에 기업의 군사 계약 직원으로 일했다는 사실을 떠올립니다. 아마 그는 내색하는 것보다 이 항성계의 역사에 대해 훨씬 잘 알고 있을 것입니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "나레이션의 일관된 합쇼체 톤을 해치는 구어체 어미('느낌이네요', '일이죠')와 번역투('시스템의 역사들에 대해', '일했었다는')를 자연스럽게 윤문했습니다."
+    }
+  ]
+}

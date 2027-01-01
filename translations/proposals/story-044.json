@@ -1,0 +1,149 @@
+{
+  "batch_id": "story-044",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:16:29Z",
+  "items": [
+    {
+      "uid": "story:root/2/TalaFirstChat/0/0",
+      "en": "Tala smiles to herself, \"So, you been on the Eye long?\"",
+      "ko_orig": "탈라가 가만히 미소를 짓습니다. \"그래서, 눈에는 얼마나 있었는데?\"",
+      "proposed": "탈라가 가만히 미소를 짓습니다. \"그래서, 엘린의 눈에는 얼마나 있었는데?\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "단독 `the Eye`도 확정 용어집 기준에 따라 `엘린의 눈`으로 통일해야 합니다."
+    },
+    {
+      "uid": "story:root/2/TalaFirstChat/0/10",
+      "en": "\"Long enough.\"",
+      "ko_orig": "\"충분히 길게.\"",
+      "proposed": "\"충분히 오래.\"",
+      "alternatives": [
+        "\"꽤 오래됐어.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "\"얼마나 있었는데?\"라는 질문에 \"충분히 길게.\"는 직역투라 시간 부사 `오래`가 자연스럽습니다."
+    },
+    {
+      "uid": "story:root/2/TalaFirstChat2/0/0",
+      "en": "A splinter clinks into the tin. \"Not everyone is like that idiot. We don't all hate you.\" She glances around, \"Some of the regulars, maybe they fear you, maybe they're just curious. I don't know. But I do know that The Overlook is a safe place.\"",
+      "ko_orig": "파편이 통에 톡, 하고 떨어집니다. \"전부 다 아까같은 그 머저리 같진 않아. 우린 널 싫어하지 않아.\" 그녀가 주위를 둘러봅니다. \"몇몇 단골들은, 널 무서워하거나, 몇몇은 호기심을 가지겠지. 그건 잘 모르겠지만, 내가 아는 건 오버룩은 안전한 장소라는 거야.\"",
+      "proposed": "파편이 통에 톡, 하고 떨어집니다. \"전부 다 아까 같은 머저리는 아니야. 우린 널 싫어하지 않아.\" 그녀가 주위를 둘러봅니다. \"몇몇 단골들은 널 무서워할 수도, 그냥 호기심을 가질 수도 있겠지. 그건 잘 모르겠지만, 내가 아는 건 오버룩은 안전한 장소라는 거야.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "`아까같은` 띄어쓰기 오류를 고치고, `같은/같진` 및 `몇몇`의 불필요한 반복을 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/TalaFirstChat2/0/8",
+      "en": "She places her tweezers in the tin with a clink. \"That's you Sleeper. Here,\" she slides the glass of girolle to you, \"this'll help.\"",
+      "ko_orig": "그녀가 핀셋을 톡 소리와 함께 통 안에 담습니다. \"여기, 네 거야. 슬리퍼.\" 그녀가 꾀꼬리버섯주를 당신에게 밉니다. \"도움이 될 거라고.\"",
+      "proposed": "그녀가 핀셋을 톡 소리와 함께 통 안에 넣습니다. \"다 됐어, 슬리퍼. 자,\" 그녀가 꾀꼬리버섯주 잔을 당신에게 밀어 줍니다. \"이게 도움이 될 거야.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "가시(파편)를 다 빼내고 건네는 말인 \"That's you Sleeper.\"가 \"여기, 네 거야. 슬리퍼.\"로 오역되었고, \"Here,\"가 앞 문장에 섞였습니다."
+    },
+    {
+      "uid": "story:root/2/TalaScene0End/0",
+      "en": "She walks back around the bar, gathering the glasses as she does, and before long is retelling how she threw that spacer out to a new group that just wandered in, complete with dramatic actions.",
+      "ko_orig": "그녀가 빈 유리잔들을 모으면서 바 뒤로 다시 돌아갑니다. 얼마 안 있어 그녀는 막 들어온 사람들 한 무리에게, 그녀가 조금 전 스페이서를 집어던진 걸 각색해서 들려주기 시작합니다. 극적인 동작으로 마무리지으면서요.",
+      "proposed": "그녀가 빈 유리잔들을 모으면서 바 뒤로 돌아갑니다. 얼마 안 있어 막 들어온 손님 무리에게, 조금 전 그 스페이서를 쫓아낸 이야기를 극적인 동작까지 섞어 가며 다시 들려주기 시작합니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "`그녀가`의 중복과 번역투를 덜어내고, `complete with dramatic actions` 및 `마무리 지으면서` 띄어쓰기를 자연스럽게 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/TalaScene1/0/10",
+      "en": "Either way you like pouring this stuff. It gets on your fingers, and if you rub them together you can smell the mossy drink, cut through with aniseed, mushrooms, wood, as the alcohol evaporates. ",
+      "ko_orig": "뭐, 어쨌든 당신은 이 술을 따르는 걸 좋아합니다. 손가락에 묻은 술을 비벼 보면 증발하면서 이끼향 같은, 좀 더 생각해보면 무언가 아니스, 버섯, 나무 같은 그런 향기가 납니다. ",
+      "proposed": "어쨌든 당신은 이 술을 따르는 걸 좋아합니다. 손가락에 묻은 술을 비벼 보면 알코올이 날아가며 이끼 향 사이로 아니스, 버섯, 나무의 향이 어우러져 퍼집니다. ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "원문은 건조하고 감각적인 묘사인데 기존 번역(`좀 더 생각해보면 무언가 ~ 같은 그런 향기`)이 지나치게 장황합니다."
+    },
+    {
+      "uid": "story:root/2/TalaScene1/0/28/c-0/0",
+      "en": "They are far enough away that you can freely watch them as you close the bottle and tuck it beneath the bar. You call them a spacer because they bear the hallmarks—pale, vac-suited, bird-boned and hunched beneath the weight of the station's spin-gravity. ",
+      "ko_orig": "당신은 병의 입구를 닫아 바 뒤에 쑤셔넣은 후, 충분히 멀리 떨어져 있는 스페이서를 편하게 관찰합니다. 전형적인 스페이서처럼 보이는데요 - 진공 슈트를 입었고, 창백하고, 정거장의 회전 중력 아래 뼈가 툭툭 불거진 등을 구부리고 있는 게요. ",
+      "proposed": "당신은 병마개를 닫아 바 아래에 밀어 넣고, 충분히 멀리 떨어져 있는 스페이서를 편하게 관찰합니다. 전형적인 스페이서의 특징을 다 갖추고 있습니다. 진공 슈트를 입고, 창백하며, 새처럼 가냘픈 뼈대로 정거장의 회전 중력 아래 등을 구부리고 있습니다. ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "`bird-boned`는 뼈가 불거졌다는 뜻이 아니라 새처럼 가냘프고 앙상한 골격을 뜻합니다. `beneath the bar`와 나레이션 어투도 함께 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/TalaInterruptsBar/0/3",
+      "en": "\"Shit!\" Tala breezes in from behind it, a whirl of hair and bright eyes. \"Shit, shit shit.\"",
+      "ko_orig": "\"제기랄!\" 그 뒤에서 탈라가 가쁜 숨을 들이쉬고 있습니다. 곱슬머리와 밝은 눈을 휘날리면서요. \"씨발, 씨발, 씨발...\"",
+      "proposed": "\"젠장!\" 그 뒤에서 탈라가 머리카락과 반짝이는 눈을 휘날리며 바람처럼 뛰어들어옵니다. \"젠장, 젠장, 젠장.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "`breezes in`(바람처럼 들어오다)이 `가쁜 숨을 들이쉬고 있습니다`로 오역되었으며, 같은 대사 안의 `Shit` 번역 수위도 불일치합니다."
+    },
+    {
+      "uid": "story:root/2/SleeperHelpTala/0/0",
+      "en": "\"Sleeper!\" She ducks behind the bar and comes over. \"Can you help me with this?\" You look at the huge metal tank suspiciously.",
+      "ko_orig": "\"슬리퍼!\" 그녀가 이 쪽을 보더니 당신을 부릅니다. \"이것 좀 옮기게 도와줘!\" 당신은 거대한 금속제 탱크를 의심스럽게 쳐다봅니다.",
+      "proposed": "\"슬리퍼!\" 그녀가 바 뒤로 몸을 숙이며 다가옵니다. \"이것 좀 도와줄래?\" 당신은 거대한 금속제 탱크를 의심스럽게 쳐다봅니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "`She ducks behind the bar and comes over.`가 `그녀가 이 쪽을 보더니 당신을 부릅니다.`로 오역되었습니다."
+    },
+    {
+      "uid": "story:root/2/TalaintheBack/0/18/c-0/0",
+      "en": "Tala smiles. \"Oh good, I thought maybe liking expired rations was some kind of Sleeper thing...\" ",
+      "ko_orig": "탈라가 미소를 짓습니다. \"다행이네. 난 뭐, 유통 기한이 지난 휴대 식량을 좋아하는 게 슬리퍼스러운 건줄 알았지 뭐야...\" ",
+      "proposed": "탈라가 미소를 짓습니다. \"다행이네. 난 뭐, 유통기한이 지난 배급 식량을 좋아하는 게 슬리퍼스러운 건 줄 알았지 뭐야...\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "typo"
+      ],
+      "reason": "앞선 대사(`TalaFirstChat2/0/4`, `TalaintheBack/0/4`)의 `유통기한이 지난 배급 식량` 표기와 통일하고, `유통 기한`/`건줄` 띄어쓰기를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/TiredTala/0/0",
+      "en": "You push the crushed rations to one side. That's the end of that. Tala looks exhausted, and rubs her shoulders. \"Francis, I swear to...\"",
+      "ko_orig": "당신은 작살난 휴대식량들을 한편으로 쓸어 치웁니다. 이 정도면 됐죠, 뭐. 탈라는 지친 채로 어깨를 문지릅니다. \"프란시스, 맹세컨대 콱...\"",
+      "proposed": "당신은 으깨진 배급 식량을 한편으로 쓸어 치웁니다. 이걸로 끝입니다. 탈라는 지친 기색으로 어깨를 문지릅니다. \"프란시스, 진짜 내가...\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "style"
+      ],
+      "reason": "`rations`를 앞 문맥과 동일하게 `배급 식량`으로 통일하고, 과도하게 구어적인 나레이션(`작살난`, `이 정도면 됐죠, 뭐.`)을 씬 톤에 맞게 다듬었습니다."
+    }
+  ]
+}

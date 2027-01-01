@@ -1,0 +1,127 @@
+{
+  "batch_id": "story-026",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:15:39Z",
+  "items": [
+    {
+      "uid": "story:root/2/RabiahRound3/0/6",
+      "en": "\"And what help, a sleeper no less, which I have to admit is a little surprising. It suggests to me that our friend hasn't been very honest with you either.\"",
+      "ko_orig": "\"그리고 그 조력자가, 다른 누구도 아닌 슬리퍼라니, 조금 놀랐다고 인정할 수밖에 없는 부분이야. 우리 친구가 너한테도 그다지 정직하게 굴지는 않았나봐.\"",
+      "proposed": "\"그리고 그 조력자가 다른 누구도 아닌 슬리퍼라니, 조금 놀랐다고 인정할 수밖에 없네. 우리 친구가 너한테도 그다지 정직하게 굴지는 않았나 봐.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "'인정할 수밖에 없는 부분이야'는 부자연스러운 번역투이며, '않았나봐'는 '않았나 봐'로 띄어 써야 합니다."
+    },
+    {
+      "uid": "story:root/2/EssenArpDrop/0/9",
+      "en": "\"Prove it.\"",
+      "ko_orig": "\"증명해봐.\"",
+      "proposed": "\"증명해 봐.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "보조용언 띄어쓰기 오류('증명해봐' -> '증명해 봐')를 교정합니다."
+    },
+    {
+      "uid": "story:root/2/EssenArpDrop/0/15",
+      "en": "\"I don't believe you.\"",
+      "ko_orig": "\"난 안 속아.\"",
+      "proposed": "\"못 믿겠어.\"",
+      "alternatives": [
+        "\"네 말을 믿을 수 없어.\"",
+        "\"믿지 않아.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "원문(\"I don't believe you.\")은 상대의 말을 믿지 못한다는 뜻인데, '난 안 속아'는 다소 과한 의역입니다."
+    },
+    {
+      "uid": "story:root/2/RabiahRound4/0",
+      "en": "She crosses into the next room, and you follow silently. She sits at the terminal, and touches her baton to one of the access ports.",
+      "ko_orig": "라비아가 옆방으로 가자 당신도 말없이 뒤따릅니다. 라비아는 터미널 앞에 앉아 손에 든 봉을 접속 포트 하나에 갖다 댑니다.",
+      "proposed": "라비아가 옆방으로 가자 당신도 말없이 뒤따릅니다. 라비아는 터미널 앞에 앉아 손에 든 곤봉을 접속 포트 하나에 갖다 댑니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "동일한 물건(baton)을 앞선 RabiahRound3/0/0에서는 '곤봉'으로 번역했으므로 표기를 통일합니다."
+    },
+    {
+      "uid": "story:root/2/RabiahRound4/18",
+      "en": "\"I'll ask Toshiro to make those a little cheaper for you. He'll be running the surgery now.\" Rabiah closes up the briefcase lab and holds it at her side. \"We have to retrieve our assets of course, but I'm sure you understand.\" ",
+      "ko_orig": "\"토시로에게 자네한테는 조금 싸게 팔라고 해 두지. 이제 진료실은 그가 운영할 거야.\" 라비아가 이동식 실험실 가방을 닫아 옆에 듭니다. \"우리 자산을 되찾아야 하니까. 이해하겠지.\" ",
+      "proposed": "\"토시로에게 너한테는 조금 싸게 팔라고 해 두지. 이제 진료실은 그가 운영할 거야.\" 라비아가 이동식 실험실 가방을 닫아 옆에 듭니다. \"우리 자산을 되찾아야 하니까. 이해하겠지.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "라비아는 같은 씬 전반에서 주인공을 '너/네'로 지칭하는데 이 문장만 '자네'로 호칭이 튐. 후행 공백을 보존합니다."
+    },
+    {
+      "uid": "story:root/2/RabiahScene1/0/10",
+      "en": "\"Jia, please, the sleeper is here by my invitation.\" At Rabiah's command the hand immediately loosens, and an apologetic look replaces the scowl on Jia's face. \"Of course, Rabiah. I'm sorry.\"",
+      "ko_orig": "\"지아, 잠깐만. 내가 초대했어.\" 라비아의 명령에 어깨를 붙잡은 손이 즉시 풀어집니다. 지아의 찌푸린 얼굴이 펴지고 즉시 사죄를 표합니다. \"물론입니다, 라비아. 죄송합니다.\"",
+      "proposed": "\"지아, 잠깐만. 내가 초대했어.\" 라비아의 명령에 어깨를 붙잡은 손이 즉시 풀어집니다. 지아의 찌푸린 얼굴이 펴지며 미안한 기색이 떠오릅니다. \"물론입니다, 라비아. 죄송합니다.\"",
+      "alternatives": [
+        "\"지아, 잠깐만. 내가 초대했어.\" 라비아의 명령에 어깨를 붙잡은 손이 즉시 풀어집니다. 지아의 찌푸린 얼굴이 펴지며 사과하는 표정이 떠오릅니다. \"물론입니다, 라비아. 죄송합니다.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'즉시'가 연속으로 중복되며, '사죄를 표합니다'는 나레이션 톤에 비해 다소 딱딱하고 번역투입니다. 원문(an apologetic look replaces the scowl)에 맞춰 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/WalkWithRaby/0/14/c-0/0",
+      "en": "She laughs. \"I like your sense of humor, but let me ask you a serious question for a moment.\" ",
+      "ko_orig": "그녀가 웃습니다. \"재밌는 농담이군. 그치만 잠시 진지한 이야기를 좀 해도 될까?\" ",
+      "proposed": "그녀가 웃습니다. \"재밌는 농담이군. 하지만 잠시 진지한 이야기를 좀 해도 될까?\" ",
+      "alternatives": [
+        "그녀가 웃습니다. \"재밌는 농담이군. 그렇지만 잠시 진지한 이야기를 좀 해도 될까?\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "style"
+      ],
+      "reason": "'그치만'은 비표준 구어체 표기이므로 '하지만'으로 교정합니다. 후행 공백을 보존합니다."
+    },
+    {
+      "uid": "story:root/2/RabyAsks/0/20/c-2/0",
+      "en": "\"Come on Sleeper, humor me. I know we have a reputation.\"",
+      "ko_orig": "\"이런, 슬리퍼. 우리 악명이 얼마나 자자한지 나도 알아. 재치 있는 답변을 해보라고.\"",
+      "proposed": "\"이런, 슬리퍼. 우리 악명이 얼마나 자자한지 나도 알아. 장단 좀 맞춰 줘.\"",
+      "alternatives": [
+        "\"이런, 슬리퍼. 내 말 좀 맞춰 줘. 우리 악명이 자자한 건 나도 알아.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'humor me'는 '내 말에 장단 좀 맞춰 줘/그냥 한번 대답해 줘'라는 관용구인데 '재치 있는 답변을 해보라고'로 오역했습니다."
+    },
+    {
+      "uid": "story:root/2/WhatisLegal/0/12",
+      "en": "\"Erlin did.\"",
+      "ko_orig": "\"한 때는 엘린이었지.\"",
+      "proposed": "\"한때는 엘린이었지.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'한때'는 한 단어이므로 붙여 써야 합니다('한 때는' -> '한때는')."
+    }
+  ]
+}

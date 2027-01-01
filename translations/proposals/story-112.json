@@ -1,0 +1,222 @@
+{
+  "batch_id": "story-112",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:20:43Z",
+  "items": [
+    {
+      "uid": "story:root/2/HeleneSystems/0/0",
+      "en": "\"Perhaps with the full contingent of the Havenage systems department, but that would require hundreds of work orders to be overlooked. Maintenance schedules abandoned.\" She looks away. \"Getting that through the council... would that even be possible?\"",
+      "ko_orig": "\"혹시나 해븐에이지 시스템 부서가 전면적으로 지원해줄 수 있다면 이야기가 다르겠죠. 하지만 수백 명의 인원을 차출하고, 그동안의 정비 일정을 다 뒤로 미루겠다는 게...\" 그녀가 시선을 돌립니다. \"그 이야기를 의회에 해본들 씨알이나 먹힐까요?\"",
+      "proposed": "\"혹시나 해븐에이지 시스템 부서가 전면적으로 지원해줄 수 있다면 이야기가 다르겠죠. 하지만 그러려면 수백 건의 작업 지시를 무시하고 정비 일정을 포기해야 하는데...\" 그녀가 시선을 돌립니다. \"그 이야기를 의회에 해본들 씨알이나 먹힐까요?\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'hundreds of work orders to be overlooked'는 '수백 건의 작업 지시를 무시하는 것'인데 '수백 명의 인원을 차출하고'로 오역됨."
+    },
+    {
+      "uid": "story:root/2/KempEntry/4",
+      "en": "You both jump as someone loudly clears their throat nearby. Your eyes jump to the dark entry way that Helene emerged from just minutes ago.",
+      "ko_orig": "누군가 큰 소리로 헛기침을 한 탓에 당신들은 모두 깜짝 놀랍니다. 당신은 헬렌이 바로 얼마 전 거기로 들어온 검은 입구 쪽을 바라봅니다.",
+      "proposed": "누군가 근처에서 큰 소리로 헛기침을 한 탓에 당신들은 모두 깜짝 놀랍니다. 당신의 시선은 바로 몇 분 전 헬렌이 걸어 나왔던 어두운 입구 쪽으로 향합니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'emerged from'은 '걸어 나온'인데 '거기로 들어온'으로 오역되었고 문장이 어색함."
+    },
+    {
+      "uid": "story:root/2/KempEntry/6",
+      "en": "\"What a cozy little meeting this is.\" A man steps from the shadows, dressed in the same style of Havenage overalls as Helene. \"And I must say, that is some very incendiary rhetoric you are using, councilor Helene.\" ",
+      "ko_orig": "\"참 다정한 모임이군.\" 헬렌과 비슷한 해븐에이지 작업복을 입은 남자가 어둠에서 걸어 나옵니다. \"그런데 헬렌 의원, 방금 하신 말씀은 참 선동적이군요.\" ",
+      "proposed": "\"참 다정한 모임이군.\" 헬렌과 비슷한 해븐에이지 작업복을 입은 남자가 어둠에서 걸어 나옵니다. \"그런데 헬렌 의원, 방금 하신 말씀은 참 선동적이군.\" ",
+      "alternatives": [
+        "\"참 다정한 모임이군.\" 헬렌과 비슷한 해븐에이지 작업복을 입은 남자가 어둠에서 걸어 나옵니다. \"그런데 헬렌 의원, 방금 하신 말씀은 참 선동적이야.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 켐프 대사 안에서 앞문장은 반말('모임이군'), 뒷문장은 존댓말('선동적이군요')로 어투가 흔들림. 후속 대사 어투에 맞춰 통일."
+    },
+    {
+      "uid": "story:root/2/KempEntry/9",
+      "en": "You glance at Helene and her face drops immediately. \"Kemp.\" She curses under her breath.",
+      "ko_orig": "당신은 헬렌 쪽을 바라봅니다. 헬렌은 고개를 푹 떨어뜨립니다. \"켐프.\" 헬렌이 숨과 숨 사이로, 잘근잘근 씹듯이 내뱉습니다.",
+      "proposed": "당신은 헬렌 쪽을 바라봅니다. 그녀의 표정이 순식간에 굳어집니다. \"켐프.\" 그녀가 숨죽여 욕설을 내뱉습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'her face drops'는 표정이 굳는다는 뜻인데 '고개를 푹 떨어뜨립니다'로 오역됨."
+    },
+    {
+      "uid": "story:root/2/KempEntry/14",
+      "en": "\"Plotting against Havenage with an interloper.\" He gestures at Sol. \"Everyone will be so disappointed.\" ",
+      "ko_orig": "\"침입자들과 결탁하여 해븐에이지를 상대로 음모를 꾸미다니.\" 그가 솔을 가리킵니다. \"모두들 실망하겠어.\" ",
+      "proposed": "\"침입자와 결탁하여 해븐에이지를 상대로 음모를 꾸미다니.\" 그가 솔을 가리킵니다. \"모두들 실망하겠어.\" ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'an interloper'는 솔 한 명을 가리키는 단수 표현이므로 '침입자와'로 교정."
+    },
+    {
+      "uid": "story:root/2/KempEntry/20",
+      "en": "Helene stares daggers at Kemp. \"Enough of this petty shit, Kemp. You need to see this.\" She holds out her slate with an outstretched arm. \"The games are over. No more point-scoring, no more lobbying. You and your hardliners need to stop. This is something real.\"",
+      "ko_orig": "헬렌이 켐프를 노려봅니다. \"하찮은 짓거린 충분해요, 켐프. 이걸 봐요.\" 그녀가 태블릿을 쭉 뻗어 켐프에게 내밉니다. \"게임은 끝났어요. 점수 따는 것도, 로비도 이제 다 의미 없다고요. 당신이랑 당신네 강경파들도 이젠 멈춰야 해요. 이게 우리에게 다가오는 중인 현실이에요.\"",
+      "proposed": "헬렌이 켐프를 노려봅니다. \"그 유치한 짓거린 그만두세요, 켐프. 이걸 봐요.\" 그녀가 태블릿을 쭉 뻗어 켐프에게 내밉니다. \"게임은 끝났어요. 점수 따기도, 로비도 이제 다 의미 없다고요. 당신이랑 당신네 강경파들도 이젠 멈춰야 해요. 이건 진짜라고요.\"",
+      "alternatives": [
+        "헬렌이 켐프를 노려봅니다. \"그만 좀 하세요, 켐프. 이걸 봐요.\" 그녀가 태블릿을 쭉 뻗어 켐프에게 내밉니다. \"게임은 끝났어요. 점수 따기도, 로비도 이제 다 의미 없다고요. 당신이랑 당신네 강경파들도 이젠 멈춰야 해요. 이건 실제 상황이에요.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'하찮은 짓거린 충분해요', '다가오는 중인 현실이에요' 등 직역투 표현을 자연스러운 대사로 윤문."
+    },
+    {
+      "uid": "story:root/2/KempHasPower/0/4",
+      "en": "He gestures, and out of the shadows two Havenage security officers appear. As they do both you and Helene take a sharp breath in. They are carrying long, boxy guns. You've never seen anything like them on the Eye. ",
+      "ko_orig": "그가 손짓하자, 아까 그 어둠 속에서 해븐에이지 보안요원 두 명이 걸어나옵니다. 헬렌이 숨을 헉 하고 들이쉽니다. 둘 다 당신들에게 총구를 겨누고 있습니다... 눈에서 저렇게 생긴 건 본 적이 없는데요. ",
+      "proposed": "그가 손짓하자, 어둠 속에서 해븐에이지 보안요원 두 명이 걸어 나옵니다. 당신과 헬렌 모두 숨을 헉 들이쉽니다. 그들은 길고 네모난 총을 들고 있습니다. 엘린의 눈에서 저런 무기는 본 적이 없습니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "mistranslation"
+      ],
+      "reason": "확정 용어 'the Eye -> 엘린의 눈' 미준수('눈에서') 교정 및 'long, boxy guns' 누락 보완."
+    },
+    {
+      "uid": "story:root/2/KempHasPower/0/9",
+      "en": "Kemp holds up the slate and one of the officers takes it and slips it into a pocket on his vest. He smiles at Helene, then follows her eyes to where they are fixed on the matte black barrels of the officer's weapons. ",
+      "ko_orig": "켐프가 뒤쪽으로 태블릿을 내밀자 보안요원 중 하나가 그걸 받아서 가슴팍에 달린 주머니에 넣습니다. 그가 헬렌을 향해 웃어보입니다. 헬렌은 그저 무기에 나 있는 로고만을 빤히 바라보고 있습니다. ",
+      "proposed": "켐프가 태블릿을 들어 올리자 보안요원 중 한 명이 그걸 받아 조끼 주머니에 넣습니다. 그가 헬렌을 향해 미소 지은 뒤, 무광 검은색 총열에 고정된 그녀의 시선을 따라갑니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "헬렌의 시선이 향한 곳은 '로고'가 아니라 '무광 검은색 총열(matte black barrels)'임. 원문 묘사 복원."
+    },
+    {
+      "uid": "story:root/2/KempHasPower/0/14",
+      "en": "Kemp shrugs. \"You have just handed me evidence that the flotilla has infected this station with a virus. With a shadow protocol that threatens the life of every Havenage member. Every person on the Eye.\" He gives Helene a dark look. \"This is not the time for half measures.\" ",
+      "ko_orig": "켐프가 어깨를 으쓱입니다. \"자네가 지금 내게 증거를 건네줬지 않나. 난민선단이 그림자 프로토콜을 이용해 해븐에이지 구성원, 모든 사람, 이 정거장을 위협하고 있다는.\" 그가 어두운 안색으로 헬렌을 바라봅니다. \"불확실한 방법은 이제 그만 두자고.\" ",
+      "proposed": "켐프가 어깨를 으쓱합니다. \"자네가 지금 내게 증거를 건네줬지 않나. 난민선단이 이 정거장을 바이러스로 감염시켰다는 증거 말일세. 모든 해븐에이지 구성원과 엘린의 눈의 모든 사람을 위협하는 그림자 프로토콜로 말이지.\" 그가 어두운 안색으로 헬렌을 바라봅니다. \"미온적인 대처로는 어림도 없을 때야.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "mistranslation"
+      ],
+      "reason": "확정 용어 'the Eye -> 엘린의 눈' 반영 및 누락된 'infected this station with a virus' 내용 복원."
+    },
+    {
+      "uid": "story:root/2/KempHasPower/0/19",
+      "en": "\"Be very careful here, Helene. I don't think escalating this situation will play in your favor.\" Kemp sighs. \"You are in the wrong here. Plotting against the council. Hoarding data vital to our work. It's all so obvious.\" ",
+      "ko_orig": "\"신중하게 구는 게 좋을걸, 헬렌. 이 상황을 더 심화시키는 건 자네에게도 좋을 바가 없을 테니.\" 켐프가 한숨을 쉽니다. \"자네는 이미 현행범이야. 해븐에이지에 맞서서 음모를 짜고, 우리에게 꼭 필요한 데이터를 개인적으로 숨겨놓고. 모든 게 명백하지.\" ",
+      "proposed": "\"신중하게 구는 게 좋을걸, 헬렌. 이 상황을 더 악화시키는 건 자네에게도 유리하지 않을 테니.\" 켐프가 한숨을 쉽니다. \"여기서 잘못을 저지른 건 자네야. 의회에 맞서 음모를 꾸미고, 우리 일에 꼭 필요한 데이터를 독점하고. 모든 게 명백하지.\" ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'the council'이 '해븐에이지'로, 'You are in the wrong here'가 '현행범이야'로 의역·오역된 부분을 원문에 맞게 교정."
+    },
+    {
+      "uid": "story:root/2/RunFromKemp/3",
+      "en": "You put your head down and aim for where a door once was, now clouded in a graying mist. ",
+      "ko_orig": "당신은 문이 있었던 쪽으로, 회색빛의 안개 때문에 지금은 보이지 않지만, 어쨌든 머리를 숙이고 달려갑니다. ",
+      "proposed": "당신은 머리를 숙이고 회색빛 안개에 가려져 보이지 않는, 문이 있던 곳을 향해 달려갑니다. ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "중간 삽입절 때문에 어순이 어색한 문장을 자연스럽게 정리."
+    },
+    {
+      "uid": "story:root/2/RunAtKemp/3",
+      "en": "Somehow, in the gray, your shoulder finds Kemp. He tumbles backwards pulling you with him. ",
+      "ko_orig": "방 안은 회색빛 안개로 가득 찼지만, 당신은 어찌저찌 켐프를 향해 제대로 달려들었습니다. 당신이 어깨로 강하게 밀치자 켐프는 뒤로 비틀거립니다. ",
+      "proposed": "회색빛 안개 속에서 당신의 어깨가 어떻게든 켐프를 들이받습니다. 그가 뒤로 넘어지며 당신까지 함께 끌어당깁니다. ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'pulling you with him'이 누락된 부분을 보완."
+    },
+    {
+      "uid": "story:root/2/SolPlan22/0/0",
+      "en": "He straightens up. \"I'll be honest with you Sleeper, none of this changes anything for me. The Pilgrim Seed will be going in a handful of cycles, whether Havenage wants it or not.\" ",
+      "ko_orig": "그가 허리를 쭉 폅니다. \"솔직히 말하자면, 우리한테는 어떤 것도 변한 게 없네. 필그림 시드는 몇 사이클 내에 떠날 거야. 해븐에이지가 그걸 원하든 말든\" ",
+      "proposed": "그가 허리를 쭉 폅니다. \"솔직히 말하자면 슬리퍼, 나한테는 어떤 것도 변한 게 없네. 필그림 시드는 몇 사이클 내에 떠날 거야. 해븐에이지가 그걸 원하든 말든.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "문장 끝 마침표 누락 수정 및 'for me'('나한테는'), 'Sleeper'('슬리퍼') 호칭 복원."
+    },
+    {
+      "uid": "story:root/2/SolPlan22/0/5",
+      "en": "\"You can't abandon the Eye.\"",
+      "ko_orig": "\"눈을 버리실 순 없어요.\"",
+      "proposed": "\"엘린의 눈을 버리실 순 없어요.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어 'the Eye -> 엘린의 눈' 통일."
+    },
+    {
+      "uid": "story:root/2/SolPlan22/0/15/c-0/0",
+      "en": "Sol raises an eyebrow. \"I seem to remember it was us being abandoned not so long ago. I'm not sure the reverse applies.\" ",
+      "ko_orig": "솔이 눈을 치켜뜹니다. \"그리 길지도 않은 시간 전에, 우리가 이미 눈에게 버림받은 채였다는 걸 기억해줬으면 좋겠네. 반대라고 해서 안될 게 뭐가 있나.\" ",
+      "proposed": "솔이 눈을 치켜뜹니다. \"그리 길지도 않은 시간 전에, 우리가 이미 엘린의 눈에게 버림받았다는 걸 기억해줬으면 좋겠네. 반대라고 해서 안 될 게 뭐가 있나.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "typo"
+      ],
+      "reason": "확정 용어 '엘린의 눈' 통일 및 '안될' -> '안 될' 띄어쓰기 교정."
+    },
+    {
+      "uid": "story:root/2/SolTakeAll/0/15/c-0/0",
+      "en": "\"Even if she made it out of that,\" Sol gestures back down the corridor, \"I wouldn't hold out much hope of her coming around, Sleeper.\"  ",
+      "ko_orig": "\"저 상황에서 그녀가 빠져나온들 하더라도…\" 솔이 당신들이 달려온 통로를 가리킵니다. \"그녀가 우릴 따라올 거라는 기대는 딱히 되지가 않네, 슬리퍼.\"  ",
+      "proposed": "\"저 상황에서 그녀가 빠져나온다고 하더라도...\" 솔이 당신들이 달려온 통로를 가리킵니다. \"그녀가 우릴 따라올 거라는 기대는 딱히 되지 않네, 슬리퍼.\"  ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'빠져나온들 하더라도'는 비문이므로 '빠져나온다고 하더라도'로 교정."
+    },
+    {
+      "uid": "story:root/2/ClearoutSol/12",
+      "en": "\"If we had you back on Ember's Hearth...\" he pauses, suddenly losing his appetite for discussing the past. ",
+      "ko_orig": "\"불꽃에 있을 때 자네도 함께 있었더라면...\" 그가 갑자기 말을 멈춥니다. 과거에 대해서 이야기하려던 욕구가 문득 사그라든 것처럼요. ",
+      "proposed": "\"엠버의 불꽃에 있을 때 자네도 함께 있었더라면...\" 그가 갑자기 말을 멈춥니다. 과거에 대해서 이야기하려던 욕구가 문득 사그라든 것처럼요. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어 'Ember's Hearth -> 엠버의 불꽃' 통일."
+    }
+  ]
+}

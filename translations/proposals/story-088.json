@@ -1,0 +1,218 @@
+{
+  "batch_id": "story-088",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:19:27Z",
+  "items": [
+    {
+      "uid": "story:root/2/DroneDone/2",
+      "en": "You stare at it as it disappears from sight, hoping for some insight that escapes you.",
+      "ko_orig": "뭔가 의문을 해소해줄 건덕지가 없을까 생각하며, 당신은 멀어지는 드론을 바라봅니다.",
+      "proposed": "손에 잡히지 않는 어떤 단서라도 얻을 수 있을까 바라며, 당신은 시야에서 사라지는 드론을 바라봅니다.",
+      "alternatives": [
+        "놓치고 있는 어떤 단서라도 얻을 수 있을까 바라며, 당신은 시야에서 사라지는 드론을 바라봅니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'건덕지'는 2인칭 SF 나레이션 톤에 비해 지나치게 구어적이며 원문(some insight that escapes you)의 뉘앙스를 잘 살리지 못합니다."
+    },
+    {
+      "uid": "story:root/2/HeleneScene1/0/10",
+      "en": "You climb up through a dark shaft, the drone stopping at each landing to check you are following. Despite its lack of expression there's something overbearing about the way the drone waits, impatiently realigning its fins in sequence. ",
+      "ko_orig": "좁은 계단을 오르는 동안, 드론은 자꾸만 당신이 따라오는지 멈춰서 확인합니다. 딱히 저게 뭐라고 말하는 건 아닙니다만, 그래도 드론이 자꾸 저렇게 당신을 기다리는 데에서 묘한 압박감이 느껴지는군요. ",
+      "proposed": "어두운 수직 통로를 따라 오르는 동안, 드론은 층계참마다 멈춰 서서 당신이 따라오는지 확인합니다. 표정이라곤 없지만, 날개를 차례로 조급하게 고쳐 잡으며 기다리는 모습에는 어딘가 위압적인 구석이 있습니다. ",
+      "alternatives": [
+        "어두운 통로를 오르는 동안 드론은 층계참마다 멈춰 당신이 따라오는지 확인합니다. 표정은 없지만, 날개를 차례로 조급하게 정렬하며 기다리는 태도가 묘하게 위압적입니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "원문의 'dark shaft', 'lack of expression', 'impatiently realigning its fins in sequence' 묘사가 상당 부분 누락되었고, '~군요'와 '저게 뭐라고' 같은 말투가 나레이션 톤을 다소 가볍게 만듭니다."
+    },
+    {
+      "uid": "story:root/2/HeleneScene1/0/13",
+      "en": "After a long climb you come out onto an observation platform. The cordon and the vast, ramshackle refugee ships beyond fill your vision. The scale seems impossible and immediately you feel small and naive for even thinking you could affect this situation. ",
+      "ko_orig": "한참을 오른 끝에야 당신은 전망 플랫폼에 도착합니다. 경계선 너머, 낡은 난민선들이 끝도 없이 펼쳐진 풍경이 당신을 압도합니다. 이 모습을 보니, 당신은 이 상황을 해결할 수 있다고 생각한 당신이 한없이 나약하고 순진한 바보인 것처럼 느껴집니다. ",
+      "proposed": "한참을 오른 끝에 당신은 전망 플랫폼에 도착합니다. 경계선과 그 너머로 낡아빠진 거대한 난민선들이 시야를 가득 채웁니다. 도저히 가늠하기 힘든 그 규모 앞에서, 이 상황에 영향을 미칠 수 있으리라 여긴 자신이 한없이 작고 순진하게 느껴집니다. ",
+      "alternatives": [
+        "한참을 오른 끝에 당신은 전망 플랫폼에 도착합니다. 경계선과 그 너머에 끝없이 펼쳐진 낡은 난민선들이 시야를 가득 채웁니다. 믿기 힘든 규모 앞에서, 이 상황에 손댈 수 있으리라 여긴 자신이 한없이 작고 순진하게 느껴집니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "기존 번역에서 '당신'이 중복되어 어색하고, 원문에 없는 '바보'가 추가되어 톤이 어긋납니다."
+    },
+    {
+      "uid": "story:root/2/HeleneScene1/0/19",
+      "en": "A woman is standing at the window, at the edge of your vision. You aren't surprised you didn't notice her: she too seems impossibly small in the shadow of the flotilla. The drone buzzes by her shoulder and she turns.",
+      "ko_orig": "한 여자가 창가, 당신의 시야 끝 즈음에 서 있습니다. 딱히 눈치를 못 챈 게 이상하게 느껴질 것도 없습니다. 눈앞의 풍경에 비하면 그녀는 너무나 작으니까요. 그녀의 옆에 선 드론이 삑삑거리자, 그녀가 돌아섭니다.",
+      "proposed": "한 여자가 창가, 당신의 시야 끝자락에 서 있습니다. 그녀를 눈치채지 못한 것도 무리가 아닙니다. 난민선단의 그늘 아래에서는 그녀 역시 믿을 수 없을 만큼 작아 보이니까요. 그녀의 어깨 옆에서 드론이 윙윙거리자, 그녀가 돌아섭니다.",
+      "alternatives": [
+        "한 여자가 창가, 당신의 시야 끝자락에 서 있습니다. 그녀를 알아채지 못한 것도 이상하지 않습니다. 난민선단의 그늘 아래 그녀 역시 믿기 힘들 만큼 작아 보이니까요. 어깨 옆에서 드론이 윙윙거리자 그녀가 돌아섭니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'드론이 옆에 서서 삑삑거린다'는 표현이 어색하여 원문(buzzes by her shoulder)과 'in the shadow of the flotilla'에 맞게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/HeleneScene1/0/21",
+      "en": "\"Sleeper. Sorry for all of the cloak and dagger nonsense.\" She nods at the drone. \"But I have never regretted being cautious.\" She smiles a tight smile and holds out a hand. \"I'm Helene.\"",
+      "ko_orig": "\"슬리퍼. 이 은밀한 만남이 과하게 느껴졌다면 미안해요.\" 그녀가 드론을 향해 까딱입니다. \"하지만 난 조심해서 후회한 적은 없어서요.\" 그녀가 깔끔한 미소를 지으며 당신에게 손을 내밉니다. \"나는 헬렌이라고 해요.\"",
+      "proposed": "\"슬리퍼. 이 은밀한 만남이 과하게 느껴졌다면 미안해요.\" 그녀가 드론을 향해 까딱입니다. \"하지만 난 조심해서 후회한 적은 없어서요.\" 그녀가 굳은 미소를 지으며 당신에게 손을 내밉니다. \"나는 헬렌이라고 해요.\"",
+      "alternatives": [
+        "\"슬리퍼. 이 은밀한 만남이 과하게 느껴졌다면 미안해요.\" 그녀가 드론을 향해 까딱입니다. \"하지만 난 조심해서 후회한 적은 없어서요.\" 그녀가 딱딱한 미소를 지으며 당신에게 손을 내밉니다. \"나는 헬렌이라고 해요.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "'tight smile'을 '깔끔한 미소'로 오역했습니다. 뒤이은 HeleneIntro/0/16/c-0/0에서도 '굳은 미소'로 번역되어 있으므로 용어를 맞춥니다."
+    },
+    {
+      "uid": "story:root/2/HeleneIntro/0/2",
+      "en": "You look at her in her overalls, the yellow markers, the HA sigil. You've been on the Eye long enough to recognise a Havenage member when you see them.",
+      "ko_orig": "당신은 그녀가 입고 있는 작업복에 박힌, 노란 'HA' 문장을 봅니다. 해븐에이지 사람이라면 바로 알아볼 만큼, 당신이 정거장에서 보낸 시간도 충분해졌군요.",
+      "proposed": "당신은 그녀가 입고 있는 작업복과 노란 표식, 그리고 'HA' 문장을 봅니다. 해븐에이지 사람이라면 단번에 알아볼 만큼, 당신은 엘린의 눈에서 충분한 시간을 보냈습니다.",
+      "alternatives": [
+        "당신은 작업복을 입은 그녀와 노란 표식, 'HA' 문장을 봅니다. 엘린의 눈에서 지낸 시간이 꽤 된 만큼 해븐에이지 사람쯤은 한눈에 알아봅니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 'the Eye'는 '정거장'이 아닌 '엘린의 눈'으로 표기해야 합니다. 누락된 'yellow markers' 묘사도 복원했습니다."
+    },
+    {
+      "uid": "story:root/2/HeleneIntro/0/16/c-0/0",
+      "en": "\"Yes, I mean, I expect that is obvious.\" The tight smile again. \"I hope you won't hold that against me.\"",
+      "ko_orig": "\"네, 뭐, 뻔히 아실 것 같지만요.\" 헬렌이 다시 굳은 미소를 짓습니다. \"그걸로 저를 탓하지는 않으셨으면 해요.\"",
+      "proposed": "\"네, 뭐, 뻔히 아실 것 같지만요.\" 헬렌이 다시 굳은 미소를 짓습니다. \"그걸로 나를 탓하지는 않았으면 해요.\"",
+      "alternatives": [
+        "\"네, 뭐, 뻔히 아실 것 같지만요.\" 헬렌이 다시 굳은 미소를 짓습니다. \"그걸로 저를 탓하지는 않으셨으면 해요.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 씬 내 헬렌의 다른 대사들은 주로 '나/난/내'를 사용하므로 1인칭 대명사를 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/AppealSleeper/0/0",
+      "en": "She glances around nervously again, and moves a little closer. \"This entire situation, I... I am not here to defend it.\" She glances back at the flotilla. \"No one is happy about this.\"",
+      "ko_orig": "그녀가 다시 불안한 눈빛으로 주위를 바라보다 좀 더 가까이 다가옵니다. \"난 이 상황에… 변명을 늘어놓으려고 여기에 온 게 아니에요.\" 그녀가 난민선단 쪽을 바라봅니다. \"누구도 이걸 원하지 않았어요.\"",
+      "proposed": "그녀가 다시 불안한 눈빛으로 주위를 바라보다 좀 더 가까이 다가옵니다. \"난 이 상황에... 변명을 늘어놓으려고 여기에 온 게 아니에요.\" 그녀가 난민선단 쪽을 바라봅니다. \"누구도 이걸 원하지 않았어요.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "폰트 charset 규칙에 따라 비표준 유니코드 말줄임표('…')를 ASCII 마침표 3개('...')로 교체합니다."
+    },
+    {
+      "uid": "story:root/2/HardinCaught/0/18/c-2/0",
+      "en": "\"Surprising, Sleeper.\" She smiles. \"But not unwelcome.\"",
+      "ko_orig": "\"놀랍군요, 슬리퍼.\" 그녀가 미소를 보입니다. \"하지만… 달갑지 않다고는 못 하겠군요.\"",
+      "proposed": "\"놀랍군요, 슬리퍼.\" 그녀가 미소를 보입니다. \"하지만... 달갑지 않다고는 못 하겠군요.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "폰트 charset 규칙에 따라 비표준 유니코드 말줄임표('…')를 ASCII 마침표 3개('...')로 교체합니다."
+    },
+    {
+      "uid": "story:root/2/HardinNotKnown/0/18/c-2/0",
+      "en": "She looks away. \"I hope not.\" She turns back. \"After all, do I look decaying to you?\"",
+      "ko_orig": "그녀가 시선을 돌립니다. \"아니었으면 하네요.\" 그녀가 휙 돌아섭니다. \"어때요, 나도 그렇게 보이는 건가요?\"",
+      "proposed": "그녀가 시선을 돌립니다. \"아니었으면 하네요.\" 그녀가 다시 돌아봅니다. \"어때요, 나도 그렇게 보이는 건가요?\"",
+      "alternatives": [
+        "그녀가 시선을 돌립니다. \"아니었으면 하네요.\" 그녀가 다시 고개를 돌립니다. \"어때요, 나도 그렇게 보이는 건가요?\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'turns back'(다시 플레이어 쪽을 바라본다)을 '휙 돌아섭니다'로 옮겨 등을 돌리는 동작처럼 오해될 수 있습니다."
+    },
+    {
+      "uid": "story:root/2/HavenageExplanationNeg/0/0",
+      "en": "\"Havenage is used to being criticized, in some ways we invite it. Our members are free to bring up grievances at any meeting, to propose new structures and approaches.\" She shifts her weight impatiently.",
+      "ko_orig": "\"해븐에이지는 비판받는 데 익숙해요. 어떤 의미에서는 비판을 장려하기도 하죠. 구성원은 누구나 회의에서 불만을 제기하거나 새로운 조직 구조와 업무 방식을 제안할 수 있어요.\" 헬렌이 조급한 듯 체중을 옮깁니다.",
+      "proposed": "\"해븐에이지는 비판받는 데 익숙해요. 어떤 의미에서는 비판을 장려하기도 하죠. 구성원은 누구나 회의에서 불만을 제기하거나 새로운 조직 구조와 업무 방식을 제안할 수 있어요.\" 헬렌이 조급한 듯 자세를 고쳐 잡습니다.",
+      "alternatives": [
+        "\"해븐에이지는 비판받는 데 익숙해요. 어떤 의미에서는 비판을 장려하기도 하죠. 구성원은 누구나 회의에서 불만을 제기하거나 새로운 조직 구조와 업무 방식을 제안할 수 있어요.\" 헬렌이 조급한 듯 짝다리를 짚습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'체중을 옮깁니다'는 'shifts her weight'의 직역투이므로 자연스러운 한국어 동작 묘사로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/HavenageExplanationNeg/0/2",
+      "en": "\"As a councilor it is my duty to listen to them. That is why I was elected by the members. We are an imperfect system, yes, and each councilor, each member, each representative can be flawed, and... worse.\" She looks down. \"But we keep this place running. That is what we do.\"",
+      "ko_orig": "\"의원으로서 그런 목소리에 귀를 기울이는 게 제 의무예요. 그래서 구성원들이 저를 선출한 거죠. 물론 완벽한 체계는 아니에요. 의원이든 회원이든 대표든 누구나 실수할 수 있고, 그보다 더 심각한 잘못을 저지를 수도 있겠죠.\" 헬렌이 고개를 숙입니다. \"그래도 저희는 이 정거장을 계속 운영하고 있어요. 그게 저희 일이니까요.\"",
+      "proposed": "\"의원으로서 그런 목소리에 귀를 기울이는 게 내 의무예요. 그래서 구성원들이 나를 선출한 거죠. 물론 완벽한 체계는 아니에요. 의원이든 회원이든 대표든 누구나 실수할 수 있고, 그보다 더 심각한 잘못을 저지를 수도 있겠죠.\" 헬렌이 고개를 숙입니다. \"그래도 우리는 이 정거장을 계속 운영하고 있어요. 그게 우리 일이니까요.\"",
+      "alternatives": [
+        "\"의원으로서 그런 목소리에 귀를 기울이는 게 제 의무예요. 그래서 구성원들이 저를 선출한 거죠. 물론 완벽한 체계는 아니에요. 의원이든 회원이든 대표든 누구나 실수할 수 있고, 그보다 더 심각한 잘못을 저지를 수도 있겠죠.\" 헬렌이 고개를 숙입니다. \"그래도 저희는 이 정거장을 계속 운영하고 있어요. 그게 저희 일이니까요.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "헬렌의 다른 대사들('나/난/내/우리')과 1인칭 대명사가 섞여 있어 '내/나/우리'로 통일했습니다. (공식적인 의원 어투로 '저/저희'를 유지하는 것도 가능합니다.)"
+    },
+    {
+      "uid": "story:root/2/HavenageExplanationNeg/0/16/c-1/0",
+      "en": "\"There are paths to membership, and we cannot force everyone on the station to join us. What do you expect? We are an association of individuals. We cannot always account for the needs of those outside that structure.\" She turns and looks out at the flotilla. \"No matter how much we wish to.\"",
+      "ko_orig": "\"구성원이 될 길은 열려 있어요. 그렇다고 정거장의 모든 사람에게 가입을 강요할 수는 없잖아요. 저희는 개개인의 협회일 뿐이고, 그 체계 바깥에 있는 사람들의 필요까지 항상 충족할 수는 없어요.\" 헬렌이 난민선단을 바라봅니다. \"아무리 그렇게 하고 싶어도요.\"",
+      "proposed": "\"구성원이 될 길은 열려 있어요. 그렇다고 정거장의 모든 사람에게 가입을 강요할 수는 없잖아요. 우리는 개개인의 협회일 뿐이고, 그 체계 바깥에 있는 사람들의 필요까지 항상 충족할 수는 없어요.\" 헬렌이 난민선단을 바라봅니다. \"아무리 그렇게 하고 싶어도요.\"",
+      "alternatives": [
+        "\"구성원이 될 길은 열려 있어요. 그렇다고 정거장의 모든 사람에게 가입을 강요할 수는 없잖아요. 저희는 개개인의 협회일 뿐이고, 그 체계 바깥에 있는 사람들의 필요까지 항상 충족할 수는 없어요.\" 헬렌이 난민선단을 바라봅니다. \"아무리 그렇게 하고 싶어도요.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "헬렌의 다른 대사들과 1인칭 복수 표기를 '우리'로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/FlotillaPlea/0/0",
+      "en": "\"Can the Eye take in thousands of refugees safely? I don't know. This place is a ruin, Sleeper. What do you think the council discusses, the price of Girolle? We make plans to keep this place spinning, to keep life support working, to ensure...\"",
+      "ko_orig": "\"엘린의 눈이 수천 명의 난민을 안전하게 받아들일 수 있을까요? 저도 몰라요. 이곳은 폐허나 다름없어요, 슬리퍼. 의회에서 꾀꼬리버섯 가격이나 토론한다고 생각하세요? 정거장을 계속 회전시키고 생명 유지 장치를 작동시키기 위해 계획을 세우는 거예요. 그리고...\"",
+      "proposed": "\"엘린의 눈이 수천 명의 난민을 안전하게 받아들일 수 있을까요? 나도 몰라요. 이곳은 폐허나 다름없어요, 슬리퍼. 의회에서 꾀꼬리버섯 가격이나 토론한다고 생각하세요? 정거장을 계속 회전시키고 생명 유지 장치를 작동시키기 위해 계획을 세우는 거예요. 그리고...\"",
+      "alternatives": [
+        "\"엘린의 눈이 수천 명의 난민을 안전하게 받아들일 수 있을까요? 저도 몰라요. 이곳은 폐허나 다름없어요, 슬리퍼. 의회에서 꾀꼬리버섯 가격이나 토론한다고 생각하세요? 정거장을 계속 회전시키고 생명 유지 장치를 작동시키기 위해 계획을 세우는 거예요. 그리고...\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "바로 뒤 FlotillaPlea/0/4의 '나는'과 1인칭 표기가 바로 충돌하므로 '나도'로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/FlotillaPlea/0/2",
+      "en": "Helene's slate chirps and a grim look passes across her face as she sees the notification. She looks tired, the screenlight casting her rigid expression in a pale glow.",
+      "ko_orig": "헬렌의 태블릿이 삑 소리를 냅니다. 알림을 확인한 그녀의 낯빛이 급속도로 나빠집니다. 태블릿이 내는 푸른 빛이 그녀의 피로, 그리고 굳은 표정을 비춥니다.",
+      "proposed": "헬렌의 태블릿이 삑 소리를 냅니다. 알림을 확인한 그녀의 얼굴에 어두운 기색이 스칩니다. 피곤해 보이는 그녀의 굳은 표정을 화면의 창백한 빛이 비춥니다.",
+      "alternatives": [
+        "헬렌의 태블릿이 삑 소리를 냅니다. 알림을 본 그녀의 낯빛이 어두워집니다. 그녀는 지쳐 보이고, 화면의 창백한 빛이 굳은 표정을 비춥니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style"
+      ],
+      "reason": "'급속도로 나빠집니다'와 '피로, 그리고 굳은 표정을 비춥니다'가 다소 어색한 번역투이며 'pale glow'를 '푸른 빛'으로 임의 의역한 부분을 자연스럽게 다듬었습니다."
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "batch_id": "story-053",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:17:05Z",
+  "items": [
+    {
+      "uid": "story:root/2/LemMinaScene1/0/31/c-1/0",
+      "en": "She stares and tucks herself behind Lem, who dutifully picks her up. \"She's a little slow to trust, aren't you Mina.\" She buries her face in the folds of his overalls.",
+      "ko_orig": "미나가 렘을 빤히 바라보다 그의 등 뒤로 숨자, 렘은 익숙한 듯 미나를 들어 올립니다. \"우리 미나가 사람을 믿기까지는 좀 걸려. 그렇지, 미나?\" 미나가 렘의 작업복 주름에 얼굴을 파묻습니다.",
+      "proposed": "미나가 당신을 빤히 바라보다 렘의 등 뒤로 숨자, 렘은 익숙한 듯 미나를 들어 올립니다. \"우리 미나가 사람을 믿기까지는 좀 걸려. 그렇지, 미나?\" 미나가 렘의 작업복 주름에 얼굴을 파묻습니다.",
+      "alternatives": [
+        "미나가 당신을 빤히 바라보다 렘의 등 뒤로 숨자, 렘이 익숙한 듯 미나를 들어 올립니다. \"우리 미나가 사람을 믿기까지는 좀 걸려. 그렇지, 미나?\" 미나가 렘의 작업복 주름에 얼굴을 파묻습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 \"She stares and tucks herself behind Lem\"은 미나가 당신(주인공)을 빤히 바라보다 렘 뒤로 숨는 장면인데, 기존 번역은 \"미나가 렘을 빤히 바라보다\"로 대상을 오역함."
+    },
+    {
+      "uid": "story:root/2/LemMinaScene1/0/31/c-2/0",
+      "en": "\"It's OK,\" Lem says softly \"we don't mind your type.\" He offers an uncertain smile. Mina stares and tucks herself behind Lem, who dutifully picks her up.",
+      "ko_orig": "\"괜찮아.\" 렘이 부드럽게 말합니다. \"이상하다거나, 우린 그런 생각 안 해.\" 그가 애매한 미소를 보입니다. 미나가 렘의 뒤에 몸을 숨기고 경계하는 듯하자, 렘이 미나를 조심스레 안아 올립니다.",
+      "proposed": "\"괜찮아.\" 렘이 부드럽게 말합니다. \"우린 너 같은 타입 신경 안 써.\" 그가 어색한 미소를 짓습니다. 미나가 렘의 뒤에 몸을 숨기고 경계하는 듯하자, 렘이 미나를 조심스레 안아 올립니다.",
+      "alternatives": [
+        "\"괜찮아.\" 렘이 부드럽게 말합니다. \"우린 너 같은 사람도 괜찮아.\" 그가 어색한 미소를 짓습니다. 미나가 렘의 뒤에 몸을 숨기고 경계하는 듯하자, 렘이 미나를 조심스레 안아 올립니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "\"we don't mind your type\"의 의미를 \"이상하다거나, 우린 그런 생각 안 해\"로 과도하게 의역하여 원문의 직설적이고 다정한 뉘앙스가 흐려짐."
+    },
+    {
+      "uid": "story:root/2/LemTicketOut/0/4",
+      "en": "\"The ship?\"",
+      "ko_orig": "\"우주선을?\"",
+      "proposed": "\"저 배가?\"",
+      "alternatives": [
+        "\"저 우주선이?\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "직전 대사(\"저 배가 나와 미나가 이곳을 벗어날 승선권이야.\")를 되묻는 문맥이므로 목적격 조사 \"우주선을?\"이 아니라 주격 조사 \"저 배가?\"가 문법적으로 자연스러움."
+    },
+    {
+      "uid": "story:root/2/LemExplainstheLottery/0/14/c-1/0",
+      "en": "\"It's a long trip.\" He straightens up, stretching his back. \"That's a colony ship, friend. The Celis Foundation is sending thousands of people to settle a system well outside the reach of the core worlds. It'll be a totally independent colony. No surrogacy, no corporations.\" ",
+      "ko_orig": "\"긴 여행이지.\" 그가 등을 쭉 폅니다. \"사이디어리얼 호라이즌은 개척선이야. 셀리스 재단은 멀리에 새로운 시스템을 구축하려고 사람을 잔뜩, 수천 명을 보내는 중이야. 중심계로부터 완전히 독자적인 개척지를 만드는 거야. 기업도, 대행 관리도 없는.\" ",
+      "proposed": "\"긴 여행이지.\" 그가 허리를 펴며 등을 쭉 폅니다. \"저건 식민 개척선이야, 친구. 셀리스 재단이 중심계의 영향력이 닿지 않는 먼 항성계에 수천 명을 보내 정착시키려는 거지. 완전히 독립적인 식민지를 만들겠다는 거야. 기업도, 대리 통치도 없는 곳으로.\" ",
+      "alternatives": [
+        "\"긴 여행이지.\" 그가 허리를 펴며 등을 쭉 폅니다. \"사이디어리얼 호라이즌은 개척선이야. 셀리스 재단이 중심계의 영향력이 닿지 않는 먼 항성계에 수천 명을 보내 정착시키려는 거지. 완전히 독립적인 식민지를 만들겠다는 거야. 기업도, 대리 통치도 없는.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "\"settle a system\"을 \"새로운 시스템을 구축하려고\"로 오역함(항성계 정착). 또한 같은 씬 바로 앞 분기(c-0/0)의 \"대리 통치\"와 달리 \"대행 관리\"로 표기가 엇갈려 통일함."
+    },
+    {
+      "uid": "story:root/2/LemMinaCelis/0/18/c-0/0",
+      "en": "\"Why build it here you mean?\" He grins, \"Don't ask me, I know as much as Mina about that.\" He ruffles Mina's hair thoughtfully, \"I suppose many corporations weren't too happy about breaking with the idea of surrogacy, setting up somewhere without it feeding back to the core. Maybe Celis got locked out of the corporate shipyards, and had to go begging for somewhere to set-up. Homeless, just like Mina and me...\" ",
+      "ko_orig": "\"왜 여기서 짓냐고?\" 그가 웃습니다. \"내가 뭘 알겠어, 미나나 나나 비슷할걸.\" 그가 생각에 빠진 채 미나의 머리카락을 헝클입니다. \"중심계를 버리고, 어딘가 다른 곳에 정착해서 대행 관리라는 개념을 탈피하겠다는 생각을 대부분의 기업들이 그리 달갑게 여기지 않았기 때문일까? 그래서 아마 셀리스한테 다른 기업들의 조선소가 문을 닫아버렸을 수도 있고. 그래서 어디든 조선소를 찾아 떠돌았다거나. 나랑 미나처럼 말이야...\" ",
+      "proposed": "\"왜 여기서 짓냐고?\" 그가 웃습니다. \"내가 뭘 알겠어, 미나나 나나 비슷할걸.\" 그가 생각에 잠긴 채 미나의 머리카락을 헝클입니다. \"중심계를 버리고, 어딘가 다른 곳에 정착해서 대리 통치라는 개념을 탈피하겠다는 생각을 대부분의 기업이 그리 달갑게 여기지 않았기 때문일까? 그래서 아마 셀리스한테 다른 기업들의 조선소가 문을 닫아 버렸을 수도 있고. 그래서 어디든 조선소를 찾아 떠돌았다거나. 나랑 미나처럼 말이야...\" ",
+      "alternatives": [
+        "\"왜 여기서 짓냐고?\" 그가 웃습니다. \"내가 뭘 알겠어, 미나나 나나 비슷할걸.\" 그가 생각에 잠긴 채 미나의 머리카락을 헝클입니다. \"내 생각엔 많은 기업이 대리 통치라는 개념에서 벗어나 중심계에 의존하지 않는 곳에 정착하는 걸 달갑게 여기지 않았나 봐. 그래서 셀리스가 기업 조선소에서 쫓겨나 어쩔 수 없이 지을 곳을 찾아다녔을 수도 있지. 나랑 미나처럼 갈 곳 없는 신세랄까...\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "style"
+      ],
+      "reason": "직전 씬의 \"surrogacy\" 번역(\"대리 통치\")과 용어 일관성을 맞추고(\"대행 관리\" -> \"대리 통치\"), 띄어쓰기(\"닫아버렸을\" -> \"닫아 버렸을\") 및 조사를 정비함."
+    },
+    {
+      "uid": "story:root/2/MinaBored/0/2",
+      "en": "\"I'm just chatting a little, Meanie. Give daddy a sec.\" He turns back to you, and you suddenly notice how tired he looks. \"I'm not on the Havenage crew yet, but I'll work my way in. You can do it too, friend. We have to stick together.\" He smiles a little shakily, and you wonder how long he's been working to break into the official shipyard crew.",
+      "ko_orig": "\"아빠 지금 잠깐 얘기 중이잖아, 말썽꾸러기야. 조금만 기다려 줘.\" 렘은 다시 당신을 돌아봅니다. 그제야 그가 얼마나 지쳐 보이는지 깨닫습니다. \"아직 해븐에이지의 선원이 된 건 아니지만, 어떻게든 들어갈 거야. 자네도 할 수 있어, 친구. 우린 서로 도와야 하니까.\" 그가 떨리는 듯한 미소를 짓습니다. 정식 조선소 선원으로 들어가려고 얼마나 오래 애써 온 걸까요.",
+      "proposed": "\"아빠 지금 잠깐 얘기 중이잖아, 말썽꾸러기야. 조금만 기다려 줘.\" 렘은 다시 당신을 돌아봅니다. 그제야 그가 얼마나 지쳐 보이는지 깨닫습니다. \"아직 해븐에이지의 선원이 된 건 아니지만, 어떻게든 들어갈 거야. 너도 할 수 있어, 친구. 우린 서로 도와야 하니까.\" 그가 떨리는 듯한 미소를 짓습니다. 정식 조선소 선원으로 들어가려고 얼마나 오래 애써 왔는지 궁금해집니다.",
+      "alternatives": [
+        "\"아빠 지금 잠깐 얘기 중이잖아, 말썽꾸러기야. 조금만 기다려 줘.\" 렘은 다시 당신을 돌아봅니다. 그제야 그가 얼마나 지쳐 보이는지 깨닫습니다. \"아직 해븐에이지의 선원이 된 건 아니지만, 어떻게든 들어갈 거야. 너도 할 수 있어, 친구. 우린 서로 도와야 하니까.\" 그가 떨리는 듯한 미소를 짓습니다. 정식 조선소 선원으로 들어가려고 얼마나 오래 애써 왔을까요."
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "style"
+      ],
+      "reason": "렘은 씬 전반에서 주인공에게 \"너/친구\"로 말하므로 갑작스러운 \"자네도\"를 \"너도\"로 통일함. 또한 나레이션 전체가 \"-ㅂ니다/-습니다\"체이므로 마지막 문장의 \"-걸까요.\"를 \"-궁금해집니다.\"로 통일함."
+    },
+    {
+      "uid": "story:root/2/LemLovesMina/6",
+      "en": "\"Seeee youuu Robot!\" Her shout echoes down the walkway and she flashes you a parting smile before running to catch up with Lem. You watch them a little before you turn back to the impossible scale of the Sidereal Horizon. A ticket out.",
+      "ko_orig": "\"로봇, 또 만나아아아아!\" 그녀의 목소리가 울려퍼지고, 작별 인사라도 하듯 미소를 지어 보이더니 그녀는 렘을 따라잡기 위해 달려 갑니다. 당신은 잠시 그들을 더 지켜보다 사이디어리얼 호라이즌 쪽으로, 탈출을 위한 티켓을 향해 돌아 섭니다.",
+      "proposed": "\"로봇, 또 만나아아아아!\" 아이의 외침이 보행로에 울려 퍼지고, 작별 인사라도 하듯 미소를 지어 보이더니 미나는 렘을 따라잡으려 달려갑니다. 당신은 잠시 그들을 지켜보다 믿기 어려울 만큼 거대한 사이디어리얼 호라이즌 쪽으로, 탈출을 위한 승선권을 향해 몸을 돌립니다.",
+      "alternatives": [
+        "\"로봇, 또 만나아아아아!\" 아이의 외침이 보행로에 울려 퍼지고, 작별 인사라도 하듯 미소를 지어 보이더니 미나는 렘을 따라잡으려고 달려갑니다. 당신은 잠시 그들을 지켜보다 믿기 어려울 만큼 거대한 사이디어리얼 호라이즌 쪽으로, 탈출을 위한 승선권을 향해 돌아섭니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "consistency",
+        "awkward"
+      ],
+      "reason": "띄어쓰기 오류 3곳(\"울려퍼지고\" -> \"울려 퍼지고\", \"달려 갑니다\" -> \"달려갑니다\", \"돌아 섭니다\" -> \"돌아섭니다\")을 수정하고, 어린아이에게 부자연스러운 \"그녀\"를 다듬으며, 앞 씬의 \"ticket out\" 번역(\"승선권\")과 일관성을 맞춤."
+    },
+    {
+      "uid": "story:root/2/LemMinaScene1b/0/16",
+      "en": "\"Hey, Sleeper, wait up!\" Lem's voice trembles as he shouts above the rumble of the crowd, and you turn to see him pushing through, Mina crying in his arms. ",
+      "ko_orig": "\"슬리퍼, 기다려!\" 군중들의 웅성거림을 뚫고 렘의 목소리가 들립니다. 엉엉 울고 있는 미나를 안은 채 렘이 사람들을 헤치며 오고 있습니다. ",
+      "proposed": "\"슬리퍼, 기다려!\" 군중의 웅성거림을 뚫고 렘의 떨리는 목소리가 들립니다. 고개를 돌려 보니 렘이 엉엉 울고 있는 미나를 안은 채 사람들을 헤치며 다가오고 있습니다. ",
+      "alternatives": [
+        "\"슬리퍼, 기다려!\" 군중의 웅성거림을 뚫고 렘의 떨리는 목소리가 들립니다. 엉엉 울고 있는 미나를 안은 채 렘이 사람들을 헤치며 다가오는 모습이 보입니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "원문의 \"Lem's voice trembles\"와 \"you turn to see him\"의 긴박한 감정·시선 묘사가 기존 번역에서 생략되어 보강함."
+    },
+    {
+      "uid": "story:root/2/LemMinaScene1b/0/31/c-0/0",
+      "en": "\"Good to see you, friend!\" He is breathing hard after shouldering through the waiting workers. ",
+      "ko_orig": "\"또 만나네, 친구!\" 달려오다가 줄을 서 있던 사람이랑 어깨를 부딪치기까지 한 그가 가쁜 숨을 내쉽니다. ",
+      "proposed": "\"또 만나네, 친구!\" 기다리던 인부들 사이를 어깨로 비집고 나온 그가 가쁜 숨을 내쉽니다. ",
+      "alternatives": [
+        "\"또 만나네, 친구!\" 대기 중인 작업자들 사이를 어깨로 비집고 나온 그가 가쁜 숨을 내쉽니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "\"shouldering through the waiting workers\"는 인파 사이를 어깨로 비집고 나왔다는 뜻이지, \"달려오다가 줄 서 있던 사람과 어깨를 부딪치기까지 했다\"는 의미가 아님."
+    },
+    {
+      "uid": "story:root/2/LemMinaScene1b/0/31/c-1/0",
+      "en": "\"Stop, friend. One second!\" He catches you as you approach the corridor heading down-ring, breathing hard and sweating. ",
+      "ko_orig": "\"멈춰봐, 친구. 잠깐만!\" 그가 땀범벅인 채 가쁜 숨을 내쉬며, 막 내리막길을 가려던 당신의 뒤를 따라잡습니다. ",
+      "proposed": "\"멈춰 봐, 친구. 잠깐만!\" 그가 땀범벅인 채 가쁜 숨을 내쉬며, 링 아래쪽으로 향하는 복도에 다다른 당신을 따라잡습니다. ",
+      "alternatives": [
+        "\"멈춰 봐, 친구. 잠깐만!\" 그가 땀범벅인 채 가쁜 숨을 내쉬며, 링 하부로 향하는 복도에 다다른 당신을 따라잡습니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "띄어쓰기 오류(\"멈춰봐\" -> \"멈춰 봐\")를 수정하고, 우주 정거장의 방향을 뜻하는 \"corridor heading down-ring\"을 단순 \"내리막길\"이 아닌 \"링 아래쪽으로 향하는 복도\"로 정확히 번역함."
+    }
+  ]
+}

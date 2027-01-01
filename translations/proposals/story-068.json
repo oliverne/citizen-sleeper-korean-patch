@@ -1,0 +1,232 @@
+{
+  "batch_id": "story-068",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:17:47Z",
+  "items": [
+    {
+      "uid": "story:root/2/MoritzScene2/0/4",
+      "en": "\"Sleeper!\" Moritz is waiting for you on your way out. \"How've you been?\"",
+      "ko_orig": "\"슬리퍼!\" 모리츠가 당신이 나오길 기다리고 있다가 인사합니다. \"뭐하고 지냈어?\"",
+      "proposed": "\"슬리퍼!\" 나오는 길에 기다리고 있던 모리츠가 인사합니다. \"어떻게 지냈어?\"",
+      "alternatives": [
+        "\"슬리퍼!\" 나오는 길에 모리츠가 기다리고 있다가 인사합니다. \"어떻게 지냈어?\"",
+        "\"슬리퍼!\" 나가는 길에 모리츠가 기다리고 있다가 인사합니다. \"그동안 어떻게 지냈어?\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "원문의 \"on your way out\"은 '나오는 길에'에 가깝고, \"How've you been?\"은 '어떻게 지냈어?'가 더 정확하고 자연스럽습니다. 기존 '뭐하고'도 띄어쓰기('뭐 하고')가 어긋납니다."
+    },
+    {
+      "uid": "story:root/2/MoritzScene2/0/8",
+      "en": "\"Surviving.\"",
+      "ko_orig": "\"살아남기.\"",
+      "proposed": "\"버티고 있어.\"",
+      "alternatives": [
+        "\"살아남는 중이야.\"",
+        "\"그럭저럭 살아남았어.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "consistency"
+      ],
+      "reason": "\"How've you been?\"에 대한 대답 선택지인데, 다른 선택지(\"바빠.\")와 어투를 맞추려면 명사형(\"살아남기.\")보다 자연스러운 구어체 서술형이 어울립니다."
+    },
+    {
+      "uid": "story:root/2/SlowChatMoritz/0/4",
+      "en": "\"To be a Sleeper?\"",
+      "ko_orig": "\"슬리퍼가 되는 게?\"",
+      "proposed": "\"슬리퍼로 사는 게?\"",
+      "alternatives": [
+        "\"슬리퍼인 게?\"",
+        "\"슬리퍼로 사는 거?\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 \"To be a Sleeper?\"는 앞선 \"what's it like?\"를 이어받아 '슬리퍼로 존재하는/사는 것'을 뜻합니다. '슬리퍼가 되는 게?'는 의미가 어긋납니다."
+    },
+    {
+      "uid": "story:root/2/WhatsItLike/0/14",
+      "en": "\"I'm getting used to it.\"",
+      "ko_orig": "\"이미 익숙해져서.\"",
+      "proposed": "\"익숙해지는 중이야.\"",
+      "alternatives": [
+        "\"점점 익숙해지고 있어.\"",
+        "\"이제 익숙해지는 중이야.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 \"I'm getting used to it.\"은 진행형('익숙해지는 중이다')입니다. '이미 익숙해져서.'는 완료 의미로 오역되었으며 문장 종결도 어색합니다."
+    },
+    {
+      "uid": "story:root/2/FastChatMoritzWarning/0/14/c-0/0",
+      "en": "\"Good. Good.\" He rubs his neck. \"Just want to be sure.\" He rolls his shoulders. \"See you up there.\"",
+      "ko_orig": "\"좋아, 좋아.\" 그가 목을 문지릅니다. \"그냥 확실하게 하려고.\" 그가 어깨를 으쓱합니다. \"위에서 봐.\"",
+      "proposed": "\"좋아, 좋아.\" 그가 목을 문지릅니다. \"그냥 확실하게 하려고.\" 그가 어깨를 돌립니다. \"위에서 봐.\"",
+      "alternatives": [
+        "\"좋아, 좋아.\" 그가 목을 문지릅니다. \"그냥 확실히 해두려고.\" 그가 어깨를 돌립니다. \"위에서 봐.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "\"He rolls his shoulders.\"는 '어깨를 으쓱합니다'(shrugs)가 아니라 긴장을 풀듯 '어깨를 돌립니다'입니다."
+    },
+    {
+      "uid": "story:root/2/FastChatMoritzWarning/0/14/c-1/0",
+      "en": "\"Alright, suit yourself. Just take care.\" He rolls his shoulders. \"See you up there.\"",
+      "ko_orig": "\"좋아, 네가 원하는 대로. 몸조심하고.\" 그가 어깨를 으쓱합니다. \"위에서 봐.\"",
+      "proposed": "\"좋아, 네가 원하는 대로. 몸조심하고.\" 그가 어깨를 돌립니다. \"위에서 봐.\"",
+      "alternatives": [
+        "\"알겠어, 네 마음대로 해. 몸조심하고.\" 그가 어깨를 돌립니다. \"위에서 봐.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "\"He rolls his shoulders.\"는 '어깨를 으쓱합니다'(shrugs)가 아니라 '어깨를 돌립니다'입니다."
+    },
+    {
+      "uid": "story:root/2/FinalMoritzForNow/0/12/c-1/0",
+      "en": "He doesn't respond. \"See you up there.\" ",
+      "ko_orig": "그는 그저 짧은 인사만 합니다. \"위에서 보자.\" ",
+      "proposed": "그는 대답하지 않습니다. \"위에서 보자.\" ",
+      "alternatives": [
+        "그는 아무 대답도 하지 않습니다. \"위에서 보자.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 \"He doesn't respond.\"를 '그는 그저 짧은 인사만 합니다.'로 의역해 의미가 달라졌습니다. 원문대로 대답하지 않는다는 묘사를 살렸습니다. 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/BlissJob2Scene1s/0/4",
+      "en": "You and Bliss are floating in the bay's airlock waiting for it to cycle. You pick a few leaves from your clothes as you wait, they float around the chamber as if carried by a lazy wind.",
+      "ko_orig": "당신과 블리스는 둥둥 뜬 채로 도크의 에어로크가 열리기를 기다리고 있습니다. 기다리면서 당신은 옷에 붙어 있는 잎들을 탁탁 털어버립니다. 격실 안에서 잎들이 바람에 하늘하늘 흩날립니다.",
+      "proposed": "당신과 블리스는 둥둥 뜬 채로 도크의 에어록이 순환을 마치기를 기다리고 있습니다. 기다리면서 당신은 옷에 붙은 잎 몇 장을 떼어냅니다. 잎들은 느긋한 바람에 실린 듯 격실 안을 떠다닙니다.",
+      "alternatives": [
+        "당신과 블리스는 둥둥 뜬 채로 도크의 에어록이 열리기를 기다리고 있습니다. 기다리는 동안 옷에 붙은 잎 몇 장을 떼어내자, 잎들이 게으른 바람에 실린 듯 격실 안을 떠다닙니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "mistranslation"
+      ],
+      "reason": "같은 씬(LockOpens/0/2)의 '에어록'과 표기가 다릅니다('에어로크'). 또한 무중력 상태에서 \"pick a few leaves\"는 '탁탁 털어버립니다'보다 '떼어냅니다'가 정확하며, \"cycle\"도 '열리기를'보다 '순환을 마치기를'이 정확합니다."
+    },
+    {
+      "uid": "story:root/2/LockOpens/0/0",
+      "en": "The now familiar sequence of clunks and rattles sound out, and then the door hisses open. The moment it does, you know something has once again gone wrong.",
+      "ko_orig": "문이 철컹이는 소리를 내면서 열리고, 공기가 쉬이익 소리를 내며 빠집니다. 이젠 이것도 익숙하네요. 어… 근데, 뭔가 잘못된 느낌이 딱 뜨는 건 왜죠?",
+      "proposed": "이제는 익숙한 덜컹거리는 소리들이 차례로 울리고, 문이 쉬이익 소리를 내며 열립니다. 문이 열리는 순간, 이번에도 무언가 잘못되었다는 걸 알게 됩니다.",
+      "alternatives": [
+        "이제는 익숙한 덜컹거림과 철컹거림이 차례로 울리고, 문이 쉬이익 소리를 내며 열립니다. 그 순간, 또다시 무언가 잘못되었다는 걸 직감합니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "style",
+        "consistency",
+        "awkward"
+      ],
+      "reason": "다른 나레이션은 차분한 '~합니다'체인데 이 문장만 '~네요 / 딱 뜨는 건 왜죠?'처럼 가벼운 구어체·통신체로 어투가 크게 튀었습니다. 2인칭 SF 나레이션 톤에 맞춰 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/LockOpens/0/13",
+      "en": "\"Say what?\"",
+      "ko_orig": "\"뭐가 아니라고?\"",
+      "proposed": "\"무슨 말인데?\"",
+      "alternatives": [
+        "\"무슨 말?\"",
+        "\"뭘 말하지 말라는 건데?\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "직전 블리스의 대사 \"Don't say it. Don't you dare say it.\"('아무 말도 하지 마. 그 말은 꺼내지도 마.')에 대한 되물음으로, \"Say what?\"은 '뭐가 아니라고?'가 아니라 '무슨 말인데?'입니다."
+    },
+    {
+      "uid": "story:root/2/MushroomsForMoney/0/0",
+      "en": "Moritz finally gets the catches free and the lid floats off, drifting up into the bay. As it does, a small brown lump floats up with it. Moritz reaches out and catches it as it passes him. \"Is that a...\"",
+      "ko_orig": "모리츠가 마침내 상자의 뚜껑을 여는 데에 성공합니다. 뚜껑이 허공으로 날아오르고, 작은 갈색의 무언가가 퐁 튀어오릅니다. 모리츠가 손을 뻗어 그걸 잡습니다. \"어, 이거...\"",
+      "proposed": "모리츠가 마침내 잠금쇠를 풀자 뚜껑이 도크 안으로 둥실 떠오릅니다. 그와 함께 작은 갈색 덩어리 하나도 같이 떠오릅니다. 모리츠가 지나가는 걸 손을 뻗어 잡습니다. \"어, 이거...\"",
+      "alternatives": [
+        "모리츠가 마침내 잠금쇠를 풀자 뚜껑이 떠서 도크 안으로 둥실 흘러갑니다. 그와 함께 작은 갈색 덩어리 하나도 같이 떠오릅니다. 모리츠가 지나가는 걸 손을 뻗어 잡습니다. \"어, 이거...\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "awkward"
+      ],
+      "reason": "무중력 상태에서 \"floats off, drifting up ... floats up with it\"을 '날아오르고 ... 퐁 튀어오릅니다'로 옮겨 과장된 의성어·동작처럼 느껴집니다. 차분한 무중력 묘사로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/MushroomsForMoney/0/2",
+      "en": "\"Mushroom,\" Bliss finishes, \"A damn mushroom.\"",
+      "ko_orig": "\"버섯.\" 블리스가 대신 말해줍니다. \"좆같은 버섯.\"",
+      "proposed": "\"빌어먹을 버섯.\"",
+      "alternatives": [
+        "\"젠장할 버섯.\"",
+        "\"망할 버섯.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "consistency"
+      ],
+      "reason": "블리스가 다른 대사(LockOpens/0/7, BlissDoesntGetit/0/0)에서 같은 강도의 욕설(\"What the hell\", \"God damn\")을 쓸 때는 '빌어먹을'을 사용했습니다. \"A damn mushroom.\"만 '좆같은 버섯.'으로 옮겨 어조가 과도하게 세고 일관성이 떨어집니다."
+    },
+    {
+      "uid": "story:root/2/BlissDoesntGetit/0/2",
+      "en": "\"Stop, Bliss\" Moritz grabs her hand. \"These are good. Fresh. We can sell 'em.\" ",
+      "ko_orig": "\"블리스, 하지 마.\" 모리츠가 그녀의 손을 잡습니다. \"좋은 물건들이야. 되팔 수 있을 거야.\" ",
+      "proposed": "\"블리스, 하지 마.\" 모리츠가 그녀의 손을 잡습니다. \"좋은 물건들이야. 신선하고. 팔 수 있을 거야.\" ",
+      "alternatives": [
+        "\"블리스, 하지 마.\" 모리츠가 그녀의 손을 잡습니다. \"좋은 물건이야. 신선해. 팔 수 있을 거야.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문의 \"Fresh.\"가 번역에서 누락되었습니다. 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/BlissDoesntGetit/0/5",
+      "en": "\"To who, Moritz? Are we running a grocers now? We need cryo otherwise this whole bay will be shut down. We can't pay for parts with leafy greens.\" She waggles them in Moritz's face.",
+      "ko_orig": "\"누구한테, 모리츠? 이제 채소 가게라도 하자는 거야? 도크가 문 닫기 전에 크리오가 필요하다고. 이파리 채소로 부품값을 낼 순 없잖아.\" 블리스가 채소를 모리츠의 얼굴 앞에서 흔듭니다.",
+      "proposed": "\"누구한테, 모리츠? 이제 채소 가게라도 하자는 거야? 크리오가 필요해, 안 그러면 이 도크가 통째로 문을 닫게 된다고. 이파리 채소로 부품값을 낼 순 없잖아.\" 블리스가 채소를 모리츠의 얼굴 앞에서 흔듭니다.",
+      "alternatives": [
+        "\"누구한테, 모리츠? 이제 채소 가게라도 하자는 거야? 크리오가 필요하다고, 안 그러면 도크가 통째로 문 닫게 돼. 이파리 채소로 부품값을 낼 순 없잖아.\" 블리스가 채소를 모리츠의 얼굴 앞에서 흔듭니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 \"We need cryo otherwise this whole bay will be shut down.\"은 '크리오가 없으면 도크가 문을 닫는다'는 인과/조건인데, '문 닫기 전에 크리오가 필요하다'로 의미가 약간 비틀어졌습니다."
+    },
+    {
+      "uid": "story:root/2/BlissDoesntGetit/0/19/c-0/0",
+      "en": "Bliss raises an eyebrow. \"Fine. Maybe Moritz is right, but what do we do between now and market day?\" She rubs her forehead. \"What a joke this place is turning out to be.\"",
+      "ko_orig": "블리스가 눈썹을 치켜올립니다. \"그래, 그래. 모리츠 말이 맞을 수도 있겠지. 그래서 이걸 팔아치울 때까지 어떻게 버틸까?\" 그녀가 이마를 문지릅니다. \"이게 대체 다 무슨 질 나쁜 농담일까.\"",
+      "proposed": "블리스가 눈썹을 치켜올립니다. \"그래. 모리츠 말이 맞을 수도 있겠지. 하지만 당장 장날까지 어떻게 버틸 건데?\" 그녀가 이마를 문지릅니다. \"이곳이 대체 무슨 농담거리로 변해가는 건지.\"",
+      "alternatives": [
+        "블리스가 눈썹을 치켜올립니다. \"그래. 모리츠 말이 맞을 수도 있겠지. 하지만 당장 장날까지 어떻게 버티지?\" 그녀가 이마를 문지릅니다. \"여기도 참 꼴이 우스워지는군.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "\"between now and market day\"는 '이걸 팔아치울 때까지'가 아니라 '당장 장날까지'이며, \"What a joke this place is turning out to be.\"의 'this place'(이곳) 의미도 누락되었습니다."
+    }
+  ]
+}

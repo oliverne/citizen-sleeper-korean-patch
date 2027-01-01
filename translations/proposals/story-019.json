@@ -1,0 +1,306 @@
+{
+  "batch_id": "story-019",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:15:12Z",
+  "items": [
+    {
+      "uid": "story:root/2/EthanAngryAngry/0/0",
+      "en": "He spits on the floor, an old habit. \"They like having sniveling little shits like us to work their club. Saves on the overheads and they get to boss us around.\" He kicks the locker again and swears.",
+      "ko_orig": "에단이 익숙한 버릇대로 바닥에 침을 뱉습니다. \"주인 놈들은 우리처럼 비실대는 멍청이들을 부려 먹는 게 좋아. 인건비도 아끼고, 우리한테 명령질도 실컷 할 수 있거든.\" 에단이 사물함을 다시 걷어차고 욕을 내뱉습니다.",
+      "proposed": "에단이 익숙한 버릇대로 바닥에 침을 뱉습니다. \"주인 놈들은 우리처럼 비실대는 멍청이들을 부려 먹는 걸 좋아해. 인건비도 아끼고, 우리한테 명령질도 실컷 할 수 있거든.\" 에단이 사물함을 다시 걷어차고 욕을 내뱉습니다.",
+      "alternatives": [
+        "에단이 익숙한 버릇대로 바닥에 침을 뱉습니다. \"주인 놈들은 우리처럼 비실대는 멍청이들을 클럽에서 부려 먹는 걸 좋아해. 인건비도 아끼고, 우리한테 명령질도 실컷 할 수 있거든.\" 에단이 사물함을 다시 걷어차고 욕을 내뱉습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'부려 먹는 게 좋아'보다 '부려 먹는 걸 좋아해'가 대사 구어체로 훨씬 자연스럽습니다."
+    },
+    {
+      "uid": "story:root/2/EthanAngryAngry/0/14/c-0/0",
+      "en": "\"Some shit about 'getting back to me.' I swear to god these are the most straight-edged gangsters I've ever seen.\" He laughs at his own joke.",
+      "ko_orig": "\"'나중에 다시 얘기하지.' 같은 개소리들. 맹세컨대, 내가 여태껏 본 갱'스타'들 중에 가장 반짝이는 놈들이야.\" 그가 농담을 하고 혼자 킬킬 웃습니다.",
+      "proposed": "\"'나중에 다시 연락하지' 같은 개소리들. 맹세컨대, 내가 여태껏 본 갱스터 중에 가장 반듯한 놈들이야.\" 그가 자기 농담에 혼자 킬킬 웃습니다.",
+      "alternatives": [
+        "\"'나중에 다시 연락하지' 같은 개소리들. 맹세컨대, 내가 여태껏 본 갱스터 중에 가장 각 잡힌 놈들이야.\" 그가 자기 농담에 혼자 킬킬 웃습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'straight-edged gangsters'(고지식하고 반듯한 갱스터)를 '갱'스타''의 '스타'에 빗댄 '반짝이는'으로 오역했습니다. 인용부호 뒤 불필요한 마침표도 정리했습니다."
+    },
+    {
+      "uid": "story:root/2/EthanAngryAngry/0/14/c-1/0",
+      "en": "Ethan looks at you. \"You are asking me? That's your problem Sleeper, no ideas of your own. You tie yourself to idiots like me and then are surprised when you get dragged into a shitstorm.\"",
+      "ko_orig": "에단이 당신을 바라봅니다. \"그걸 나한테 묻는 거야? 그게 네 문제야, 슬리퍼. 스스로 생각이 없잖아. 나 같은 멍청이에게 매달려 놓고 일이 엉망진창이 되면 놀라는 척이나 하지.\"",
+      "proposed": "에단이 당신을 바라봅니다. \"그걸 나한테 묻는 거야? 그게 네 문제야, 슬리퍼. 스스로 생각이 없잖아. 나 같은 멍청이한테 매달려 놓고 일이 엉망진창이 되면 놀라잖아.\"",
+      "alternatives": [
+        "에단이 당신을 바라봅니다. \"그걸 나한테 묻는 거야? 그게 네 문제야, 슬리퍼. 스스로 생각이 없잖아. 나 같은 멍청이한테 매달려 놓고 일이 엉망진창이 되면 놀라기나 하지.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'are surprised'를 '놀라는 척이나 하지'(pretend to be surprised)로 오역해 의미가 달라졌습니다."
+    },
+    {
+      "uid": "story:root/2/EthanMoreChat/0/2",
+      "en": "\"I'm going to go up there and shoot every single one of those shits.\" He makes a finger gun.",
+      "ko_orig": "\"위에 올라가서, 저 병신들을 전부 다 하나하나씩 쏴 죽이고 싶어서 견딜 수가 없어.\" 그가 손으로 총 모양을 만들어 쏘는 시늉을 합니다.",
+      "proposed": "\"위에 올라가서, 저 망할 놈들을 한 놈도 빠짐없이 쏴 버릴 거야.\" 그가 손가락으로 총 모양을 만듭니다.",
+      "alternatives": [
+        "\"위에 올라가서 저 개자식들을 한 놈도 남김없이 쏴 죽여 버릴 거야.\" 그가 손가락으로 총 모양을 만듭니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문은 'I'm going to shoot'(쏴 버리겠다)는 선언인데 '쏴 죽이고 싶어서 견딜 수가 없어'로 과의역되었고, '전부 다 하나하나씩'의 중복 표현과 불필요한 '쏘는 시늉을 합니다'도 정리했습니다."
+    },
+    {
+      "uid": "story:root/2/GetTheGun/0/0",
+      "en": "He stops pacing. \"But, y'know Sleeper, that's not a bad idea you have there.\"",
+      "ko_orig": "그가 멈춰섭니다. \"하지만 슬리퍼, 썩 나쁜 소리는 아닌 것 같지 않아?\"",
+      "proposed": "그가 멈춰 섭니다. \"하지만 슬리퍼, 썩 나쁜 소리는 아닌 것 같지 않아?\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'멈춰섭니다'의 띄어쓰기 오류를 '멈춰 섭니다'로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/GetTheGun/0/10",
+      "en": "\"It's a terrible idea.\"",
+      "ko_orig": "\"썩 끔찍한 소린데.\"",
+      "proposed": "\"진짜 끔찍한 생각인데.\"",
+      "alternatives": [
+        "\"영 끔찍한 생각인데.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "부사 '썩'은 부정어와 호응하는 말이라 '썩 끔찍한'은 어법상 어색합니다."
+    },
+    {
+      "uid": "story:root/2/GetTheGun/0/14/c-0/0",
+      "en": "He ignores you. ",
+      "ko_orig": "그는 자기 할 말을 계속 합니다. ",
+      "proposed": "그는 당신을 무시합니다. ",
+      "alternatives": [
+        "그는 당신 말을 무시합니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "원문 'He ignores you.'의 의미를 그대로 살리고 '계속 합니다'의 띄어쓰기 불일치도 해소했습니다. 후행 공백을 유지했습니다."
+    },
+    {
+      "uid": "story:root/2/GetTheGun2/0/6",
+      "en": "\"It's stupid.\"",
+      "ko_orig": "\"멍청하군.\"",
+      "proposed": "\"멍청하네.\"",
+      "alternatives": [
+        "\"멍청한 계획이네.\"",
+        "\"멍청한 짓이야.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 씬 내 플레이어 선택지 말투(~던데?, ~했는데, ~어쩌고?)에 비해 '멍청하군.'만 어투가 다소 굳어 있습니다."
+    },
+    {
+      "uid": "story:root/2/EthanBowsOut/0/14/c-0/0",
+      "en": "\"Either works, at least I'd never have to see the inside of this shithole again.\"",
+      "ko_orig": "\"어느 쪽이든, 이 개 같은 곳에 다시 발을 들여놓고 싶지 않을 뿐이야.\"",
+      "proposed": "\"어느 쪽이든 좋아. 적어도 이 개 같은 곳 안을 다시 볼 일은 없겠지.\"",
+      "alternatives": [
+        "\"어느 쪽이든, 적어도 이 개 같은 곳에 다시 발을 들일 일은 없겠지.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'never have to see the inside of this shithole again'의 의미('다시 볼 일이 없겠지')를 '다시 발을 들여놓고 싶지 않을 뿐이야'로 다르게 옮겼습니다."
+    },
+    {
+      "uid": "story:root/2/EthanVLocker/0",
+      "en": "He gives the locker one last kick. For good luck.",
+      "ko_orig": "그가 행운을 빌기라도 하듯 마지막으로 라커를 걷어찹니다.",
+      "proposed": "그가 행운을 빌기라도 하듯 마지막으로 사물함을 걷어찹니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "앞선 EthanAngryAngry/0/0, EthanMoreChat/0/0에서는 'locker'를 '사물함'으로 번역했는데 여기만 '라커'로 표기되어 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/EthanVLocker/2",
+      "en": "\"Let me know when you want to do this. Then we both move as one, and meet up in the Bright Market after.\"",
+      "ko_orig": "\"네가 준비가 되면 알려달라고. 같이 움직이게. 일이 끝나면 브라이트 시장에서 만나고.\"",
+      "proposed": "\"네가 준비되면 알려 달라고. 같이 움직이게. 일이 끝나면 브라이트 시장에서 만나고.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'알려달라고'를 표준 띄어쓰기인 '알려 달라고'로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/EthanVLocker/4",
+      "en": "\"But don't take too long or I really will shoot this place up.\" He grins. \"You know I'll do it.\"",
+      "ko_orig": "\"하지만 너무 오래 끌지는 마. 그러다간 진짜 그 술집에 총질을 해 버릴 테니까.\" 에단이 씩 웃습니다. \"내가 그러고도 남을 놈인 건 알잖아.\"",
+      "proposed": "\"하지만 너무 오래 끌지는 마. 그러다간 진짜 여기에 총질을 해 버릴 테니까.\" 에단이 씩 웃습니다. \"내가 그러고도 남을 놈인 건 알잖아.\"",
+      "alternatives": [
+        "\"하지만 너무 오래 끌지는 마. 그러다간 진짜 여기를 총으로 쑥대밭으로 만들어 버릴 테니까.\" 에단이 씩 웃습니다. \"내가 그러고도 남을 놈인 건 알잖아.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "바로 그 장소에 있으면서 '그 술집'이라고 지칭하는 것이 어색해 원문 'this place'에 맞춰 '여기'로 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/EthanSceneStoleGunBad/0/0",
+      "en": "You run down the stairs, two at a time, crashing past the doorman as he comes up. ",
+      "ko_orig": "당신은 한 번에 계단 두 단씩을 뛰어 내려갑니다. 계단을 올라오는 문지기의 옆을 다급히 스쳐 지나가면서요. ",
+      "proposed": "당신은 한 번에 계단 두 단씩 뛰어 내려갑니다. 계단을 올라오는 문지기 옆을 거칠게 스쳐 지나갑니다. ",
+      "alternatives": [
+        "당신은 계단을 두 칸씩 뛰어 내려갑니다. 올라오는 문지기 옆을 거칠게 스쳐 지나갑니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style"
+      ],
+      "reason": "2인칭 건조한 서술체(~습니다) 속에서 '스쳐 지나가면서요.'의 구어체 어미가 어투를 깨뜨립니다. EthanSceneStoleGunOk/0/0과 동일하게 정리했습니다."
+    },
+    {
+      "uid": "story:root/2/EthanSceneStoleGunBad/0/6",
+      "en": "When you get there you see Ethan immediately. At first you don't understand what has happened, but then you see it. ",
+      "ko_orig": "내려가자마자 에단의 모습이 보입니다. 무슨 일이 일어난 건지 처음엔 전혀 이해하지 못하지만, 당신은 그걸 발견합니다. ",
+      "proposed": "내려가자마자 에단의 모습이 보입니다. 처음엔 무슨 일이 일어난 건지 전혀 이해하지 못하지만, 곧 그것이 눈에 들어옵니다. ",
+      "alternatives": [
+        "내려가자마자 에단의 모습이 보입니다. 처음엔 무슨 일이 일어난 건지 전혀 이해하지 못하지만, 곧 그것을 발견합니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'당신은 그걸 발견합니다'라는 번역투를 자연스러운 서술로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/EthanSceneStoleGunBad/0/13",
+      "en": "The blinking grenade in his hand. ",
+      "ko_orig": "그가 들고 있는, 반짝거리는 수류탄을요. ",
+      "proposed": "그의 손에서 불빛이 깜박이는 수류탄을요. ",
+      "alternatives": [
+        "그의 손에 들린, 불빛이 깜박이는 수류탄을요. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "awkward"
+      ],
+      "reason": "'blinking'을 EthanSceneStoleGunOk/0/6('불빛이 깜박이는 수류탄')과 맞추어 '반짝거리는' 대신 '깜박이는'으로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/EthanSceneStoleGunBad/0/22",
+      "en": "You slow down. You come down the stairs and push through the crowd. You slip along the bar, staying away from Ethan. ",
+      "ko_orig": "천천히, 당신은 계단을 내려와서, 군중들을 뚫고, 에단과 거리를 둔 채 지나가려 합니다. ",
+      "proposed": "당신은 속도를 늦추고 계단을 내려와 군중을 뚫고 갑니다. 에단과 거리를 둔 채 바 옆을 따라 몰래 빠져나갑니다. ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 'slip along the bar'가 누락되었고, '군중들'의 불필요한 복수 접미사와 잦은 쉼표를 정리했습니다."
+    },
+    {
+      "uid": "story:root/2/EthanSceneStoleGunBad/0/25",
+      "en": "Then you see them, club security, pushing through the crowd, closing on Ethan. He sees them too, he looks at you, and then he throws the grenade. ",
+      "ko_orig": "클럽의 경비들이 군중들을 뚫고 에단에게 가까이 다가가는 게 보입니다. 에단도 그걸 봅니다. 에단은 당신을 보고는, 수류탄을 던집니다. ",
+      "proposed": "그때 클럽 경비들이 군중을 뚫고 에단에게 다가가는 모습이 보입니다. 에단도 그들을 봅니다. 그는 당신을 한 번 쳐다보더니, 수류탄을 던집니다. ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'군중들'을 '군중'으로, '에단도 그걸 봅니다'를 맥락에 맞게 '그들을 봅니다'로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/EthanSceneStoleGunBad/0/31",
+      "en": "You don't stop until you get to the place where you were supposed to meet. You don't think you hear an explosion. Ethan gets there moments later, laughing, out of breath.",
+      "ko_orig": "아마도 만나기로 약속한 장소에 도착할 때까지, 당신은 계속 달립니다. 폭발음을 들은 것 같진 않습니다. 잠시 후 에단이 숨을 헉헉 내쉬며, 웃음을 터뜨리며 등장합니다.",
+      "proposed": "만나기로 약속한 장소에 도착할 때까지 당신은 멈추지 않고 달립니다. 폭발음은 들리지 않은 것 같습니다. 잠시 후 에단이 숨을 헉헉거리며 웃음을 터뜨린 채 나타납니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문에 없는 '아마도'가 추가된 오역을 제거하고, '내쉬며, 웃음을 터뜨리며'의 어미 반복을 다듬었습니다. EthanSceneStoleGunOk/0/18과 동일하게 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/EthanSceneStoleGunOk/0/0",
+      "en": "You run down the stairs, two at a time, crashing past the doorman as he comes up. ",
+      "ko_orig": "당신은 한 번에 계단 두 단씩을 뛰어 내려갑니다. 계단을 올라오는 문지기의 옆을 다급히 스쳐 지나가면서요. ",
+      "proposed": "당신은 한 번에 계단 두 단씩 뛰어 내려갑니다. 계단을 올라오는 문지기 옆을 거칠게 스쳐 지나갑니다. ",
+      "alternatives": [
+        "당신은 계단을 두 칸씩 뛰어 내려갑니다. 올라오는 문지기 옆을 거칠게 스쳐 지나갑니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style"
+      ],
+      "reason": "EthanSceneStoleGunBad/0/0과 동일하게 '스쳐 지나가면서요.'의 어투 불일치를 정리했습니다."
+    },
+    {
+      "uid": "story:root/2/EthanSceneStoleGunOk/0/15",
+      "en": "You slow down. You come down the stairs and push through  the crowd. You slip along the bar, staying away from Ethan, and then you are out. ",
+      "ko_orig": "천천히, 당신은 계단을 내려와서, 군중들을 뚫고, 에단과 거리를 둔 채, 바를 빠져나옵니다. ",
+      "proposed": "당신은 속도를 늦추고 계단을 내려와 군중을 뚫고 갑니다. 에단과 거리를 둔 채 바 옆을 따라 몰래 빠져나와 밖으로 나갑니다. ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'군중들'의 불필요한 복수 접미사와 잦은 쉼표를 정리하고 'slip along the bar... and then you are out'을 자연스럽게 반영했습니다."
+    },
+    {
+      "uid": "story:root/2/EthanSceneStoleGunOk/0/18",
+      "en": "You run, run hard to the place where you were supposed to meet. You don't think you hear an explosion. Ethan gets there moments later, laughing, out of breath.",
+      "ko_orig": "아마도 만나기로 약속한 장소에 도착할 때까지, 당신은 계속 달립니다. 폭발음을 들은 것 같진 않습니다. 잠시 후 에단이 숨을 헉헉 내쉬며, 웃음을 터뜨리며 등장합니다.",
+      "proposed": "만나기로 약속한 장소에 도착할 때까지 당신은 멈추지 않고 달립니다. 폭발음은 들리지 않은 것 같습니다. 잠시 후 에단이 숨을 헉헉거리며 웃음을 터뜨린 채 나타납니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "EthanSceneStoleGunBad/0/31과 동일하게 원문에 없는 '아마도' 오역을 제거하고 '~며' 반복을 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/EthanSceneStoleGunOk/0/28",
+      "en": "\"Did you blow the place up?\"",
+      "ko_orig": "\"다 날려버린 거야?\"",
+      "proposed": "\"다 날려 버린 거야?\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "typo"
+      ],
+      "reason": "EthanSceneStoleGunBad/0/41('\"다 날려 버린 거야?\"')과 띄어쓰기를 통일했습니다."
+    }
+  ]
+}

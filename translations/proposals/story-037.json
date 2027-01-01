@@ -1,0 +1,130 @@
+{
+  "batch_id": "story-037",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:16:24Z",
+  "items": [
+    {
+      "uid": "story:root/2/FengExplainsTheHunt/0/0",
+      "en": "\"Remember that web of connections that Hardin pinged the moment we confronted him? Those are his collaborators. And if we want to understand what a Solheim executive might be getting up to on the Eye, those are the people we have to find.\"",
+      "ko_orig": "\"우리가 하딘이랑 대적했을 때, 하딘이 여기저기 보낸 송신 메시지들을 보여줬던 그 연결도 기억해? 그게 다 그 놈의 협력자들이야. 솔하임 간부가 눈에서 벌이고 있는 일들에 대해 알려면 그 협력자들부터 반드시 찾아야 해.\"",
+      "proposed": "\"우리가 하딘이랑 대적했을 때, 하딘이 여기저기 보낸 송신 메시지들을 보여줬던 그 연결도 기억해? 그게 다 그놈의 협력자들이야. 솔하임 간부가 엘린의 눈에서 벌이고 있는 일들을 알려면 그 협력자들부터 반드시 찾아야 해.\"",
+      "alternatives": [
+        "\"우리가 하딘이랑 대적했을 때, 하딘이 여기저기 보낸 송신 메시지들을 보여줬던 그 연결도 기억해? 그게 다 그놈의 협력자들이야. 솔하임 간부가 엘린의 눈에서 벌이고 있는 일들에 대해 알려면 그 협력자들부터 반드시 찾아야 해.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "typo"
+      ],
+      "reason": "확정 용어집에 따라 'the Eye'는 '눈'이 아니라 '엘린의 눈'으로 통일해야 하며, '그 놈'은 '그놈'으로 붙여 써야 합니다."
+    },
+    {
+      "uid": "story:root/2/FengExplainsTheHunt/0/2",
+      "en": "Feng is almost whispering now. \"There's a couple of them I suspect are in the Lowend, and well, almost everyone in the Lowend comes through this place at one time or another.\"",
+      "ko_orig": "펭은 이제 거의 속삭이다시피 합니다. \"두 명 정도 의심이 가는 놈들이 로우엔드에 살고 있거든. 그리고, 로우엔드에 사는 사람들 중 거의 대부분은 여기 한번쯤은 들르게 되어 있다고.\"",
+      "proposed": "펭은 이제 거의 속삭이다시피 합니다. \"두 명 정도 의심이 가는 놈들이 로우엔드에 살고 있거든. 그리고, 로우엔드에 사는 사람들 중 거의 대부분은 여기 한 번쯤은 들르게 되어 있다고.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류 교정 ('한번쯤은' -> '한 번쯤은')."
+    },
+    {
+      "uid": "story:root/2/FengExplainsTheHunt/0/4",
+      "en": "He brings a modified slate out onto the table. \"I've set this up so that when anyone with the network signature I'm looking for comes into close proximity, it'll mark them.\"",
+      "ko_orig": "그가 조정해 놓은 태블릿을 테이블 위로 슥 밉니다. \"우리가 찾고 있는 네트워크 신호와 비슷한 걸 가진 사람이 누구든 근접하면, 이게 바로 포착하도록 설정해 놓았어.\"",
+      "proposed": "그가 개조한 태블릿을 테이블 위에 꺼내 놓습니다. \"내가 찾고 있는 네트워크 신호를 가진 사람이 가까이 오면, 이게 바로 표시하도록 설정해 놨어.\"",
+      "alternatives": [
+        "그가 개조한 태블릿을 테이블 위에 올려놓습니다. \"내가 찾는 네트워크 신호를 가진 사람이 가까이 오면, 이게 바로 포착하도록 설정해 놨어.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 'brings ... out onto the table'(꺼내 놓습니다)과 'the network signature I'm looking for'(비슷한 신호가 아니라 찾는 신호 자체)를 보다 정확하게 옮겼습니다."
+    },
+    {
+      "uid": "story:root/2/RecieverHandover/0/0",
+      "en": "Feng places a tiny receiver on the table. \"This connects to my slate, and runs the same marking protocol if you get near any of our targets. So all you have to do is take some delivery shifts for old Min-Gi and soon enough we'll have the place covered.\"",
+      "ko_orig": "펭이 작은 수신기를 또 내밉니다. \"이건 내 태블릿이랑 연결되어 있거든. 네가 목표에 접근하면 똑같은 방식으로 포착해낼 거야. 그러니까 네가 할 일은, 우리 친구 민기를 도와 배달을 다니는 거고, 우린 곧 상당한 범위를 커버할 수 있게 될 거야!\"",
+      "proposed": "펭이 작은 수신기를 테이블 위에 내려놓습니다. \"이건 내 태블릿이랑 연결되어 있거든. 네가 목표에 가까이 가면 똑같은 방식으로 표시해 줄 거야. 그러니까 네가 할 일은 민기를 도와 배달을 다니는 것뿐이고, 그러면 곧 이 일대를 다 훑을 수 있을 거야.\"",
+      "alternatives": [
+        "펭이 작은 수신기를 테이블 위에 내려놓습니다. \"이건 내 태블릿이랑 연결되어 있거든. 네가 목표에 가까이 가면 똑같은 방식으로 포착해 낼 거야. 그러니까 네가 할 일은 민기를 도와 배달을 다니는 거고, 그러면 곧 이 일대를 다 커버할 수 있게 될 거야.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'places a tiny receiver on the table'에 '또'가 없으며 이전에 수신기를 건넨 적도 없으므로 '또 내밉니다'는 오역입니다. 문장 구조도 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/MinGiPlan2/0",
+      "en": "Feng slips his slate back under his clothes. \"Just head on up to Min-Gi express, take a delivery shift and we'll see what shakes up. You manage to find anyone and extract any data, bring it right down here to me. They have me on double shifts so I shouldn't be hard to find.\"",
+      "ko_orig": "펭이 태블릿을 옷 속에 감춥니다. \"민기 익스프레스에 가서 배달 일을 맡아 봐. 뭔가 걸리는지 보자고. 사람을 찾아서 데이터를 뽑아내면 바로 이리 가져와 줘. 난 근무조가 두 배로 늘어서 여기서 찾기 쉬울 거야.\"",
+      "proposed": "펭이 태블릿을 옷 속에 감춥니다. \"민기 익스프레스에 가서 배달 일을 맡아 봐. 뭔가 걸리는지 보자고. 사람을 찾아서 데이터를 뽑아내면 바로 이리 가져와 줘. 난 2교대 근무라 여기서 찾기 쉬울 거야.\"",
+      "alternatives": [
+        "펭이 태블릿을 옷 속에 감춥니다. \"민기 익스프레스에 가서 배달 일을 맡아 봐. 뭔가 걸리는지 보자고. 사람을 찾아서 데이터를 뽑아내면 바로 이리 가져와 줘. 난 연속 근무 중이라 여기서 찾기 쉬울 거야.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'double shifts'는 근무조가 두 배로 늘었다는 뜻이 아니라 펭이 두 교대를 연속으로 뛰고 있다는 의미입니다."
+    },
+    {
+      "uid": "story:root/2/NextFengyBit/2",
+      "en": "\"Slot the ripperworms in those ports, one each, and they'll feed me anything and everything stored on Hardin's shadow network.\" He smiles. \"Can't wait to see what juicy plans they have in there.\"",
+      "ko_orig": "\"그 포트들 각각에 리퍼웜을 삽입해. 리퍼웜이 하딘의 네트워크에 저장되어 있는 건 다 빼낼 테니까.\" 그가 미소를 짓습니다. \"무슨 재미난 계획을 꾸리고 있나 보고 싶어서 견디기 힘든데.\"",
+      "proposed": "\"그 포트들에 리퍼웜을 하나씩 꽂아. 리퍼웜이 하딘의 비밀 네트워크에 저장된 걸 전부 나한테 보내줄 테니까.\" 그가 미소를 짓습니다. \"무슨 재미난 계획을 꾸리고 있나 빨리 보고 싶어서 견디기 힘드네.\"",
+      "alternatives": [
+        "\"그 포트들에 리퍼웜을 하나씩 꽂아. 하딘의 암흑 네트워크에 저장된 건 뭐든 나한테 보내줄 테니까.\" 그가 미소를 짓습니다. \"무슨 재미난 계획을 꾸리고 있나 빨리 보고 싶어서 견디기 힘드네.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 'one each'와 'shadow network'의 'shadow' 뉘앙스가 누락되어 보완했습니다."
+    },
+    {
+      "uid": "story:root/2/DistanceFromJenna/0",
+      "en": "It doesn't look good, Feng seems to be explaining something, but Jenna is having none of it. She points to the door, and Feng walks away, catching your eye as he turns.",
+      "ko_orig": "그리 좋은 상황은 아닌 것 같군요. 펭이 뭔가를 열심히 설명하려 하는데, 제나는 쥐꼬리만큼도 이해하려 들질 않는 듯합니다. 제나가 문을 가리키고, 펭이 이 쪽을 향해 오려다 당신과 눈이 마주칩니다.",
+      "proposed": "그리 좋은 상황은 아닌 것 같군요. 펭이 뭔가를 열심히 설명하려 하는데, 제나는 쥐꼬리만큼도 이해하려 들질 않는 듯합니다. 제나가 문을 가리키고, 펭이 이쪽을 향해 오려다 당신과 눈이 마주칩니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류 교정 ('이 쪽' -> '이쪽')."
+    },
+    {
+      "uid": "story:root/2/ApproachJenna/0/14/c-0/10",
+      "en": "She looks suspiciously between the two of you. \"OK then.\" She turns to you, \"And, look, I didn't mean to... just be cool, alright?\" She turns and walks back to the bar.",
+      "ko_orig": "그녀가 당신들을 의심스럽게 쳐다봅니다. \"그렇다면 알겠어요.\" 그녀가 당신을 바라봅니다. \"그리고, 저기. 나쁘게 말하려던 건 아니니까… 넘어가줘요. 알겠죠?\" 그녀가 돌아서 바 쪽으로 다시 걸어갑니다.",
+      "proposed": "그녀가 당신들을 의심스럽게 쳐다봅니다. \"그렇다면 알겠어요.\" 그녀가 당신을 바라봅니다. \"그리고, 저기. 나쁘게 말하려던 건 아니니까... 넘어가 줘요. 알겠죠?\" 그녀가 돌아서 바 쪽으로 다시 걸어갑니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "비표준 유니코드 말줄임표('…')를 ASCII '...'로 교체하고, '넘어가줘요' 띄어쓰기를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/ApproachJenna/0/14/c-0/12",
+      "en": "\"Well well, didn't know you'd stand up for me Sleeper,\" Feng claps you on the back, \"I appreciate the solidarity.\" ",
+      "ko_orig": "\"좋아, 좋아. 네가 이렇게 날 살려줄 줄은 몰랐네.\" 펭이 당신의 등을 탕 칩니다. \"전우애에 경의를 표하는 바야.\" ",
+      "proposed": "\"좋아, 좋아. 네가 이렇게 날 살려 줄 줄은 몰랐네.\" 펭이 당신의 등을 탕 칩니다. \"전우애에 경의를 표하는 바야.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류 교정 ('살려줄' -> '살려 줄'). 후행 공백 보존."
+    }
+  ]
+}

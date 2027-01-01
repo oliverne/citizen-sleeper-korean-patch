@@ -1,0 +1,166 @@
+{
+  "batch_id": "story-085",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:19:07Z",
+  "items": [
+    {
+      "uid": "story:root/2/PeakeApology/0/8",
+      "en": "\"Nothing is worth being a sleeper.\"",
+      "ko_orig": "\"슬리퍼는 그리 좋은 게 아니야.\"",
+      "proposed": "\"어떤 것도 슬리퍼가 될 만한 가치는 없어.\"",
+      "alternatives": [
+        "\"슬리퍼가 될 만한 가치는 아무것도 없어.\"",
+        "\"슬리퍼로 살 만한 가치는 없어.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 \"Nothing is worth being a sleeper\"의 의미가 \"그리 좋은 게 아니야\"로 지나치게 완화되어 오역되었습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeContinuesPraise/0/2",
+      "en": "\"I haven't really met a sleeper before.\" Peake begins. \"As you might have guessed.\" They smile nervously. \"Hawthorn is an XPR service outpost, and since the collapse no one came for refueling or repairs any more. So my generation has never met anyone outside the company.\"",
+      "ko_orig": "\"내가 만난 슬리퍼는 네가 처음이야.\" 피크가 말을 꺼냅니다. \"너도 알고 있었겠지만 말이야.\" 그가 불안한 미소를 보입니다. \"산사나무는 급유나 수리 서비스를 담당하는 XPR의 전진 기지였고, 붕괴 이후에는 누구도 그걸 위해 찾아오지 않았어. 그래서 우리 세대는 자라는 동안 XPR 사람 말고는 그 누구도 만나질 못 했어.\"",
+      "proposed": "\"내가 만난 슬리퍼는 네가 처음이야.\" 피크가 말을 꺼냅니다. \"너도 알고 있었겠지만 말이야.\" 피크가 불안한 미소를 보입니다. \"산사나무는 급유나 수리 서비스를 담당하는 XPR의 전진 기지였고, 붕괴 이후에는 누구도 그걸 위해 찾아오지 않았어. 그래서 우리 세대는 자라는 동안 XPR 사람 말고는 그 누구도 만나질 못했어.\"",
+      "alternatives": [
+        "\"내가 만난 슬리퍼는 네가 처음이야.\" 피크가 말을 꺼냅니다. \"너도 알고 있었겠지만 말이야.\" 피크가 불안한 미소를 보입니다. \"산사나무는 급유나 수리 서비스를 담당하는 XPR의 전진 기지였고, 붕괴 이후에는 누구도 그걸 위해 찾아오지 않았어. 그래서 우리 세대는 자라는 동안 XPR 사람 말고는 그 누구도 만나지 못했어.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "consistency"
+      ],
+      "reason": "띄어쓰기 오탈자(\"만나질 못 했어\" -> \"만나질 못했어\")를 수정하고, 단수 they로 지칭되는 피크를 씬 내 다른 대사와 동일하게 \"그가\" 대신 \"피크가\"로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeContinuesPraise/0/18",
+      "en": "\"Neither do I.\"",
+      "ko_orig": "\"나도 항상 그래.\"",
+      "proposed": "\"나도 모르겠어.\"",
+      "alternatives": [
+        "\"나도 잘 모르겠어.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "직전 대사 \"어떤 식으로 말해야 하는 건지 모르겠어\"에 대한 응답(\"Neither do I.\")이므로 \"나도 항상 그래\"보다 \"나도 모르겠어\"가 정확합니다."
+    },
+    {
+      "uid": "story:root/2/PeakeSleeperEnd/0/0",
+      "en": "You walk on a little further, the walkway becoming busier. You both relax a little more, and go with the flow of people.",
+      "ko_orig": "계속 걸어갈 수록 길거리는 더 붐벼갑니다. 사람들의 틈에 한껏 섞인 당신은 좀 더 안도의 숨을 내쉽니다.",
+      "proposed": "계속 걸어갈수록 길거리는 더 붐벼갑니다. 둘 다 긴장을 조금 더 풀고 인파에 섞여 듭니다.",
+      "alternatives": [
+        "조금 더 걸어가자 길거리가 점점 더 붐빕니다. 둘 다 긴장을 조금 더 풀고 인파의 흐름에 몸을 맡깁니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "띄어쓰기 오탈자(\"걸어갈 수록\" -> \"걸어갈수록\")를 교정하고, 원문 \"You both relax a little more, and go with the flow of people.\"에서 누락된 \"both(둘 다)\"의 의미를 살렸습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeSleeperEnd/0/2",
+      "en": "\"I just want to say, I think I understand.\" They begin again, clearly this has been on their mind. \"I understand the need to escape, to get free of it all.\" They laugh at themselves.",
+      "ko_orig": "\"그냥 말하고 싶은 건, 나도 이해한다고 생각한다는 거야.\" 하고 싶은 말을 깔끔하게 정리한 피크가 이야기를 다시 꺼냅니다. \"탈출에 대한 갈망, 자유를 찾는 욕구에 대해서.\" 피크가 가만히 웃습니다.",
+      "proposed": "\"그냥 말하고 싶은 건, 나도 이해할 것 같다는 거야.\" 분명 계속 마음에 담아 두었던 듯 피크가 이야기를 다시 꺼냅니다. \"탈출에 대한 갈망, 모든 것에서 벗어나고 싶은 욕구 말이야.\" 피크가 가만히 웃습니다.",
+      "alternatives": [
+        "\"그냥 말하고 싶은 건, 나도 이해할 것 같다는 거야.\" 분명 오래 생각한 듯 피크가 다시 말을 꺼냅니다. \"탈출해야 한다는 갈망, 그 모든 것에서 벗어나고 싶은 마음 말이야.\" 피크가 자조하듯 웃습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "\"나도 이해한다고 생각한다는 거야\"의 어색한 번역투를 다듬고, 원문 \"clearly this has been on their mind\"의 뉘앙스에 맞게 지문을 자연스럽게 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeSleeperEnd/0/6",
+      "en": "\"That's it.\" They turn to you. \"I get why you signed up to be a sleeper, and why you escaped from that too.\"",
+      "ko_orig": "\"그래.\" 그가 당신을 돌아봅니다. \"네가 왜 슬리퍼가 됐는지 알 것 같아. 그리고 네가 왜 도망쳤는지도.\"",
+      "proposed": "\"그래.\" 피크가 당신을 돌아봅니다. \"네가 왜 슬리퍼가 됐는지 알 것 같아. 그리고 네가 왜 도망쳤는지도.\"",
+      "alternatives": [
+        "\"그래.\" 피크가 당신 쪽으로 몸을 돌립니다. \"네가 왜 슬리퍼가 됐는지 알 것 같아. 그리고 네가 왜 거기서 도망쳤는지도.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "씬 내에서 단수 they로 지칭되는 피크를 일관되게 \"피크가\"로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeOutHack/2",
+      "en": "After a while you come to the entrance to the cordon, where handfuls of workers and crews filter in and out through two huge loading-bay doors.",
+      "ko_orig": "잠시 뒤에 당신들은 경계선의 입구에 도착합니다. 무수한 작업자들과 선원들이 두 개의 거대한 철문을 통해 오가고 있는 곳에요.",
+      "proposed": "잠시 뒤에 당신들은 경계선의 입구에 도착합니다. 작업자들과 선원들이 두 개의 거대한 철문을 통해 몇 명씩 오가고 있는 곳입니다.",
+      "alternatives": [
+        "잠시 뒤에 당신들은 경계선의 입구에 도착합니다. 소수의 작업자들과 선원들이 두 개의 거대한 하역장 문을 통해 드나들고 있는 곳입니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "원문 \"handfuls of\"는 \"무수한\"이 아니라 \"소수/몇몇\"의 의미이며, 비문인 종결 표현(\"곳에요.\")을 자연스럽게 \"곳입니다.\"로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeOutHack/6",
+      "en": "\"Once again, incredible work on the sensors. That blind spot you created... that should give us a real advantage.\"",
+      "ko_orig": "\"다시 한번 고마워, 슬리퍼. 네가 만든 그 맹점… 엄청난 이점이 되어줄 거야.\"",
+      "proposed": "\"다시 한번 말하지만, 센서 작업은 정말 대단했어. 네가 만든 그 맹점... 우리에게 엄청난 이점이 될 거야.\"",
+      "alternatives": [
+        "\"다시 한번 말하지만, 센서 작업 정말 대단했어. 네가 만든 그 맹점... 분명 엄청난 이점이 되어줄 거야.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "원문에 있는 \"센서 작업(incredible work on the sensors)\" 칭찬이 \"고마워, 슬리퍼\"로 대체되며 핵심 내용이 누락되었습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeandEsheJob/0/2",
+      "en": "\"The only reason we got assigned it was that Eshe's mother is the administrator of Hawthorn, and Eshe managed to get my name on the list too.\" Peake looks for the trolley's ignition. \"Eshe is always saving me.\"",
+      "ko_orig": "\"그 일을 맡을 수 있었던 건 에쉬 어머니가 산사나무의 관리자였기 때문이야. 에쉬가 내 이름도 배정 명단에 올려 줬지.\" 피크가 운반차의 시동 장치를 찾습니다. \"에쉬는 늘 날 구해 줘.\"",
+      "proposed": "\"그 일을 맡을 수 있었던 건 에쉬 어머니가 산사나무의 관리자였기 때문이야. 에쉬가 내 이름도 배정 명단에 올려 줬지.\" 피크가 활차의 시동 장치를 찾습니다. \"에쉬는 늘 날 구해 줘.\"",
+      "alternatives": [
+        "\"그 일을 맡을 수 있었던 건 에쉬 어머니가 산사나무의 관리자였기 때문이야. 에쉬가 내 이름도 배정 명단에 올려 줬지.\" 피크가 활차 시동 장치를 찾습니다. \"에쉬는 늘 날 구해 줘.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 시퀀스 내 다른 대사·지문에서는 trolley를 모두 \"활차\"로 번역하고 있어 용어 일관성을 위해 \"운반차\"를 \"활차\"로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeLeavingBay/0",
+      "en": "Peake shuffles the trolley out of the bay into the corridor. \"They'll manage without the Briar. No choice.\" Peake smiles. \"And I have to admit I'd love to have seen her face when she saw we had gone.\"",
+      "ko_orig": "피크가 활차를 운전해 도크에서 밖으로 이어지는 통로로 가지고 갑니다. \"이제 거기서도 브라이어 없이 어떻게든 하고 있겠지. 달리 어쩌겠어.\" 피크가 미소를 짓습니다. \"우리가 도망친 걸 알았을 때 에쉬의 어머니가 지었을 표정을 상상하면 꽤 즐겁기도 하다는 걸 인정해야겠네.\"",
+      "proposed": "피크가 활차를 몰아 도크 밖으로 이어지는 통로로 이동합니다. \"이제 거기서도 브라이어 없이 어떻게든 하고 있겠지. 달리 어쩌겠어.\" 피크가 미소를 짓습니다. \"솔직히 우리가 도망친 걸 알았을 때 에쉬 어머니가 지었을 표정을 한번 보고 싶긴 했어.\"",
+      "alternatives": [
+        "피크가 활차를 끌고 도크를 빠져나와 통로로 향합니다. \"이제 거기서도 브라이어 없이 어떻게든 버티겠지. 선택지가 없으니까.\" 피크가 미소를 짓습니다. \"솔직히 우리가 떠난 걸 알았을 때 에쉬 어머니 표정이 어땠을지 보고 싶기도 하네.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "\"가지고 갑니다\", \"상상하면 꽤 즐겁기도 하다는 걸 인정해야겠네\" 등 부자연스러운 번역투 문장을 구어체에 맞게 윤문했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeLeavingBay/6",
+      "en": "\"OK, I think I can manage the rest.\" Peake brushes their hair out of their face. \"You've done more than enough this cycle.\"",
+      "ko_orig": "\"그래, 나머진 이제 내가 할게.\" 피크가 얼굴에 달라붙은 머리를 넘깁니다. \"넌 이미 충분히 해줬으니까.\"",
+      "proposed": "\"그래, 나머진 이제 내가 할게.\" 피크가 얼굴에 달라붙은 머리를 넘깁니다. \"이번 사이클엔 넌 이미 충분히 해줬으니까.\"",
+      "alternatives": [
+        "\"그래, 나머진 이제 내가 할게.\" 피크가 얼굴에 달라붙은 머리를 넘깁니다. \"이번 사이클에 넌 이미 충분히 해줬으니까.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "원문 \"this cycle\"이 누락되어 확정 용어 \"사이클\"을 보완했습니다."
+    }
+  ]
+}

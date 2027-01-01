@@ -1,0 +1,97 @@
+{
+  "batch_id": "story-036",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:15:38Z",
+  "items": [
+    {
+      "uid": "story:root/2/FengGrinning/0/0",
+      "en": "Feng is grinning ear-to-ear. \"You know Sleeper, sometimes people are exactly how you expect them to be.\" Something pings in his pocket and he takes it out. On the slate a web of connections starts drawing itself out, stretching to a set of points around the ring. \"Got 'em,\" mutters Feng.",
+      "ko_orig": "입이 귀에 걸릴 듯 펭이 함박웃음을 짓습니다. \"너도 알겠지만, 슬리퍼, 딱 기대했던 그대로 행동해주는 사람들이 있지.\" 그의 주머니에서 뭔가 울리는 소리가 납니다. 펭이 주머니에서 태블릿을 꺼내들자 그 위에는 연결도가 나타나 있습니다. 우선은 원 위에 있는 무수한 점들이 보이는군요. \"잡았다.\" 펭이 중얼거립니다.",
+      "proposed": "펭이 입이 귀에 걸릴 듯 함박웃음을 짓습니다. \"너도 알겠지만, 슬리퍼, 딱 기대한 그대로 행동해 주는 사람들이 있지.\" 그의 주머니에서 무언가 알림음이 울리고, 그가 그것을 꺼냅니다. 태블릿 화면 위로 연결망이 스스로 그려지기 시작하며, 고리 주변의 여러 지점으로 뻗어 나갑니다. \"잡았다.\" 펭이 중얼거립니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'starts drawing itself out, stretching to a set of points around the ring'을 '우선은 원 위에 있는 무수한 점들이 보이는군요'로 의역·누락하여 원래 묘사가 왜곡되었습니다. 또한 '꺼내들자', '행동해주는'의 띄어쓰기를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/FengSceneOSEnd/2",
+      "en": "With a pat on your shoulder Feng drifts away, back into the flow of people around the Shipyard entrance. You watch him go, unsure whether to be angry or impressed.",
+      "ko_orig": "펭이 당신의 어깨를 툭 치고는 사람들 틈으로 섞여 사라집니다. 당신은 그저 그의 뒷모습을 바라봅니다. 화를 내야 하나요, 감탄해야 하나요.",
+      "proposed": "펭이 당신의 어깨를 툭 치고는 조선소 입구 주변의 인파 속으로 섞여 사라집니다. 당신은 화를 내야 할지, 감탄해야 할지 모른 채 그가 멀어지는 모습을 바라봅니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "원문의 'around the Shipyard entrance(조선소 입구 주변)'가 누락되었으며, 마지막 문장의 'unsure whether to be angry or impressed'를 어색한 의문문 대신 자연스러운 서술형으로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/FengToTable/0/0",
+      "en": "Feng guides you down a set of stairs, to one of the Tambour's lower levels. The teahouse is stacked with curved mezzanines, all connected by a central atrium. The levels are filled with makeshift booths and bars, and conversation bounces busily off the metal walls.",
+      "ko_orig": "펭이 당신을 계단 아래, 탬버의 지하 층으로 안내합니다. 찻집은 가운데로 쭉 뻗은 아트리움을 둘러싼 여러 층으로 이루어져 있습니다. 조악한 부스와 바들로 채워진 각 층들에 자리잡은 손님들이 나누는 대화가 벽면에 반사되어 울립니다.",
+      "proposed": "펭이 당신을 계단 아래, 탬버의 아래층으로 안내합니다. 찻집은 중앙 아트리움으로 연결된 곡선형 중층들이 겹겹이 쌓여 있습니다. 각 층은 임시로 만든 부스와 바로 가득 차 있고, 사람들의 대화가 금속 벽면에 부딪혀 분주하게 울립니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "우주 정거장 내부의 'lower levels'를 '지하 층'으로 옮긴 것은 부자연스러우며, 'metal walls'와 'makeshift booths' 등 원문의 공간 묘사를 더 정확하고 간결하게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/FengToTable/0/2",
+      "en": "Feng sees you looking around. \"This place used to be a fuel tanker's main drum, hence the name. The 'Teahouse' part is a bit of a misnomer though, you can get anything the Eye offers from this place, but real tea isn't exactly readily available.\"",
+      "ko_orig": "당신이 두리번거리는 걸 보더니 펭이 말합니다. \"탬버라는 이름은 여기가 원래는 유조선의 메인 드럼으로 쓰였던 곳이기 때문에 붙여진 거야. 찻집이라는 이름은 뭐... 좀 실수지만. 여기라면 눈에서 생산되는 건 뭐든지 구할 수 있지만, 못 구하는 게 딱 하나 있다면 진짜 차거든.\"",
+      "proposed": "당신이 두리번거리는 걸 보더니 펭이 말합니다. \"여기가 원래 연료 운반선의 메인 드럼이어서 탬버라는 이름이 붙었어. '찻집'이라는 이름은 좀 안 맞긴 하지만. 여기라면 엘린의 눈에서 구할 수 있는 건 뭐든지 구할 수 있는데, 진짜 차는 그리 쉽게 구할 수 없거든.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "mistranslation"
+      ],
+      "reason": "단독 표기된 'the Eye'를 용어집 확정 기준에 따라 '엘린의 눈'으로 통일했습니다. 또한 'misnomer(잘못 붙은 이름)'와 'isn't exactly readily available(그리 쉽게 구할 수 없다)'의 뉘앙스를 원문에 맞게 바로잡았습니다."
+    },
+    {
+      "uid": "story:root/2/FengToTable/0/18/c-1/0",
+      "en": "\"Well, I'm suspended, that's the first thing. And the second thing is I'm pretty sure Hardin wants to drop me off the rim of the Eye.\" ",
+      "ko_orig": "\"흠. 첫 번째로, 난 정직당했어. 두 번째로, 하딘이 날 정거장 바깥으로 걷어차서 떨어뜨리고 싶어한다는 게 명백해보여.\" ",
+      "proposed": "\"흠. 첫 번째로, 난 정직당했어. 두 번째로, 하딘이 날 엘린의 눈 가장자리 밖으로 떨어뜨리고 싶어 한다는 게 명백해 보여.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "typo"
+      ],
+      "reason": "원문의 'the Eye'가 '정거장'으로 번역되어 있으므로 확정 용어 '엘린의 눈'으로 통일했습니다. '명백해보여'를 '명백해 보여'로 띄어쓰기 교정하고 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/MenuWithFeng/0/0",
+      "en": "Feng is right, the menu is ridiculous. There's at least 10 different 'infusions' most of which you can't make out, but the paper is dominated by an extensive complement of esoteric alcohols and cocktails. Black tea is listed, without a price, as a 'seasonal speciality.'",
+      "ko_orig": "펭의 말대로 기상천외하기 짝이 없군요. 당신이 상상도 못 해본 10개도 넘는 서로 다른 '혼합물'이 나와 있는데, 거기에 따르는 이해할 수 없는 술과 칵테일에 대한 설명들까지 메뉴는 혼란의 도가니입니다. 홍차는 있긴 합니다. 가격도 안 나와있고, '시즌 한정'이라고 되어 있는 것만 빼면요.",
+      "proposed": "펭의 말대로 메뉴판은 기상천외하기 짝이 없습니다. 무슨 뜻인지도 모를 '우려낸 음료'만 최소 10가지가 넘고, 종이의 대부분은 알 수 없는 술과 칵테일 목록으로 가득합니다. 홍차는 가격도 없이 '시즌 한정 특선'으로 적혀 있습니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "'can't make out(알아볼 수 없는)'을 '상상도 못 해본'으로 과역한 부분과 어색한 문장 구조를 자연스럽게 다듬고, '안 나와있고'의 띄어쓰기 오류를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/MenuWithFeng/0/4",
+      "en": "He taps on the table, \"If Havenage was like it should be, like it was founded to be, they would have shouted him down at any council meeting he dared to mention 'true citizens'.\" He sighs. \"But I guess his kind run the place now.\"",
+      "ko_orig": "그가 테이블을 톡톡 두드립니다. \"해븐에이지가 진실로, 설립되었던 당시와 같다면, 하딘이 '진정한 시민'이니 뭐니 나불거렸던 어떤 회의에서라도 그는 비난받았을텐데.\" 그가 한숨을 쉽니다. \"이제 해븐에이지를 굴리는 건 다 그 놈 같은 작자들인가봐.\"",
+      "proposed": "그가 테이블을 톡톡 두드립니다. \"해븐에이지가 진실로, 설립되었던 당시와 같다면, 하딘이 '진정한 시민'이니 뭐니 나불거렸던 어떤 회의에서라도 그는 비난받았을 텐데.\" 그가 한숨을 쉽니다. \"이제 해븐에이지를 굴리는 건 다 그놈 같은 작자들인가 봐.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'비난받았을텐데' → '비난받았을 텐데', '그 놈' → '그놈', '작자들인가봐' → '작자들인가 봐' 띄어쓰기 오류를 교정했습니다."
+    }
+  ]
+}

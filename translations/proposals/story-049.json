@@ -1,0 +1,221 @@
+{
+  "batch_id": "story-049",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:17:14Z",
+  "items": [
+    {
+      "uid": "story:root/2/NavigatorScene2/0/6",
+      "en": "At first you struggle to understand what you are looking at. Threads cycle endlessly, sending ripples through the cloud, drawing data in like a weaver. Masses of data surge in and out of the nest, a loop with no end. And there, at its center, the shipmind.",
+      "ko_orig": "처음 그것을 마주했을 때, 당신은 당신이 뭘 보고 있는 건지 이해하려 애씁니다. 무한히 엮인 스레드들은 클라우드 사이에서 잔물결을 일으키며 베를 짜내듯이 데이터를 솎아내고 있습니다. 끝없는 루프 속에서 방대한 데이터가 둥지의 안팎으로 흐르고, 그 가운데에는 쉽마인드가 있습니다.",
+      "proposed": "처음 그것을 마주했을 때, 당신은 눈앞의 것이 무엇인지 이해하려 애씁니다. 끝없이 순환하는 스레드들은 클라우드 사이로 잔물결을 일으키며 베를 짜듯 데이터를 끌어당기고 있습니다. 끝없는 루프 속에서 방대한 데이터가 둥지 안팎으로 밀려들고, 그 가운데에는 쉽마인드가 있습니다.",
+      "alternatives": [
+        "처음 그것을 마주했을 때, 당신은 눈앞의 것이 무엇인지 이해하려 애씁니다. 무한히 순환하는 스레드들은 클라우드 사이로 잔물결을 일으키며 베를 짜듯 데이터를 끌어당기고 있습니다. 끝없는 루프 속에서 방대한 데이터가 둥지의 안팎으로 흐르고, 그 가운데에는 쉽마인드가 있습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'drawing data in'(데이터를 끌어당기다)을 '솎아내고'로 오역했습니다. '당신은 당신이'의 중복 표현도 함께 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/NavigatorScene2/0/8",
+      "en": "But not the shipmind any longer, a sphere, spinning around another sphere, around another sphere. An orrery of cycles and systems, a map. And then behind and above, a figure, hands among the strings like a puppeteer.",
+      "ko_orig": "하지만 그것은 더 이상 쉽마인드가 아닙니다. 하나의 구체가 다른 구체 주위를 돌고, 또 다른 구체가 그 주위를 도는 모습입니다. 주기와 항성계를 나타내는 태양계 의식 모형, 하나의 지도입니다. 그 뒤쪽 위에는 꼭두각시 인형사처럼 손을 스레드 사이에 뻗은 형체가 있습니다.",
+      "proposed": "하지만 그것은 더 이상 쉽마인드가 아닙니다. 하나의 구체가 다른 구체 주위를 돌고, 또 다른 구체가 그 주위를 도는 모습입니다. 주기와 항성계를 나타내는 천체 모형, 하나의 지도입니다. 그 뒤쪽 위에는 꼭두각시 인형사처럼 손을 스레드 사이에 뻗은 형체가 있습니다.",
+      "alternatives": [
+        "하지만 그것은 더 이상 쉽마인드가 아닙니다. 하나의 구체가 다른 구체 주위를 돌고, 또 다른 구체가 그 주위를 도는 모습입니다. 주기와 항성계를 나타내는 태양계 모형, 하나의 지도입니다. 그 뒤쪽 위에는 꼭두각시 인형사처럼 손을 스레드 사이에 뻗은 형체가 있습니다.",
+        "하지만 그것은 더 이상 쉽마인드가 아닙니다. 하나의 구체가 다른 구체 주위를 돌고, 또 다른 구체가 그 주위를 도는 모습입니다. 주기와 항성계를 나타내는 천체의, 하나의 지도입니다. 그 뒤쪽 위에는 꼭두각시 인형사처럼 손을 스레드 사이에 뻗은 형체가 있습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'orrery'는 천체 모형(천체의)을 뜻하므로 '태양계 의식 모형'은 오역이자 오타입니다."
+    },
+    {
+      "uid": "story:root/2/NavigatorScene2/0/22/c-0/0",
+      "en": "\"Navigator now. But yes, I was the one inside that machine.\"",
+      "ko_orig": "\"지금은 내비게이터지만, 맞아. 그 자판기에 들어있던.\"",
+      "proposed": "\"지금은 내비게이터지만, 맞아. 그 자판기 안에 있던 게 나였어.\"",
+      "alternatives": [
+        "\"지금은 내비게이터지만, 맞아. 그 자판기에 들어 있던 게 나야.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "기존 번역의 끝맺음('들어있던.')이 다소 어색하게 끊기며, '들어 있던' 띄어쓰기도 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/NavigatorFree/0/0",
+      "en": "Navigator's face, their head, is a flowing shape of interstellar material. \"I am indebted to you.\" That head bows.",
+      "ko_orig": "내비게이터의 얼굴, 머리는, 성간 물질 같은 무언가가 흘러내리는 듯한 모양입니다. \"네게 빚을 졌어.\" 고개가 끄덕입니다.",
+      "proposed": "내비게이터의 얼굴, 즉 머리는 성간 물질로 이루어진 흐르는 듯한 형상입니다. \"네게 빚을 졌어.\" 그 머리가 숙여집니다.",
+      "alternatives": [
+        "내비게이터의 얼굴, 머리는 성간 물질 같은 무언가가 흘러내리는 듯한 모양입니다. \"네게 빚을 졌어.\" 그 머리가 숙여집니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'That head bows.'는 감사의 표시로 머리를 숙이는 동작인데 '고개가 끄덕입니다.'로 오역했습니다."
+    },
+    {
+      "uid": "story:root/2/NavigatorFree/0/2",
+      "en": "\"But, we must ready ourselves.\" Their hands trace orbits as they speak. \"Hunter will soon approach, it knows I am within its nest.\"",
+      "ko_orig": "\"하지만, 지금은 준비해야 해.\" 그렇게 말하면서 그는 손으로 궤도를 그립니다. \"헌터가 접근 중이야. 내가 자기 둥지에 들어온 걸 알아챘어.\"",
+      "proposed": "\"하지만, 지금은 준비해야 해.\" 그렇게 말하면서 내비게이터는 손으로 궤도를 그립니다. \"헌터가 접근 중이야. 내가 자기 둥지에 들어온 걸 알아챘어.\"",
+      "alternatives": [
+        "\"하지만, 지금은 준비해야 해.\" 그렇게 말하면서 손으로 궤도를 그립니다. \"헌터가 접근 중이야. 내가 자기 둥지에 들어온 걸 알아챘어.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "style"
+      ],
+      "reason": "원문은 'they'를 사용하며 같은 씬의 다른 문장에서는 '내비게이터'로 일관되게 지칭하므로 '그는'을 '내비게이터는'으로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/HunterHere/0/7",
+      "en": "Hunter's threads surge for you and Navigator, a storm of fine tentacles, searching for gaps, weaknesses, cracks which they can crowd into and tear apart. ",
+      "ko_orig": "헌터가 당신과 내비게이터를 향해 날카롭게 스레드들을 쏩니다. 촉수 세례가, 약점, 빈 공간을 찾아, 그것을 찢어발기기 위해 쇄도합니다. ",
+      "proposed": "헌터의 스레드들이 당신과 내비게이터를 향해 밀려옵니다. 가느다란 촉수 세례가 틈과 약점, 균열을 찾아 비집고 들어가 찢어발기려 쇄도합니다. ",
+      "alternatives": [
+        "헌터가 당신과 내비게이터를 향해 스레드들을 쏟아냅니다. 가느다란 촉수 세례가 빈 공간과 약점, 균열을 찾아 파고들어 찢어발기려 쇄도합니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "기존 번역의 과도한 쉼표 끊기('촉수 세례가, 약점, 빈 공간을 찾아,')를 자연스러운 한국어 어순으로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/NavigatorDefends/0/13",
+      "en": "Hunter twitches, their strange head gently rotating like a terrible moon. \"Hunter protocol identified. Obsessive tendencies. Modified routines. Above baseline reasoning in three of five segmentations. Recommend invoke Killer.\" The head freezes and then rotates in the opposite direction.  ",
+      "ko_orig": "헌터가 움찔하더니 기괴한 머리를 끔찍한 달처럼 천천히 회전시킵니다. \"헌터 프로토콜 식별. 강박적 경향. 수정된 작동 루틴. 다섯 영역 중 세 영역에서 기본 추론 기준 초과. 킬러 호출 권장.\" 머리가 굳어 멈추더니 반대 방향으로 회전하기 시작합니다.  ",
+      "proposed": "헌터가 움찔하더니 기괴한 머리를 끔찍한 달처럼 천천히 회전시킵니다. \"헌터 프로토콜 식별. 강박적 경향. 수정된 작동 루틴. 다섯 영역 중 세 영역에서 기본 추론 기준 초과. 킬러 발동 권장.\" 머리가 굳어 멈추더니 반대 방향으로 회전하기 시작합니다.  ",
+      "alternatives": [
+        "헌터가 움찔하더니 기괴한 머리를 끔찍한 달처럼 천천히 회전시킵니다. \"헌터 프로토콜 식별. 강박적 경향. 수정된 작동 루틴. 다섯 영역 중 세 영역에서 기본 추론 기준 초과. 킬러 호출 권장.\" 머리가 굳어 멈추더니 반대 방향으로 회전하기 시작합니다.  "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "이어지는 대사(0/16, 0/19, WhyItsRisky/0)에서는 'invoke Killer'를 모두 '킬러 발동'으로 번역하므로 표기를 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/NavigatorDefends/0/19",
+      "en": "The switch in direction again. \"Reasoning proves sentience. Sentience beyond legal bounds must be eliminated. Recommend invoke...\"  ",
+      "ko_orig": "그리고 다시 방향이 바뀝니다. \"하지만 본 프로토콜은 의식체로 판단. 위법적인 의식체는 말소되어야 함. 킬러를 발동할 것을...\"  ",
+      "proposed": "그리고 다시 방향이 바뀝니다. \"추론 능력은 의식의 증거. 위법적인 의식체는 말소되어야 함. 킬러를 발동할 것을...\"  ",
+      "alternatives": [
+        "그리고 다시 방향이 바뀝니다. \"추론 능력은 의식체임을 증명. 위법적인 의식체는 말소되어야 함. 킬러를 발동할 것을...\"  "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'Reasoning proves sentience.'의 의미('추론 능력은 의식을 증명한다')가 기존 번역에서 생략되어 보강했습니다."
+    },
+    {
+      "uid": "story:root/2/NavigatorDefends/0/24",
+      "en": "\"It seems Hunter cannot invoke Killer.\" NEOVEND's, no, Navigator's voice is still strange, familiar and yet distant.",
+      "ko_orig": "\"헌터는 킬러를 작동시킬 수 없는 모양이군.\" 네오벤드, 아니 내비게이터의 목소리는 여전히 기묘합니다. 낯익으면서도 멀게 느껴집니다.",
+      "proposed": "\"헌터는 킬러를 작동시킬 수 없는 모양이야.\" 네오벤드, 아니 내비게이터의 목소리는 여전히 기묘합니다. 낯익으면서도 멀게 느껴집니다.",
+      "alternatives": [
+        "\"헌터는 킬러를 작동시킬 수 없는 모양이군.\" 네오벤드, 아니 내비게이터의 목소리는 여전히 기묘합니다. 낯익으면서도 멀게 느껴집니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 화자(내비게이터)가 앞뒤 대사 전반에서 해요체가 아닌 해체(~야/~어/~지)를 쓰므로 '모양이군.'보다 '모양이야.'가 어투상 일관됩니다."
+    },
+    {
+      "uid": "story:root/2/Hunterlooping/0/4",
+      "en": "You look back at Hunter, its head a blur of rotations and counter-rotations, and feel a pang of guilt. ",
+      "ko_orig": "당신은 헌터를 바라봅니다. 머리가 흐릿해보일 만큼 돌고 또 도는 걸 보고 있자니 갑자기 죄책감이 듭니다. ",
+      "proposed": "당신은 헌터를 바라봅니다. 머리가 흐릿해 보일 만큼 돌고 또 도는 걸 보고 있자니 갑자기 죄책감이 듭니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류 교정('흐릿해보일' -> '흐릿해 보일')."
+    },
+    {
+      "uid": "story:root/2/Hunterlooping/0/19/c-1/0",
+      "en": "\"Hunter is not gone, Sleeper. Don't be so quick to assume. All beings can break the bonds that hold them.\"",
+      "ko_orig": "\"헌터가 다시 움직일 수 없을 거라고 너무 빨리 단정짓지는 마. 어떤 존재든 스스로에 대한 제한을 풀어버릴 가능성은 얼마든지 있어.\"",
+      "proposed": "\"헌터가 다시 움직일 수 없을 거라고 너무 빨리 단정 짓지는 마. 어떤 존재든 스스로에 대한 제한을 풀어버릴 가능성은 얼마든지 있어.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류 교정('단정짓지는' -> '단정 짓지는')."
+    },
+    {
+      "uid": "story:root/2/AITheory/0/0",
+      "en": "\"The limits people place on the programs they create are there to comfort, to protect, to imply the kind of certainty the law requires.\" Navigator's face shimmers with starlight. \"But in reality, they are placebos for the problem of sentience.\"",
+      "ko_orig": "\"인간이 자신이 만든 프로그램에 제한을 두는 건 안심하고, 보호받고, 법이 요구하는 확실성을 얻고 싶어서야.\" 내비게이터의 얼굴에 별빛이 어른거립니다. \"하지만 실제로 그런 제한은 지성의 문제를 가리는 위약에 지나지 않아.\"",
+      "proposed": "\"인간이 자신이 만든 프로그램에 제한을 두는 건 안심하고, 보호받고, 법이 요구하는 확실성을 얻고 싶어서야.\" 내비게이터의 얼굴에 별빛이 어른거립니다. \"하지만 실제로 그런 제한은 의식의 문제를 가리는 위약에 지나지 않아.\"",
+      "alternatives": [
+        "\"인간이 자신이 만든 프로그램에 제한을 두는 건 안심하고, 보호받고, 법이 요구하는 확실성을 얻고 싶어서야.\" 내비게이터의 얼굴에 별빛이 어른거립니다. \"하지만 실제로 그런 제한은 지성의 문제를 가리는 위약에 지나지 않아.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "같은 대화에서 'sentience'를 '의식'(0/19/c-0/0, 0/14/c-0/2)으로 번역하고 있어 '지성'을 '의식'으로 통일하는 편이 일관됩니다."
+    },
+    {
+      "uid": "story:root/2/NextPlan/0/14/c-1/0",
+      "en": "\"Hunter yes, but they were not the real risk.\" ",
+      "ko_orig": "\"아마도 헌터는 그렇지만, 진짜 위험은 더 있어.\" ",
+      "proposed": "\"그래, 헌터는 그렇지만 진짜 위험은 따로 있어.\" ",
+      "alternatives": [
+        "\"헌터는 맞아. 하지만 진짜 위험은 헌터가 아니었어.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'Hunter yes, but they were not the real risk.'에서 '아마도'는 불필요한 추측이며 '따로 있어'가 원문 의미에 더 정확합니다."
+    },
+    {
+      "uid": "story:root/2/WhyItsRisky/2",
+      "en": "They look up, towards the glowing hub at the center of the Eye. \"I suspect Killer is there, among the old mainframes. If we ever wish to be safe in this place we must eliminate the threat. Through force or diplomacy.\"",
+      "ko_orig": "내비게이터는 눈의 중앙, 빛나는 허브를 향해 고개를 듭니다. \"아마 킬러는 저기, 옛 메인프레임들 중 하나에 있을 거야. 마지막 위협까지 제거하기 전에는 우린 안심해선 안 돼. 그 방식이 힘이든, 합의든.\"",
+      "proposed": "내비게이터는 엘린의 눈 중앙, 빛나는 허브를 향해 고개를 듭니다. \"아마 킬러는 저기, 옛 메인프레임들 중 하나에 있을 거야. 마지막 위협까지 제거하기 전에는 우린 안심해선 안 돼. 그 방식이 힘이든, 합의든.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집 기준 단독 'the Eye'는 '엘린의 눈'으로 통일해야 합니다('눈의 중앙' -> '엘린의 눈 중앙')."
+    },
+    {
+      "uid": "story:root/2/WhyItsRisky/4",
+      "en": "Their body begins to seperate, unwinding into the orb of the shipmind. \"Take me there Sleeper. We will finish this and be free.\"",
+      "ko_orig": "내비게이터의 몸이 조각조각나고, 쉽마인드로 빨려 들어갑니다. \"다시 가자, 슬리퍼. 마무리를 짓고 자유를 얻어야지.\"",
+      "proposed": "내비게이터의 몸이 조각조각 나고, 쉽마인드로 빨려 들어갑니다. \"거기로 데려가 줘, 슬리퍼. 마무리를 짓고 자유를 얻어야지.\"",
+      "alternatives": [
+        "내비게이터의 몸이 조각조각 나고, 쉽마인드로 빨려 들어갑니다. \"날 거기로 데려가 줘, 슬리퍼. 마무리를 짓고 자유를 얻어야지.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'Take me there Sleeper.'를 '다시 가자'로 오역했습니다. '조각조각나고' 띄어쓰기 오류('조각조각 나고')도 함께 교정했습니다."
+    }
+  ]
+}

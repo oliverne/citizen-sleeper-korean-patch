@@ -1,0 +1,125 @@
+{
+  "batch_id": "story-001",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:14:17Z",
+  "items": [
+    {
+      "uid": "story:root/2/Plan/0",
+      "en": "You mostly remember that it wasn't a good plan, but then your options were limited. And once you got the itch to get out, by any means possible, it was either that plan or something much worse. It was at least simple: collapse the shaft, drift away in the chaos, slip into cargo processing, seal yourselves into containers, then just hope the freighter left before you were missed.",
+      "ko_orig": "좋은 계획은 아니었다는 것만은 분명히 기억납니다. 하지만 선택의 여지가 거의 없었죠. 어떻게든 빠져나가고 싶은 마음이 들자 그 계획이든, 그보다 훨씬 나쁜 방법이든 택해야 했습니다. 적어도 방법은 단순했습니다. 갱도를 무너뜨리고, 혼란을 틈타 빠져나와 화물 처리 구역에 숨어든 뒤, 컨테이너 안에 몸을 봉합니다. 그리고 누군가 실종을 알아차리기 전에 화물선이 출발하기만을 바라는 겁니다.",
+      "proposed": "좋은 계획은 아니었다는 것만은 분명히 기억납니다. 하지만 선택의 여지가 거의 없었죠. 어떻게든 빠져나가고 싶은 마음이 들자 그 계획이든, 그보다 훨씬 나쁜 방법이든 택해야 했습니다. 적어도 방법은 단순했습니다. 갱도를 무너뜨리고, 혼란을 틈타 빠져나와 화물 처리 구역에 숨어든 뒤, 컨테이너 안에 들어가 스스로를 봉인합니다. 그리고 누군가 실종을 알아차리기 전에 화물선이 출발하기만을 바라는 겁니다.",
+      "alternatives": [
+        "그저 컨테이너 안에 들어가 봉인합니다.",
+        "컨테이너 안에 몸을 넣고 밀봉합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "\"몸을 봉합니다\"는 한국어 표현으로 다소 어색합니다. 원문 \"seal yourselves into containers\"에 맞게 \"들어가 스스로를 봉인합니다\"로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/Lost/0/4",
+      "en": "Wait for the cold.",
+      "ko_orig": "그저 추위를 견딥니다.",
+      "proposed": "그저 추위를 기다립니다.",
+      "alternatives": [
+        "추위를 기다립니다.",
+        "냉기를 기다립니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문은 \"Wait for the cold.\"로, 체념하듯 냉기를 기다리는 뉘앙스입니다. 기존 \"견딥니다\"는 \"endure\"에 가까운 의역이라 원문의 서늘한 정서를 약화시킵니다."
+    },
+    {
+      "uid": "story:root/2/Lost/0/10",
+      "en": "Try to rest.",
+      "ko_orig": "쉬려고 노력해봅니다.",
+      "proposed": "쉬어 보려 합니다.",
+      "alternatives": [
+        "쉬려고 애써봅니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "\"쉬려고 노력해봅니다\"는 \"Try to rest.\"의 직역투가 강합니다. \"쉬어 보려 합니다\"가 더 간결하고 자연스럽습니다."
+    },
+    {
+      "uid": "story:root/2/CycleScene1/0/28/c-0/0",
+      "en": "The colony, your indentured service, that's in the past now. No point digging through the fragments. You need a path ahead, a way of keeping this failing body going.",
+      "ko_orig": "당신이 묶여 있던 그 개척지는 이제 과거의 이야기일 뿐입니다. 그 편린들을 파헤쳐봐야 무슨 의미가 있겠습니까. 이 무너져가는 몸을 유지하기 위해, 당신은 앞으로 나아갈 길을 찾아야 합니다.",
+      "proposed": "당신이 묶여 있던 그 개척지는 이제 과거의 이야기일 뿐입니다. 그 편린들을 파헤쳐봐야 무슨 의미가 있을까요. 이 무너져가는 몸을 유지하기 위해, 당신은 앞으로 나아갈 길을 찾아야 합니다.",
+      "alternatives": [
+        "당신이 묶여 있던 그 개척지는 이제 과거의 이야기일 뿐입니다. 그 편린들을 파헤쳐봐야 아무 소용없습니다. 이 무너져가는 몸을 유지하기 위해, 당신은 앞으로 나아갈 길을 찾아야 합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "style"
+      ],
+      "reason": "같은 씬(CycleScene1)의 다른 나레이션이 부드러운 질문형(\"~걸까요?\", \"~됐을까요?\")을 쓰는 것과 달리 \"있겠습니까\"만 딱딱한 하십시오체로 튀어 어투가 어긋납니다."
+    },
+    {
+      "uid": "story:root/2/CycleScene1/0/28/c-0/2",
+      "en": "If you can keep yourself alive perhaps you can find a way off this station, and out of this system for good.",
+      "ko_orig": "당신이 계속 살아남을 수 있다면 이 정거장뿐 아니라, 이 시스템에서도 영원히 빠져나갈 수 있을지 모릅니다.",
+      "proposed": "당신이 계속 살아남을 수 있다면 이 정거장뿐 아니라, 이 항성계에서도 영원히 빠져나갈 수 있을지 모릅니다.",
+      "alternatives": [
+        "당신이 계속 살아남을 수 있다면 이 정거장뿐 아니라, 이 항성계 바깥으로도 영원히 빠져나갈 수 있을지 모릅니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "바로 위 대사(CycleScene1/0/8)에서 \"in the system\"을 \"항성계 안에\"로 번역했음에도 여기서는 \"system\"을 \"시스템\"으로 직역한 명백한 오역 및 일관성 불일치입니다."
+    },
+    {
+      "uid": "story:root/2/CycleScene1/0/28/c-1/0",
+      "en": "It all matters. The past is impossible to escape if it remains a blur. What Essen-Arp did to you cannot be forgotten. You need a way of understanding all this before you can move on. ",
+      "ko_orig": "중요하지 않은 것은 없습니다. 과거를 제대로 알아내지 못한다면 그 과거로부터 해방되는 것도 불가능할 겁니다. 당신은 에센 아르프가 한 짓을 잊을 수 없을 거니까요. 당신은 제대로 나아가기 위해 이 모든 일들을 명확하게 이해할 방법을 찾아내야 합니다. ",
+      "proposed": "중요하지 않은 것은 없습니다. 과거를 제대로 알아내지 못한다면 그 과거로부터 해방되는 것도 불가능할 겁니다. 에센 아르프가 당신에게 한 짓을 잊어서는 안 됩니다. 제대로 나아가기 위해 이 모든 일을 명확하게 이해할 방법을 찾아내야 합니다. ",
+      "alternatives": [
+        "중요하지 않은 것은 없습니다. 과거를 제대로 알아내지 못한다면 그 과거로부터 해방되는 것도 불가능할 겁니다. 에센 아르프가 당신에게 한 짓을 잊을 수는 없습니다. 제대로 나아가려면 이 모든 일을 명확하게 이해할 방법을 찾아내야 합니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "원문 \"cannot be forgotten\"의 당위성을 살리고, \"당신은\"이 두 문장 연속 주어 자리에 반복되는 번역투를 덜어냈습니다. 후행 공백은 그대로 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/CycleScene2/0/8",
+      "en": "These threads become vectors of exchange and then extensions, as you feel your thoughts slipping away down them, dissolving into the millions of distributed nodes they connect to. You see the station... no, you feel the station, like a web of texture in a smooth black liquid.",
+      "ko_orig": "스레드는 정보를 주고받는 통로가 되고, 이어 당신의 연장선이 됩니다. 생각이 그 길을 따라 흘러가 연결된 수백만 개의 노드 속으로 녹아드는 것을 느낍니다. 당신은 정거장을 봅니다... 아니, 정거장을 느낍니다. 매끈한 검은 액체 속에 무늬처럼 펼쳐진 거미줄처럼요.",
+      "proposed": "스레드는 정보를 주고받는 통로가 되고, 이어 당신의 연장선이 됩니다. 생각이 그 길을 따라 흘러가 연결된 수백만 개의 노드 속으로 녹아드는 것을 느낍니다. 당신은 정거장을 봅니다... 아니, 정거장을 느낍니다. 매끈한 검은 액체 속에 무늬로 펼쳐진 거미줄처럼요.",
+      "alternatives": [
+        "스레드는 정보를 주고받는 통로가 되고, 이어 당신의 연장선이 됩니다. 생각이 그 길을 따라 흘러가 연결된 수백만 개의 노드 속으로 녹아드는 것을 느낍니다. 당신은 정거장을 봅니다... 아니, 정거장을 느낍니다. 매끈한 검은 액체 속에 질감처럼 펼쳐진 거미줄 같달까요."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "\"무늬처럼 펼쳐진 거미줄처럼요\"에 \"~처럼\"이 연속으로 중복되어 호흡이 어색합니다. \"무늬로\"로 고쳐 반복을 피했습니다."
+    },
+    {
+      "uid": "story:root/2/HackEnd/2",
+      "en": "All of a sudden, everything shuts off. You come back trembling into this unfamiliar body, both yours and not yours all at once.",
+      "ko_orig": "갑자기, 모든 것이 사라집니다. 당신은 부르르 떨면서 낯선, 당신이면서 당신이 아닌 이 몸으로 돌아옵니다.",
+      "proposed": "갑자기, 모든 것이 꺼집니다. 당신은 부르르 떨면서 낯선, 당신이면서 당신이 아닌 이 몸으로 돌아옵니다.",
+      "alternatives": [
+        "갑자기, 모든 것이 끊깁니다. 당신은 부르르 떨면서 낯선, 당신이면서 당신이 아닌 이 몸으로 돌아옵니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 \"everything shuts off\"는 접속이나 전원이 차단되는 감각이므로 \"사라집니다\"보다 \"꺼집니다\" 또는 \"끊깁니다\"가 문맥과 원문에 더 정확합니다."
+    }
+  ]
+}

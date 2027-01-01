@@ -1,0 +1,178 @@
+{
+  "batch_id": "story-016",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:15:07Z",
+  "items": [
+    {
+      "uid": "story:root/2/EthanExplains2/0/16/c-0/0",
+      "en": "\"That's what I'm saying!\" Ethan gestures around the corridor as if he has an audience. \"You are a coward. I'm a professional.\" ",
+      "ko_orig": "\"내 말이 그 말이야!\" 주변에 구경꾼이라도 있는 것처럼 에단이 허공을 향해 들었냐는 듯 제스처를 해보입니다. \"넌 겁쟁이고, 난 프로지.\" ",
+      "proposed": "\"내 말이 그 말이야!\" 에단은 구경꾼이라도 있는 것처럼 복도 주위를 향해 제스처를 해 보입니다. \"넌 겁쟁이고, 난 프로지.\" ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "'주변에 구경꾼이라도 있는 것처럼'에 이어 '들었냐는 듯'이 중복되어 어색합니다. 보조용언 '해 보입니다' 띄어쓰기를 교정하고 후행 공백을 유지했습니다."
+    },
+    {
+      "uid": "story:root/2/EthanThanks2/0/8",
+      "en": "\"Look at yourself.\"",
+      "ko_orig": "\"너 스스로를 봐.\"",
+      "proposed": "\"네 꼴을 봐.\"",
+      "alternatives": [
+        "\"네 자신부터 봐.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "원문 'Look at yourself.'에 대한 '너 스스로를 봐.'는 번역투가 강합니다. 술에 취한 에단을 비난하는 문맥에 맞게 '네 꼴을 봐.'로 윤문했습니다."
+    },
+    {
+      "uid": "story:root/2/LeaveEthan2/0",
+      "en": "You turn and set off in the opposite direction, head down. You walk hard and fast down the walkway, anger driving your footfalls into the metal of the rim like hammers.",
+      "ko_orig": "당신은 반대로 걸어 내려가 보도로 들어섭니다. 분노가 주체가 되질 않습니다. 당신은 망치로 내리치듯이 발로 바닥을 쿵쿵 찍으며 걸어갑니다.",
+      "proposed": "당신은 고개를 숙인 채 반대 방향으로 발길을 돌립니다. 분노가 차오른 채 보도를 빠르게 내디디며, 망치처럼 쿵쿵 외곽의 금속 바닥을 밟아 갑니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "원문의 'head down', 'fast', 'metal of the rim' 묘사가 누락되어 있어 복원하고 문맥을 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/NotDoneEthan/0/14/c-0/0",
+      "en": "Ethan laughs hard, and the people around him turn to see what's happening. \"You think this is on me? I'd think someone in your position might have a better idea of how this all works.\" ",
+      "ko_orig": "에단이 거칠게 웃음을 터뜨리자, 주변 사람들이 무슨 일이 일어나나 싶어 그를 쳐다보기 시작합니다. \"내 탓이라고 생각해? 네 처지에 있는 사람들은 왜 자기 꼴이 그 모양인지 다들 잘 아는 것 같던데.\" ",
+      "proposed": "에단이 거칠게 웃음을 터뜨리자, 주변 사람들이 무슨 일이 일어나나 싶어 그를 쳐다보기 시작합니다. \"내 탓이라고 생각해? 네 처지라면 이런 일이 어떻게 돌아가는지 남들보다 잘 알 줄 알았는데.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "원문 'I'd think someone in your position might have a better idea of how this all works.'의 의미가 왜곡되었습니다. 동일 문장을 사용한 MoneyGiven/0/14/c-0/0과 일관되게 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/NotDoneEthan/0/14/c-1/0",
+      "en": "Ethan laughs hard, and the people around him turn to see what's happening. \"I told you already about begging.\" ",
+      "ko_orig": "에단이 거칠게 웃음을 터뜨리자, 주변 사람들이 무슨 일이 일어나나 싶어 그를 쳐다보기 시작합니다. \"질질 짜지 말라고 말했었잖아.\" ",
+      "proposed": "에단이 거칠게 웃음을 터뜨리자, 주변 사람들이 무슨 일이 일어나나 싶어 그를 쳐다보기 시작합니다. \"애원하지 말라고 말했었잖아.\" ",
+      "alternatives": [
+        "에단이 거칠게 웃음을 터뜨리자, 주변 사람들이 무슨 일이 일어나나 싶어 그를 쳐다보기 시작합니다. \"구걸하지 말라고 말했었잖아.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'begging'은 '질질 짜다'가 아니라 '애원하다/빌다/구걸하다'의 의미입니다. 직전 선택지 '\"멈춰.\"'의 맥락에 맞게 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/EthanExplains/0/16/c-0/0",
+      "en": "\"That's what I'm saying!\" Ethan is addressing the bar now, having noticed the attention from the other patrons. \"You are a coward. I'm... a professional.\" ",
+      "ko_orig": "\"내 말이 그 말이야!\" 에단은 주변의 관심이 쏠린 것을 깨닫고 구경꾼들을 향해 들었냐는 듯 제스처를 해보입니다. \"넌 겁쟁이고, 난... 프로거든.\" ",
+      "proposed": "\"내 말이 그 말이야!\" 에단은 주변의 관심이 쏠린 것을 깨닫고 구경꾼들을 향해 들었냐는 듯 제스처를 해 보입니다. \"넌 겁쟁이고, 난... 프로거든.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "보조용언 띄어쓰기 '해보입니다' -> '해 보입니다' 교정입니다."
+    },
+    {
+      "uid": "story:root/2/EthanThanks/0/2",
+      "en": "Someone shouts from the back of the bar for Ethan to shut up. He holds up a finger in that general direction without turning around.",
+      "ko_orig": "바 뒤에서 누군가가 에단에게 닥치라고 소리지릅니다. 그는 돌아보지도 않고 뒤쪽을 향해 중지를 들어보입니다.",
+      "proposed": "바 뒤에서 누군가가 에단에게 닥치라고 소리 지릅니다. 그는 돌아보지도 않고 뒤쪽을 향해 중지를 들어 보입니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류('소리지릅니다' -> '소리 지릅니다', '들어보입니다' -> '들어 보입니다')를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/EthanThanks/0/16/c-0/0",
+      "en": "\"Oh I see, toughening up here.\" He gestures wildly at the crowd, \"Thumbs up or thumbs down folks?\" Most turn back to their drinks, no longer interested in this tired show. Ethan mutters insults as he walks back towards the bar.",
+      "ko_orig": "\"오, 이제 좀 배짱이 생기셨나?\" 에단이 주위 사람들에게 과장되게 손짓합니다. \"자, 여러분! 살려 줄까, 죽여 줄까?\" 대부분은 이 지겨운 구경거리에 흥미를 잃고 다시 술잔을 듭니다. 에단은 욕설을 중얼거리며 술집 자리로 돌아갑니다.",
+      "proposed": "\"오, 이제 좀 배짱이 생기셨나?\" 에단이 주위 사람들에게 과장되게 손짓합니다. \"자, 여러분! 살려 줄까, 죽여 줄까?\" 대부분은 이 지겨운 구경거리에 흥미를 잃고 다시 술잔을 듭니다. 에단은 욕설을 중얼거리며 바 쪽으로 돌아갑니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'towards the bar'를 '술집 자리로'로 옮긴 표현이 어색하므로 '바 쪽으로'로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/EthanSettles/0/2",
+      "en": "\"So please, go, I'll catch up with you whenever I need another.\" He laughs and taps the bar for a fresh drink.",
+      "ko_orig": "\"그러니 가 봐. 한탕 더 필요해지면 내가 알아서 찾아갈 테니까.\" 에단은 웃으며 바를 두드려 술을 한 잔 더 주문합니다.",
+      "proposed": "\"그러니 가 봐. 술 한잔이 더 필요해지면 내가 알아서 찾아갈 테니까.\" 에단은 웃으며 바를 두드려 술을 한 잔 더 주문합니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "문맥상 'another'는 '한탕'이 아니라 직후의 'a fresh drink'와 같은 술 한 잔을 가리킵니다. 유사 대사인 EthanThanks2/0/4('술 한잔이 더 당기면')와도 일관되게 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/EthanSettles/0/6",
+      "en": "\"Look at yourself.\"",
+      "ko_orig": "\"너 스스로를 봐.\"",
+      "proposed": "\"네 꼴을 봐.\"",
+      "alternatives": [
+        "\"네 자신부터 봐.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "EthanThanks2/0/8과 동일한 원문으로, 번역투 표현 '너 스스로를 봐.'를 '네 꼴을 봐.'로 통일해 윤문했습니다."
+    },
+    {
+      "uid": "story:root/2/LeaveEthan/0",
+      "en": "You turn on your heel and are out, out of the cloying dark and the sweat stench of the Kompressor. You walk hard and fast down the walkway, anger driving your footfalls into the metal of the rim like hammers.",
+      "ko_orig": "당신은 캄프레서의 지긋지긋한 어둠과 축축한 악취를 뒤로 하고 걸어 나와 보도로 들어섭니다. 분노가 주체가 되질 않습니다. 당신은 망치로 내리치듯이 발로 바닥을 쿵쿵 찍으며 걸어갑니다.",
+      "proposed": "당신은 컴프레서의 지긋지긋한 어둠과 땀 악취를 뒤로하고 걸어 나와 보도로 들어섭니다. 분노가 주체가 되질 않습니다. 당신은 망치로 내리치듯이 발로 외곽의 금속 바닥을 쿵쿵 찍으며 걸어갑니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "typo"
+      ],
+      "reason": "다른 씬(EthanScene0b, EthanScene1)의 표기 '컴프레서'와 불일치하는 오기('캄프레서')를 통일하고, '뒤로 하고' -> '뒤로하고' 띄어쓰기 및 'sweat stench'·'metal of the rim' 표현을 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/EthanStarts/0/0",
+      "en": "\"Sleeper!\" He turns to look at you. \"Time to pay up again is it?\" He gestures to the bartender. \"Come here, take their chits.\"",
+      "ko_orig": "\"슬리퍼!\" 그가 당신을 바라봅니다. \"벌써 정산하려고?\" 그가 바텐더를 향해 손짓합니다. \"이리 와, 이 놈한테 칫 받아가.\"",
+      "proposed": "\"슬리퍼!\" 그가 당신을 바라봅니다. \"또 정산할 때가 됐나?\" 그가 바텐더를 향해 손짓합니다. \"이리 와, 이놈한테 칫 받아 가.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "원문 'Time to pay up again is it?'의 'again'이 '벌써'로 오역되어 '또'로 교정하고, 띄어쓰기('이 놈한테' -> '이놈한테', '받아가' -> '받아 가')를 바로잡았습니다."
+    },
+    {
+      "uid": "story:root/2/ConfrontEthan/0/0",
+      "en": "Ethan doesn't even look at you, he props his elbows on the bar and holds his head. \"Sleeper, it's been a long cycle...\"",
+      "ko_orig": "에단이 팔꿈치를 테이블에 대고 머리를 손으로 감쌉니다. \"슬리퍼, 꽤 긴 사이클이 지나긴 했지...\"",
+      "proposed": "에단은 당신을 쳐다보지도 않은 채 바에 팔꿈치를 기대고 머리를 손으로 감쌉니다. \"슬리퍼, 꽤 긴 사이클이 지나긴 했지...\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "원문 'Ethan doesn't even look at you'가 누락되어 있으며, 다른 씬에서 '바'로 통일된 'bar'가 '테이블'로 번역된 부분을 수정했습니다."
+    }
+  ]
+}

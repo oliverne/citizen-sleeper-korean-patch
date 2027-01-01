@@ -1,0 +1,137 @@
+{
+  "batch_id": "story-056",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:17:03Z",
+  "items": [
+    {
+      "uid": "story:root/2/LemIntheDraw/0/23/c-1/0",
+      "en": " \"You two are fast friends, huh? She’s being watched at home, now I’m on the work team I can afford a bit more help.\" He corrects himself, \"Was on the work team, I mean, we are all out of a job now.\" ",
+      "ko_orig": " \"둘이 진짜 친구 같네, 그러니까. 미나는 에스더가 집에서 돌봐주는 중이야. 작업 팀에서 일하니까 좀 더 여유가 생겨서.\" 그가 얼른 말을 고칩니다. \"음, 작업 팀에서 일했었으니까라고 해야겠네. 이제 우리 일거리가 사라진 셈이니 말이야.\" ",
+      "proposed": " \"둘이 금방 친해졌네, 그렇지? 미나는 집에서 돌봐 주는 사람이 있어. 작업 팀에서 일하니까 도움을 좀 더 구할 여유가 생겼거든.\" 그가 얼른 말을 고칩니다. \"음, 작업 팀에서 일했었으니까라고 해야겠네. 이제 우리 일거리가 사라진 셈이니 말이야.\" ",
+      "alternatives": [
+        " \"둘이 진짜 친구 같네, 그러니까. 미나는 집에서 돌봐 주는 사람이 있어. 작업 팀에 들어가니까 좀 더 여유가 생겼거든.\" 그가 얼른 말을 고칩니다. \"음, 작업 팀에 있었으니까라고 해야겠네. 이제 우리 일거리가 사라진 셈이니 말이야.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문에 없는 인물명 '에스더'가 임의로 삽입됨('She’s being watched at home'). 또한 'fast friends'의 의미와 'afford a bit more help'의 뉘앙스를 원문에 맞게 바로잡음."
+    },
+    {
+      "uid": "story:root/2/LemCantComplain/0/2",
+      "en": "Lem comes to sit beside you on the bench. \"She’s got to be in her best shape when she carries you, Mina and me out of here.\"",
+      "ko_orig": "렘이 당신 옆 벤치에 앉습니다. \"나랑 미나, 자네까지 태우고 여길 떠나려면 그 배는 상태가 최상이어야 하니까.\"",
+      "proposed": "렘이 당신 옆 벤치에 앉습니다. \"나랑 미나, 너까지 태우고 여길 떠나려면 그 배는 상태가 최상이어야 하니까.\"",
+      "alternatives": [
+        "렘이 당신 옆 벤치에 앉습니다. \"나랑 미나, 너까지 태우고 여길 떠나려면 그 배는 상태가 최상이어야 하니까.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 화자(렘)가 같은 대화 흐름 안의 다른 노드(LemOptimistic/0/18 등)에서는 '너/네가'를 사용하는데 여기서는 '자네'를 사용해 호칭 일관성이 흔들림."
+    },
+    {
+      "uid": "story:root/2/LemOptimistic/0/0",
+      "en": "He rubs his hands nervously. \"No use in wondering ‘what if?’ until the draw anyway, and there’s a few cycles 'til then.\"",
+      "ko_orig": "그가 불안한 듯이 손을 비빕니다. \"'안 되면 어떡하지?'는 추첨이 끝나기 전까지는 넣어두자고. 아직 몇 사이클 남았기도 하니까.\"",
+      "proposed": "그가 불안한 듯이 손을 비빕니다. \"'만약에' 같은 걱정은 추첨 전까지는 넣어두자고. 아직 몇 사이클 남았기도 하니까.\"",
+      "alternatives": [
+        "그가 불안한 듯이 손을 비빕니다. \"'안 되면 어떡하지?'는 추첨 전까지 넣어두자고. 아직 몇 사이클 남았기도 하니까.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'until the draw'는 '추첨 전까지'라는 뜻인데 기존 번역은 '추첨이 끝나기 전까지는'으로 번역되어 의미가 약간 어긋남."
+    },
+    {
+      "uid": "story:root/2/LemOptimistic/0/18/c-1/2",
+      "en": "Lem gazes into space. \"She's pretty stuck on you actually. She told me the other cycle that she doesn't want to go unless you can come too.\" ",
+      "ko_orig": "렘이 허공을 바라봅니다. \"저번 언젠가는, 네가 안 가면 자기도 안 갈 거라고 그러더라고. 네가 정말 좋아졌나봐.\" ",
+      "proposed": "렘이 허공을 바라봅니다. \"저번 사이클에는, 네가 안 가면 자기도 안 갈 거라고 그러더라고. 네가 정말 좋아졌나 봐.\" ",
+      "alternatives": [
+        "렘이 허공을 바라봅니다. \"저번 사이클에, 네가 안 가면 자기도 안 갈 거라고 그러더라고. 네가 정말 좋은가 봐.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "typo"
+      ],
+      "reason": "'the other cycle'을 확정 용어 '사이클'로 살리고, '좋아졌나봐'를 '좋아졌나 봐'로 띄어쓰기 교정."
+    },
+    {
+      "uid": "story:root/2/CelisExplained/0/0",
+      "en": "\"The foundation?\" He thinks, \"I’m not sure I know much more than you. I hear they have a planet in mind for the Sidereal, something temperate and habitable. I think they are run by some rich folk from the Core, people interested in doing things different.\"",
+      "ko_orig": "\"재단 말이야?\" 렘이 생각에 잠깁니다. \"나도 자네보다 많이 아는 건 아닐걸. 사이디어리얼 호라이즌을 보낼 행성은 염두에 둔 모양이야. 기후가 온화하고 살 만한 곳이라고 들었어. 중심계의 부유층이 운영하는 단체라던데, 기존과 다른 방식으로 뭔가를 해 보려는 사람들이겠지.\"",
+      "proposed": "\"재단 말이야?\" 렘이 생각에 잠깁니다. \"나도 너보다 많이 아는 건 아닐걸. 사이디어리얼 호라이즌을 보낼 행성은 염두에 둔 모양이야. 기후가 온화하고 살 만한 곳이라고 들었어. 중심계의 부유층이 운영하는 단체라던데, 기존과 다른 방식으로 뭔가를 해 보려는 사람들이겠지.\"",
+      "alternatives": [
+        "\"재단 말이야?\" 렘이 생각에 잠깁니다. \"나도 너보다 많이 아는 건 아닐걸. 사이디어리얼 호라이즌을 보낼 행성은 염두에 둔 모양이야. 기후가 온화하고 살 만한 곳이라고 들었어. 중심계의 부유층이 운영하는 단체라던데, 기존과 다른 방식으로 뭔가를 해 보려는 사람들이겠지.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "직전 노드(LemOptimistic/0/18)에서 렘이 '너/네가'로 호칭한 것과 맞추어 '자네보다'를 '너보다'로 통일 제안."
+    },
+    {
+      "uid": "story:root/2/CelisExplained/0/14/c-0/0",
+      "en": "Lem looks into space. \"Well I guess they don’t like the way the Core runs things. All these surrogate systems, like this one, feeding resources into their silos. It's a pyramid of sorts, and we are the bottom layer. I guess Celis want to change that.\"",
+      "ko_orig": "렘이 허공을 바라봅니다. \"그러니까, 중심계에서 다들 그러는 것처럼 그러질 않는 것 같단 말이지. 다들 여기 같은 대행 관리 시스템에서 뽑은 걸로 자기 저장고를 불리잖아. 이건 일종의 피라미드고, 우린 그 피라미드를 떠받치고 있는 제일 아래 계층이니까. 셀리스는 그걸 바꾸고 싶어하는 게 아닐까?\"",
+      "proposed": "렘이 허공을 바라봅니다. \"글쎄, 중심계가 일을 처리하는 방식이 마음에 안 드는 것 같아. 여기 같은 대리 통치 항성계에서 자원을 뽑아다 자기 저장고를 불리잖아. 이건 일종의 피라미드고, 우린 제일 아래 계층이니까. 셀리스는 그걸 바꾸고 싶어 하는 게 아닐까?\"",
+      "alternatives": [
+        "렘이 허공을 바라봅니다. \"글쎄, 중심계가 일을 굴리는 방식이 마음에 안 드는 모양이야. 여기 같은 대리 통치 항성계에서 자원을 뽑아다 자기들 저장고만 불리잖아. 일종의 피라미드고, 우린 제일 아래층이지. 셀리스는 그걸 바꾸고 싶어 하는 것 같아.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency",
+        "typo"
+      ],
+      "reason": "첫 문장 'they don’t like the way the Core runs things'가 '중심계에서 다들 그러는 것처럼 그러질 않는 것 같단 말이지'로 오역됨. 또한 LemOptimistic/0/4의 '대리 통치 항성계'와 용어를 통일하고 '싶어하는'을 '싶어 하는'으로 띄어쓰기 교정."
+    },
+    {
+      "uid": "story:root/2/Thunderstorm/0/18/c-0/0",
+      "en": "\"'Course. Almost there.\" ",
+      "ko_orig": "\"'물론. 거의 다 왔으니까.\" ",
+      "proposed": "\"물론. 거의 다 왔으니까.\" ",
+      "alternatives": [
+        "\"물론. 거의 다 왔으니까.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "원문의 축약 부호('Course)에서 옮겨 남은 불필요한 작은따옴표 오탈자 제거."
+    },
+    {
+      "uid": "story:root/2/LemLeaves2/0/0",
+      "en": "Lem stands, stretching. \"Best get back to the little one anyway. With the shifts done I reckon she'll be happy to have me home for a few cycles.\" He shoulders his gear. \"See you in a few for the draw?\"",
+      "ko_orig": "렘이 일어나 기지개를 폅니다. \"어쨌든 우리 숙녀께 이제 돌아가야겠어. 근무도 끝났으니 앞으로 몇 사이클동안은 내내 미나랑 있어줄 수 있겠지.\" 그가 작업복을 듭니다. \"나중에 추첨할 때 보자.\"",
+      "proposed": "렘이 일어나 기지개를 폅니다. \"어쨌든 우리 숙녀께 이제 돌아가야겠어. 근무도 끝났으니 앞으로 몇 사이클 동안은 내내 미나랑 있어 줄 수 있겠지.\" 그가 작업복을 듭니다. \"나중에 추첨할 때 보자.\"",
+      "alternatives": [
+        "렘이 일어나 기지개를 폅니다. \"어쨌든 우리 꼬마 아가씨한테 돌아가야겠어. 근무도 끝났으니 앞으로 몇 사이클 동안은 내내 미나랑 있어 줄 수 있겠지.\" 그가 작업복을 듭니다. \"나중에 추첨할 때 보자.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'사이클동안은' → '사이클 동안은', '있어줄' → '있어 줄' 띄어쓰기 교정."
+    },
+    {
+      "uid": "story:root/2/SleeperintheDraw/3",
+      "en": "Sat on the locker room bench you can feel the Sidereal out there, its hulking mass now intimately familiar to you. Over the past cycles you have watched it grow, be assembled. You have walked through its veins and welded its bones. Now it is ready for the final stage.",
+      "ko_orig": "라커 룸에 앉아 있어도 저기 바깥에 있는 사이디어리얼이 느껴집니다. 이제 그 거대한 선체는 꽤 친근한 존재가 되었거든요. 지난 사이클동안 당신은 사이디어리얼이 점점 조립되고, 덩치를 키우는 모습을 지켜봐왔습니다. 당신은 사이디어리얼의 혈관을 타고, 뼈들을 서로 용접했습니다. 마침내 최종 국면이 도래했고요.",
+      "proposed": "라커 룸에 앉아 있어도 저기 바깥에 있는 사이디어리얼이 느껴집니다. 이제 그 거대한 선체는 꽤 친근한 존재가 되었거든요. 지난 사이클 동안 당신은 사이디어리얼이 점점 조립되고, 덩치를 키우는 모습을 지켜봐 왔습니다. 당신은 사이디어리얼의 혈관을 타고, 뼈들을 서로 용접했습니다. 마침내 최종 국면이 도래했고요.",
+      "alternatives": [
+        "라커 룸에 앉아 있어도 저기 바깥에 있는 사이디어리얼이 느껴집니다. 이제 그 거대한 선체는 꽤 친근한 존재가 되었거든요. 지난 몇 사이클 동안 당신은 사이디어리얼이 조립되고 덩치를 키우는 모습을 지켜봐 왔습니다. 그 혈관 같은 통로를 지나고 뼈대를 용접했죠. 이제 최종 단계가 남았습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'사이클동안' → '사이클 동안', '지켜봐왔습니다' → '지켜봐 왔습니다' 띄어쓰기 교정."
+    }
+  ]
+}

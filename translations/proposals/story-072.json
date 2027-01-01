@@ -1,0 +1,327 @@
+{
+  "batch_id": "story-072",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:17:45Z",
+  "items": [
+    {
+      "uid": "story:root/2/PayWithATrip/0/0",
+      "en": "\"Look Sleeper, there's something I have to tell you.\" She glances around again, what is she so nervous about?",
+      "ko_orig": "\"슬리퍼, 말할 게 있어.\" 그녀가 주위를 계속 두리번거립니다. 왜 이리 불안해하는 건데요?",
+      "proposed": "\"슬리퍼, 말할 게 있어.\" 그녀가 주위를 계속 두리번거립니다. 왜 이리 불안해하는 걸까요?",
+      "alternatives": [
+        "\"슬리퍼, 말할 게 있어.\" 그녀가 주위를 계속 두리번거립니다. 왜 그렇게 불안해하는 걸까요?"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "awkward"
+      ],
+      "reason": "나레이션 어투(~합니다/~입니다체)에서 '건데요?'가 지나치게 구어체로 튀어 '걸까요?'로 다듬음"
+    },
+    {
+      "uid": "story:root/2/PayWithATrip/0/2",
+      "en": "\"This isn't exactly a typical job. Miss Casetta... I mean, Ankhita,\" she gives you a knowing look, \"doesn't have the chits to pay us, so we've made a special agreement.\" She sighs. \"I'm leaving.\"",
+      "ko_orig": "\"캐세타 양… 그러니까 안키타랑 한 계약은 좀 특수해.\" 그녀가 알지 않느냐는 표정으로 말합니다. \"칫이 충분하지 않다고 하더라고. 그래서 특별 요건을 하나 더 걸었지.\" 그녀가 한숨을 쉽니다. \"난 떠날 거야.\"",
+      "proposed": "\"캐세타 양... 그러니까 안키타랑 한 계약은 좀 특수해.\" 그녀가 알지 않느냐는 표정으로 말합니다. \"보수로 줄 칫이 부족하다고 하더라고. 그래서 특별한 조건을 하나 더 걸었지.\" 그녀가 한숨을 쉽니다. \"난 떠날 거야.\"",
+      "alternatives": [
+        "\"전형적인 일은 아니야. 캐세타 양... 그러니까 안키타가\" 그녀가 알지 않느냐는 표정으로 말합니다. \"우리한테 줄 칫이 충분하지 않아서 특별한 합의를 했어.\" 그녀가 한숨을 쉽니다. \"난 떠날 거야.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'special agreement'를 '특별 요건'으로 옮긴 오역/어휘 오류 수정 및 말줄임표 ASCII화"
+    },
+    {
+      "uid": "story:root/2/PayWithATrip/0/16/c-1/0",
+      "en": "\"Don't make me laugh. Ankhita is an ex-merc. Why do you think she's getting us to remove all her ship's armaments?\" ",
+      "ko_orig": "\"웃기지좀 마. 안키타는 이제 전 용병일 뿐이야. 뭐하러 자기 우주선 무장을 다 해제시켜달라고 했겠어?\" ",
+      "proposed": "\"웃기지 좀 마. 안키타는 이제 전 용병일 뿐이야. 뭐하러 자기 우주선 무장을 다 해제해 달라고 했겠어?\" ",
+      "alternatives": [
+        "\"웃기지 좀 마. 안키타는 이제 전 용병일 뿐이야. 뭐 하러 자기 우주선 무장을 다 해제해 달라고 했겠어?\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "띄어쓰기 오류('웃기지좀' -> '웃기지 좀') 및 불필요한 사동 표현('해제시켜달라고' -> '해제해 달라고') 수정"
+    },
+    {
+      "uid": "story:root/2/AmberPlease/0/8",
+      "en": "\"I still don't trust her.\"",
+      "ko_orig": "\"난 못 믿겠어.\"",
+      "proposed": "\"그래도 난 못 믿겠어.\"",
+      "alternatives": [
+        "\"난 아직도 못 믿겠어.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'still'의 뉘앙스가 누락되어 보완"
+    },
+    {
+      "uid": "story:root/2/DontTellMoritz/0/0",
+      "en": "\"Don't you tell him either.\" She stares hard at you. \"I'll tell him when I'm ready. And I don't want him getting worried about Ankhita's history. He can be very protective.\"",
+      "ko_orig": "\"모리츠한테 말하지 마.\" 그녀가 난감한 표정으로 당신을 바라봅니다. \"준비되면 내가 알아서 말할 테니까. 안키타의 과거에 대해서 걱정하게 만들고 싶지도 않고. 방어적으로 굴면 곤란하잖아.\"",
+      "proposed": "\"너도 모리츠한테 말하지 마.\" 그녀가 당신을 매섭게 바라봅니다. \"준비되면 내가 알아서 말할 테니까. 안키타의 과거에 대해 걱정하게 만들고 싶지도 않고. 걔가 지나치게 과보호할 수도 있잖아.\"",
+      "alternatives": [
+        "\"너도 모리츠한테 말하지 마.\" 그녀가 당신을 뚫어지게 바라봅니다. \"준비되면 내가 알아서 말할 테니까. 안키타의 과거 때문에 걱정하게 만들고 싶지도 않고. 걔가 워낙 나를 챙기려 들어서 말이야.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'stares hard at you'를 '난감한 표정으로', 'He can be very protective'를 '방어적으로 굴면 곤란하잖아'로 잘못 옮긴 명백한 오역 및 'either' 누락 수정"
+    },
+    {
+      "uid": "story:root/2/DontTellMoritz/0/4",
+      "en": "\"You should tell him.\"",
+      "ko_orig": "\"그도 들어야 해.\"",
+      "proposed": "\"모리츠한테는 말해 줘야 해.\"",
+      "alternatives": [
+        "\"모리츠한테 말해야 해.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'그도 들어야 해'의 번역투를 자연스럽게 윤문"
+    },
+    {
+      "uid": "story:root/2/DontTellMoritz/0/10",
+      "en": "\"I've noticed...\"",
+      "ko_orig": "\"알겠지만...\"",
+      "proposed": "\"나도 눈치챘어...\"",
+      "alternatives": [
+        "\"눈치챘어...\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'I've noticed...'를 '알겠지만...'으로 잘못 옮긴 오역 수정"
+    },
+    {
+      "uid": "story:root/2/HistoryWAnkhita/0",
+      "en": "Bliss gives you a funny look. \"There's some deep history here, huh?\" She holds up a hand to stop you answering. ",
+      "ko_orig": "블리스가 재밌다는 표정으로 당신을 바라봅니다. \"복잡한 사정이 있구만, 그래?\" ",
+      "proposed": "블리스가 재밌다는 표정으로 당신을 바라봅니다. \"복잡한 사정이 있구만, 그래?\" 블리스가 손을 들어 당신의 말을 막습니다. ",
+      "alternatives": [
+        "블리스가 재밌다는 표정으로 당신을 바라봅니다. \"여기에 깊은 사정이 있구만, 그래?\" 그녀가 손을 들어 당신의 대답을 막습니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "마지막 문장 'She holds up a hand to stop you answering.'이 다음 노드(StopPls/0/0)로 밀려 누락된 것을 복원"
+    },
+    {
+      "uid": "story:root/2/StopPls/0/0",
+      "en": "\"Look, all I care is that she is heading for the Starward Belt.\" She looks out of the Bay. \"That's where I'm headed.\"",
+      "ko_orig": "블리스가 손을 들어 당신의 말을 막습니다. \"나한테 중요한 건 그 사람이 스타워드 벨트로 간다는 사실뿐이야.\" 블리스가 도크 바깥을 바라봅니다. \"나도 거기로 갈 거거든.\"",
+      "proposed": "\"나한테 중요한 건 그 사람이 스타워드 벨트로 간다는 사실뿐이야.\" 블리스가 도크 바깥을 바라봅니다. \"나도 거기로 갈 거거든.\"",
+      "alternatives": [
+        "\"있잖아, 나한테 중요한 건 그 사람이 스타워드 벨트로 간다는 사실뿐이야.\" 그녀가 도크 바깥을 바라봅니다. \"나도 거기로 갈 거거든.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "이전 노드(HistoryWAnkhita/0)의 문장 '블리스가 손을 들어 당신의 말을 막습니다.'가 잘못 합쳐진 것을 분리·제거"
+    },
+    {
+      "uid": "story:root/2/BlissOffer/0",
+      "en": "She interrupts before you answer. \"I know things have been hard for you on the Eye, and you helped me so much. I asked Ankhita if she'd carry two of us and she said yes.\"",
+      "ko_orig": "블리스가 당신이 대답하기도 전에 말을 잇습니다. \"너도 이 정거장에서 많이 힘들었잖아. 그런데도 나를 그렇게 많이 도와줬고. 안키타한테 둘을 태워 줄 수 있겠느냐고 물었더니 그러겠다고 하더라.\"",
+      "proposed": "블리스가 당신이 대답하기도 전에 말을 잇습니다. \"너도 엘린의 눈에서 많이 힘들었잖아. 그런데도 나를 그렇게 많이 도와줬고. 안키타한테 둘을 태워 줄 수 있냐고 물었더니 그러겠다고 하더라.\"",
+      "alternatives": [
+        "블리스가 당신이 대답하기도 전에 말을 잇습니다. \"너도 엘린의 눈에서 많이 힘들었잖아. 그런데도 나를 그렇게 많이 도와줬고. 안키타한테 우리 둘을 태워 줄 수 있냐고 물었더니 그러겠다고 하더라.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "style"
+      ],
+      "reason": "확정 용어집 위반('the Eye' -> '엘린의 눈') 수정 및 반말 대화 내 어색한 문어체('있겠느냐고' -> '있냐고') 교정"
+    },
+    {
+      "uid": "story:root/2/BlissOffer/2",
+      "en": "\"Moritz will take over the Bay anyway, although if you stay you are welcome to help him run it. I just thought,\" she sighs, \"you might be in need of a fresh start as much as I am.\"",
+      "ko_orig": "\"이 도크는 모리츠가 가질 거야. 네가 남아서 모리츠를 도와줄 거라면 걔도 엄청 좋아할 거고. 그러니까 내 생각엔...\" 그녀가 한숨을 푹 쉽니다. \"나만큼이나 너도 새 출발이 간절하지 않을까 싶어서.\"",
+      "proposed": "\"이 도크는 모리츠가 맡게 될 거야. 네가 남아서 모리츠를 도와줄 거라면 걔도 엄청 좋아할 거고. 그러니까 내 생각엔...\" 그녀가 한숨을 푹 쉽니다. \"나만큼이나 너도 새 출발이 간절하지 않을까 싶어서.\"",
+      "alternatives": [
+        "\"이 도크는 모리츠가 맡게 될 거야. 네가 남아서 모리츠를 도와줄 거라면 언제든 환영이고. 그러니까 내 생각엔...\" 그녀가 한숨을 푹 쉽니다. \"나만큼이나 너도 새 출발이 필요하지 않을까 싶어서.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'take over the Bay'를 '가질 거야'로 옮긴 어색한 표현을 '맡게 될 거야'로 수정"
+    },
+    {
+      "uid": "story:root/2/BlissAnkhitaJobScene3/0/11",
+      "en": "Moritz drifts by, he has been loading up the final equipment onto Amber. It turns out Ankhita will be taking her weapons, but packed and ready to sell at the first Starward Belt port she hits. ",
+      "ko_orig": "모리츠가 오가며, 마지막 장비를 나르는 중입니다. 무장은 다 떼어냈지만, 안키타가 그걸 들고 스타워드 벨트에서 첫 기항하는 어디에서든지 그걸 팔 생각이라고 하더라고요. ",
+      "proposed": "모리츠가 오가며 앰버에 마지막 장비를 싣는 중입니다. 무장은 다 떼어냈지만, 안키타가 그걸 포장해서 스타워드 벨트에서 처음 기항하는 항구에 팔 생각이라고 합니다. ",
+      "alternatives": [
+        "모리츠가 오가며 앰버에 마지막 장비를 싣는 중입니다. 안키타는 무장을 떼어냈지만, 포장해 두었다가 스타워드 벨트에서 처음 기항하는 항구에서 팔 생각이라고 하더라고요. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "목적지('앰버에') 누락, '그걸' 중복, 부자연스러운 번역투('첫 기항하는 어디에서든지') 교정"
+    },
+    {
+      "uid": "story:root/2/BlissAnkhitaJobScene3/0/14",
+      "en": "But now that Moritz is done he seems in a kind of daze. Floating back and forth aimlessly. ",
+      "ko_orig": "그걸 끝낸 모리츠의 표정이 굉장히 멍해보입니다. 허공에서 어디로 가는지도 모르고 그냥 앞뒤로 둥둥 떠다니고 있네요. ",
+      "proposed": "그걸 끝낸 모리츠의 표정이 굉장히 멍해 보입니다. 허공에서 어디로 가는지도 모르고 그냥 앞뒤로 둥둥 떠다니고 있네요. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류('멍해보입니다' -> '멍해 보입니다') 수정"
+    },
+    {
+      "uid": "story:root/2/DisturbedMoritz/0/0",
+      "en": "\"What's that?\" He turns. \"Oh right, yeah. Packed and stacked.\" He smiles a weak smile. \"Was hoping Miss Casetta would let me keep a warhead.\" ",
+      "ko_orig": "\"뭐라고?\" 그가 돌아봅니다. \"아, 물론. 포장하고, 쌓고.\" 그가 살짝 웃습니다. \"캐세타 양이 나한테 탄두를 맡기고 갔으면 좋았을 건데.\" ",
+      "proposed": "\"뭐라고?\" 그가 돌아봅니다. \"아, 물론. 포장하고, 쌓고.\" 그가 살짝 웃습니다. \"캐세타 양이 나한테 탄두 하나 가지게 해줬으면 좋았을 건데.\" ",
+      "alternatives": [
+        "\"뭐라고?\" 그가 돌아봅니다. \"아, 맞아, 응. 다 싸서 쌓아 뒀어.\" 그가 힘없이 웃습니다. \"캐세타 양이 나한테 탄두 하나 주었으면 좋았을 텐데.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'let me keep a warhead'를 '맡기고 갔으면'으로 옮겨 소유/보관 뉘앙스가 어긋난 부분을 수정"
+    },
+    {
+      "uid": "story:root/2/DisturbedMoritz/0/15/c-0/0",
+      "en": "\"Miss Casetta?\" He shrugs. \"She seems tired. And old... like, older than she looks.\" ",
+      "ko_orig": "\"캐세타 양?\" 그가 어깨를 으쓱입니다. \"피곤해 보이고… 늙어보여. 겉모습이 안 그런데도, 어쩐지.\" ",
+      "proposed": "\"캐세타 양?\" 그가 어깨를 으쓱입니다. \"피곤해 보이고... 늙어 보여. 겉모습이 안 그런데도, 어쩐지.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류('늙어보여' -> '늙어 보여') 수정 및 말줄임표 ASCII화"
+    },
+    {
+      "uid": "story:root/2/MoritzOpensUp/0/0",
+      "en": "\"She said this place is... is mine.\" He looks up, around the Bay like it is suddenly some vast space he doesn't know what to do with. ",
+      "ko_orig": "\"이제 여기가… 내 거래.\" 그가 고개를 듭니다. 마치, 이 넓고 장황한 공간에서 앞으로 도대체 뭘 해야 할지 갈피를 못 잡는 것처럼요. ",
+      "proposed": "\"이제 여기가... 내 거래.\" 그가 고개를 듭니다. 마치, 이 넓고 거대한 공간에서 앞으로 도대체 뭘 해야 할지 갈피를 못 잡는 것처럼요. ",
+      "alternatives": [
+        "\"이제 여기가... 내 거래.\" 그가 고개를 들어 도크를 둘러봅니다. 마치 이 넓고 거대한 공간에서 앞으로 뭘 해야 할지 갈피를 못 잡는 것처럼요. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "공간 묘사에 맞지 않는 어휘('장황한')를 '거대한'으로 교정 및 말줄임표 ASCII화"
+    },
+    {
+      "uid": "story:root/2/MoritzOpensUp/0/15/c-0/0",
+      "en": "He looks down at you. \"Hey, thanks.\" He smiles. \"I appreciate you saying that. Not many people believed in me before now. First Bliss, then you.\" ",
+      "ko_orig": "그가 당신을 바라봅니다. \"고마워.\" 미소를 지으면서요. \"정말로 그렇게 말해줘서 고마워. 사실 날 믿는 사람이 아무도 없었거든. 그러니까 처음은 블리스, 두 번째론 너네.\" ",
+      "proposed": "그가 당신을 바라봅니다. \"고마워.\" 미소를 지으면서요. \"정말로 그렇게 말해 줘서 고마워. 사실 날 믿는 사람이 별로 없었거든. 그러니까 처음은 블리스, 두 번째론 너네.\" ",
+      "alternatives": [
+        "그가 당신을 바라봅니다. \"고마워.\" 미소를 지으면서요. \"정말로 그렇게 말해 줘서 고마워. 사실 날 믿어 주는 사람이 별로 없었거든. 처음은 블리스, 두 번째론 너네.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'Not many people'을 '아무도 없었거든'으로 과장한 부분 수정 및 띄어쓰기('말해 줘서') 교정"
+    },
+    {
+      "uid": "story:root/2/MoritzOpensUp/0/15/c-1/0",
+      "en": "He looks down at you, a glazed look on his face. \"I don't know... I just don't know.\" ",
+      "ko_orig": "그가 당신을 바라봅니다. 표정에 생기가 없어보입니다. \"몰라… 그냥 모르겠어.\" ",
+      "proposed": "그가 당신을 바라봅니다. 표정에 생기가 없어 보입니다. \"몰라... 그냥 모르겠어.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류('없어보입니다' -> '없어 보입니다') 수정 및 말줄임표 ASCII화"
+    },
+    {
+      "uid": "story:root/2/AreyouGoing/0/3",
+      "en": "Before you can answer, Ankhita glides into the bay, a massive crate on her shoulder. \"Sleeper. You coming or what? Bliss is already on board\" She stops by the terminal, holding herself in place. Moritz looks at her with a dazed expression.",
+      "ko_orig": "당신이 뭐라고 대답하려는데, 안키타가 커다란 상자 하나를 어깨에 짊어진 채 가까이 다가옵니다. \"슬리퍼. 너도 갈 거야? 블리스는 벌써 타 있어.\" 그녀가 우두커니 선 채 대답을 기다립니다. 모리츠가 그녀를 멍한 표정으로 바라봅니다.",
+      "proposed": "당신이 뭐라고 대답하려는데, 안키타가 커다란 상자 하나를 어깨에 짊어진 채 가까이 다가옵니다. \"슬리퍼. 너도 갈 거야? 블리스는 벌써 타 있어.\" 그녀가 단말기 옆에 자리를 잡고 멈춥니다. 모리츠가 그녀를 멍한 표정으로 바라봅니다.",
+      "alternatives": [
+        "당신이 뭐라고 대답하려는데, 안키타가 커다란 상자 하나를 어깨에 짊어진 채 가까이 다가옵니다. \"슬리퍼. 너도 갈 거야? 블리스는 벌써 타 있어.\" 그녀가 단말기 옆에서 몸을 멈추고 대답을 기다립니다. 모리츠가 그녀를 멍한 표정으로 바라봅니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "무중력 환경 묘사('stops by the terminal, holding herself in place')를 '우두커니 선 채'로 옮긴 부분 수정"
+    },
+    {
+      "uid": "story:root/2/AreyouGoing/0/5",
+      "en": "You look at Ankhita. She's keeping it together now, she's packed all those bad feelings down some place where you'll never see them and built a tough foundation on top. She may not be a mercenary anymore, but you imagine most people would think twice before trying to cross her.",
+      "ko_orig": "당신은 안키타를 바라봅니다. 그리고 느낍니다. 부정적인 감정과 무서운 과거, 그걸 마음 깊이 어딘가에 묻어버리고 그걸 열어볼 수 없도록 두꺼운 벽을 쳤다는걸요. 이제 더 이상 그녀를 용병이라고 부를 수 없겠죠. 그치만 당신 생각에는, 여전히 누구든 그녀한테 시비를 걸려다가도 다시 한번 생각해볼 인상이긴 합니다.",
+      "proposed": "당신은 안키타를 바라봅니다. 그리고 느낍니다. 부정적인 감정과 무서운 과거, 그걸 마음 깊이 어딘가에 묻어버리고 그걸 열어볼 수 없도록 두꺼운 벽을 쳤다는 걸요. 이제 더 이상 그녀를 용병이라고 부를 수 없겠죠. 그렇지만 당신 생각에는, 여전히 누구든 그녀한테 시비를 걸려다가도 다시 한번 생각해 볼 인상이긴 합니다.",
+      "alternatives": [
+        "당신은 안키타를 바라봅니다. 그녀는 지금 잘 버티고 있습니다. 나쁜 감정들은 결코 보이지 않을 깊은 곳에 묻어 두고, 그 위에 단단한 토대를 쌓아 올렸습니다. 이제 더 이상 그녀를 용병이라고 부를 수는 없겠지만, 대부분의 사람은 그녀에게 시비를 걸기 전에 다시 한번 생각해 볼 것입니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "띄어쓰기 오류('쳤다는걸요' -> '쳤다는 걸요', '생각해볼' -> '생각해 볼') 및 구어 축약('그치만' -> '그렇지만') 수정"
+    },
+    {
+      "uid": "story:root/2/StayingWithMoritz/0/4",
+      "en": "Moritz looks like he might pass out. \"Sleeper. Are you sure? I... are you doing this for me.\" ",
+      "ko_orig": "잠깐, 모리츠가 진짜 기절할 것처럼 보였는데요. \"슬리퍼, 진심이야? 나 때문에 여기에 남겠다고?\" ",
+      "proposed": "모리츠는 당장이라도 기절할 것 같은 표정입니다. \"슬리퍼, 진심이야? 나 때문에 여기에 남겠다고?\" ",
+      "alternatives": [
+        "모리츠는 당장이라도 쓰러질 것 같은 얼굴입니다. \"슬리퍼, 진심이야? 나 때문에 여기에 남겠다고?\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style"
+      ],
+      "reason": "주변 나레이션 시제/어조(~합니다/~입니다 현재형)와 어긋나는 '잠깐, ~보였는데요.'를 자연스럽게 통일"
+    },
+    {
+      "uid": "story:root/2/StayingWithMoritz/0/19/c-1/0",
+      "en": "He laughs. \"Couldn't leave me alone with the place in the end huh?\" He laughs again. ",
+      "ko_orig": "그가 웃음을 터뜨립니다. \"끝까지 여기에 나 혼자 내버려둘 생각은 좀 없는 거야?\" 그가 자꾸만 웃습니다. ",
+      "proposed": "그가 웃음을 터뜨립니다. \"결국 여기 나 혼자 남겨둘 수 없었던 거지?\" 그가 자꾸만 웃습니다. ",
+      "alternatives": [
+        "그가 웃음을 터뜨립니다. \"결국 여기 나 혼자 내버려 두고는 못 가겠던 거지?\" 그가 자꾸만 웃습니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'Couldn't leave me alone with the place in the end huh?'의 자연스러운 뉘앙스 복원"
+    },
+    {
+      "uid": "story:root/2/MoritzHangout/0/0",
+      "en": "Ankhita comes back across the bay, the final crate stowed. \"You staying then, Sleeper?\"",
+      "ko_orig": "마지막 상자를 실은 안키타가 다시 이 쪽으로 다가옵니다. \"그럼 남기로 한 거지, 슬리퍼?\"",
+      "proposed": "마지막 상자를 실은 안키타가 다시 이쪽으로 다가옵니다. \"그럼 남기로 한 거지, 슬리퍼?\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류('이 쪽으로' -> '이쪽으로') 수정"
+    }
+  ]
+}

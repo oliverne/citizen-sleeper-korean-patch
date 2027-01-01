@@ -1,0 +1,191 @@
+{
+  "batch_id": "story-086",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:19:02Z",
+  "items": [
+    {
+      "uid": "story:root/2/PeakeVisit/0/2",
+      "en": "\"You need to come up to the Briar, now.\" They don't meet your eye.",
+      "ko_orig": "\"브라이어로 와줘, 당장.\" 피크가 멀리를 본 채로 말합니다.",
+      "proposed": "\"브라이어로 와줘, 당장.\" 피크가 눈을 마주치지 않은 채 말합니다.",
+      "alternatives": [
+        "\"브라이어로 와줘, 당장.\" 피크가 시선을 피하며 말합니다.",
+        "\"브라이어로 와줘, 당장.\" 피크가 고개를 돌린 채 말합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'They don't meet your eye'를 '멀리를 본 채로'로 의역해 눈을 피하는 불안한 뉘앙스가 약해졌습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeGoes/2",
+      "en": "And with that they disappear around the corner, leaving you anxious and confused.",
+      "ko_orig": "혼란에 빠진 당신을 내버려두고 피크는 골목을 돌아 사라져버립니다.",
+      "proposed": "불안하고 혼란에 빠진 당신을 내버려 두고 피크는 모퉁이를 돌아 사라져버립니다.",
+      "alternatives": [
+        "불안하고 혼란스러운 당신을 두고 피크는 모퉁이를 돌아 사라집니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "원문의 'anxious'(불안한)가 누락되었고 'corner'는 '모퉁이'가 더 정확합니다. 또한 '내버려두고'는 '내버려 두고'로 띄어 쓰는 것이 자연스럽습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeRuns/0",
+      "en": "\"Let's go, if we head to the Cordon now...\" Peake starts back up the corridor.",
+      "ko_orig": "\"빨리 가자. 지금이라도 경계선에 간다면...\" 피크가 뒤쪽 통로로 향하며 말합니다.",
+      "proposed": "\"빨리 가자. 지금이라도 통제선에 간다면...\" 피크가 뒤쪽 통로로 향하며 말합니다.",
+      "alternatives": [
+        "\"빨리 가자. 지금이라도 경계선에 간다면...\" 피크가 뒤쪽 통로로 향하며 말합니다."
+      ],
+      "confidence": "low",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "동일 배치 내 `ExplainHelene/0/12/c-0/0`에서 같은 용어 'cordon'이 '통제선'으로 번역되어 있습니다. 격리 통제선 문맥상 '통제선'으로 통일할지 '경계선'을 유지할지 검토가 필요합니다."
+    },
+    {
+      "uid": "story:root/2/PeakeRuns/2",
+      "en": "They turn back. \"She has to make it, Sleeper, she has to.\"",
+      "ko_orig": "그리고 뒤를 돌아보며 덧붙입니다. \"그녀가 성공하게 해야만 해, 슬리퍼. 반드시.\"",
+      "proposed": "그리고 뒤를 돌아보며 덧붙입니다. \"그녀는 해내야만 해, 슬리퍼. 반드시.\"",
+      "alternatives": [
+        "그리고 뒤를 돌아보며 덧붙입니다. \"그녀는 무사히 해내야 해, 슬리퍼. 반드시.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'She has to make it'은 '그녀가 해내야/무사히 성공해야 한다'는 의미인데, '그녀가 성공하게 해야만 해'는 우리가 성공시켜야 한다는 사동 의미로 어긋났습니다."
+    },
+    {
+      "uid": "story:root/2/DroneVisit2/3",
+      "en": "But this drone is different, or at least its behavior is. It flits anxiously around you, nudging you, chirping at you. ",
+      "ko_orig": "하지만 이 드론은 좀 수상하게 구네요. 당신 주위에서 정신 없이 날아다니고, 당신을 콕콕 찌르고, 쉴새없이 삑삑거립니다. ",
+      "proposed": "하지만 이 드론은 좀 다르네요, 적어도 행동만큼은요. 당신 주위에서 정신없이 날아다니고, 당신을 콕콕 찌르고, 쉴 새 없이 삑삑거립니다. ",
+      "alternatives": [
+        "하지만 이 드론은 좀 다릅니다, 적어도 행동만큼은요. 당신 주위에서 정신없이 날아다니고, 당신을 콕콕 찌르고, 쉴 새 없이 삑삑거립니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'정신 없이'->'정신없이', '쉴새없이'->'쉴 새 없이' 띄어쓰기 교정 및 'different, or at least its behavior is'의 원문 뉘앙스를 살렸습니다."
+    },
+    {
+      "uid": "story:root/2/DroneVisit2/9",
+      "en": "Something has happened at the Cordon. You know it. ",
+      "ko_orig": "당신은 깨닫습니다. 경계선에서 뭔가 일이 생긴 겁니다. ",
+      "proposed": "당신은 깨닫습니다. 통제선에서 뭔가 일이 생긴 겁니다. ",
+      "alternatives": [
+        "당신은 깨닫습니다. 경계선에서 뭔가 일이 생긴 겁니다. "
+      ],
+      "confidence": "low",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "동일 배치 내 `ExplainHelene/0/12/c-0/0`의 'cordon' 번역('통제선')과 용어를 통일할지 검토가 필요합니다."
+    },
+    {
+      "uid": "story:root/2/DroneVisit2/12",
+      "en": "A chill runs down your spine. Time to go. ",
+      "ko_orig": "소름이 돋습니다. 서둘러 달립시다. ",
+      "proposed": "소름이 돋습니다. 가볼 시간입니다. ",
+      "alternatives": [
+        "소름이 돋습니다. 이제 가야 합니다. ",
+        "등골이 오싹해집니다. 가봐야 할 것 같습니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'Time to go.'를 '서둘러 달립시다.'로 과하게 의역했습니다. 문맥상 간결한 서술 톤으로 다듬는 편이 자연스럽습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeScene2/0/19",
+      "en": "Eshe cuts in. \"Have you noticed anyone watching you? Any drones like this? Anyone following you up to the Briar?\" ",
+      "ko_orig": "에쉬가 피크의 말을 자릅니다. \"감시당한다는 걸 알고 있었어? 이런 드론을 봤었거나? 아니면 브라이어까지 누가 따라온다는 거라도?\" ",
+      "proposed": "에쉬가 피크의 말을 자릅니다. \"누가 감시하는 걸 눈치챈 적 있어? 이런 드론을 봤거나, 브라이어까지 누가 따라온 건 없어?\" ",
+      "alternatives": [
+        "에쉬가 피크의 말을 자릅니다. \"누군가 당신을 지켜보는 걸 본 적 있어? 이런 드론이라든가? 브라이어까지 누가 따라오지는 않았어?\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "원문 'Have you noticed anyone watching you?'를 '감시당한다는 걸 알고 있었어?'로 옮겨 이미 감시가 확정된 듯한 뉘앙스가 되었고, 뒷문장 '누가 따라온다는 거라도?'도 다소 어색합니다."
+    },
+    {
+      "uid": "story:root/2/EsheSuspicious/0/8",
+      "en": "\"I met its owner.\"",
+      "ko_orig": "\"주인을 봤었어.\"",
+      "proposed": "\"주인을 만났어.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'I met its owner.'에서 'met'을 '봤었어'로 번역해 의미가 약화되었습니다. '만났어'가 정확합니다."
+    },
+    {
+      "uid": "story:root/2/PeakeSuspicious/0/2",
+      "en": "\"It just happened.\"",
+      "ko_orig": "\"바로 얼마 전이었어서.\"",
+      "proposed": "\"방금 전 일이야.\"",
+      "alternatives": [
+        "\"얼마 전 일이야.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'바로 얼마 전이었어서.'는 말끝이 어색한 구어 표현입니다. 원문 'It just happened.'에 맞게 간결하게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeSuspicious/0/8",
+      "en": "\"I met its owner.\"",
+      "ko_orig": "\"주인을 봤었어.\"",
+      "proposed": "\"주인을 만났어.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'I met its owner.'에서 'met'을 '봤었어'로 번역해 의미가 약화되었습니다. '만났어'가 정확합니다."
+    },
+    {
+      "uid": "story:root/2/EsheAngryAtYou/0/0",
+      "en": "\"What is this, Sleeper? Have you understood nothing from what we've told you?\" She paces in front of you. \"Havenage are not your friends! They are administrators, which means they are interested only in their own power, their own survival, their own causes.\"  ",
+      "ko_orig": "\"이게 뭐지, 슬리퍼? 우리가 너한테 지겹도록 말했던 것들을 다 무시한 거야?\" 그녀가 당신의 코앞까지 걸어옵니다. \"해븐에이지는 네 친구가 아냐! 관리단이라고. 자기의 권력, 힘, 자기 목적이 아니면 아무것도 신경쓰지 않는 인간들이라고!\"  ",
+      "proposed": "\"이게 뭐지, 슬리퍼? 우리가 너한테 지겹도록 말했던 것들을 다 무시한 거야?\" 그녀가 당신의 코앞까지 걸어옵니다. \"해븐에이지는 네 친구가 아냐! 관리단이라고. 자신의 권력, 생존, 목적 말고는 아무것도 신경 쓰지 않는 인간들이라고!\"  ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "원문 'their own power, their own survival, their own causes'에서 'survival'(생존)이 누락되고 'power'가 '권력, 힘'으로 중복되었습니다. 또한 '신경쓰지'->'신경 쓰지' 띄어쓰기를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/EsheAngryAtYou/0/3",
+      "en": "\"They divide people as easily as sorting livestock. The greater good of their work demands it, the wider project of the station, the colony, the nation.\" Her eyes are wide as she speaks, her anger barely contained. ",
+      "ko_orig": "\"그들은 사람을 가축처럼 분류하는 데에 아무런 죄책감도 느끼지 않는다고. 뭘 위해? 그냥 그게 더 이득이니까. 자기들이 일하는 데에, 정거장의 프로젝트들에, 개척지에, 기업에...\" 그녀의 눈에서 분노가 넘실거립니다. ",
+      "proposed": "\"그들은 사람을 가축처럼 분류하는 데에 아무런 죄책감도 느끼지 않는다고. 뭘 위해? 그냥 그게 더 이득이니까. 자기들이 일하는 데에, 정거장의 프로젝트들에, 개척지에, 국가에...\" 그녀의 눈에서 분노가 넘실거립니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'the nation'을 '기업에'로 오역했습니다. '국가에'가 정확한 의미입니다."
+    }
+  ]
+}

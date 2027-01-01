@@ -1,0 +1,189 @@
+{
+  "batch_id": "story-082",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:18:31Z",
+  "items": [
+    {
+      "uid": "story:root/2/EndPeakeEsheSetupScene/2",
+      "en": "This all suddenly seems a little too real, too dangerous. You've only just found your feet on the Eye. This is not a time for causing trouble.",
+      "ko_orig": "이거 다 너무 갑작스러운 데다, 위험하지 않나요? 당신도 굳이 따지자면 이제 막 눈에 발을 들여놓은 거나 마찬가지인데, 이렇게 큰일을 벌여도 되는 걸까요?",
+      "proposed": "이거 다 너무 갑작스러운 데다, 위험하지 않나요? 당신도 굳이 따지자면 이제 막 엘린의 눈에 발을 들여놓은 거나 마찬가지인데, 이렇게 큰일을 벌여도 되는 걸까요?",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 단독 사용된 `the Eye`를 `눈` 대신 `엘린의 눈`으로 통일."
+    },
+    {
+      "uid": "story:root/2/EndPeakeEsheSetupScene/4",
+      "en": "\"Come find us. We'll be out there trying to pull this all together.\" Eshe goes to the back of the hold to start packing another container. \"Peake, come help me.\"",
+      "ko_orig": "\"나중에 밖에서 만나자. 아까 얘기했던 대로 하자고.\" 에쉬가 화물창 안으로 들어가서 다른 상자들을 싸기 시작합니다. \"피크, 와서 도와줘.\"",
+      "proposed": "\"나중에 우릴 찾아와. 밖에서 이걸 다 준비하고 있을 테니까.\" 에쉬가 화물창 안쪽으로 들어가 다른 상자를 싸기 시작합니다. \"피크, 와서 도와줘.\"",
+      "alternatives": [
+        "\"나중에 밖에서 우릴 찾아와. 거기서 이걸 다 준비하고 있을 테니까.\" 에쉬가 화물창 안으로 들어가 다른 상자를 싸기 시작합니다. \"피크, 와서 도와줘.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 \"We'll be out there trying to pull this all together.\"의 의미가 \"아까 얘기했던 대로 하자고.\"로 과도하게 의역되어 원문에 맞게 교정."
+    },
+    {
+      "uid": "story:root/2/EsheFoodScene/0/4",
+      "en": "You are leaning against the metal crates you just loaded up with algae, packed and dried into bright green pucks. Eshe hops onto one beside you, flexing her aching back.",
+      "ko_orig": "당신은 마지막 상자에 말린 채로 포장한 조류를 채워넣은 뒤 거기에 기댑니다. 에쉬는 그 옆에 있는 상자 위에 앉은 채로 쑤신 허리를 부여잡고 있습니다.",
+      "proposed": "당신은 마지막 상자에 말린 채로 포장한 해조류를 채워 넣은 뒤 거기에 기댑니다. 에쉬는 그 옆에 있는 상자 위에 앉아 쑤시는 허리를 펴고 있습니다.",
+      "alternatives": [
+        "당신은 마지막 상자에 말린 채로 포장한 해조류를 채워넣은 뒤 거기에 기댑니다. 에쉬는 그 옆에 있는 상자 위에 앉은 채로 쑤신 허리를 부여잡고 있습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 `algae`를 `조류`에서 `해조류`로 통일하고, 띄어쓰기(`채워 넣은`) 및 `flexing her aching back` 표현을 자연스럽게 수정."
+    },
+    {
+      "uid": "story:root/2/EsheFoodScene/0/14",
+      "en": "\"I hope the refugees like algae...\"",
+      "ko_orig": "\"사람들 입맛에 맞으면 좋겠네...\"",
+      "proposed": "\"난민들이 해조류를 좋아하면 좋겠네...\"",
+      "alternatives": [
+        "\"난민들 입맛에 해조류가 맞으면 좋겠네...\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "mistranslation"
+      ],
+      "reason": "원문에 명시된 확정 용어 `algae`(해조류)와 `refugees`(난민들)가 기존 번역에서 생략되어 원문 의미와 용어집에 맞게 보완."
+    },
+    {
+      "uid": "story:root/2/EsheSkeptical/2",
+      "en": "\"It doesn't matter either way. This is what we've got.\" She sighs, rubbing the back of her neck.",
+      "ko_orig": "\"상관 없어. 이게 최선이니까.\" 그녀가 한숨을 쉬며 뒷목을 손으로 주무릅니다.",
+      "proposed": "\"상관없어. 이게 최선이니까.\" 그녀가 한숨을 쉬며 뒷목을 손으로 주무릅니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류 교정 (`상관 없어` -> `상관없어`)."
+    },
+    {
+      "uid": "story:root/2/EsheQuietMoment/0",
+      "en": "You both choose to stay silent, Eshe's face etched with deep thought. She seems to be calculating something, perhaps whether or not the algae will help the refugees, or something else entirely.",
+      "ko_orig": "당신들은 잠시 조용히 앉아 있습니다. 에쉬는 뭔가를 심각하게 고민하고 있습니다. 지금 이 조류들에 대한 것이려나요, 아니면 완전히 다른 것에 대한 것일 수도 있고요.",
+      "proposed": "당신들은 잠시 조용히 앉아 있습니다. 에쉬는 뭔가를 심각하게 고민하고 있습니다. 이 해조류가 난민들에게 도움이 될지에 대한 것이려나요, 아니면 완전히 다른 것에 대한 것일 수도 있고요.",
+      "alternatives": [
+        "당신들은 잠시 조용히 앉아 있습니다. 에쉬는 뭔가를 심각하게 고민하고 있습니다. 지금 이 해조류에 대한 것이려나요, 아니면 완전히 다른 것에 대한 것일 수도 있고요."
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 `algae`를 `조류들`에서 `해조류`로 통일하고 생략된 원문 의미(`whether or not the algae will help the refugees`)를 보완."
+    },
+    {
+      "uid": "story:root/2/EsheChatAlgae/0/0",
+      "en": "In these past cycles, working the algae stack with Eshe, you've had little insight into her mind. She rarely seems happy to start a conversation but is always eager to end one. Despite this, you feel like something has grown between you, something like silent trust. The kind that tends to seed itself in the fertile soil of hard but necessary work.",
+      "ko_orig": "지난 몇 사이클 동안 에쉬와 함께 조류 배양 시설에서 일했지만, 그녀가 무슨 생각을 하는지는 거의 알 수 없었습니다. 에쉬는 대화를 시작하고 싶어 하는 일이 드물고, 시작한 대화도 얼른 끝내고 싶어 합니다. 그런데도 둘 사이에는 무언가 자라난 것 같습니다. 말없는 신뢰 같은 것이요. 힘들지만 꼭 필요한 일을 함께할 때 비로소 싹트는 그런 신뢰 말입니다.",
+      "proposed": "지난 몇 사이클 동안 에쉬와 함께 해조류 배양 시설에서 일했지만, 그녀가 무슨 생각을 하는지는 거의 알 수 없었습니다. 에쉬는 대화를 시작하고 싶어 하는 일이 드물고, 시작한 대화도 얼른 끝내고 싶어 합니다. 그런데도 둘 사이에는 무언가 자라난 것 같습니다. 말없는 신뢰 같은 것이요. 힘들지만 꼭 필요한 일을 함께할 때 비로소 싹트는 그런 신뢰 말입니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 `algae`를 `조류`에서 `해조류`로 통일."
+    },
+    {
+      "uid": "story:root/2/EsheConcerns/0",
+      "en": "She's right, of course, though it's hard to focus your concerns on one thing in particular. Can the refugees survive on the flotilla? What are Havenage doing to help them? If the quarantine is lifted, is the Eye really in danger?",
+      "ko_orig": "물론 그녀의 말이 맞습니다. 당신조차 지금 단 하나에라도 집중이 되질 않으니까요. 난민들이 그 선단에서 언제까지 살아남을 수 있을까요? 해븐에이지가 도움을 줄 순 없나요? 애초에 격리가 해제되면 눈이 정말로 위험에 처하는 게 맞긴 한가요?",
+      "proposed": "물론 그녀의 말이 맞습니다. 당신조차 지금 단 하나에라도 집중이 되질 않으니까요. 난민들이 그 선단에서 언제까지 살아남을 수 있을까요? 해븐에이지가 도움을 줄 순 없나요? 애초에 격리가 해제되면 엘린의 눈이 정말로 위험에 처하는 게 맞긴 한가요?",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 단독 사용된 `the Eye`를 `눈` 대신 `엘린의 눈`으로 통일."
+    },
+    {
+      "uid": "story:root/2/EsheDoesntLikeQs/10",
+      "en": "\"So if you are looking for the answer to 'why' questions, that's your answer. We, Peake and I, know what it's like to be forgotten. To be locked out.\" She stares hard at the side of the stack, the algae whorling against the glass in beautiful patterns, and she doesn't look away.",
+      "ko_orig": "\"우리가 '왜' 이러는지 궁금하다면 이게 바로 그 답이야. 우리, 그러니까 피크와 나는, 갇힌다는 게, 잊힌다는 게 어떤 느낌인지 아니까.\" 그녀가 굳은 표정으로 양식장 쪽을 바라봅니다. 유리 수조 안의 조류들이 잔잔한 물결을 따라 흔들거립니다.",
+      "proposed": "\"우리가 '왜' 이러는지 궁금하다면 이게 바로 그 답이야. 우리, 그러니까 피크와 나는, 갇힌다는 게, 잊힌다는 게 어떤 느낌인지 아니까.\" 그녀가 굳은 표정으로 양식장 쪽을 바라봅니다. 유리 수조 안의 해조류들이 잔잔한 물결을 따라 흔들거립니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 `algae`를 `조류들`에서 `해조류들`로 통일."
+    },
+    {
+      "uid": "story:root/2/EsheDoesntLikeQs/12",
+      "en": "The silence extends, and you realize the conversation is over. Eshe seems angry, not at you, but with herself, for even voicing such ideas.",
+      "ko_orig": "침묵은 이어집니다. 어쨌든 대화는 여기까지군요. 에쉬는 화가 난 것 같습니다만, 당신한테는 아닙니다. 스스로한테, 스스로가 꺼낸 그 이야기들에 대해인 듯합니다.",
+      "proposed": "침묵이 이어집니다. 어쨌든 대화는 여기까지군요. 에쉬는 화가 난 것 같지만 당신에게 화가 난 건 아닙니다. 그런 이야기를 꺼낸 자기 자신에게 화가 난 듯합니다.",
+      "alternatives": [
+        "침묵이 이어집니다. 어쨌든 대화는 여기까지군요. 에쉬는 화가 난 것 같지만, 당신에게가 아닙니다. 그런 생각을 입 밖으로 꺼낸 자기 자신에게 화가 난 듯합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "`스스로한테, 스스로가 꺼낸 그 이야기들에 대해인 듯합니다.`의 어색한 번역투를 자연스러운 한국어 문장으로 교정."
+    },
+    {
+      "uid": "story:root/2/EsheWaterScene/0/26/c-0/0",
+      "en": "Eshe glances back at you. \"We'll trolley these up to a bay further along, and then we'll bring in the Briar for a quick and quiet collection.\"",
+      "ko_orig": "에쉬가 당신을 돌아봅니다. \"이걸 운반차로 좀 더 멀리 있는 도크까지 옮길 거야. 그런 다음 브라이어를 살짝 들여보내 조용히, 신속하게 실어 가는 거지.\"",
+      "proposed": "에쉬가 당신을 돌아봅니다. \"이걸 활차로 좀 더 멀리 있는 도크까지 옮길 거야. 그런 다음 브라이어를 살짝 들여보내 조용히, 신속하게 실어 가는 거지.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "같은 씬(`EsheWaterScene/0/4`, `0/26/c-1/0`, `0/26/c-2/0`)에서 `trolley`를 `활차`로 통일해 사용하고 있어 `운반차`를 `활차`로 통일."
+    },
+    {
+      "uid": "story:root/2/EsheWaterScene/0/26/c-0/2",
+      "en": "\"Speaking of quiet.\" She gives you a look and then looks pointedly back down the corridor towards the reservoir, before hitting the ignition on the trolley to start it moving.",
+      "ko_orig": "\"조용하다는 말이 나와서 말인데.\" 에쉬는 당신을 흘끗 본 뒤 저수지 쪽 복도를 의미심장하게 바라봅니다. 그러고는 운반차의 시동을 걸어 움직입니다.",
+      "proposed": "\"조용하다는 말이 나와서 말인데.\" 에쉬는 당신을 흘끗 본 뒤 저수지 쪽 복도를 의미심장하게 바라봅니다. 그러고는 활차의 시동을 걸어 움직입니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "같은 씬(`EsheWaterScene/0/4`, `0/26/c-1/0`, `0/26/c-2/0`)에서 `trolley`를 `활차`로 통일해 사용하고 있어 `운반차`를 `활차`로 통일."
+    },
+    {
+      "uid": "story:root/2/EsheMoving/0/2",
+      "en": "You glance across at Eshe, her face a mask of determination as she guides the trolley along. Maybe some conversation will make this journey go a little easier.",
+      "ko_orig": "활차를 미는 에쉬의 얼굴에는 굳은 결심이 엿봉비니다. 가는 동안 뭔가 대화라도 나눠볼까요?",
+      "proposed": "활차를 미는 에쉬의 얼굴에는 굳은 결심이 엿보입니다. 가는 동안 뭔가 대화라도 나눠볼까요?",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "명백한 오탈자 교정 (`엿봉비니다` -> `엿보입니다`)."
+    },
+    {
+      "uid": "story:root/2/EshePlans/6",
+      "en": "\"We keep going,\" she answers quickly and turns back to the trolley, but she can tell you are expecting her to add more.",
+      "ko_orig": "\"계속 가야지.\" 그녀는 짧게 대답하고, 다시 앞을 바라봅니다 하지만 뭔가 더 말할 것 같은 느낌이 듭니다.",
+      "proposed": "\"계속 가야지.\" 그녀는 짧게 대답하고, 다시 앞을 바라봅니다. 하지만 뭔가 더 말할 것 같은 느낌이 듭니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "누락된 마침표 보완 (`바라봅니다 하지만` -> `바라봅니다. 하지만`)."
+    }
+  ]
+}

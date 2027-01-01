@@ -1,0 +1,218 @@
+{
+  "batch_id": "story-057",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:17:05Z",
+  "items": [
+    {
+      "uid": "story:root/2/DrawforjustSleeper/0/14/c-1/0",
+      "en": "You make sure to stay out of their line of sight as you approach. There's no way he made the main crew, and nothing good will come of you two meeting like this. ",
+      "ko_orig": "당신은 그저 조용히 물러나 있기로 결심합니다. 렘이 건조 팀에 뽑혔을 가능성은 전무하고, 그걸 방관한 당신이 다가가봤자 무슨 좋은 일이 있겠어요. ",
+      "proposed": "당신은 다가갈 때 그들의 시야에서 벗어나도록 조심합니다. 렘이 주요 승무원에 뽑혔을 리는 없고, 두 사람이 이런 식으로 마주쳐 봐야 좋을 게 없으니까요. ",
+      "alternatives": [
+        "당신은 다가가는 동안 그들의 시야에서 벗어나 있도록 조심합니다. 렘이 주요 승무원에 뽑혔을 리는 없고, 두 사람이 이렇게 마주쳐 봐야 좋을 게 없을 테니까요. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'stay out of their line of sight as you approach'를 '조용히 물러나 있기로 결심합니다'로 오역했고, 'main crew'를 '건조 팀'으로, 원문에 없는 '그걸 방관한'을 임의로 추가했습니다. 후행 공백도 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/LemSuspicious/0/0",
+      "en": "\"Hey, Sleeper.\" Lem looks suspicious. \"I was waiting for the work assignment. You know what is going on?\"",
+      "ko_orig": "\"안녕, 슬리퍼.\" 렘이 고개를 갸웃거립니다. \"작업 배정을 기다리고 있었는데 말이야. 오늘 무슨 일 있는 거야?\"",
+      "proposed": "\"안녕, 슬리퍼.\" 렘이 의심스러운 눈빛으로 바라봅니다. \"작업 배정을 기다리고 있었는데 말이야. 무슨 일 있는지 알아?\"",
+      "alternatives": [
+        "\"안녕, 슬리퍼.\" 렘이 의심스럽게 바라봅니다. \"작업 배정을 기다리고 있었는데 말이야. 무슨 일 있는지 알아?\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'Lem looks suspicious'의 의심스러운 뉘앙스가 '고개를 갸웃거립니다'로 약화되어 원문 표현을 더 충실히 살리도록 윤문했습니다."
+    },
+    {
+      "uid": "story:root/2/LemSuspicious/0/14/c-1/0",
+      "en": "\"You mean...\" ",
+      "ko_orig": "\"그 말은, 그래...\" ",
+      "proposed": "\"그 말은...\" ",
+      "alternatives": [
+        "\"그러니까...\" ",
+        "\"그 말은...\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 '\"You mean...\"'에 없는 '그래'가 임의로 추가되어 불필요합니다. 후행 공백도 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/ContinueOnDraw/0/0",
+      "en": "You pick a spot towards the middle, out of the crush of the front, but close enough to observe. The sounds of an argument behind you ratchets up the tension. This all starts to feel like a very bad idea.",
+      "ko_orig": "제일 앞쪽은 저기서 숨은 제대로 쉴 수 있는지 싶을 만큼 사람들로 빽빽하고, 당신은 적당히 한산하고 또 거리도 적당한 중간쯤에서 기다립니다. 뒤에서 싸우는 소리가 들립니다. 긴장이 더 팽팽해집니다. 뭔가 상황이 좋지 않게 흘러가는 느낌이네요.",
+      "proposed": "당신은 앞쪽의 인파는 피하면서도 상황을 지켜볼 수 있을 만큼 가까운 중간쯤에 자리를 잡습니다. 뒤에서 들려오는 말다툼 소리가 긴장감을 더욱 고조시킵니다. 이 모든 일이 아주 나쁜 생각처럼 느껴지기 시작합니다.",
+      "alternatives": [
+        "당신은 앞쪽의 혼잡함은 피하면서도 상황을 볼 수 있는 중간쯤에 자리를 잡습니다. 뒤에서 말다툼 소리가 들리며 긴장이 고조됩니다. 아무래도 아주 나쁜 선택 같아 보입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "awkward"
+      ],
+      "reason": "원문에 없는 과도한 의역('저기서 숨은 제대로 쉴 수 있는지 싶을 만큼')을 덜어내고, 2인칭 건조한 나레이션 어투('~니다')에 맞지 않는 종결어미('느낌이네요')를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/ContinueOnDraw/0/15",
+      "en": "\"You are all pioneers, just like those Core citizens who the Sidereal Horizon will carry, in cryogenic sleep, to the planet that will become the foundation's first frontier world, Celis 1.\" At the mention of the destination world, excited conversations break out among the workers.",
+      "ko_orig": "\"사이디어리얼 호라이즌 호는 재단이 첫 개척지로 선택한 행성 셀리스 1로, 중심계의 시민들을 동면시켜 데리고 갈 것입니다. 여러분은 결코 그 중심계의 시민들에 뒤진다고 할 수 없습니다. 여러분은 모두 여러분 각자의 삶을 만들어가는 개척자입니다.\" 목적지의 이름을 듣고 흥분한 사람들이 웅성거립니다.",
+      "proposed": "\"사이디어리얼 호라이즌호가 재단의 첫 개척 행성인 셀리스 1로 동면 상태로 실어 나를 중심계 시민들처럼, 여러분도 모두 개척자입니다.\" 목적지 행성의 이름이 언급되자 노동자들 사이에서 들뜬 대화가 터져 나옵니다.",
+      "alternatives": [
+        "\"사이디어리얼 호라이즌호가 재단의 첫 개척 세계가 될 행성 셀리스 1로 동면 상태의 중심계 시민들을 실어 나를 것처럼, 여러분도 모두 개척자입니다.\" 목적지 행성 이야기가 나오자 노동자들 사이에서 들뜬 대화가 터져 나옵니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "원문에 없는 문장('여러분은 결코 그 중심계의 시민들에 뒤진다고 할 수 없습니다')을 임의 추가했고, '사이디어리얼 호라이즌호' 띄어쓰기가 동일 씬의 0/21과 불일치합니다."
+    },
+    {
+      "uid": "story:root/2/ContinueOnDraw/0/31",
+      "en": "A murmur runs through the crowd. Celis Identification Numbers? Licensed contractors? You have never even heard the term mentioned. Is this something you were supposed to be assigned? All around you people are speaking in hushed tones, like a rising wave.",
+      "ko_orig": "수군거림이 군중들 사이에서 걷잡을 수 없이 퍼집니다. 뭐라고요? '재단에서 승인한 정규 계약자'? '셀리스 등록 번호'? 그런 걸 배정해준다는 이야기는 절대 들은 적이 없습니다. 사람들의 웅성임이 점점 거세지고, 고성이 들리기 시작합니다.",
+      "proposed": "군중 사이로 술렁임이 퍼집니다. 셀리스 식별 번호? 재단의 허가를 받은 계약자? 그런 말은 들어 본 적도 없습니다. 원래 배정받았어야 하는 건가요? 사방에서 사람들이 낮은 목소리로 수군거리는 소리가 밀려오는 파도처럼 번져 나갑니다.",
+      "alternatives": [
+        "군중 사이로 수군거림이 퍼집니다. 셀리스 식별 번호? 재단의 허가를 받은 계약자? 그런 말은 들어 본 적도 없습니다. 원래 배정받았어야 했던 걸까요? 사방에서 사람들이 낮은 목소리로 수군거리는 소리가 밀려오는 파도 같습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "mistranslation"
+      ],
+      "reason": "바로 앞 대사(0/24)의 '셀리스 식별 번호'/'재단의 허가를 받은 계약자'를 여기서는 '셀리스 등록 번호'/'재단에서 승인한 정규 계약자'로 다르게 번역했습니다. 또한 'speaking in hushed tones'(낮은 목소리로 수군거림)를 '고성이 들리기 시작합니다'로 오역했습니다."
+    },
+    {
+      "uid": "story:root/2/ContinueOnDraw/0/41",
+      "en": "Someone throws something at the entrance and it rattles against the Shipyard doors. You see, for the first time, Havenage security stood on either side, scared, arguing between themselves. You feel the anger rising in the crowd.",
+      "ko_orig": "굳게 닫힌 조선소의 문을 향해 누군가가 고철을 던집니다. 닫힌 문에서는 쇳소리만이 울려퍼질 뿐입니다. 양쪽에 선 해븐에이지의 요원들이 겁에 질려서, 물러서라고 소리치고 있습니다. 군중들 사이에서 거센 분노가 피어오릅니다.",
+      "proposed": "누군가가 입구를 향해 무언가를 던지자 조선소 문에 부딪혀 요란한 소리를 냅니다. 양쪽에 선 해븐에이지 보안 요원들이 처음으로 눈에 띄는데, 겁에 질린 채 서로 말다툼을 벌이고 있습니다. 군중 사이에서 분노가 치밀어 오르는 것이 느껴집니다.",
+      "alternatives": [
+        "누군가가 입구에 무언가를 던지자 조선소 문에 부딪혀 덜컹거립니다. 양쪽에 겁에 질려 서로 말다툼하는 해븐에이지 보안 요원들이 처음으로 눈에 띕니다. 군중 속에서 분노가 치밀어 오르는 것이 느껴집니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'arguing between themselves'(자기들끼리 다투는 중)를 '물러서라고 소리치고 있습니다'로 오역했고, 'something'을 '고철'로 임의 한정했으며 'for the first time'이 누락되었습니다."
+    },
+    {
+      "uid": "story:root/2/LemWorried/0/0",
+      "en": "\"Quite the turnout, huh?\" Lem glances around, pulling Mina close. \"I don't think patience is one of this crowd's strengths.\" The sound of an argument towards the back catches your and Lem's attention. He is putting it lightly; this place seems set to explode.",
+      "ko_orig": "\"많이도 몰려나왔다, 그치?\" 렘이 미나를 가까이 당기면서 주위를 둘러봅니다. \"아마 우리 사람들은 인내심이라고는 절대 모를 거야.\" 렘이 조용히 말합니다. 뒤에서 싸우는 소리가 당신과 렘에게 들립니다. 거의 폭발하기 직전인데요.",
+      "proposed": "\"많이도 몰려나왔다, 그치?\" 렘이 미나를 가까이 끌어당기며 주위를 둘러봅니다. \"이 사람들한테 인내심은 기대하기 힘들 것 같아.\" 뒤쪽에서 들려오는 말다툼 소리가 당신과 렘의 주의를 끕니다. 렘이 점잖게 말한 편이지, 이곳은 당장이라도 폭발할 것만 같습니다.",
+      "alternatives": [
+        "\"많이도 몰려나왔다, 그치?\" 렘이 미나를 가까이 끌어당기며 주위를 둘러봅니다. \"이 군중한테 인내심은 기대하기 힘들 것 같아.\" 뒤쪽에서 들리는 말다툼 소리가 당신과 렘의 주의를 끕니다. 그나마 렘이 좋게 말한 거지, 이곳은 당장이라도 폭발할 것 같습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "awkward"
+      ],
+      "reason": "나레이션 어투가 '폭발하기 직전인데요'로 튀고 'He is putting it lightly' 뉘앙스가 누락되었으며, 원문에 없는 '렘이 조용히 말합니다'가 추가되어 있어 자연스럽게 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/LemWorried/0/14/c-1/0",
+      "en": "Lem looks around nervously, \"I sure hope so.\"",
+      "ko_orig": "렘이 주위를 다시 둘러봅니다. \"그랬으면.\"",
+      "proposed": "렘이 불안한 듯 주위를 둘러봅니다. \"정말 그랬으면 좋겠네.\"",
+      "alternatives": [
+        "렘이 불안하게 주위를 둘러봅니다. \"그랬으면 좋겠네.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "원문의 'nervously' 뉘앙스가 누락되어 있고 '\"I sure hope so.\"'의 어감을 살려 보완했습니다."
+    },
+    {
+      "uid": "story:root/2/CelisFoundation/0/12",
+      "en": "\"You are all pioneers, just like those Core citizens who the Sidereal Horizon will carry, in cryo-sleep, to the planet that will become the foundation's first frontier world, Celis 1.\" At the mention of the destination world, excited conversations break out among the workers.",
+      "ko_orig": "\"사이디어리얼 호라이즌 호는 재단이 첫 개척지로 선택한 행성 셀리스 1로, 중심계의 시민들을 동면시켜 데리고 갈 것입니다. 여러분은 결코 그중심계의 시민들에 뒤진다고 할 수 없습니다. 여러분은 모두 여러분 각자의 삶을 만들어가는 개척자입니다.\" 목적지의 이름을 듣고 흥분한 사람들이 웅성거립니다.",
+      "proposed": "\"사이디어리얼 호라이즌호가 재단의 첫 개척 행성인 셀리스 1로 동면 상태로 실어 나를 중심계 시민들처럼, 여러분도 모두 개척자입니다.\" 목적지 행성의 이름이 언급되자 노동자들 사이에서 들뜬 대화가 터져 나옵니다.",
+      "alternatives": [
+        "\"사이디어리얼 호라이즌호가 재단의 첫 개척 세계가 될 행성 셀리스 1로 동면 상태의 중심계 시민들을 실어 나를 것처럼, 여러분도 모두 개척자입니다.\" 목적지 행성 이야기가 나오자 노동자들 사이에서 들뜬 대화가 터져 나옵니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "'그중심계' 띄어쓰기 오탈자가 있으며, ContinueOnDraw/0/15와 동일하게 원문에 없는 문장 추가 및 '사이디어리얼 호라이즌호' 띄어쓰기 불일치가 있어 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/CelisFoundation/0/18",
+      "en": "\"As a reward for those efforts, you may know that we are offering a select group the opportunity to join the caretakers of this vision, the staff of the Sidereal Horizon who will maintain the vessel during its multi-decade transit through interstellar space.\" Lem turns to you, his eyes bright. \"This is it!\"",
+      "ko_orig": "\"아시다시피 노고의 대가로 우리는 여러분 중 일부를 우리의 목표를 달성하는 데에 도움을 주시도록, 사이디어리얼 호라이즌 호가 성간을 건너뛰어 수십 년의 항해를 이뤄낼 수 있도록 운항 보조 선원으로 선발할 것입니다.\" 렘이 당신 쪽을 바라봅니다. 눈이 반짝거립니다. \"이거야!\"",
+      "proposed": "\"그동안의 노고에 보답하고자, 저희는 선발된 일부 여러분께 이 비전을 지켜 나갈 기회를 드리고자 합니다. 수십 년에 걸친 성간 항해 동안 사이디어리얼 호라이즌호를 유지하고 관리할 승무원이 되어 주십시오.\" 렘이 눈을 반짝이며 당신을 돌아봅니다. \"이거야!\"",
+      "alternatives": [
+        "\"그동안의 노고에 보답하고자, 저희는 선발된 일부 여러분께 이 비전을 지켜 나갈 기회를 드리고자 합니다. 수십 년에 걸친 성간 항해 동안 사이디어리얼 호라이즌호를 유지하고 관리할 승무원이 되어 주십시오.\" 렘이 눈을 빛내며 당신을 돌아봅니다. \"이거야!\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "awkward"
+      ],
+      "reason": "동일한 방송 대사인 ContinueOnDraw/0/21의 자연스러운 번역과 표현이 어긋나며, '성간을 건너뛰어' 등 부자연스러운 번역투와 '사이디어리얼 호라이즌 호' 띄어쓰기 불일치가 있어 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/CelisFoundation/0/24",
+      "en": "A murmur runs through the crowd. Celis Identification Numbers? Licensed contractors? You have never even heard the term mentioned. Is this something you were supposed to be assigned? ",
+      "ko_orig": "수군거림이 군중들 사이에서 걷잡을 수 없이 퍼집니다. 뭐라고요? '재단에서 승인한 정규 계약자'? '셀리스 등록 번호'? 그런 걸 배정해준다는 이야기는 절대 들은 적이 없습니다. ",
+      "proposed": "군중 사이로 술렁임이 퍼집니다. 셀리스 식별 번호? 재단의 허가를 받은 계약자? 그런 말은 들어 본 적도 없습니다. 원래 배정받았어야 하는 건가요? ",
+      "alternatives": [
+        "군중 사이로 수군거림이 퍼집니다. 셀리스 식별 번호? 재단의 허가를 받은 계약자? 그런 말은 들어 본 적도 없습니다. 원래 배정받았어야 했던 걸까요? "
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "mistranslation"
+      ],
+      "reason": "바로 앞 대사(0/21)의 '셀리스 식별 번호'/'재단의 허가를 받은 계약자'와 표기가 불일치합니다. ContinueOnDraw/0/31과 통일하고 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/ShitGoesWrong/0/4",
+      "en": "Someone throws something at the entrance and it rattles against the Shipyard doors. You see, for the first time, Havenage security stood on either side, scared, arguing between themselves. You feel the anger rising in the crowd.",
+      "ko_orig": "굳게 닫힌 조선소의 문을 향해 누군가가 고철을 던집니다. 닫힌 문에서는 쇳소리만이 울려퍼질 뿐입니다. 양쪽에 선 해븐에이지의 요원들이 겁에 질려서, 물러서라고 소리치고 있습니다. 군중들 사이에서 거센 분노가 피어오릅니다.",
+      "proposed": "누군가가 입구를 향해 무언가를 던지자 조선소 문에 부딪혀 요란한 소리를 냅니다. 양쪽에 선 해븐에이지 보안 요원들이 처음으로 눈에 띄는데, 겁에 질린 채 서로 말다툼을 벌이고 있습니다. 군중 사이에서 분노가 치밀어 오르는 것이 느껴집니다.",
+      "alternatives": [
+        "누군가가 입구에 무언가를 던지자 조선소 문에 부딪혀 덜컹거립니다. 양쪽에 겁에 질려 서로 말다툼하는 해븐에이지 보안 요원들이 처음으로 눈에 띕니다. 군중 속에서 분노가 치밀어 오르는 것이 느껴집니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "ContinueOnDraw/0/41과 동일 문장으로, 'arguing between themselves'를 '물러서라고 소리치고 있습니다'로 오역하고 'for the first time'이 누락되어 있어 통일 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/ShitGoesWrong/0/25/c-0/0",
+      "en": "He doesn't move. \"I'm just... they might call out names... I can't.\" Mina tugs at his dog tags. ",
+      "ko_orig": "렘은 꼼짝도 하지 않습니다. \"아냐, 난… 못 가. 우리 이름을 부를 거란 말이야.\" 미나가 렘의 옷자락을 열심히 끌어당깁니다. ",
+      "proposed": "렘은 꼼짝도 하지 않습니다. \"난 그냥... 이름을 부를지도 몰라... 못 가겠어.\" 미나가 렘의 인식표를 잡아당깁니다. ",
+      "alternatives": [
+        "렘은 꼼짝도 하지 않습니다. \"그냥... 이름을 부를지도 몰라... 난 못 가겠어.\" 미나가 렘의 군번줄을 잡아당깁니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'dog tags'를 '옷자락'으로 오역했고, 'they might call out names'의 추측 뉘앙스를 놓쳤습니다. 비표준 유니코드 말줄임표('…')도 ASCII '...'로 교체하고 후행 공백을 보존했습니다."
+    }
+  ]
+}

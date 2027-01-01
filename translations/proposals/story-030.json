@@ -1,0 +1,228 @@
+{
+  "batch_id": "story-030",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:15:51Z",
+  "items": [
+    {
+      "uid": "story:root/2/YataganOK/0/0",
+      "en": "\"What I understand now is that Yatagan can be something if we want it to be. Coming here from Essen-Arp, from the Core worlds, all I saw was a gang. And with Yannick keeping me on a tight leash…\" They shudder. ",
+      "ko_orig": "\"제가 지금 알고 있는 건, 우리가 정말로 원한다면 야타간을 다른 무언가로 바꿀 수 있다는 거예요. 에센 아르프에서, 중심계로부터 여기로 와서 제가 본 건 그냥 갱이었어요. 야닉이 제게 목줄을 걸어놓았었던 데다요…\" 사빈이 몸을 부르르 떱니다. ",
+      "proposed": "\"제가 지금 깨달은 건, 우리가 원하기만 하면 야타간을 무언가로 만들 수 있다는 거예요. 에센 아르프에서, 중심계에서 여기 왔을 때 제 눈엔 그냥 갱단으로밖에 안 보였어요. 야닉이 제 목줄을 꽉 쥐고 있기도 했고요…\" 사빈이 몸을 부르르 떱니다. ",
+      "alternatives": [
+        "\"제가 지금 깨달은 건, 우리가 원한다면 야타간을 다른 무언가로 만들 수 있다는 거예요. 에센 아르프에서, 중심계에서 여기 왔을 때 제 눈엔 그냥 갱단으로밖에 안 보였어요. 야닉이 저를 꽉 쥐고 통제하기도 했고요…\" 사빈이 몸을 부르르 떱니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'걸어놓았었던 데다요'의 중복 과거 시제(-았었-)와 어색한 어미, '중심계로부터'의 번역투를 자연스럽게 윤문했습니다."
+    },
+    {
+      "uid": "story:root/2/YataganOK/0/18/c-0/0",
+      "en": "Sabine fixes you with a look. \"Yes, Sleeper. Isn't that obvious?\" They smile. ",
+      "ko_orig": "사빈이 당신을 빤히 봅니다. \"맞아요, 슬리퍼. 척 보기에 티나나보네요?\" 사빈이 미소를 짓습니다. ",
+      "proposed": "사빈이 당신을 빤히 봅니다. \"맞아요, 슬리퍼. 그렇게 티가 나나요?\" 사빈이 미소를 짓습니다. ",
+      "alternatives": [
+        "사빈이 당신을 빤히 봅니다. \"맞아요, 슬리퍼. 척 보기에 티 나나 보네요?\" 사빈이 미소를 짓습니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'티나나보네요'는 띄어쓰기 오류('티 나나 보네요')이자 부자연스러운 표현이므로 간결하게 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/SabineEnd/0/0",
+      "en": "\"I've been wanting to say...\" Sabine begins, nervously. \"I'm sorry that I didn't tell you where I came from. I know I've apologized before, but I want to again.\" They pause. \"Properly.\" ",
+      "ko_orig": "\"쭉 말하려고 했던 게 있어요…\" 사빈이 불안한 목소리로 운을 뗍니다. \"제가 어디서 일했었는지 밝히지 않았던 것, 정말 미안하게 생각해요. 저번에 사과했었단 건 알지만, 다시 한번 더 하고 싶어서요.\" 사빈이 덧붙입니다. \"제대로요.\" ",
+      "proposed": "\"쭉 말하려고 했던 게 있어요…\" 사빈이 불안한 목소리로 운을 뗍니다. \"제가 어디서 왔는지 밝히지 않았던 것, 정말 미안하게 생각해요. 저번에 사과했던 건 알지만, 다시 하고 싶어서요.\" 사빈이 잠시 멈춘 뒤 덧붙입니다. \"제대로요.\" ",
+      "alternatives": [
+        "\"쭉 말하려고 했던 게 있어요…\" 사빈이 불안한 목소리로 운을 뗍니다. \"제가 어디 출신인지 밝히지 않았던 것, 정말 미안하게 생각해요. 저번에 사과했던 건 알지만, 다시 한 번 사과하고 싶어서요.\" 사빈이 잠시 멈춘 뒤 덧붙입니다. \"제대로요.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "중복 과거 시제('일했었는지', '사과했었단')와 중복 표현('다시 한번 더')을 정리하고, 누락된 'They pause.'를 반영했습니다."
+    },
+    {
+      "uid": "story:root/2/SabineEnd/0/3",
+      "en": "\"When I leaked the data on the sleeper program, it was to try to help people... like you.\" They grit their teeth. \"But after all the cycles here, being pushed down, pushed around. Trying to survive, all that got away from me.\" ",
+      "ko_orig": "\"슬리퍼 프로그램의 정보를 누출한 건, 당신 같은, 사람들을 돕기 위해서였어요.\" 사빈이 이를 악뭅니다. \"하지만 여기서 수많은 사이클을 보내면서, 짓뭉개지고, 압박받으면서, 살아남는 데에만 집중하느라, 모두 다 잊어버렸었죠.\" ",
+      "proposed": "\"슬리퍼 프로그램의 정보를 누출한 건 당신 같은... 사람들을 돕기 위해서였어요.\" 사빈이 이를 악뭅니다. \"하지만 여기서 수많은 사이클을 보내며 짓밟히고 이리저리 치이고, 살아남는 데에만 매달리다 보니 그걸 다 놓쳐 버렸죠.\" ",
+      "alternatives": [
+        "\"슬리퍼 프로그램의 정보를 누출한 건 당신 같은... 사람들을 돕기 위해서였어요.\" 사빈이 이를 악뭅니다. \"하지만 여기서 수많은 사이클을 보내며 짓밟히고 이리저리 치이고, 살아남는 데에만 집중하느라 모두 다 잊어버렸죠.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "불필요한 쉼표('당신 같은, 사람들을')와 중복 과거 시제('잊어버렸었죠')를 정리하고 'got away from me'의 뉘앙스를 살렸습니다."
+    },
+    {
+      "uid": "story:root/2/SabineEnd/0/6",
+      "en": "\"So when you turned up,\" they sigh, \"it shook me up.\" ",
+      "ko_orig": "\"그래서 당신이 나타났을 때,\" 사빈이 한숨을 쉽니다. \"충격받았었어요.\" ",
+      "proposed": "\"그래서 당신이 나타났을 때,\" 사빈이 한숨을 쉽니다. \"많이 흔들렸어요.\" ",
+      "alternatives": [
+        "\"그래서 당신이 나타났을 때,\" 사빈이 한숨을 쉽니다. \"충격을 받았어요.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "중복 과거 시제('충격받았었어요')를 교정하고 'shook me up'의 어감을 자연스럽게 옮겼습니다."
+    },
+    {
+      "uid": "story:root/2/SabineEnd/0/15",
+      "en": "\"After these last few... I don't know what we can do. With the Essen-Arp connection broken...\" They look down. \"But I know there are other ways. Repairs, other pharmaceuticals. I even heard there are some labs out on the Greenway. Perhaps they can help?\" They meet your eye. \"I'm sorry I can't do more.\" ",
+      "ko_orig": "\"이 얼마 남지도 않은 걸로... 뭔가 할 수 있는 것도 없을 것 같고요. 에센 아르프와의 커넥션도 끊어졌고...\" 사빈이 고개를 떨굽니다. \"하지만 다른 방법도 있어요. 다른 약품을 쓰거나, 수리하는 식으로요. 그린웨이 쪽에 실험실들이 있다고 들었어요. 아마 그들이 방법을 알지 않을까요...\" 사빈이 당신을 바라봅니다. \"더 해줄 수 있는 게 없어서 미안해요.\" ",
+      "proposed": "\"이 마지막 몇 병마저 다 쓰고 나면... 어떻게 해야 할지 모르겠어요. 에센 아르프와의 연결도 끊어졌으니까...\" 사빈이 고개를 떨굽니다. \"하지만 다른 방법도 있을 거예요. 수리를 하거나 다른 약품을 쓰거나. 그린웨이 쪽에 실험실들이 있다는 얘기도 들었어요. 거기서 도움을 받을 수 있을지도 모르죠.\" 사빈이 당신과 눈을 맞춥니다. \"더 해줄 수 있는 게 없어서 미안해요.\" ",
+      "alternatives": [
+        "\"이 마지막 몇 병이 끝나면... 어떻게 해야 할지 모르겠어요. 에센 아르프와의 연결도 끊어졌고요...\" 사빈이 고개를 떨굽니다. \"하지만 다른 방법도 있어요. 수리나 다른 약품을 쓰는 식으로요. 그린웨이 쪽에 실험실들이 있다고 들었어요. 거기서 도와줄 수 있을지도 모르죠.\" 사빈이 당신과 눈을 맞춥니다. \"더 해줄 수 있는 게 없어서 미안해요.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'After these last few... I don't know what we can do.'를 \"이 얼마 남지도 않은 걸로... 뭔가 할 수 있는 것도 없을 것 같고요\"로 오역한 부분을 바로잡았습니다."
+    },
+    {
+      "uid": "story:root/2/RabiahEnd/10",
+      "en": "But Essen-Arp doesn't own you any more. They can't, because this place, these people, own you. They are what makes you get up every cycle, they are what keeps you breathing. ",
+      "ko_orig": "하지만 당신은 더 이상, 에센 아르프의 소속이 아닙니다. 당신은 이 정거장의, 이곳 사람들의 소속이니까요. 이곳의 모두가 매 사이클마다 당신을 일으켜주고, 다시 한번 숨을 들이쉬게 해 주니까요. ",
+      "proposed": "하지만 에센 아르프는 더 이상 당신을 소유하지 못합니다. 당신은 이곳, 이 사람들의 것이니까요. 매 사이클마다 당신을 일으켜 세우고 숨을 쉬게 해 주는 건 바로 이들이니까요. ",
+      "alternatives": [
+        "하지만 에센 아르프는 더 이상 당신의 주인이 아닙니다. 이곳, 이 사람들이 당신의 주인이니까요. 매 사이클마다 당신을 일으켜 세우고 숨 쉬게 해 주는 건 바로 이들이니까요. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "원문의 'own' 대비(기업의 소유 vs 정거장·사람들과의 유대)를 더 선명하게 살리고 불필요한 쉼표('더 이상,')를 제거했습니다."
+    },
+    {
+      "uid": "story:root/2/RabiahEnd/13",
+      "en": "You put the vials away, and walk through the Lowend, your senses tuned to every sight, every smell and every sound. Soaking it all in. Living. ",
+      "ko_orig": "당신은 병을 집어넣고, 로우엔드를 빠져나갑니다. 당신의 센서는 모든 감각을 빨아들입니다. 이 풍경, 냄새, 소리… 살아숨쉬는 생명을 암시하는 것들을요. ",
+      "proposed": "당신은 병을 집어넣고 로우엔드를 걸어갑니다. 당신의 센서는 모든 풍경과 냄새, 소리에 예민하게 반응합니다. 그 모든 것을 빨아들입니다. 살아 숨 쉽니다. ",
+      "alternatives": [
+        "당신은 병을 집어넣고 로우엔드를 걸어갑니다. 당신의 감각은 모든 풍경과 냄새, 소리를 향해 열려 있습니다. 그 모든 것을 온몸으로 받아들입니다. 살아 있습니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward",
+        "typo"
+      ],
+      "reason": "'walk through'를 '빠져나갑니다'로 옮긴 부분과 '살아숨쉬는' 띄어쓰기 오류, 원문에 없는 '암시하는 것들을요'를 정리했습니다."
+    },
+    {
+      "uid": "story:root/2/YannickEnd0/0/8",
+      "en": "You wake up on the floor of the office, your body in emergency mode, indicating significant damage to the function of your arm.  ",
+      "ko_orig": "당신은 사무실 바닥에 누워 있다 깨어납니다. 몸에서 비상 신호가 울리고 있습니다. 당신의 팔이 심각한 손상을 입어서요.  ",
+      "proposed": "당신은 사무실 바닥에서 깨어납니다. 몸이 비상 모드로 전환되어 있고, 팔 기능에 심각한 손상이 감지됩니다.  ",
+      "alternatives": [
+        "당신은 사무실 바닥에서 깨어납니다. 몸은 비상 모드에 들어가 있고, 팔 기능에 심각한 손상이 감지됩니다.  "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'당신의 팔이 심각한 손상을 입어서요.'와 같은 부자연스러운 종결을 건조한 2인칭 나레이션 톤에 맞게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/YannickEnd0/0/11",
+      "en": "\"Usually a killer,\" says Yannick. \"Killer for humans that is.\"",
+      "ko_orig": "\"보통은 살인자 역할을 하지.\" 야닉이 말합니다. \"사람을 상대할 때 말일세.\"",
+      "proposed": "\"보통은 목숨을 앗아가지.\" 야닉이 말합니다. \"인간일 경우엔 말일세.\"",
+      "alternatives": [
+        "\"보통은 치명적이지.\" 야닉이 말합니다. \"인간에겐 말일세.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "보안 장치(합선된 함정)를 가리키는 'a killer'를 '살인자 역할'로 직역해 어색한 부분을 자연스럽게 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/YannickEnd0/0/13",
+      "en": "You roll over and see Yannick standing over you. He looks to the smoking desk drawer above you. \"Shorted out.\" He laughs a strangely metallic laugh.",
+      "ko_orig": "몸을 돌리자 야닉이 당신 위에 서 있습니다. 그가 연기가 피어오르는 책상 서랍을 바라봅니다. \"합선됐군.\" 야닉이 기묘하게 금속성인 웃음을 터뜨립니다.",
+      "proposed": "몸을 돌리자 야닉이 당신을 내려다보며 서 있습니다. 그가 머리 위에서 연기가 피어오르는 책상 서랍을 바라봅니다. \"합선됐군.\" 야닉이 기묘한 금속성 웃음을 터뜨립니다.",
+      "alternatives": [
+        "몸을 돌리자 야닉이 당신을 내려다보고 서 있습니다. 그가 연기가 피어오르는 책상 서랍을 바라봅니다. \"합선됐군.\" 야닉이 기묘한 금속성 웃음을 터뜨립니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'당신 위에 서 있습니다'와 '기묘하게 금속성인 웃음'의 번역투를 자연스럽게 윤문했습니다."
+    },
+    {
+      "uid": "story:root/2/YannickWeird/4",
+      "en": "You try to stand but the room swims, your body warning you to stay still. You crumple back down.",
+      "ko_orig": "당신은 일어나려 애쓰지만 허우적댈 뿐입니다. 여전히 몸에서 경고 신호를 쏘아보내고 있습니다. 당신은 다시 축 늘어집니다.",
+      "proposed": "당신은 일어나려 애쓰지만 사방이 빙빙 돕니다. 몸이 가만히 있으라며 경고 신호를 보냅니다. 당신은 다시 축 늘어집니다.",
+      "alternatives": [
+        "당신은 일어나려 애쓰지만 주변이 핑 돕니다. 몸이 가만히 있으라며 경고합니다. 당신은 다시 축 늘어집니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "어지러움을 묘사하는 'the room swims'가 '허우적댈 뿐입니다'로 오역되었습니다."
+    },
+    {
+      "uid": "story:root/2/YannickWeird2/0/0",
+      "en": "Yannick sits at the desk. \"Easy there.\" He suddenly jerks his head up and nods rapidly. \"That's right.\"",
+      "ko_orig": "야닉이 의자에 앉습니다. \"거기 편히 있게.\" 그가 고개를 휙 들더니 빠른 속도로 끄덕입니다. 뭔가 이상한데요. \"좋군.\"",
+      "proposed": "야닉이 책상에 앉습니다. \"무리하지 말게.\" 그가 갑자기 고개를 휙 들더니 빠르게 끄덕입니다. \"그래.\"",
+      "alternatives": [
+        "야닉이 책상에 앉습니다. \"진정하게.\" 그가 갑자기 고개를 휙 들더니 빠르게 끄덕입니다. \"그래.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문에 없는 '뭔가 이상한데요.'가 임의로 추가되어 있으며, 'at the desk'를 '의자에'로 옮긴 부분을 바로잡았습니다."
+    },
+    {
+      "uid": "story:root/2/YannickClosingIn/0/13",
+      "en": "\"Raby,\" says Yannick, with an odd croak to his voice. Then he leaps at her.",
+      "ko_orig": "\"라비.\" 깍깍거리며 야닉이 말하더니, 그녀를 향해 껑충 뛰어오릅니다.",
+      "proposed": "\"라비.\" 기묘하게 갈라진 목소리로 야닉이 말하더니, 그녀를 향해 뛰어듭니다.",
+      "alternatives": [
+        "\"라비.\" 이상하게 갈라진 목소리로 야닉이 말하더니, 그녀를 향해 뛰어듭니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "긴장감 있는 공격 장면에서 '깍깍거리며', '껑충 뛰어오릅니다'가 지나치게 가벼운 어감을 주어 톤을 조정했습니다."
+    },
+    {
+      "uid": "story:root/2/YannickClosingIn/0/17",
+      "en": "Rabiah staggers back, swinging and hitting air, hitting cloth, but not making contact. Yannick's inhuman movements throw her off, putting her on the back foot. She shouts at you, \"The relay!\"",
+      "ko_orig": "라비아가 비틀거리며 뒤로 물러나면서 봉을 휘두르지만, 허공을 가를 뿐 야닉을 맞추진 못합니다. 야닉이 비인간적인 움직임이, 그녀를 혼란시키고 뒷걸음질치게 하고 있습니다. 그녀가 당신을 향해 소리칩니다. \"중계기!\"",
+      "proposed": "라비아가 비틀거리며 뒤로 물러나면서 봉을 휘두르지만, 허공을 가를 뿐 야닉을 맞히진 못합니다. 야닉의 비인간적인 움직임이 그녀를 혼란시키고 뒷걸음질치게 하고 있습니다. 그녀가 당신을 향해 소리칩니다. \"중계기!\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "조사 오탈자('야닉이 비인간적인 움직임이,' -> '야닉의 비인간적인 움직임이')와 맞춤법 오류('맞추진' -> '맞히진')를 교정했습니다."
+    }
+  ]
+}

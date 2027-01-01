@@ -1,0 +1,200 @@
+{
+  "batch_id": "story-116",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:20:44Z",
+  "items": [
+    {
+      "uid": "story:root/2/CastorRisk/0/22/c-2/0",
+      "en": "Castor nods. \"See what I mean? Risky in play, but defensive in mood.\" He smiles. You move your piece.",
+      "ko_orig": "당신이 기물을 움직이자 캐스터가 끄덕입니다. \"내 말이 맞지 않나? 방어적인 침묵으로, 도박적인 수를 두고 있지 않나.\"",
+      "proposed": "캐스터가 끄덕입니다. \"내 말이 맞지 않나? 수는 도박적이지만, 태도는 방어적이야.\" 그가 미소 짓습니다. 당신은 기물을 옮깁니다.",
+      "alternatives": [
+        "캐스터가 끄덕입니다. \"내 말이 맞지 않나? 도박적인 수를 두면서도 태도는 방어적이야.\" 그가 미소 짓습니다. 당신은 기물을 옮깁니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 \"He smiles.\"가 누락되었고, \"Risky in play, but defensive in mood\"를 원문에 없는 \"침묵\"을 넣어 번역해 문장 흐름이 어색합니다. 캐스터의 말투와 행동 순서를 원문에 맞게 정리했습니다."
+    },
+    {
+      "uid": "story:root/2/CastorOffer/0",
+      "en": "You feel slowed, as if you were underwater. You go to lift a leg and all you manage is a tap of your foot, the signals between your mind and limbs somehow scrambled. Castor is still smiling.",
+      "ko_orig": "마취를 당한 것처럼 온몸이 제대로 반응하질 않습니다. 발을 들어올리려 하지만, 겨우 발가락이 달싹거릴 뿐입니다. 당신의 팔다리와 정신을 연결해주는 신호가 어그러진 것 같습니다. 캐스터는 여전히 미소를 짓고 있습니다.",
+      "proposed": "물속에 있는 것처럼 움직임이 둔해집니다. 다리를 들어 올리려 해도 겨우 발만 까딱일 뿐입니다. 정신과 팔다리 사이의 신호가 어째서인지 뒤엉킨 것 같습니다. 캐스터는 여전히 미소를 짓고 있습니다.",
+      "alternatives": [
+        "물속에 있는 것처럼 움직임이 느려집니다. 다리를 들어 올리려 해도 겨우 발을 까딱이는 게 전부입니다. 정신과 팔다리 사이의 신호가 어째서인지 뒤엉킨 것 같습니다. 캐스터는 여전히 미소를 짓고 있습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 \"as if you were underwater\"가 \"마취를 당한 것처럼\"으로 의역되었고, \"lift a leg\" / \"a tap of your foot\"이 \"발을 들어올리려\" / \"발가락이 달싹거릴\"로 어긋나 있습니다. 원문의 감각 비유와 동작을 살렸습니다."
+    },
+    {
+      "uid": "story:root/2/CastorOffer2/0",
+      "en": "You feel removed from yourself, watching from behind frosted glass. Your eyes dart side to side. Inertia sets in. Castor is still smiling.",
+      "ko_orig": "마치 당신의 몸으로부터 벗어나 유리벽 너머에서 스스로를 바라보는 기분입니다. 양옆으로 마구 날뛰는 눈동자도 멈춰지지 않고, 온몸에 무기력함이 깃듭니다. 캐스터는 여전히 미소를 짓고 있습니다.",
+      "proposed": "마치 자신의 몸에서 벗어나 불투명한 유리 너머로 스스로를 바라보는 기분입니다. 눈동자만 좌우로 빠르게 흔들리고, 온몸에 무기력함이 깃듭니다. 캐스터는 여전히 미소를 짓고 있습니다.",
+      "alternatives": [
+        "마치 당신의 몸에서 벗어나 불투명한 유리 너머로 스스로를 바라보는 기분입니다. 양옆으로 빠르게 움직이는 눈동자도 멈추지 않고, 온몸에 무기력함이 깃듭니다. 캐스터는 여전히 미소를 짓고 있습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "\"멈춰지지 않고\"는 이중 피동으로 어색하며, \"frosted glass\"는 \"불투명한 유리\"로 옮기는 편이 원문 뉘앙스를 잘 살립니다. 씬 내 일관성을 위해 \"무기력함\"은 유지했습니다."
+    },
+    {
+      "uid": "story:root/2/CastorSenetStat/0/0",
+      "en": "\"The risk you are planning to take here, Sleeper, is not yours to take.\" Castor's tone is unshifted, he speaks as if this is still some casual conversation between passing acquaintances. \"You are leaping towards a chaotic outcome with no respect for risk.\"",
+      "ko_orig": "\"슬리퍼, 자네가 위험을 감수하려는 건 알겠지만 그건 자네 몫이 아니네.\" 마치 여전히 치열한 게임 중에 잔잔한 대화를 나누는 듯, 캐스터의 목소리는 조금도 변하지 않았습니다. \"자네는 위험에 대한 어떤 대책도 없이 거대한 혼란 속으로 뛰어들고 있는 거야.\"",
+      "proposed": "\"슬리퍼, 자네가 여기서 감수하려는 위험은 자네 몫이 아니네.\" 캐스터의 어조는 조금도 변하지 않았습니다. 마치 스쳐 지나가는 지인들끼리 가벼운 대화를 나누는 듯합니다. \"자네는 위험을 전혀 고려하지 않은 채 혼란스러운 결과로 뛰어들고 있어.\"",
+      "alternatives": [
+        "\"슬리퍼, 자네가 여기서 감수하려는 위험은 자네가 짊어질 게 아니네.\" 캐스터의 어조는 조금도 변하지 않았습니다. 마치 스쳐 지나가는 지인들끼리 가벼운 대화를 나누는 듯합니다. \"자네는 위험을 전혀 존중하지 않은 채 혼란스러운 결과로 뛰어들고 있어.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 \"some casual conversation between passing acquaintances\"가 \"치열한 게임 중에 잔잔한 대화\"로 오역되었습니다. 원문 상황에 맞게 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/CastorSenetStat/0/4",
+      "en": "\"This system, this station, is already theirs. Solheim's collapse meant a corporate fire sale. Assets changed hands. My employers, SenetStat, bought out the entire system, and for the past decades have been its one valid owner.\" He polishes his glasses diligently.",
+      "ko_orig": "\"솔하임의 붕괴가 뭘 의미하는지 알고는 있었나? 그냥 경매일 뿐이야. 자산의 주인이 바뀔 뿐인 거야. 내 소속, 세넷스탯이 이 시스템을 통째로 사들였다네. 이미 아주 오래 전 그때부터 지금까지 이곳의 정당한 주인은 세넷스탯이었어.\"",
+      "proposed": "\"이 항성계도, 이 정거장도 이미 그들의 것이야. 솔하임의 붕괴는 기업들의 헐값 매각을 뜻했지. 자산의 주인이 바뀌었을 뿐이야. 내 고용주인 세넷스탯이 이 항성계를 통째로 사들였고, 지난 수십 년 동안 이곳의 유일한 정당한 주인이었네.\" 그는 부지런히 안경을 닦습니다.",
+      "alternatives": [
+        "\"이 항성계도, 이 정거장도 이미 그들의 것이네. 솔하임의 붕괴는 기업들의 헐값 매각을 뜻했지. 자산의 주인이 바뀌었을 뿐이야. 내 고용주인 세넷스탯이 이 항성계를 통째로 사들였고, 지난 수십 년 동안 이곳의 유일한 정당한 주인이었어.\" 캐스터는 부지런히 안경을 닦습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "첫 문장(\"This system, this station, is already theirs.\")과 마지막 지문(\"He polishes his glasses diligently.\")이 누락되어 있고, \"corporate fire sale\"을 \"그냥 경매\"로 축약해 의미가 약해졌습니다."
+    },
+    {
+      "uid": "story:root/2/CastorSenetStat/0/8",
+      "en": "\"For a long time, the answer was nothing. H1 could offer nothing that would warrant the risk. But the markets change, the demands shift, and SenetStat, we analyze, we follow, we respond.\" He puts his glasses back on his face.",
+      "ko_orig": "\"오랫동안 뾰족한 답이 나오지 않았지. 여기 H1 시스템을 위해 위험을 감수할 만한 충분한 근거가 없었으니까. 하지만 시장이 변화하고, 수요는 요동치네. 세넷스탯은 그걸 분석하고, 흐름을 따라가고, 또 방안을 만들어내지.\" 그가 다시 안경을 씁니다.",
+      "proposed": "\"오랫동안 그 답은 '가치 없음'이었지. H1 항성계에는 위험을 감수할 만한 가치가 없었으니까. 하지만 시장은 변하고, 수요는 달라지네. 세넷스탯은 그걸 분석하고, 따라가고, 대응하지.\" 그가 안경을 다시 씁니다.",
+      "alternatives": [
+        "\"오랫동안 그 답은 '없음'이었지. H1 항성계에는 위험을 감수할 만한 가치가 없었으니까. 하지만 시장은 변하고, 수요는 달라지네. 세넷스탯은 그걸 분석하고, 따라가고, 대응하지.\" 그가 다시 안경을 씁니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "\"the answer was nothing\"은 답을 못 찾았다는 뜻이 아니라 가치가 \"없음\"이었다는 의미이며, 앞뒤 대사(\"H1 항성계\")와의 일관성을 위해 \"H1 시스템\"을 \"H1 항성계\"로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/CastorSenetStat/0/16",
+      "en": "\"SenetStat is causing the flux?\"",
+      "ko_orig": "\"세넷스탯이 흐름을 일으켰다고요?\"",
+      "proposed": "\"세넷스탯이 플럭스를 일으킨 건가요?\"",
+      "alternatives": [
+        "\"세넷스탯이 플럭스를 일으키고 있는 건가요?\"",
+        "\"세넷스탯이 플럭스의 원인인가요?\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "mistranslation"
+      ],
+      "reason": "\"the flux\"는 세계관 고유 현상인 \"플럭스\"입니다. 일반 명사 \"흐름\"으로 오역된 것을 확정 용어 기준으로 바로잡았습니다."
+    },
+    {
+      "uid": "story:root/2/CastorWhy/0/12",
+      "en": "You feel a slight release in the inertia that grips you. Enough to allow you to speak, to respond. You realize that you are already in Castor's hands, that you cannot move from this place if you wanted.",
+      "ko_orig": "당신을 덮은 무기력함이 좀 더 옅어집니다. 딱 말할 수 있을 만큼만요. 당신이 이미 캐스터의 손아귀에 들어가 있는 게 분명합니다. 아무리 당신이 원한다고 한들 여기서 빠져나갈 방법조차 보이지 않습니다.",
+      "proposed": "당신을 덮은 무기력함이 조금 옅어집니다. 겨우 말을 꺼낼 수 있을 정도로만. 당신은 이미 캐스터의 손아귀에 들어와 있으며, 원하더라도 여기서 빠져나갈 수 없다는 사실을 깨닫습니다.",
+      "alternatives": [
+        "당신을 덮은 무기력함이 조금 옅어집니다. 딱 말할 수 있을 정도로만. 당신이 이미 캐스터의 손아귀에 들어와 있다는 사실이 분명해집니다. 원하더라도 여기서 빠져나갈 방법은 보이지 않습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "style",
+        "consistency"
+      ],
+      "reason": "내레이션은 하십시오체(\"~습니다/~입니다\")로 일관되게 유지해야 하는데 \"딱 말할 수 있을 만큼만요.\"에 해요체가 섞여 있습니다. 문체 일관성에 맞게 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/CastorWhy/0/21",
+      "en": "You are unable to turn your head to see Peake, but you notice Castor's eyes following them as they come up from behind you. Then you see Castor's eyes glance down, towards his hands, concealed beneath the table.",
+      "ko_orig": "고개를 돌려 피크를 바라볼 수는 없지만, 캐스터의 시선이 아마도 저 뒤에서 당신을 향해 다가오고 있을 피크를 쫓는 게 느껴집니다. 캐스터의 시선이 아래로 향하는 게 보입니다. 손에 든 무언가를 테이블 아래로 숨기는 게요.",
+      "proposed": "고개를 돌려 피크를 볼 수는 없지만, 당신의 등 뒤에서 다가오는 피크를 따라 캐스터의 시선이 움직이는 게 보입니다. 이어서 캐스터의 시선이 테이블 아래 감춰 둔 자신의 손으로 향합니다.",
+      "alternatives": [
+        "고개를 돌려 피크를 볼 수는 없지만, 당신 등 뒤에서 다가오는 피크를 따라 캐스터의 시선이 움직이는 게 보입니다. 이어서 캐스터의 시선이 테이블 아래 감춰진 손으로 내려갑니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "style",
+        "consistency"
+      ],
+      "reason": "내레이션에 해요체(\"숨기는 게요.\")가 혼입되어 있으며, 원문에 없는 추측성 표현(\"아마도 ... 다가오고 있을\")을 정리했습니다."
+    },
+    {
+      "uid": "story:root/2/CastorWhy/0/30",
+      "en": "Peake glances at your static form. \"What's happening here? Sleeper?\" They put a hand on your shoulder. \"Are you OK?\" ",
+      "ko_orig": "피크가 선 자세 그대로 당신을 바라봅니다. \"무슨 일 있어, 슬리퍼?\" 피크가 당신의 어깨에 손을 올려놓습니다. \"괜찮아?\" ",
+      "proposed": "피크가 미동도 없는 당신을 바라봅니다. \"무슨 일 있어, 슬리퍼?\" 피크가 당신의 어깨에 손을 올려놓습니다. \"괜찮아?\" ",
+      "alternatives": [
+        "피크가 꼼짝도 않는 당신을 바라봅니다. \"무슨 일 있어, 슬리퍼?\" 피크가 당신의 어깨에 손을 올려놓습니다. \"괜찮아?\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 \"your static form\"은 움직임 없이 굳어 있는 모습을 뜻하는데 \"선 자세 그대로\"로 오역되었습니다. 후행 공백(1칸)은 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/CastorWhy/0/33",
+      "en": "As Peake stares into your eyes you see Castor behind, his hand lifting, the dark object unfolding. And in the split moment it does, you feel his attention shifting to Peake, shifting away from you.",
+      "ko_orig": "피크가 당신의 눈을 바라보려 허리를 숙이자 캐스터가 문득 주먹을 펼치면서 들어올립니다. 그 안에 든 검은 물체도 함께 펴지는 게 보입니다. 아주 찰나의 순간, 캐스터의 관심이 피크를 향해 쏠립니다.",
+      "proposed": "피크가 당신의 눈을 들여다보는 순간, 그 뒤에서 캐스터가 손을 들어 올리며 검은 물체를 펼치는 게 보입니다. 바로 그 찰나, 캐스터의 주의가 당신에게서 벗어나 피크에게로 쏠리는 게 느껴집니다.",
+      "alternatives": [
+        "피크가 당신의 눈을 들여다보는 사이, 뒤편에서 캐스터가 손을 들어 올리고 검은 물체가 펼쳐지는 게 보입니다. 바로 그 찰나, 캐스터의 주의가 당신에게서 벗어나 피크에게로 쏠리는 게 느껴집니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문에 없는 \"주먹을 펼치면서\"라는 묘사를 바로잡고, 누락된 \"shifting away from you\"의 뉘앙스를 살렸습니다. \"들어 올립니다\" 띄어쓰기도 함께 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/CastorWhy/0/35",
+      "en": "As you do you feel the inertia lifting, and you know this is the only moment you will have to act.",
+      "ko_orig": "그와 동시에 무기력함이 개운하게 가십니다. 지금이 바로 유일한 기회입니다. 뭐든 하려면 서둘러야 합니다.",
+      "proposed": "그와 동시에 무기력함이 걷히는 게 느껴집니다. 움직일 수 있는 기회는 지금뿐입니다.",
+      "alternatives": [
+        "그와 동시에 무기력함이 옅어지는 게 느껴집니다. 지금이 행동할 수 있는 유일한 순간이라는 걸 당신은 압니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "위급한 순간에 \"개운하게\"라는 표현은 어감상 어색합니다. 긴장감 있는 장면에 어울리게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/ScreamCastor/4",
+      "en": "A scream issues out of your mouth like nothing you have ever heard. A digital screech of panic, something inhuman and jagged. Peake falls backwards, knocking Castor back in the process.  ",
+      "ko_orig": "당신의 입에서, 여태껏 단 한 번도 들어본 적 없었던 끔찍한 소리가 터져나옵니다. 톱니를 가는 듯한 소리, 전자음이 깨지는 것 같은 소리, 인간의 것이라곤 할 수 없는 비명이요. 피크가 깜짝 놀라 뒤로 물러나다가 앉아 있던 캐스터와 함께 뒤로 넘어가고 맙니다.  ",
+      "proposed": "당신의 입에서 여태껏 단 한 번도 들어 본 적 없는 소리가 터져 나옵니다. 공포에 질린 날카로운 디지털 파열음, 인간의 것이라곤 할 수 없는 찢어지는 듯한 비명입니다. 피크가 뒤로 쓰러지면서 캐스터까지 함께 밀쳐 넘어뜨립니다.  ",
+      "alternatives": [
+        "당신의 입에서, 여태껏 단 한 번도 들어 본 적 없는 소리가 터져 나옵니다. 공포가 섞인 디지털 파열음, 인간의 것이라곤 할 수 없는 날카롭고 거친 비명입니다. 피크가 뒤로 넘어지면서 캐스터까지 함께 밀쳐 쓰러뜨립니다.  "
+      ],
+      "confidence": "high",
+      "categories": [
+        "style",
+        "consistency"
+      ],
+      "reason": "내레이션에 해요체(\"비명이요.\")가 혼입되어 있어 하십시오체로 통일했습니다. 후행 공백(2칸)은 보존했습니다."
+    }
+  ]
+}

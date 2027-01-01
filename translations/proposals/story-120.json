@@ -1,0 +1,207 @@
+{
+  "batch_id": "story-120",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:20:46Z",
+  "items": [
+    {
+      "uid": "story:root/2/LemLeaving/0/0",
+      "en": "\"Don't leave us!\" Mina suddenly leaps out of Lem's arms and grabs you. You stumble under the sudden weight. Mina has gotten big while you weren't watching. You hug her back, her little fingers digging into your shoulder. ",
+      "ko_orig": "\"떠나지 마!\" 미나가 갑자기 렘의 품에서 풀쩍 뛰어올라 당신에게 안깁니다. 갑작스러운 무게에 당신은 미나를 받아 넘어집니다. 아이들은 원래 이런지, 못 본 사이에 미나가 갑자기 훌쩍 큰 게 느껴집니다. 당신은 미나를 안아줍니다. 미나의 작은 손이 당신의 어깨를 부여잡습니다. ",
+      "proposed": "\"떠나지 마!\" 미나가 갑자기 렘의 품에서 풀쩍 뛰어올라 당신에게 매달립니다. 갑작스러운 무게에 당신은 비틀거립니다. 못 본 사이에 미나가 훌쩍 큰 게 느껴집니다. 당신은 미나를 마주 안아줍니다. 미나의 작은 손가락이 당신의 어깨를 파고듭니다. ",
+      "alternatives": [
+        "\"떠나지 마!\" 미나가 갑자기 렘의 품에서 풀쩍 뛰어올라 당신을 부여잡습니다. 갑작스러운 무게에 당신은 비틀거립니다. 못 본 사이에 미나가 훌쩍 큰 게 느껴집니다. 당신은 미나를 마주 안아줍니다. 미나의 작은 손가락이 당신의 어깨를 파고듭니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "stumble을 '넘어집니다'로 오역했고 원문에 없는 '아이들은 원래 이런지,'가 추가되어 있습니다. 'fingers digging into your shoulder'도 살렸습니다."
+    },
+    {
+      "uid": "story:root/2/LemOut/0",
+      "en": "Lem reaches over and grabs Mina. \"Sorry, she's a little overwhelmed, like I said. A little hungry too right Meanie?\" Mina nods softly. ",
+      "ko_orig": "렘이 허리를 숙여 미나의 머리를 쓰다듬습니다. \"미안. 말했다시피, 좀 버거워서 그러는 거야. 좀 배고플 때도 됐나. 그치, 미니?\" 미나가 가만히 고개를 끄덕입니다. ",
+      "proposed": "렘이 손을 뻗어 미나를 붙잡습니다. \"미안. 말했다시피, 좀 벅차서 그러는 거야. 좀 배고플 때도 됐나. 그치, 미니?\" 미나가 가만히 고개를 끄덕입니다. ",
+      "alternatives": [
+        "렘이 손을 뻗어 미나를 안아 듭니다. \"미안. 말했다시피, 좀 버거워서 그러는 거야. 좀 배고플 때도 됐나. 그치, 미니?\" 미나가 가만히 고개를 끄덕입니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'reaches over and grabs Mina'를 '허리를 숙여 미나의 머리를 쓰다듬습니다'로 다르게 번역했습니다. 다만 이후 LemOut/6에서 'with Mina still in your hands'라고 이어지므로 '붙잡습니다'로 절충했습니다."
+    },
+    {
+      "uid": "story:root/2/EndPilgrim/3",
+      "en": "The Eye is over. That is the thought. That the Eye, even if the Flux doesn't get it, is on its way out. How can it survive, when these floods of people are leaving it behind? ",
+      "ko_orig": "눈은 이제 끝이라는, 생각이요. 심지어, 흐름이 찾아오질 않더라도 말입니다. 이렇게 수많은 사람들을 떠나보내고도, 눈이 어떻게 생명을 이어가겠어요? ",
+      "proposed": "엘린의 눈은 이제 끝이라는 생각입니다. 설령 흐름이 덮치지 않더라도, 끝을 향해 가고 있다는 생각 말입니다. 이렇게 수많은 사람이 등을 돌리고 떠나는데, 엘린의 눈이 어떻게 살아남을 수 있을까요? ",
+      "alternatives": [
+        "엘린의 눈은 이제 끝이라는 생각입니다. 흐름이 덮치지 않더라도, 끝을 향해 가고 있다고요. 이렇게 수많은 사람들을 떠나보내고도, 엘린의 눈이 어떻게 살아남겠어요? "
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "awkward"
+      ],
+      "reason": "확정 용어에 따라 단독 'The Eye'('눈')를 '엘린의 눈'으로 통일하고, 어색한 쉼표('끝이라는, 생각이요')와 누락된 'on its way out' 의미를 보완했습니다."
+    },
+    {
+      "uid": "story:root/2/EndPilgrim/6",
+      "en": "It's a thought that troubles you, because it makes you question why you have held on here so long, in a place that seems so temporary for so many people. Are you just a stubborn idiot, someone who didn't get the message? ",
+      "ko_orig": "그래요, 뒤이은 질문이 당신을 지독히도 괴롭힙니다. 잠시 머무를 거였다는 듯 모두가 등을 돌리는 이 정거장에서, 당신만은 왜 떠나지를 못하고 여기에 붙들려 있는 건데요? 당신이 누가 아무리 친절하게 이제 떠나야 할 때라고 알려줘도 그걸 밀쳐내는, 고집불통 멍청이라서 그런 걸까요? ",
+      "proposed": "그 생각은 당신을 괴롭힙니다. 그토록 많은 사람에게 스쳐 지나가는 곳일 뿐인 이곳에서, 당신은 왜 이리 오래 버티고 있는 걸까요? 그저 눈치도 없는 고집불통 멍청이라서일까요? ",
+      "alternatives": [
+        "그 생각은 당신을 괴롭힙니다. 수많은 사람에게 스쳐 지나가는 곳처럼 보이는 이곳에서, 당신은 왜 이토록 오래 버티고 있는 걸까요? 그저 신호를 못 알아챈 고집불통 멍청이일 뿐인 걸까요? "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "awkward"
+      ],
+      "reason": "앞뒤 내레이션 어조('~입니다')와 달리 '건데요?'라는 구어체 어미가 튀며, 'didn't get the message'가 과도하게 의역·확장되어 있습니다."
+    },
+    {
+      "uid": "story:root/2/PetrScene1/0/4",
+      "en": "The docking axis is in chaos when you arrive. The staccato burst of welding torches, the shouts of crews gathering, the rapid flow of supplies and kit from dock to dock. You can tell already that news of the flotilla's imminent departure has reached this place before you. ",
+      "ko_orig": "도킹 액시스의 모습은 난잡하기 그지없네요. 여기저기 뚝뚝 끊어지면서 반짝이는 용접 토치의 불빛들, 모여든 선원들이 여기저기 지르는 고함, 도크에서 도크로 나르는 수많은 보급품들... 난민선단이 서둘러 탈출하려 한다는 소식이 여기까지 이미 전해진 듯합니다. ",
+      "proposed": "도착해 보니 접안축이 혼란에 빠져 있습니다. 여기저기 뚝뚝 끊어지며 번쩍이는 용접 토치의 불빛, 모여든 선원들의 고함, 도크에서 도크로 분주히 오가는 보급품과 장비들... 선단이 곧 출발한다는 소식이 당신보다 먼저 이곳에 전해진 듯합니다. ",
+      "alternatives": [
+        "도착해 보니 도킹 연결축이 혼란에 빠져 있습니다. 여기저기 뚝뚝 끊어지며 번쩍이는 용접 토치의 불빛, 모여든 선원들의 고함, 도크에서 도크로 분주히 오가는 보급품과 장비들... 선단이 곧 출발한다는 소식이 당신보다 먼저 이곳에 전해진 듯합니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "awkward",
+        "style"
+      ],
+      "reason": "같은 페터 씬 내 'axis' 표기가 '도킹 액시스'/'접안축'/'도킹 연결축'으로 혼용되어 '접안축'으로 통일했습니다. 첫 문장의 '-네요' 어조도 내레이션에 맞게 조정했습니다."
+    },
+    {
+      "uid": "story:root/2/PetrScene1/0/11",
+      "en": "\"Not quite.\"",
+      "ko_orig": "\"난 별로.\"",
+      "proposed": "\"꼭 그런 건 아니야.\"",
+      "alternatives": [
+        "\"그건 아니야.\"",
+        "\"꼭 그렇진 않아.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'Not quite.'는 부분 부정 표현인데 '난 별로.'로 번역되어 호불호 표현처럼 어긋납니다."
+    },
+    {
+      "uid": "story:root/2/PetrScene1/0/17",
+      "en": "\"What's happening?\"",
+      "ko_orig": "\"다들 무슨 일이래?\"",
+      "proposed": "\"무슨 일이야?\"",
+      "alternatives": [
+        "\"지금 무슨 일이야?\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "상대에게 직접 반말로 묻는 상황에서 '다들 무슨 일이래?'는 전해 듣는 듯한 어감이 섞여 어색합니다."
+    },
+    {
+      "uid": "story:root/2/SuprisedSleeps/0/2",
+      "en": "\"The Eye is under threat.\"",
+      "ko_orig": "\"눈이 위험에 처해 있단 말이야.\"",
+      "proposed": "\"엘린의 눈이 위험에 처해 있단 말이야.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어에 따라 단독 'The Eye'('눈')를 '엘린의 눈'으로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/SuprisedSleeps/0/18/c-0/0",
+      "en": "\"And what's the Eye to us?\" Petr shakes his head. \"Just another authority that has tried to control us.\" He grins. \"And failed, of course.\"",
+      "ko_orig": "\"눈이 우리한테 뭐라고?\" 페터가 고개를 젓습니다. \"우릴 손아귀에 쥐고 흔들려 한 또다른 권위일 뿐이지.\" 그가 씨익 웃습니다. \"물론 보기 좋게 실패했고.\"",
+      "proposed": "\"엘린의 눈이 우리한테 뭐라고?\" 페터가 고개를 젓습니다. \"우릴 손아귀에 쥐고 흔들려 한 또 다른 권위일 뿐이지.\" 그가 씨익 웃습니다. \"물론 보기 좋게 실패했고.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "typo"
+      ],
+      "reason": "확정 용어에 따라 단독 'the Eye'('눈')를 '엘린의 눈'으로 통일하고, 띄어쓰기 '또다른'을 '또 다른'으로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/PetrSetup/0/14/c-0/0",
+      "en": "\"Fair enough. Just your timing seems to always be a cycle or two after we get some request from the Hearth ship.\" He shrugs an exaggerated shrug. \"Must be a coincidence.\"",
+      "ko_orig": "\"그럴 수도 있지. 다만 자네는 불꽃 쪽 배에서 부탁을 하고 나서 한두 사이클 뒤면 꼭 나타나더군.\" 페터가 과장되게 어깨를 으쓱합니다. \"우연이겠지.\"",
+      "proposed": "\"그럴 수도 있지. 다만 넌 엠버의 불꽃 배에서 부탁을 하고 나서 한두 사이클 뒤면 꼭 나타나더군.\" 페터가 과장되게 어깨를 으쓱합니다. \"우연이겠지.\"",
+      "alternatives": [
+        "\"그럴 수도 있지. 다만 너는 엠버의 불꽃 배에서 부탁을 하고 나서 한두 사이클 뒤면 꼭 나타나더군.\" 페터가 과장되게 어깨를 으쓱합니다. \"우연이겠지.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "확정 용어에 따라 단독 'Hearth'('불꽃')를 '엠버의 불꽃'으로 통일하고, 전후 페터의 호칭('너')과 일관되도록 '자네는'을 '넌'으로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/PetrOut2/0/0",
+      "en": "\"If we can build our escape and make the Hearth ships think we are complying with their orders at the same time then it's a two-in-one for us.\" Petr shakes his head. \"Those idiots will never see it coming.\"",
+      "ko_orig": "\"탈출 준비를 하면서 불꽃 선단에는 우리가 자기들 명령대로 움직이는 척할 수 있으니 일석이조지.\" 페터가 고개를 젓습니다. \"그 멍청이들은 끝까지 눈치도 못 챌 거야.\"",
+      "proposed": "\"탈출 준비를 하면서 엠버의 불꽃 선단에는 우리가 자기들 명령대로 움직이는 척할 수 있으니 일석이조지.\" 페터가 고개를 젓습니다. \"그 멍청이들은 끝까지 눈치도 못 챌 거야.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어에 따라 단독 'Hearth'('불꽃')를 '엠버의 불꽃'으로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/FlotillaFight/0/0",
+      "en": "\"We are our own flotilla Sleeper.\" Petr looks away at the busy axis. \"We aren't going to tie ourselves to Heart and Step any longer. Why would we?\"",
+      "ko_orig": "\"우린 이미 우리만의 선단이야, 슬리퍼.\" 페터가 멀리 분주한 사람들을 바라봅니다. \"불꽃이랑 걸음에 우리 스스로를 더 묶어둘 생각은 전혀 없어. 우리가 왜 그래야 하는데?\"",
+      "proposed": "\"우린 이미 우리만의 선단이야, 슬리퍼.\" 페터가 멀리 분주한 접안축을 바라봅니다. \"엠버의 불꽃이랑 엠버의 걸음에 우리 스스로를 더 묶어 둘 생각은 전혀 없어. 우리가 왜 그래야 하는데?\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어에 따라 단독 'Heart(Hearth) and Step'('불꽃이랑 걸음')을 '엠버의 불꽃이랑 엠버의 걸음'으로 통일하고, 누락된 'axis'('접안축')와 띄어쓰기('묶어 둘')를 보완했습니다."
+    },
+    {
+      "uid": "story:root/2/PetrOffer/0/0",
+      "en": "Petr looks down. \"Look, nothing against you or yours, Sleeper, but we have to get out from under the shadow of Step and Hearth. And this is the time.\" Petr grimaces. \"We won't let the flux catch us again. Not a chance.\" And for the first time you see fear in his eyes.",
+      "ko_orig": "페터가 시선을 떨어뜨립니다. \"슬리퍼, 너한테 문제될 일은 전혀 없어. 우린 다만 불꽃과 걸음의 그늘 아래에서 벗어나야 하고, 지금이 바로 적기일 뿐이야.\" 페터가 얼굴을 찌푸립니다. \"어영부영하다 또 흐름에 덮쳐질 생각도 없고. 다시는.\" 당신은 처음으로 봅니다. 그 이야기를 하면서 순간적으로 그의 눈에 떠오르는 공포를요.",
+      "proposed": "페터가 시선을 떨어뜨립니다. \"슬리퍼, 너나 네 사람들한테 악감정은 전혀 없어. 우린 다만 엠버의 걸음과 엠버의 불꽃의 그늘 아래에서 벗어나야 하고, 지금이 바로 적기일 뿐이야.\" 페터가 얼굴을 찌푸립니다. \"또 흐름에 덮쳐질 생각도 없고. 다시는.\" 당신은 처음으로 그의 눈에 스치는 공포를 봅니다.",
+      "alternatives": [
+        "페터가 시선을 떨어뜨립니다. \"슬리퍼, 너나 네 사람들한테 악감정은 전혀 없어. 우린 다만 엠버의 걸음과 엠버의 불꽃 그늘 아래에서 벗어나야 하고, 지금이 바로 적기일 뿐이야.\" 페터가 얼굴을 찌푸립니다. \"또 흐름에 덮쳐질 생각도 없고. 다시는.\" 당신은 처음으로 그의 눈에 스치는 공포를 봅니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "확정 용어에 따라 'Step and Hearth'('불꽃과 걸음')를 '엠버의 걸음과 엠버의 불꽃'으로 통일하고, 'nothing against you or yours' 오역 및 마지막 문장의 번역투 도치를 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/PetrByes/0",
+      "en": "Petr nods. \"Just a stop on the road, Sleeper. I'm afraid that's all this was.\" Petr glances out past the docking axis, through the outer windows, to the stars beyond. \"A lot of space out there for those willing to take it.\"",
+      "ko_orig": "페터가 고개를 끄덕입니다. \"슬리퍼, 여긴 그저 여정의 중간 기착지였을 뿐이야. 결국 그게 전부였지.\" 그는 도킹 연결축 너머 창밖의 별들을 바라봅니다. \"가고자 하는 사람에겐 저 밖에 얼마든지 넓은 우주가 있지.\"",
+      "proposed": "페터가 고개를 끄덕입니다. \"슬리퍼, 여긴 그저 여정의 중간 기착지였을 뿐이야. 결국 그게 전부였지.\" 그는 접안축 너머 창밖의 별들을 바라봅니다. \"가고자 하는 사람에겐 저 밖에 얼마든지 넓은 우주가 있지.\"",
+      "alternatives": [
+        "페터가 고개를 끄덕입니다. \"슬리퍼, 여긴 그저 여정의 중간 기착지였을 뿐이야. 결국 그게 전부였지.\" 그는 도킹 연결축 너머 창밖의 별들을 바라봅니다. \"가고자 하는 사람에겐 저 밖에 얼마든지 넓은 우주가 있지.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 페터 씬 내 'axis' 표기를 '접안축'(PetrHelp/0/0 기준)으로 통일했습니다."
+    }
+  ]
+}

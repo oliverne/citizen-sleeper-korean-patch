@@ -1,0 +1,274 @@
+{
+  "batch_id": "story-083",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:18:33Z",
+  "items": [
+    {
+      "uid": "story:root/2/PeakeandEsheMeet/0",
+      "en": "Eshe pauses, a little surprised by your question. She glances back down the tunnel, but in this deserted passage she can hardly keep up the pretence of silence.",
+      "ko_orig": "당신의 질문에 에쉬가 조금 놀랍니다. 한참 남은 터널의 끝을 바라봅니다. 이 휑한 통로에서 침묵을 계속 유지하기란 쉽지 않다는 걸 수긍하는 듯합니다.",
+      "proposed": "당신의 질문에 에쉬가 잠시 멈칫하며 조금 놀랍니다. 터널 뒤쪽을 힐끗 돌아보지만, 이렇게 휑한 통로에서는 굳이 침묵하는 척하기 어렵습니다.",
+      "alternatives": [
+        "당신의 질문에 에쉬가 잠시 멈칫하며 조금 놀랍니다. 터널 뒤쪽을 힐끗 돌아보지만, 이 휑한 통로에서는 더는 침묵을 지키는 척하기 어렵습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 'pauses', 'glances back down the tunnel', 'hardly keep up the pretence of silence'의 의미가 어긋나거나('한참 남은 터널의 끝', '수긍하는 듯합니다') 누락되어 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeandEsheMeet/2",
+      "en": "\"We grew up together,\" she answers quickly and turns back to the trolley, but she can tell you are expecting her to add more.",
+      "ko_orig": "\"우린 함께 자랐어.\" 그녀는 짧게 대답하고 다시 앞을 바라봅니다. 하지만 뭔가 더 말할 것 같은 느낌이 듭니다.",
+      "proposed": "\"우린 함께 자랐어.\" 그녀는 재빨리 대답하고 다시 수레 쪽으로 몸을 돌립니다. 하지만 당신이 더 자세한 이야기를 기대하고 있다는 걸 알아차린 듯합니다.",
+      "alternatives": [
+        "\"우린 함께 자랐어.\" 그녀는 재빨리 대답하고 다시 수레로 향합니다. 하지만 당신이 더 많은 이야기를 기대하고 있다는 걸 알아차린 듯합니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'turns back to the trolley'가 '다시 앞을 바라봅니다'로, 'she can tell you are expecting her to add more'가 '뭔가 더 말할 것 같은 느낌이 듭니다'로 주어와 의미가 뒤바뀐 오역을 바로잡았습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeandEsheMeet/6",
+      "en": "\"Our outpost, Hawthorn, is not an easy place to grow up. The administrators keep a tight hold of everything.\" She rolls her eyes. \"Even though they are trapped in the same decaying installation as everyone else.\"",
+      "ko_orig": "\"우리, 산사나무는, 아이들이 크기 쉬운 곳은 아니었어. 관리단이 모든 통제권을 꽉 쥐고 있었으니까.\" 그녀가 말을 정리하면서 눈을 위로 뜹니다. \"자기들부터 다른 사람들이랑 마찬가지로, 망해갈 것밖에 남지 않은 시설에 갇힌 신세였으면서.\"",
+      "proposed": "\"우리 전초기지, 산사나무는 아이들이 크기 쉬운 곳은 아니었어. 관리단이 모든 통제권을 꽉 쥐고 있었으니까.\" 그녀가 눈을 굴립니다. \"자기들부터 다른 사람들이랑 마찬가지로 망해갈 것밖에 남지 않은 시설에 갇힌 신세였으면서.\"",
+      "alternatives": [
+        "\"우리 전초기지 산사나무는 크기 쉬운 곳이 아니었어. 관리단이 모든 걸 꽉 쥐고 있었으니까.\" 그녀가 눈을 굴립니다. \"자기들도 다른 사람들이랑 똑같이 망해 가는 시설에 갇혀 있으면서.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "누락된 'outpost(전초기지)'를 보완하고, 'She rolls her eyes'를 '말을 정리하면서 눈을 위로 뜹니다'로 부자연스럽게 옮긴 부분을 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeandEsheMeet/12",
+      "en": "\"Peake isn't the most practical of people. They used to be... well. They needed someone to teach them to look after themself, stand up for themself. That was me.\" She smiles. \"After that I couldn't get rid of them.\"",
+      "ko_orig": "\"피크는 보통은, 그리 영악하게 굴지를 못해. 누군가가 스스로를 돌보는 방법을, 스스로 일어나는 방법을 알려줘야 했지. 그게 나였고.\" 그녀가 미소를 짓습니다. \"그러고 난 다음 우리는 떨어질 수 없게 되어버렸어.\"",
+      "proposed": "\"피크는 그리 현실적인 성격은 못 돼. 누군가가 스스로를 돌보는 방법을, 스스로 맞서는 방법을 알려줘야 했지. 그게 나였고.\" 그녀가 미소를 짓습니다. \"그러고 나서는 떼어낼 수가 없었어.\"",
+      "alternatives": [
+        "\"피크는 딱히 야무진 성격이 못 돼. 예전에는... 음. 스스로를 돌보고 맞설 수 있게 가르쳐 줄 사람이 필요했지. 그게 나였고.\" 그녀가 미소를 짓습니다. \"그 뒤로는 떼어낼 수가 없더라.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'practical'을 '영악하게'로 옮겨 의미가 어긋난 부분과 'stand up for themself(스스로 맞서다)', 'couldn't get rid of them'의 뉘앙스를 바로잡았습니다."
+    },
+    {
+      "uid": "story:root/2/EsheScrapScene/0/0",
+      "en": "You look over the pile of scrap components lying in the Briar. You look around, the bay is empty, Eshe and Peake either elsewhere on the station, or on the bridge a couple of levels up. ",
+      "ko_orig": "당신은 브라이어 안에 쌓아놓은 고철더미를 바라보다, 주변을 둘러봅니다. 아무도 없네요. 에쉬와 피크는 다른 곳에 가 있으려나요, 아니면 두 층 위의 선교에 있는 걸까요. ",
+      "proposed": "당신은 브라이어 안에 쌓인 고철더미를 바라보다가 주변을 둘러봅니다. 화물칸은 텅 비어 있습니다. 에쉬와 피크는 정거장의 다른 곳에 있거나 두 층 위 선교에 있을 것입니다. ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "consistency"
+      ],
+      "reason": "나레이션의 종결 어미가 기존 합쇼체('~합니다')에서 '~네요/~있으려나요/~걸까요'로 흔들려 문체를 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/EsheScrapScene/0/9",
+      "en": "The marks of care are everywhere, from the delicate patch jobs, polished to meld into the original finish, or the carefully bound wiring running through custom trunking. Eshe loves this ship. That much is clear. ",
+      "ko_orig": "정성껏 돌본 흔적이 구석구석마다 남아 있습니다. 해진 곳에 강판을 덧댄 거나, 이음부를 새로 용접한 흔적, 천장을 가로지르는 와이어들을 잘 묶어서 정리해놓은 걸 보면요. 에쉬가 브라이어를 애지중지한다는 건 확실하네요. ",
+      "proposed": "정성껏 돌본 흔적이 구석구석 남아 있습니다. 기존 마감에 자연스럽게 어우러지도록 다듬은 수선 자국과 전용 배선관을 따라 꼼꼼히 묶어 정리한 전선만 보아도 알 수 있습니다. 에쉬가 이 배를 아낀다는 사실은 분명합니다. ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "awkward"
+      ],
+      "reason": "'구석구석마다' 중복 표현과 '~보면요/~확실하네요' 어투 이탈을 나레이션 톤에 맞게 다듬고 원문 의미를 보완했습니다."
+    },
+    {
+      "uid": "story:root/2/EsheScrapScene/0/12",
+      "en": "Something catches your eye in one of the dark corners, a matte black stack of crates you hadn't spotted before. They are sleek and compact, tucked away behind some of the bigger, more worn containers. ",
+      "ko_orig": "어두운 구석에 있는 무언가가 눈길을 끕니다. 전에 보지 못했던 무광 검정색 상자들이 차곡차곡 쌓여 있습니다. 세련되고 작은 상자들은 더 크고 낡은 컨테이너 뒤편에 숨겨져 있습니다. ",
+      "proposed": "어두운 구석에 있는 무언가가 눈길을 끕니다. 전에 보지 못했던 무광 검은색 상자들이 차곡차곡 쌓여 있습니다. 세련되고 작은 상자들은 더 크고 낡은 컨테이너 뒤편에 숨겨져 있습니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "비표준 표기 '검정색'을 표준어 '검은색'으로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/EsheScrapScene/0/23",
+      "en": "Keep working.",
+      "ko_orig": "일을 계속 합니다.",
+      "proposed": "일을 계속합니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류('계속 합니다' -> '계속합니다')를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/CratesofDanger/3",
+      "en": "Then you see it, a yellow symbol, embossed onto the far side of the crate, a universal sigil used by spacers, corporations and manufacturers alike. It's one you have seen throughout your time as a sleeper, its meaning all too familiar: \"Explosive contents.\" ",
+      "ko_orig": "그때 상자 반대쪽 면에 양각으로 새겨진 노란 표식이 눈에 들어옵니다. 우주 항해자부터 기업과 제조업체까지 누구나 사용하는 공통 경고 표시입니다. 슬리퍼로 살아오는 동안 수도 없이 보아 온, 너무나 익숙한 뜻의 표시입니다. \"폭발성 물질\". ",
+      "proposed": "그때 상자 반대쪽 면에 양각으로 새겨진 노란 표식이 눈에 들어옵니다. 스페이서부터 기업과 제조업체까지 누구나 사용하는 공통 경고 표시입니다. 슬리퍼로 살아오는 동안 수도 없이 보아 온, 너무나 익숙한 뜻의 표시입니다. \"폭발성 물질\". ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집 기준에 따라 'spacers'의 번역 '우주 항해자'를 '스페이서'로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/NopeNoWorries/0",
+      "en": "You put the containers out of your mind, and focus on the sorting process. This is Eshe's ship, and she wouldn't appreciate you rooting around in it. ",
+      "ko_orig": "당신은 상자를 기억 속에 새겨두지만 그냥 하던 일에나 마저 집중합니다. 어쨌든 이건 에쉬의 우주선인데, 에쉬가 당신이 뭘 헤집는 걸 좋아할 리가 없으니까요. ",
+      "proposed": "당신은 상자 일은 머릿속에서 지우고 분류 작업에 집중합니다. 이곳은 에쉬의 우주선이고, 남이 배 안을 뒤지는 걸 반길 리가 없습니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "'put the containers out of your mind(상자 일을 머릿속에서 지우다)'가 '기억 속에 새겨두지만'으로 정반대 의미로 오역되어 교정하고, 어투('~없으니까요')를 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/EsheReturns/0/0",
+      "en": "You hear a hiss and Eshe comes up through the bay's lock. She barely registers your presence, nodding at you as she passes. \"Sleeper.\" She busies herself with some task at the back of the bay.",
+      "ko_orig": "로크가 열리면서 공기가 빠지고 쉬이이 하는 소리가 들립니다. 그 문으로 들어온 에쉬는 당신한텐 거의 신경도 쓰지 않고 그냥 고개를 끄덕이면서 지나갑니다 \"슬리퍼.\" 그녀는 뒤쪽으로 가더니 자기 혼자 무슨 일을 하느라 분주해집니다.",
+      "proposed": "로크가 열리면서 공기가 빠지고 쉬이이 하는 소리가 들립니다. 그 문으로 들어온 에쉬는 당신한텐 거의 신경도 쓰지 않고 그냥 고개를 끄덕이면서 지나갑니다. \"슬리퍼.\" 그녀는 뒤쪽으로 가더니 자기 혼자 무슨 일을 하느라 분주해집니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'지나갑니다' 뒤에 누락된 마침표를 추가했습니다."
+    },
+    {
+      "uid": "story:root/2/EsheReturns/0/14/c-1/0",
+      "en": "With Eshe in the bay as well, the atmosphere shifts, and you suddenly feel watched. You quickly finish up the sorting and slip out, waving goodbye to her back as you do.",
+      "ko_orig": "에쉬는 그냥 하던 일을 계속 할 뿐인데, 어쩐지 분위기는 무거워진 듯한 느낌이 들고 에쉬가 당신을 지켜보는 기분이 듭니다. 당신은 재빨리 정리를 마친 다음 여전히 등을 돌리고 있는 에쉬에게 인사만 남기고 서둘러 그곳을 빠져나옵니다.",
+      "proposed": "에쉬는 그냥 하던 일을 계속할 뿐인데, 어쩐지 분위기는 무거워진 듯한 느낌이 들고 에쉬가 당신을 지켜보는 기분이 듭니다. 당신은 재빨리 정리를 마친 다음 여전히 등을 돌리고 있는 에쉬에게 인사만 남기고 서둘러 그곳을 빠져나옵니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류('계속 할' -> '계속할')를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeScene1/0/14",
+      "en": "\"This place is huge.\"",
+      "ko_orig": "\"여긴 넓으니까.\"",
+      "proposed": "\"여기 정말 넓네.\"",
+      "alternatives": [
+        "\"여기 정말 넓구나.\"",
+        "\"엄청 넓네.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "원문 'This place is huge.'는 감탄/진술인데 기존 번역 '\"여긴 넓으니까.\"'는 이유 표현처럼 어색하게 옮겨져 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeScene1/0/18/c-0/0",
+      "en": "\"Good to hear. Come, take a look at this.\" ",
+      "ko_orig": "\"좋아. 이 쪽으로 와봐.\" ",
+      "proposed": "\"좋아. 이쪽으로 와 봐.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류('이 쪽으로 와봐' -> '이쪽으로 와 봐')를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeScene1/0/18/c-1/0",
+      "en": "\"It certainly is. Havenage have been busy. Come, take a look at this.\" ",
+      "ko_orig": "\"확실히. 해븐에이지는 자기들끼리 바빠보이고. 이 쪽으로 와봐.\" ",
+      "proposed": "\"확실히. 해븐에이지는 자기들끼리 바빠 보이고. 이쪽으로 와 봐.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류('바빠보이고', '이 쪽으로 와봐')를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeShowsYou/0/0",
+      "en": "They beckon you over to a nearby window which looks across the ruined ring to the blinking red lights of the Havenage cordon.",
+      "ko_orig": "피크가 손짓하는 쪽으로 가까이 가보니, 창 너머 눈의 망가진 테두리 위로 붉은 섬광등을 반짝이며 자리잡은 해븐에이지의 경계선이 보입니다.",
+      "proposed": "피크가 손짓하는 쪽으로 가까이 가보니, 창 너머 엘린의 눈의 망가진 테두리 위로 붉은 섬광등을 반짝이며 자리 잡은 해븐에이지의 경계선이 보입니다.",
+      "alternatives": [
+        "피크가 손짓하는 쪽으로 가까이 가보니, 창 너머 엘린의 눈의 망가진 테두리 위로 붉은 섬광등을 반짝이며 자리 잡은 해븐에이지의 봉쇄선이 보입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "typo"
+      ],
+      "reason": "단독 표기된 '눈'을 확정 용어집에 맞춰 '엘린의 눈'으로 명확히 하고 '자리잡은' 띄어쓰기를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeShowsYou/0/4",
+      "en": "\"What do you think?\" Peak interrupts your thoughts. \"How would you get through?\"",
+      "ko_orig": "\"어때보여?\" 피크가 당신의 상념을 깹니다. \"뚫을 수 있을 것 같아?\"",
+      "proposed": "\"어때 보여?\" 피크가 당신의 상념을 깹니다. \"어떻게 뚫을 것 같아?\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류('어때보여' -> '어때 보여')를 교정하고, 뒤따르는 선택지(방법 제안)와 맞지 않는 '뚫을 수 있을 것 같아?'를 원문 'How would you get through?'에 맞게 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/DistractPlan/0",
+      "en": "\"It's not a bad idea, but what kind of distraction is big enough to get everyone to look away from a ship as big as the Briar?\" Peake squints at the red lights. \"Surely they'd spot and seize the ship.\"",
+      "ko_orig": "\"꽤 괜찮은 생각 같아. 하지만 브라이어처럼 큰 우주선을 아무도 못 보고 지나칠 만큼 거대한 틈이라면 어떤 종류를 말하는 건데?\" 피크가 붉은 빛을 흘금 바라봅니다. \"아마 금방 들키고 붙잡히고 말 거야.\"",
+      "proposed": "\"꽤 괜찮은 생각 같아. 하지만 브라이어처럼 큰 우주선을 아무도 못 보고 지나칠 만큼 시선을 끌려면 어떤 방법이겠어?\" 피크가 눈을 가늘게 뜨고 붉은 빛을 바라봅니다. \"아마 금방 들키고 붙잡히고 말 거야.\"",
+      "alternatives": [
+        "\"꽤 괜찮은 생각 같아. 하지만 브라이어처럼 큰 우주선에서 모두의 시선을 돌릴 만한 거대한 소동이라면 대체 어떤 걸 말하는 건데?\" 피크가 눈을 가늘게 뜨고 붉은 빛을 바라봅니다. \"아마 금방 들키고 붙잡히고 말 거야.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'distraction'을 '거대한 틈'으로, 'squints'를 '흘금 바라봅니다'로 옮긴 부자연스러운 표현을 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/DifficultPlans/0/20/c-0/2",
+      "en": "\"I'm not saying we shouldn't have.\" Peake stares out the window at the distant blinking lights of the arrived ships. \"It's just...\"",
+      "ko_orig": "\"우리가 그러면 안 됐다고 말하려는 건 아냐.\" 창밖의 불빛은 하염없이 반짝입니다. \"그냥...\"",
+      "proposed": "\"우리가 그러면 안 됐다고 말하려는 건 아냐.\" 피크가 창밖으로 멀리 도착한 배들의 반짝이는 불빛을 응시합니다. \"그냥...\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "피크의 시선과 도착한 배들('the arrived ships')에 대한 묘사가 과도하게 축약되어 원문 내용을 복원했습니다."
+    },
+    {
+      "uid": "story:root/2/DifficultPlans/0/20/c-0/4",
+      "en": "Peake brushes back their hair. \"Forget it. Let's focus on the plan.\" They flash you an easy smile. \"It doesn't matter why: we are the ones who are going to help them.\"",
+      "ko_orig": "피크가 머리를 넘깁니다. \"이 이야기는 잊어버려. 계획에 집중해야지.\" 피크가 부드러운 미소를 보입니다. \"이유는 중요하지 않아. 다만 우리가 도울 수 있다는 사실만 남을 뿐이야.\"",
+      "proposed": "피크가 머리를 넘깁니다. \"이 이야기는 잊어버려. 계획에 집중해야지.\" 피크가 부드러운 미소를 보입니다. \"이유는 중요하지 않아. 그들을 도울 사람은 바로 우리라는 것뿐이야.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "'we are the ones who are going to help them'의 원문 뉘앙스를 살려 자연스럽게 수정했습니다."
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "batch_id": "story-035",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:15:59Z",
+  "items": [
+    {
+      "uid": "story:root/2/ExplainFengExplain/0/0",
+      "en": "Feng slows, and slips into a dark service tunnel where, somewhere in the black, a water pipe drips. \"It's him, Sleeper, the same Hardin Hurst.\"",
+      "ko_orig": "펭이 발걸음을 늦추고, 어두운 운송용 터널로 들어섭니다. 파이프에서 물이 똑똑 떨어지는 소리가 납니다. \"바로 그 놈이야, 슬리퍼. 그 하딘 허스트가 맞아.\"",
+      "proposed": "펭이 발걸음을 늦추고, 어두운 정비 터널로 들어섭니다. 어둠 속 어딘가에서 파이프 물이 똑똑 떨어집니다. \"바로 그놈이야, 슬리퍼. 그 하딘 허스트가 맞아.\"",
+      "alternatives": [
+        "펭이 발걸음을 늦추고, 어두운 설비 터널로 들어섭니다. 어둠 속 어딘가에서 파이프 물이 똑똑 떨어집니다. \"바로 그놈이야, 슬리퍼. 그 하딘 허스트가 맞아.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'service tunnel'을 '운송용 터널'보다 정확한 '정비 터널'로 교정하고, '그 놈'을 표준 표기 '그놈'으로 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/ExplainFengExplain/0/2",
+      "en": "\"Our worm ripped out decades of records that mention him by name, an entire trail of documentation from the first days of the Solheim collapse until now. He rode out the whole thing, slipped into Havenage when it first broke off from the union.\"",
+      "ko_orig": "\"우리 리퍼웜이 그 놈의 이름이 언급된 수십 년의 기록을 추출해줬어. 솔하임이 붕괴된 때부터 지금까지의 모든 문서의 흔적들을 말이야. 그 놈은 해븐에이지가 연합으로부터 갈라져 나오던 첫 순간부터 이미 해븐에이지에 있었어.\"",
+      "proposed": "\"우리 리퍼웜이 그놈의 이름이 언급된 수십 년의 기록을 추출해줬어. 솔하임이 붕괴하던 때부터 지금까지의 모든 문서 흔적 말이야. 그놈은 그 모든 일을 버텨내고, 해븐에이지가 연합에서 갈라져 나오던 초기에 슬쩍 스며들었어.\"",
+      "alternatives": [
+        "\"우리 리퍼웜이 그놈의 이름이 언급된 수십 년 치 기록을 추출해줬어. 솔하임이 붕괴하던 첫날부터 지금까지 이어지는 모든 문서의 흔적 말이야. 그놈은 그 모든 혼란을 버텨내고 해븐에이지가 연합에서 갈라져 나오던 초기에 슬쩍 스며들었어.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward",
+        "typo"
+      ],
+      "reason": "'그 놈' 띄어쓰기 오류('그놈')와 조사 중복('모든 문서의 흔적들을')을 교정하고, 누락된 'rode out the whole thing, slipped into Havenage'의 뉘앙스를 반영했습니다."
+    },
+    {
+      "uid": "story:root/2/ExplainFengExplain/0/14",
+      "en": "Feng pauses in the dark. \"They sealed it up though, and by the time they did Solheim was gone, abandoning every one of us to the black. Apart...\" Feng finally turns back to you now, his eyes burning, \"from shits like Hardin. Shits who held their place, rode it out, and slipped into the new structure like nothing had changed. Standing shoulder to shoulder with those they had exploited at every step.\"",
+      "ko_orig": "어두운 가운데 펭이 잠시 숨을 들이쉽니다. \"어쨌든, 사람들은 마침내 파공을 메우는 데 성공했었어. 하지만 솔하임은 그들을 구해주지 않았어. 그저 암흑 속에 내버려뒀고… 우리 아버지는 결국 돌아오지 못했어.\" 펭이 당신을 향해 돌아섭니다. 불타는 듯한 그의 눈이 당신을 바라봅니다. \"그 상황을 초래하고 방관했던 하딘 같은 개새끼가, 마치 아무것도 변하지 않았다는 듯, 우리 어깨를 밟고 또 밟으면서 위로 계속 올라가고 있어.\"",
+      "proposed": "어둠 속에서 펭이 잠시 말을 멈춥니다. \"어쨌든 사람들은 결국 틈을 메워냈어. 하지만 그때쯤 솔하임은 우리 모두를 어둠 속에 내버려두고 이미 떠나 버렸지. 단...\" 펭이 불타는 듯한 눈으로 마침내 당신을 돌아봅니다. \"하딘 같은 개새끼들만 빼고. 자리를 지키고 버티다가 아무 일도 없었다는 듯 새 체제에 스며들어서, 자기들이 매 순간 착취하던 사람들과 어깨를 나란히 하고 서 있는 놈들 말이야.\"",
+      "alternatives": [
+        "어둠 속에서 펭이 잠시 말을 멈춥니다. \"어쨌든 그들은 결국 틈을 메워냈어. 하지만 다 막았을 때쯤엔 솔하임은 이미 우리 모두를 어둠 속에 내버려두고 떠난 뒤였지. 단...\" 펭이 이글거리는 눈으로 마침내 당신을 돌아봅니다. \"하딘 같은 개새끼들만 빼고 말이야. 자리를 지키고 버티다가 아무 일도 없었다는 듯 새 체제에 스며들어, 자기들이 매 순간 착취하던 사람들과 어깨를 나란히 하고 서 있는 놈들.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "원문에 없는 아버지 언급을 제거하고, 'Standing shoulder to shoulder with those they had exploited'(착취했던 사람들과 어깨를 나란히 함)를 '우리 어깨를 밟고 올라간다'고 정반대로 오역한 부분을 바로잡았습니다. 비표준 말줄임표('…')도 ASCII('...')로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/ExplainFengExplain/0/20",
+      "en": "\"How is he still alive?\"",
+      "ko_orig": "\"그가 어떻게 살아남았던 걸까?\"",
+      "proposed": "\"그가 어떻게 아직 살아 있는 걸까?\"",
+      "alternatives": [
+        "\"어떻게 아직 살아 있는 거지?\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'How is he still alive?'의 현재 시제를 반영해 자연스럽게 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/GiveUpOnFeng/0/0",
+      "en": "You stand across from each other in the corridor. \"What is it then, Sleeper? You coming or not?\"",
+      "ko_orig": "당신들은 복도 가운데 마주본 채 우뚝 멈춰섭니다. \"그래서 뭐, 슬리퍼? 올 거야, 말 거야?\"",
+      "proposed": "당신과 펭은 복도 가운데 마주 본 채 멈춰 섭니다. \"그래서 뭐, 슬리퍼? 올 거야, 말 거야?\"",
+      "alternatives": [
+        "당신과 펭은 복도 가운데서 마주 보고 섭니다. \"그래서 뭐, 슬리퍼? 올 거야, 말 거야?\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "'당신들은'이라는 번역투를 자연스럽게 바꾸고 '마주본', '멈춰섭니다' 띄어쓰기를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/LeftFeng/2",
+      "en": "You stay a little, leaning against one of the yard’s entrances. Not yet ready to leave. You watch the flow of people in and out of the yards, all Havenage members, all station residents. You wonder if they'd ever accept you, a piece of corporate property, an object of suspicion, into their utopia.",
+      "ko_orig": "당신은 야드로 통하는 입구 중 하나에 기댄 채로 잠시 기다려봅니다. 떠날 준비가 되지 않은 기분이어서요. 야드로 들어가고 나오는 해븐에이지의 직원들, 그 정거장 주민들의 흐름을 당신은 가만히 바라봅니다. 그들이 당신을, 기업의 소유인, 수상쩍은 물체인 당신을 자신들의 유토피아에 기꺼이 받아들이는 날이 올까요.",
+      "proposed": "당신은 조선소 입구 중 하나에 기댄 채 잠시 기다려 봅니다. 아직 떠날 준비가 되지 않았으니까요. 조선소를 드나드는 해븐에이지 구성원들, 정거장 주민들의 흐름을 가만히 바라봅니다. 그들이 기업의 소유물이자 수상쩍은 물체인 당신을 자신들의 유토피아에 받아들이는 날이 올까요.",
+      "alternatives": [
+        "당신은 조선소 입구 중 하나에 기댄 채 잠시 머무릅니다. 아직 떠날 준비가 되지 않았습니다. 조선소를 오가는 사람들, 해븐에이지 구성원이자 정거장 주민들의 흐름을 가만히 바라봅니다. 그들이 기업의 소유물이자 의심의 대상인 당신을 자신들의 유토피아에 받아들이는 날이 올까요."
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "terminology",
+        "awkward"
+      ],
+      "reason": "동일 씬에서 'Shipyard/yard'를 '조선소'로 통일해 번역하고 있어 '야드'를 '조선소'로 통일했습니다. '기업의 소유인'도 '기업의 소유물이자'로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/LeftFeng/4",
+      "en": "As you wonder you hear a commotion. At the entrance to the Yard security are jostling someone back into the corridor, a small crowd gathering around the scene. You don't have to see him to know that the figure who will eventually appear out of the ruckus will be Feng. When he does appear he is bruised but grinning, and makes a beeline for your spot.",
+      "ko_orig": "그런 생각을 하던 중 소란이 들려옵니다. 처리장 입구에서 보안요원들이 누군가를 복도로 밀어내고 있고, 주변에 구경꾼들이 모여듭니다. 그 소란 끝에 나타날 사람이 펭이라는 걸 굳이 확인할 필요도 없습니다. 이윽고 멍투성이가 된 펭이 씩 웃으며 나타나 곧장 당신에게 다가옵니다.",
+      "proposed": "그런 생각을 하던 중 소란이 들려옵니다. 조선소 입구에서 보안요원들이 누군가를 복도로 밀어내고 있고, 주변에 작은 무리가 모여듭니다. 그 소란 끝에 나타날 사람이 펭이라는 걸 굳이 보지 않아도 알 수 있습니다. 이윽고 멍투성이가 된 펭이 씩 웃으며 나타나 곧장 당신에게 다가옵니다.",
+      "alternatives": [
+        "그런 생각을 하던 중 소란이 들려옵니다. 조선소 입구에서 보안요원들이 누군가를 복도로 밀어내고 있고, 주변에 구경꾼들이 모여듭니다. 그 소란 끝에 나타날 사람이 펭이라는 걸 굳이 확인할 필요도 없습니다. 이윽고 멍투성이가 된 펭이 씩 웃으며 나타나 곧장 당신에게 다가옵니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "mistranslation"
+      ],
+      "reason": "'the Yard'(Shipyard)를 '처리장'으로 잘못 번역해 일관성이 깨진 부분을 '조선소'로 바로잡았습니다."
+    },
+    {
+      "uid": "story:root/2/GoTimeWithFeng/0/0",
+      "en": "Feng grins. \"Let's go show this shithead some consequences.\" He strides to the Shipyard entrance and pushes through the doors. A web of corridors lead through the complex, snatches of the construction bays always appearing through windows. Ships are suspended like whale corpses, skeletal, imposing.",
+      "ko_orig": "펭이 활짝 웃습니다. \"빌어먹을 놈이랑 결판을 지으러 가자고.\" 그가 조선소 입구를 향해 성큼성큼 걸어가서 문을 활짝 열고 들어갑니다. 거미줄처럼 엮인 복도들이 복합의 사방으로 뻗어나갑니다. 어디에서나 창밖을 내다보면 건조 구역이 눈에 들어옵니다. 그곳에 있는 우주선은 뼈대만 남아 박제된 고래의 시체처럼 매달려 있습니다.",
+      "proposed": "펭이 활짝 웃습니다. \"빌어먹을 놈이랑 결판을 지으러 가자고.\" 그가 조선소 입구를 향해 성큼성큼 걸어가서 문을 활짝 열고 들어갑니다. 거미줄처럼 엮인 복도들이 시설의 사방으로 뻗어 나갑니다. 어디에서나 창밖을 내다보면 건조 구역이 눈에 들어옵니다. 그곳에 있는 우주선은 뼈대만 남아 박제된 고래의 시체처럼 매달려 있습니다.",
+      "alternatives": [
+        "펭이 활짝 웃습니다. \"빌어먹을 놈이랑 결판을 지으러 가자고.\" 그가 조선소 입구를 향해 성큼성큼 걸어가 문을 활짝 열고 들어갑니다. 거미줄처럼 엮인 복도들이 복합 시설 사방으로 뻗어 나갑니다. 어디에서나 창밖을 내다보면 건조 구역이 눈에 들어옵니다. 그곳에 있는 우주선은 뼈대만 남아 박제된 고래의 시체처럼 매달려 있습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'복합의 사방으로'는 'complex' 번역에서 명사가 누락된 오탈자이므로 '시설의 사방으로'로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/GoTimeWithFeng/0/6/1/b/1",
+      "en": "Feng seems to know exactly where he is going, and before long you cross into a huge dry dock locked to one side of the Sidereal Horizon.",
+      "ko_orig": "길을 훤히 알고 있는 모양인 펭의 뒤를 계속 따라가자, 오래지 않아 당신은 사이디어리얼 호라이즌의 측면이 보이는 거대한 건선거로 들어섭니다.",
+      "proposed": "길을 훤히 알고 있는 모양인 펭의 뒤를 계속 따라가자, 오래지 않아 당신은 사이디어리얼 호라이즌의 한 측면에 맞물린 거대한 건선거로 들어섭니다.",
+      "alternatives": [
+        "길을 훤히 알고 있는 모양인 펭의 뒤를 계속 따라가자, 오래지 않아 당신은 사이디어리얼 호라이즌의 한 측면에 고정된 거대한 건선거로 들어섭니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'locked to one side of the Sidereal Horizon'은 측면이 보이는 것이 아니라 측면에 고정·맞물려 있다는 뜻이므로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/FengHasData/0/5",
+      "en": "\"I have nothing to hide, unlike a man who does not announce his name, who enters my Shipyard with corporate... property in tow, and tries to turn my own men against me.\" ",
+      "ko_orig": "\"난 숨길 게 아무것도 없네. 자기 이름도 밝히지 않고, 기업의… 재산인 슬리퍼를 졸개처럼 데리고 조선소로 쳐들어와서, 내 직원을 자기 편으로 회유하려 드는 누구랑은 다르게 말이야.\" ",
+      "proposed": "\"난 숨길 게 아무것도 없네. 자기 이름도 밝히지 않고, 기업의... 재산인 슬리퍼를 졸개처럼 데리고 조선소로 쳐들어와서, 내 직원을 자기 편으로 회유하려 드는 누구랑은 다르게 말이지.\" ",
+      "alternatives": [
+        "\"난 숨길 게 아무것도 없네. 자기 이름도 밝히지 않고, 기업의... 재산인 슬리퍼를 졸개처럼 데리고 조선소로 쳐들어와서, 내 부하들을 내게 등 돌리게 만들려는 누구랑은 다르게 말이지.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "typo"
+      ],
+      "reason": "하딘의 하게체 어투('없네', '있나?', '아닌가?')에 맞춰 끝맺음 '말이야.'를 '말이지.'로 통일하고, 비표준 말줄임표('…')를 ASCII('...')로 교정했습니다. 후행 공백은 그대로 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/FengHasData/0/14",
+      "en": "Feng spits. \"Hardin, you shithead. You can't wriggle out of this one.\" A security officer draws their weapon and levels it. Feng turns and stares him down.",
+      "ko_orig": "펭이 소리칩니다. \"하딘, 이 빌어먹을 놈. 영영 꼼지락거리면서 빠져나갈 순 없을 거다.\" 보안요원들이 무기를 뽑아 당신들에게 겨눕니다. 펭이 뒤돌아 서서 보안요원들을 내려다봅니다.",
+      "proposed": "펭이 내뱉듯 말합니다. \"하딘, 이 빌어먹을 놈. 이번에는 빠져나갈 수 없을 거다.\" 보안요원 한 명이 무기를 뽑아 겨눕니다. 펭이 몸을 돌려 그를 노려봅니다.",
+      "alternatives": [
+        "펭이 침을 뱉듯 내뱉습니다. \"하딘, 이 빌어먹을 놈. 이번 일은 빠져나갈 수 없을 거다.\" 보안요원 한 명이 무기를 뽑아 겨눕니다. 펭이 몸을 돌려 그를 똑바로 노려봅니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'꼼지락거리면서 빠져나갈'의 어색한 표현을 다듬고, 원문의 단수 표현('A security officer', 'him')에 맞춰 수 일치를 교정했습니다."
+    }
+  ]
+}

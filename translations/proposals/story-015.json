@@ -1,0 +1,235 @@
+{
+  "batch_id": "story-015",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:15:05Z",
+  "items": [
+    {
+      "uid": "story:root/2/TurnAround/0/0",
+      "en": "He is wearing a wide smirk and a slick jacket, and you immediately know he is terrible news. \"You got all the way out here, and then stayed put?\" He laughs a cruel laugh. \"That a sleeper thing? You're my first.\"",
+      "ko_orig": "기름기가 흐르는 재킷을 걸친 남자가 비웃듯 입꼬리를 올립니다. 당신은 이자가 골칫거리라는 걸 단번에 알아챕니다. \"여기까지 도망쳐 와 놓고 한곳에 가만히 있었다고?\" 그가 잔인하게 웃습니다. \"슬리퍼들은 원래 이래? 난 처음 잡아 보거든.\"",
+      "proposed": "번들거리는 재킷을 걸친 남자가 비웃듯 입꼬리를 올립니다. 당신은 이자가 골칫거리라는 걸 단번에 알아챕니다. \"여기까지 도망쳐 와 놓고 한곳에 가만히 있었다고?\" 그가 잔인하게 웃습니다. \"슬리퍼들은 원래 이래? 난 처음 잡아 보거든.\"",
+      "alternatives": [
+        "매끈한 재킷을 걸친 남자가 입꼬리를 크게 올리며 비웃습니다. 당신은 이자가 골칫거리라는 걸 단번에 알아챕니다. \"여기까지 도망쳐 와 놓고 한곳에 가만히 있었다고?\" 그가 잔인하게 웃습니다. \"슬리퍼들은 원래 이래? 난 처음 잡아 보거든.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "원문 'a slick jacket'은 매끈하거나 세련된 재킷을 뜻하므로 '기름기가 흐르는 재킷'은 오염되거나 느끼한 느낌을 주어 어색합니다."
+    },
+    {
+      "uid": "story:root/2/TurnAround/0/6",
+      "en": "He splits the ring into two perfect circles. \"It's hard to hit civilization when there's so much space to pass through.\"",
+      "ko_orig": "에단이 고리 하나를 완벽한 원 두 개로 분리합니다. \"그 넓은 우주를 지나 문명권에 닿기가 얼마나 힘든데.\"",
+      "proposed": "그가 고리 하나를 완벽한 원 두 개로 분리합니다. \"그 넓은 우주를 지나 문명권에 닿기가 얼마나 힘든데.\"",
+      "alternatives": [
+        "남자가 고리 하나를 완벽한 원 두 개로 분리합니다. \"그 넓은 우주를 지나 문명권에 닿기가 얼마나 힘든데.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "이 씬(TurnAround)에서는 아직 에단의 이름이 밝혀지기 전이며 원문도 'He'로 지칭하고, 앞뒤 문장도 '남자'/'그'를 사용하므로 '에단이'를 '그가'로 통일하는 것이 자연스럽습니다."
+    },
+    {
+      "uid": "story:root/2/TurnAround/0/10",
+      "en": "\"Who are you?\"",
+      "ko_orig": "\"넌… 누구지?\"",
+      "proposed": "\"넌... 누구지?\"",
+      "alternatives": [
+        "\"누구지?\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "style"
+      ],
+      "reason": "배치 내 다른 대사들(\"에단...\", \"더 좋은 생각이 있어...\" 등)과 일관되게 ASCII 마침표 세 개(...)로 통일하고 비표준 유니코드 말줄임표(…) 사용을 피합니다."
+    },
+    {
+      "uid": "story:root/2/TurnAround/0/20/c-0/0",
+      "en": "\"Just a freelancer on a contract.\" He reaches over to slide the rings around your wrists. \"Go easy.\" ",
+      "ko_orig": "\"계약으로 일하는, 그냥 프리랜서 나부랭이.\" 그가 당신의 손목에 수갑을 끼워넣습니다. \"힘 빼라고.\" ",
+      "proposed": "\"계약으로 일하는, 그냥 프리랜서 나부랭이.\" 그가 당신의 손목에 수갑을 끼워 넣습니다. \"힘 빼라고.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'끼워넣습니다'는 '끼워 넣습니다'로 띄어 쓰는 것이 맞춤법에 맞습니다."
+    },
+    {
+      "uid": "story:root/2/TurnAround/0/20/c-1/0",
+      "en": "He reaches over to slide the rings around your wrists. \"Go easy.\" ",
+      "ko_orig": "그가 당신의 손목에 수갑을 끼워넣습니다. \"힘 빼라고.\" ",
+      "proposed": "그가 당신의 손목에 수갑을 끼워 넣습니다. \"힘 빼라고.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'끼워넣습니다'는 '끼워 넣습니다'로 띄어 쓰는 것이 맞춤법에 맞습니다."
+    },
+    {
+      "uid": "story:root/2/BreakpointEthan/0/12/c-0/0",
+      "en": "You see a chance the moment his eyes leave you to watch the rings. You spin, knocking him away and sprinting down the corridor. ",
+      "ko_orig": "에단이 시선을 돌려 고리 구조물을 바라보는 순간 기회를 포착합니다. 당신은 몸을 홱 돌려 그를 밀쳐 내고 복도를 전력 질주합니다. ",
+      "proposed": "에단이 시선을 돌려 고리를 바라보는 순간 기회를 포착합니다. 당신은 몸을 홱 돌려 그를 밀쳐 내고 복도를 따라 전력 질주합니다. ",
+      "alternatives": [
+        "에단이 시선을 돌려 수갑 고리를 바라보는 순간 기회를 포착합니다. 당신은 몸을 홱 돌려 그를 밀쳐 내고 복도로 전력 질주합니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "원문 'the rings'는 손에 든 수갑 고리를 가리키므로 '고리 구조물'은 거대한 시설물처럼 들려 어색합니다. '복도를 전력 질주합니다'도 '복도를 따라'로 다듬으면 자연스럽습니다."
+    },
+    {
+      "uid": "story:root/2/BreakpointEthan/0/12/c-0/6",
+      "en": "Then the shot rings out, echoing off the metal so loud it hurts your ears. A bullet hole smokes in the wall beside your head.",
+      "ko_orig": "탕, 총 소리가 울리고 금속 벽면에 반사되어 당신의 청각을 뒤흔들어 놓습니다. 당신의 머리 옆에 난 총알 구멍에서 연기가 피어 오르고 있습니다.",
+      "proposed": "탕, 총소리가 울리고 금속 벽면에 반사되어 귀가 아플 만큼 크게 울려 퍼집니다. 당신의 머리 옆에 난 총알 구멍에서 연기가 피어오르고 있습니다.",
+      "alternatives": [
+        "탕, 총소리가 금속 벽면에 반사되어 귀가 아플 정도로 크게 울려 퍼집니다. 당신의 머리 옆에 난 총알 구멍에서 연기가 피어오르고 있습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'총 소리가'는 '총소리가', '피어 오르고'는 '피어오르고'로 붙여 써야 합니다. 또한 '당신의 청각을 뒤흔들어 놓습니다'는 과한 번역투이므로 'so loud it hurts your ears'를 자연스럽게 옮깁니다."
+    },
+    {
+      "uid": "story:root/2/ItsOverForYou/0/0",
+      "en": "Ethan nudges you to start walking. \"To the ship and home,\" he whistles, \"going easy.\" You stumble down the corridor, your hands behind you, your mind racing.",
+      "ko_orig": "에단이 쿡 찔러 당신을 걸어가게 합니다. \"우주선으로, 집으로 가자고.\" 그가 휘파람을 붑니다. \"여유롭게.\" 당신은 복도를 따라 비틀거립니다. 손은 등 뒤로 둘러져 있고, 마음은 미칠 듯이 널뜁니다.",
+      "proposed": "에단이 쿡 찔러 걸음을 재촉합니다. \"우주선으로, 집으로 가자고.\" 그가 휘파람을 붑니다. \"여유롭게.\" 당신은 복도를 따라 비틀거립니다. 손은 등 뒤로 둘러져 있고, 머릿속은 미칠 듯이 돌아갑니다.",
+      "alternatives": [
+        "에단이 쿡 찔러 걸음을 재촉합니다. \"우주선으로, 집으로 가자고.\" 그가 휘파람을 붑니다. \"여유롭게.\" 당신은 복도를 따라 비틀거리며 걷습니다. 손은 등 뒤로 묶여 있고, 머릿속이 쉴 새 없이 돌아갑니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'당신을 걸어가게 합니다', '마음은 미칠 듯이 널뜁니다'는 영어 직역투('nudges you to start walking', 'your mind racing')로 어색하므로 자연스러운 한국어 표현으로 윤문합니다."
+    },
+    {
+      "uid": "story:root/2/ItsOverForYou/0/20/c-0/0",
+      "en": "\"Your daddies at Essen-Arp. They want you home for dinner.\" ",
+      "ko_orig": "\"에센 아르프에 있는 네 아빠. 저녁 같이 먹게 빨리 집으로 오라더라.\" ",
+      "proposed": "\"에센 아르프에 있는 네 아빠들. 저녁 같이 먹게 빨리 집으로 오라더라.\" ",
+      "alternatives": [
+        "\"에센 아르프에 계신 네 높으신 분들. 저녁 같이 먹게 빨리 집으로 오라더라.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'Your daddies'는 기업 상층부를 비꼬는 복수형 표현이므로 '네 아빠들'로 복수 뉘앙스를 살리는 것이 정확합니다."
+    },
+    {
+      "uid": "story:root/2/Stage2Negotiation/0/2",
+      "en": "\"Was hoping you'd put up a bit more of a chase y'know? A running battle through the Bright Market maybe, or a holdout in the Lowend. There's a few establishments I would have enjoyed checking out while I asked around.\"",
+      "ko_orig": "\"좀 더 잘 도망쳐보지 그랬어? 브라이트 시장에서 추격전을 벌이거나, 아니면 로우엔드에서 숨바꼭질 한 판 하는 것도 재밌었겠네. 여기저기 돌아다니다보니까 즐길 만한 곳이 꽤 많았는데 말이야.\"",
+      "proposed": "\"좀 더 잘 도망쳐 보지 그랬어? 브라이트 시장에서 추격전을 벌이거나, 아니면 로우엔드에서 숨바꼭질 한 판 하는 것도 재밌었겠네. 여기저기 탐문하면서 들러 보고 싶은 곳이 꽤 있었는데 말이야.\"",
+      "alternatives": [
+        "\"좀 더 잘 도망쳐 보지 그랬어? 브라이트 시장에서 추격전을 벌이거나, 아니면 로우엔드에서 버텨 보는 것도 재밌었겠네. 탐문하는 동안 들러 보고 싶은 곳이 꽤 있었는데 말이야.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "'도망쳐보지'와 '돌아다니다보니까' 띄어쓰기를 교정하고, 원문 'I would have enjoyed checking out while I asked around'의 탐문 및 가정 뉘앙스를 정확히 반영합니다."
+    },
+    {
+      "uid": "story:root/2/Stage2Negotiation/0/4",
+      "en": "You walk on in silence for a little longer, desperately trying to think of a way to escape. That Essen-Arp tracker will be the death of you.",
+      "ko_orig": "당신은 아무 말도 하지 않고 따라 걷습니다. 도망칠 방법을 간절히 생각하면서요. 에센 아르프의 추적기가 여전히 당신의 죽음을 암시함에도요.",
+      "proposed": "당신은 도망칠 방법을 간절히 생각하며 침묵 속에 조금 더 따라 걷습니다. 에센 아르프의 그 추적기가 결국 당신을 죽음으로 몰고 갈 겁니다.",
+      "alternatives": [
+        "당신은 도망칠 방법을 간절히 떠올리며 침묵 속에 조금 더 따라 걷습니다. 저 에센 아르프의 추적기가 결국 당신을 죽음으로 몰고 갈 겁니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward",
+        "style"
+      ],
+      "reason": "'will be the death of you'를 '당신의 죽음을 암시함에도요'로 오역했으며, '-습니다'체 나레이션에서 '-면서요', '-에도요' 해요체 어미가 섞여 문체가 무너졌습니다."
+    },
+    {
+      "uid": "story:root/2/SomehowMadeIt/6",
+      "en": "Ethan turns and strides off down the corridor, slipping his handgun away. The mix of relief and terror you feel is overwhelming.",
+      "ko_orig": "에단이 권총을 집어넣고 뒤돌아 성큼성큼 걸어가버립니다. 안도와 공포의 감정이 뒤섞여 당신을 덮칩니다.",
+      "proposed": "에단이 권총을 집어넣고 뒤돌아 성큼성큼 걸어가 버립니다. 안도와 공포의 감정이 뒤섞여 당신을 덮칩니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'걸어가버립니다'는 '걸어가 버립니다'로 띄어 쓰는 것이 맞춤법에 맞습니다."
+    },
+    {
+      "uid": "story:root/2/SomehowMadeIt/8",
+      "en": "What are you going to do?",
+      "ko_orig": "이제 어떡하죠?",
+      "proposed": "이제 어떻게 하시겠습니까?",
+      "alternatives": [
+        "이제 어떡하실 겁니까?",
+        "이제 무엇을 하시겠습니까?"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "consistency"
+      ],
+      "reason": "전체 나레이션이 하십시오체(-습니다/-ㅂ니다)로 유지되고 있으므로, 해요체인 '이제 어떡하죠?'를 하십시오체로 통일하는 것이 일관됩니다."
+    },
+    {
+      "uid": "story:root/2/EthanAnnoyed/0/2",
+      "en": "\"I thought we had a deal here. You pay my tab and I don't shoot you. Wasn't that it? Or am I misremembering?\"",
+      "ko_orig": "\"난 우리가 거래를 했다고 생각했는데. 내 외상을 처리하는 대신 내 총알도 맞지 않는 걸로. 아니야? 내 기억이 틀렸나?\"",
+      "proposed": "\"난 우리가 거래를 했다고 생각했는데. 내 외상을 처리하는 대신 총알 맞지 않는 걸로. 아니야? 내 기억이 틀렸나?\"",
+      "alternatives": [
+        "\"난 우리가 거래를 했다고 생각했는데. 내 외상을 대신 내 주고, 난 널 쏘지 않는 걸로. 아니야? 내 기억이 틀렸나?\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'내 총알도 맞지 않는 걸로'에서 보조사 '도'가 어색하므로 덜어내고 자연스럽게 다듬습니다."
+    },
+    {
+      "uid": "story:root/2/EthanDraws/0/0",
+      "en": "Ethan lazily draws his handgun from its holster and holds it out. \"Cryo. Whatever you have. Now.\"",
+      "ko_orig": "에단이 귀찮다는 듯 케이스에서 권총을 꺼내 당신에게 겨눕니다. \"크리오, 지금 당장, 가진 거 전부.\"",
+      "proposed": "에단이 귀찮다는 듯 홀스터에서 권총을 꺼내 당신에게 겨눕니다. \"크리오, 지금 당장, 가진 거 전부.\"",
+      "alternatives": [
+        "에단이 귀찮다는 듯 홀스터에서 권총을 뽑아 당신에게 겨눕니다. \"크리오, 지금 당장, 가진 거 전부.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "앞선 씬(EthanAnnoyed/0/0)에서 같은 'holster'를 '홀스터'로 번역했으므로 '케이스' 대신 '홀스터'로 통일합니다."
+    },
+    {
+      "uid": "story:root/2/EthanDraws/0/20/c-2/0",
+      "en": "The chits tumble from your shaking hands as you hold them out to him. ",
+      "ko_orig": "당신이 떨리는 손으로 칫을 내밀자, 동전들이 손에서 쏟아져 내립니다. ",
+      "proposed": "당신이 떨리는 손으로 내민 칫이 손에서 쏟아져 내립니다. ",
+      "alternatives": [
+        "당신이 떨리는 손으로 칫을 내밀자, 그것들이 손에서 쏟아져 내립니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "원문 'them'은 앞의 'chits'(칫)를 가리키므로 '동전들'로 바꾸면 데이터/토큰성 재화인 칫의 설정과 어긋납니다."
+    }
+  ]
+}

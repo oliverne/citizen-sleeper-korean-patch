@@ -1,0 +1,173 @@
+{
+  "batch_id": "story-115",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:20:37Z",
+  "items": [
+    {
+      "uid": "story:root/2/FengGivesPass/0/9",
+      "en": "\"We'd try to limit it, of course.\" Peake explains. \"That's why we want your help to access the Eye's major systems, to seed some of the Gardener's spores into them, to draw the Gardener's focus to those places.\"",
+      "ko_orig": "\"물론 가드너의 확산 범위를 제한하려 노력할 거야.\" 피크가 설명합니다. \"그래서 눈의 주요 시스템들에 들어가게 해달라는 거야. 그린웨이에서 가져온 포자를 그 안에 뿌려서, 가드너의 관심이 그쪽에만 쏠리게 하려고.\"",
+      "proposed": "\"물론 가드너의 확산 범위를 제한하려 노력할 거야.\" 피크가 설명합니다. \"그래서 엘린의 눈의 주요 시스템들에 들어가게 해 달라는 거야. 가드너의 포자를 그 안에 뿌려서, 가드너의 관심이 그쪽에만 쏠리게 하려고.\"",
+      "alternatives": [
+        "\"물론 가드너의 확산 범위를 제한하려 노력할 거야.\" 피크가 설명합니다. \"그래서 엘린의 눈의 주요 시스템들에 접근할 수 있게 도와 달라는 거야. 가드너의 포자를 그 안에 뿌려서, 가드너의 관심이 그쪽에만 쏠리게 하려고.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "mistranslation"
+      ],
+      "reason": "확정 용어집에 따라 단독 'the Eye'를 '엘린의 눈'으로 통일하고, 원문에 없는 '그린웨이에서 가져온 포자'를 원문('the Gardener's spores')에 맞게 '가드너의 포자'로 수정했습니다. ('해달라는' -> '해 달라는' 띄어쓰기 교정 포함)"
+    },
+    {
+      "uid": "story:root/2/FengGivesPass/0/11",
+      "en": "Feng whistles. \"So the way we save the Eye is by growing mushrooms in all the server stacks?\" He glances at you. \"Sleeper, congratulations, you found someone weirder than you.\" ",
+      "ko_orig": "펭이 휘파람을 붑니다. \"그러니까 이제는 서버 스택에다 버섯을 길러서 눈을 구하겠단 말이지?\" 그가 당신을 바라봅니다. \"축하해, 슬리퍼. 마침내 너보다도 더한 괴짜를 찾는 데에 성공했구나.\" ",
+      "proposed": "펭이 휘파람을 붑니다. \"그러니까 이제는 서버 스택에다 버섯을 길러서 엘린의 눈을 구하겠단 말이지?\" 그가 당신을 바라봅니다. \"축하해, 슬리퍼. 마침내 너보다도 더한 괴짜를 찾는 데에 성공했구나.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 단독 'the Eye'를 '눈'에서 '엘린의 눈'으로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/FengGivesPass/0/14",
+      "en": "Peake goes to argue but Feng holds up a hand. In it is an all-systems Havenage passcard with his picture on it. \"Take it, before I change my mind.\"  ",
+      "ko_orig": "피크가 뭐라고 반박하려 하지만, 펭이 그걸 제지하고 손을 내밉니다. 그 손에는 펭의 사진이 박힌 해븐에이지 통행증이 있습니다. \"내 마음이 바뀌기 전에 빨리 받아.\"  ",
+      "proposed": "피크가 뭐라고 반박하려 하지만, 펭이 그걸 제지하고 손을 내밉니다. 그 손에는 펭의 사진이 박힌 해븐에이지 전 시스템 통행증이 있습니다. \"내 마음이 바뀌기 전에 빨리 받아.\"  ",
+      "alternatives": [
+        "피크가 뭐라고 반박하려 하지만, 펭이 그걸 제지하고 손을 내밉니다. 그 손에는 펭의 사진이 박힌 전 시스템 출입용 해븐에이지 통행증이 있습니다. \"내 마음이 바뀌기 전에 빨리 받아.\"  "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문의 'all-systems'가 누락되어 '전 시스템'을 보완했습니다."
+    },
+    {
+      "uid": "story:root/2/FengGivesPass/0/25",
+      "en": "\"That's it?\"",
+      "ko_orig": "\"이게 그거야?\"",
+      "proposed": "\"이게 다야?\"",
+      "alternatives": [
+        "\"그게 다야?\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "통행증을 건네받는 맥락의 \"That's it?\"은 \"그게/이게 다야?\"(이게 전부야?)의 의미이지 \"이게 그거야?\"가 아닙니다."
+    },
+    {
+      "uid": "story:root/2/FengGivesPass/0/29/c-1/0",
+      "en": "\"That's it.\" Feng gives you a look. ",
+      "ko_orig": "\"이게 그거야.\" 펭이 당신을 바라봅니다. ",
+      "proposed": "\"그게 다야.\" 펭이 당신을 바라봅니다. ",
+      "alternatives": [
+        "\"이게 다야.\" 펭이 당신을 바라봅니다. ",
+        "\"그래, 그게 다야.\" 펭이 당신을 바라봅니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "앞선 선택지(\"That's it?\")에 대한 대답이므로 \"이게 그거야.\" 대신 \"그게 다야.\"로 오역을 바로잡았습니다."
+    },
+    {
+      "uid": "story:root/2/Fengworried/0/6",
+      "en": "\"Then I'm glad to help.\" He smiles a tight smile. ",
+      "ko_orig": "\"얼마든지 도와줄게.\" 그가 살짝 굳게 미소를 지어보입니다. ",
+      "proposed": "\"얼마든지 도와줄게.\" 그가 살짝 굳은 미소를 지어 보입니다. ",
+      "alternatives": [
+        "\"얼마든지 도와줄게.\" 그가 굳은 미소를 짓습니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'살짝 굳게 미소를 지어보입니다'는 부사 수식이 어색하고 띄어쓰기 오류('지어 보입니다')가 있어 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/Fengworried/0/11",
+      "en": "\"What will you do now?\"",
+      "ko_orig": "\"이제 뭐할 거야?\"",
+      "proposed": "\"이제 뭐 할 거야?\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'뭐할'의 띄어쓰기 오류를 '뭐 할'로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/Fengworried/0/21/c-1/0",
+      "en": "\"No, Sleeper.\" He looks away. ",
+      "ko_orig": "\"안 돼.\" 그가 시선을 어딘가로 돌립니다. ",
+      "proposed": "\"안 돼, 슬리퍼.\" 그가 시선을 돌립니다. ",
+      "alternatives": [
+        "\"안 돼, 슬리퍼.\" 그가 시선을 피합니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문의 호칭 'Sleeper'가 누락되었고, 'looks away'에 없는 '어딘가로'를 덜어내 간결하게 맞췄습니다."
+    },
+    {
+      "uid": "story:root/2/FengOut/0/0",
+      "en": "\"I have to keep on with my work here. Strengthen those systems, backup the data. The worst comes to the worst, I'll need to rebuild. I won't let this place die. The last pieces of my parents are here, among the data.\"  ",
+      "ko_orig": "\"난 여기서 내 일을 해야지. 시스템을 강화하고, 데이터를 백업하고. 최악 뒤에 또 최악이 오는 법이니까 거기에 대비해야 해. 역시 이 정거장을 죽게 내버려둘 순 없지. 우리 부모님의 마지막 조각들이 남아 있는 곳인데.\"  ",
+      "proposed": "\"난 여기서 내 일을 해야지. 시스템을 강화하고, 데이터를 백업하고. 최악의 상황이 오면 다시 재건해야 해. 이 정거장을 죽게 내버려 둘 순 없어. 저 데이터 속에 우리 부모님의 마지막 조각들이 남아 있으니까.\"  ",
+      "alternatives": [
+        "\"난 여기서 내 일을 해야지. 시스템을 강화하고, 데이터를 백업하고. 만약 최악의 상황이 오면, 다시 세워야 해. 이 정거장을 죽게 내버려 둘 순 없어. 그 데이터 속에 우리 부모님의 마지막 조각들이 남아 있으니까.\"  "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'The worst comes to the worst, I'll need to rebuild.'를 '최악 뒤에 또 최악이 오는 법이니까 거기에 대비해야 해'로 오역한 부분을 바로잡고, 누락된 'among the data'를 복원했습니다."
+    },
+    {
+      "uid": "story:root/2/OutBye/0",
+      "en": "You take the card and leave the bay with Peake. Once you are outside they stop you.",
+      "ko_orig": "당신은 피크와 함께 출입증을 받고 구역을 떠납니다. 밖으로 나오자 피크가 당신을 멈춰 세웁니다.",
+      "proposed": "당신은 출입증을 챙겨 피크와 함께 구역을 떠납니다. 밖으로 나오자 피크가 당신을 멈춰 세웁니다.",
+      "alternatives": [
+        "당신은 출입증을 받아 피크와 함께 구역을 떠납니다. 밖으로 나오자 피크가 당신을 멈춰 세웁니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "기존 문장은 '피크와 함께 출입증을 받았다'로 읽힐 수 있어 원문('You take the card and leave the bay with Peake.')에 맞게 주체와 동작을 명확히 했습니다."
+    },
+    {
+      "uid": "story:root/2/NeverMetCastor/0/2",
+      "en": "\"Please, if you don't mind.\" He stands and half-beckons, half nudges you over to the table. \"My partner has not arrived for our usual game, take her place.\" He smiles at you broadly over the table. \"I am Castor.\"",
+      "ko_orig": "\"실례가 되지 않는다면 말일세.\" 캐스터가 일어나 손짓하고 당신을 테이블 쪽으로 이끕니다. \"평소 함께 두는 상대가 아직 안 와서 말이야. 대신 한 판 두지 않겠나?\" 테이블 너머로 활짝 웃습니다. \"난 캐스터라고 하네.\"",
+      "proposed": "\"실례가 되지 않는다면 말일세.\" 캐스터가 일어나 손짓하고 당신을 테이블 쪽으로 이끕니다. \"평소 함께 두는 상대가 아직 안 와서 말일세. 대신 한 판 두지 않겠나?\" 테이블 너머로 활짝 웃습니다. \"난 캐스터라고 하네.\"",
+      "alternatives": [
+        "\"실례가 되지 않는다면 말일세.\" 캐스터가 일어나 손짓하고 당신을 테이블 쪽으로 이끕니다. \"평소 함께 두는 상대가 아직 안 와서 말이네. 대신 한 판 두지 않겠나?\" 테이블 너머로 활짝 웃습니다. \"난 캐스터라고 하네.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 대사 안에서 하게체('말일세', '두지 않겠나', '하네')와 해체('말이야')가 혼용되어 하게체로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/CastorGame/0/6",
+      "en": "\"The way you conduct yourself, for example, suggests an anxious refrain, a defensive, protective quality. But in your tavla game.\" He pauses to move a counter. \"I see only risk.\"",
+      "ko_orig": "\"자네의 삶에서는, 스스로를 보호하고 또 자제하려는 방어적인 모습이 보여. 하지만 이 타블라 테이블에서는...\" 그가 기물을 옮기기 위해 잠시 말을 멈춥니다. \"자네의 수는 도박적일 뿐이야.\"",
+      "proposed": "\"자네의 삶에서는 스스로를 보호하고 자제하려는 방어적인 모습이 보이네. 하지만 이 타블라 테이블에서는...\" 그가 기물을 옮기기 위해 잠시 말을 멈춥니다. \"자네의 수는 도박적일 뿐이군.\"",
+      "alternatives": [
+        "\"자네의 삶에서는 스스로를 보호하고 자제하려는 방어적인 모습이 보여. 하지만 이 타블라 테이블에서는...\" 그가 기물을 옮기기 위해 잠시 말을 멈춥니다. \"자네의 수는 도박적일 뿐이네.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 씬의 앞뒤 대사에서 캐스터는 하게체('놀라게 하는군', '도박이라네', '굴지 말게')를 일관되게 사용하므로 어미를 '보이네' / '뿐이군'으로 통일했습니다."
+    }
+  ]
+}

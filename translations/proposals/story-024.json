@@ -1,0 +1,244 @@
+{
+  "batch_id": "story-024",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:15:10Z",
+  "items": [
+    {
+      "uid": "story:root/2/SabineImplant/0/10",
+      "en": "\"How sure are you?\"",
+      "ko_orig": "\"어떻게 확신하지?\"",
+      "proposed": "\"얼마나 확실한 거야?\"",
+      "alternatives": [
+        "\"어느 정도 확신해?\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "원문 \"How sure are you?\"는 확신의 정도를 묻는 표현이므로 \"어떻게 확신하지?\"(How can you be sure?)보다 자연스럽고 정확합니다."
+    },
+    {
+      "uid": "story:root/2/InjectionSabine/0/12",
+      "en": "When you sit back up Sabine is sitting in a chair by the window, facing away from you, backlit by the glow of their slate. \"Awake?\"",
+      "ko_orig": "다시 몸을 일으켰을 땐 사빈이 창문 옆에 놓인 의자에 앉아 태블릿을 바라보고 있습니다. \"일어났나요?\"",
+      "proposed": "다시 몸을 일으켰을 때, 사빈은 창가 의자에 등을 돌린 채 태블릿 불빛을 등지고 앉아 있습니다. \"일어났나요?\"",
+      "alternatives": [
+        "다시 몸을 일으켰을 때, 사빈은 창가 의자에 앉아 당신에게 등을 돌린 채 태블릿 불빛을 배경으로 삼고 있습니다. \"일어났나요?\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "원문의 \"facing away from you, backlit by the glow of their slate\"에서 등을 돌리고 역광으로 비치는 시각적 묘사가 누락되어 보완했습니다."
+    },
+    {
+      "uid": "story:root/2/InjectionSabine2/0/0",
+      "en": "\"The stabilizer is genuine.\" They sit down beside the bed. \"I don't know how Yatagan acquired a case of this stuff. But they did.\" Sabine looks troubled, distracted.",
+      "ko_orig": "\"안정제는 진짜네요.\" 사빈이 침대 한 쪽에 앉습니다. \"야타간이 도대체 어떻게 이걸 얻은 건지는 모르겠지만, 어쨌든 그들은 해냈어요.\" 사빈은 무언가 심란한 표정입니다.",
+      "proposed": "\"안정제는 진짜네요.\" 사빈이 침대 한쪽에 앉습니다. \"야타간이 도대체 어떻게 이걸 한 상자나 얻었는지는 모르겠지만, 어쨌든 손에 넣었어요.\" 사빈은 무언가 심란하고 딴생각에 잠긴 표정입니다.",
+      "alternatives": [
+        "\"안정제는 진짜네요.\" 사빈이 침대 한쪽에 앉습니다. \"야타간이 도대체 어떻게 이걸 한 케이스나 얻은 건지는 모르겠지만, 어쨌든 손에 넣었어요.\" 사빈은 무언가 심란한 표정입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "\"한 쪽\"을 \"한쪽\"으로 교정하고, \"a case of this stuff\" 및 \"But they did.\"의 직역투(\"해냈어요\")를 문맥에 맞게 다듬었으며 \"distracted\"의 뉘앙스를 살렸습니다."
+    },
+    {
+      "uid": "story:root/2/InjectionSabine2/0/2",
+      "en": "\"You should rest some more, but you are going to have to do that somewhere else.\" They gesture to the door \"I have other patients. Sorry.\"",
+      "ko_orig": "\"당신은 좀 더 쉬어야 해요, 하지만 어딘가 다른 데에서요.\" 사빈이 문 쪽을 가리킵니다. \"다른 환자들도 있거든요. 미안해요.\"",
+      "proposed": "\"좀 더 쉬어야겠지만, 다른 데 가서 쉬어 주세요.\" 사빈이 문 쪽을 가리킵니다. \"다른 환자들도 있거든요. 미안해요.\"",
+      "alternatives": [
+        "\"좀 더 쉬어야 해요. 다만 다른 곳에 가서요.\" 사빈이 문 쪽을 가리킵니다. \"다른 환자들도 있거든요. 미안해요.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "영어식 쉼표 연결과 직역투(\"당신은 좀 더 쉬어야 해요, 하지만 어딘가 다른 데에서요.\")를 자연스러운 한국어 대사로 윤문했습니다."
+    },
+    {
+      "uid": "story:root/2/InjectionSabine2/0/4",
+      "en": "Sabine nods towards the case. \"I'm afraid I can't offer you any more doses. You are going to need to pay for your next dose.\" Silence fills the room and they return to their glowing slate. Looking around the room, it seems different somehow, as if things have moved or shifted. You wonder how long you have been out.",
+      "ko_orig": "사빈이 케이스를 향해 고개를 까딱입니다. \"죄송하지만, 안정제를 더 얻으려면 비용을 내셔야 할 거예요.\" 그 말을 끝으로 사빈이 입을 닫고, 다시 들고 있던 태블릿 쪽으로 시선을 돌립니다. 방을 둘러보니 무언가가 사라진 듯, 어디론가 가버린 듯 느낌이 어색합니다. 얼마나 오래 의식이 없었던 걸까요?",
+      "proposed": "사빈이 케이스를 향해 고개를 까딱입니다. \"죄송하지만, 더는 드릴 수 없어요. 다음 안정제는 비용을 내셔야 할 거예요.\" 방 안이 조용해지고 사빈은 다시 불빛이 도는 태블릿으로 시선을 돌립니다. 방을 둘러보니 물건들의 위치가 바뀌거나 옮겨진 듯 묘하게 달라 보입니다. 얼마나 오래 의식이 없었던 건지 궁금해집니다.",
+      "alternatives": [
+        "사빈이 케이스를 향해 고개를 까딱입니다. \"죄송하지만, 더는 드릴 수 없어요. 다음 안정제는 비용을 내셔야 할 거예요.\" 방 안이 조용해지고 사빈은 다시 불빛이 도는 태블릿으로 시선을 돌립니다. 방을 둘러보니 물건들이 옮겨지거나 바뀐 듯 묘하게 달라 보입니다. 얼마나 오래 의식이 없었던 걸까 싶습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "\"as if things have moved or shifted\"를 \"사라진 듯, 어디론가 가버린 듯\"으로 오역한 부분을 교정하고, 나레이션 하십시오체와 어긋나는 마지막 의문문(\"걸까요?\")의 어투를 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/SabineScene2End/0",
+      "en": "You manage to get to your feet, and wander out into the hallway. The queue stretches down the flickering corridor. Toshiro stands impatiently by the door and fixes you with a glare as you leave. You lower your eyes as you stumble past, somehow faintly aware of the station spinning beneath you.",
+      "ko_orig": "당신은 일어나 복도로 걸어 나옵니다. 깜빡이는 복도 멀리로 줄이 길게 늘어서 있습니다. 토시로가 인내심이 다 떨어진 표정을 하고 문에 기대 선 채로 당신이 나가는 걸 빤히 쳐다봅니다. 당신 발 아래의 정거장이 묘하게 빙글빙글 도는듯한 느낌을 받으며 당신은 시선을 내립니다.",
+      "proposed": "당신은 간신히 몸을 일으켜 복도로 걸어 나옵니다. 깜빡이는 복도 아래로 줄이 길게 늘어서 있습니다. 토시로가 초조하게 문 옆에 서 있다가 당신이 나오자 쏘아봅니다. 당신은 발아래의 정거장이 희미하게 도는 듯한 느낌을 받으며, 시선을 내린 채 비틀거리며 지나칩니다.",
+      "alternatives": [
+        "당신은 몸을 일으켜 복도로 걸어 나옵니다. 깜빡이는 복도 멀리로 줄이 길게 늘어서 있습니다. 토시로가 초조한 표정으로 문 옆에 서 있다가 당신이 나오자 쏘아봅니다. 발아래 정거장이 희미하게 도는 듯한 느낌을 받으며 당신은 시선을 내린 채 비틀거리며 지나갑니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "\"발 아래\"→\"발아래\", \"도는듯한\"→\"도는 듯한\" 띄어쓰기를 교정하고 \"manage to\", \"glare\", \"stumble past\"의 의미를 자연스럽게 살렸습니다."
+    },
+    {
+      "uid": "story:root/2/SabineSceneKey/4",
+      "en": "As you quickly leave the surgery, eager to be away from Toshiro's glare, you notice something wrapped around the stabilizer vial clutched tightly in your hand.",
+      "ko_orig": "토시로의 시선을 피하고 싶은 마음에 진료소를 서둘러 빠져나오고 난 다음에야, 당신이 손에 꼭 쥐고 있던 안정제 병에 무언가 싸여있는 것을 깨닫습니다.",
+      "proposed": "토시로의 눈초리를 피하고 싶은 마음에 진료소를 서둘러 빠져나오고 나서야, 손에 꼭 쥐고 있던 안정제 병에 무언가 감싸여 있는 것을 깨닫습니다.",
+      "alternatives": [
+        "토시로의 시선을 피하고 싶은 마음에 진료소를 서둘러 빠져나오고 난 다음에야, 당신이 손에 꼭 쥐고 있던 안정제 병에 무언가 싸여 있는 것을 깨닫습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "\"싸여있는\"→\"싸여 있는\" 띄어쓰기를 교정하고, \"Toshiro's glare\"의 뉘앙스를 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/SabineSceneKey/6",
+      "en": "You open your hand and a thin film, marked with holes and sigils, unrolls from around the vial. At one end it has a hard metal strip, a handle.",
+      "ko_orig": "당신이 손을 펼치자 안정제 병을 싸고 있던 얇은 필름이 펴집니다. 무언가 구멍이랑 기호들이 있고, 금속 스트립의 핸들도 끝에 달려 있습니다.",
+      "proposed": "손을 펼치자 안정제 병을 감싸고 있던 얇은 필름이 풀어집니다. 필름에는 구멍과 기호들이 새겨져 있고, 한쪽 끝에는 단단한 금속 띠로 된 핸들이 달려 있습니다.",
+      "alternatives": [
+        "당신이 손을 펼치자 안정제 병을 싸고 있던 얇은 필름이 풀어집니다. 필름에는 구멍과 기호들이 있고, 한쪽 끝에는 단단한 금속 띠로 된 핸들이 달려 있습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "awkward"
+      ],
+      "reason": "나레이션 어조에 어울리지 않는 구어체(\"구멍이랑\")와 어색한 표현(\"금속 스트립의 핸들\")을 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/KeyOptions/0/13/c-1/0",
+      "en": "The metal handle is worn and pitted, but you can see a set of numbers imprinted into it. '207-F'. And then, crudely scratched into the handle, at some later date: 'LOWEND.' ",
+      "ko_orig": "금속의 핸들은 닳고 흠집이 많이 갔지만, 위에 글자가 음각되어 있는 건 보입니다. '207-F'. 그 뒤에 좀 더 거칠게 긁힌 부분에도 있습니다: '로우엔드.' ",
+      "proposed": "금속 핸들은 닳고 흠집이 많이 났지만, 숫자가 음각되어 있는 건 보입니다. '207-F'. 그리고 나중에 거칠게 긁어 새긴 글씨도 있습니다. '로우엔드.' ",
+      "alternatives": [
+        "금속 핸들은 닳고 흠집이 많이 났지만, 숫자들이 음각되어 있는 건 보입니다. '207-F'. 그리고 나중에 거칠게 긁힌 글씨도 있습니다. '로우엔드.' "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "\"a set of numbers\"를 \"글자\"로 옮긴 부분과 \"at some later date\"가 어색하게 번역된 직역투(\": '로우엔드.'\")를 교정했습니다. 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/KeyEnd/0",
+      "en": "For a moment, you consider going back to the surgery to return the key, and then quickly think better of it. Did Sabine want you to have this? Or is Toshiro passing on a message? Time to head to the Lowend and find out.",
+      "ko_orig": "잠시동안, 당신은 진료소로 돌아가 이 키를 돌려줄까 생각하다가, 재빨리 다시 생각해봅니다. 사빈이 당신이 이걸 가지길 원했던 걸까요? 아니면 토시로가 메시지를 보낸 걸까요? 로우엔드로 가서 알아보는 게 좋겠습니다.",
+      "proposed": "잠시 동안 당신은 진료소로 돌아가 이 키를 돌려줄까 생각하다가, 곧 마음을 접습니다. 사빈이 당신에게 이걸 주려 했던 걸까요? 아니면 토시로가 메시지를 전한 걸까요? 로우엔드로 가서 알아보는 게 좋겠습니다.",
+      "alternatives": [
+        "잠시 동안, 당신은 진료소로 돌아가 이 키를 돌려줄까 생각하다가 곧 마음을 접습니다. 사빈이 당신이 이걸 가지길 원했던 걸까요? 아니면 토시로가 메시지를 보낸 걸까요? 로우엔드로 가서 알아보는 게 좋겠습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "\"잠시동안\"→\"잠시 동안\" 띄어쓰기 오류를 교정하고, \"quickly think better of it\"(\"곧 마음을 접다\")의 오역(\"재빨리 다시 생각해봅니다\")을 바로잡았습니다."
+    },
+    {
+      "uid": "story:root/2/SabineRoom1/0/12/c-0/0",
+      "en": " Smudges through the thin layer of dust suggest a recent, rare and hurried visit. They trace a path to the water dispenser, the autowash, then to a cabinet still half open. On the shelf sits an empty pill case.",
+      "ko_orig": " 얇게 쌓인 먼지 사이 생긴 발자국들은 비교적 최근에, 다급했던 누군가의 흔적처럼 보입니다. 발자국은 개수대와 자동세척기를 지나, 반쯤 열린 선반까지 이어집니다. 선반 위에는 비어 있는 알약 상자가 있습니다.",
+      "proposed": " 얇게 쌓인 먼지 위에 난 문질러진 자국들은 최근에 누군가 모처럼 다급히 다녀갔음을 보여 줍니다. 자국은 급수기와 자동세척기를 지나 반쯤 열린 수납장으로 이어집니다. 선반 위에는 빈 알약 상자가 놓여 있습니다.",
+      "alternatives": [
+        " 얇게 쌓인 먼지 위로 난 얼룩들은 최근에 누군가 드물게, 그것도 다급히 다녀갔음을 보여 줍니다. 자국은 급수기와 자동세척기를 지나 반쯤 열린 수납장으로 이어집니다. 선반 위에는 빈 알약 상자가 놓여 있습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "\"Smudges\"(문질러진 자국), \"water dispenser\"(급수기), \"cabinet\"(수납장)이 부정확하게 옮겨졌고 \"rare\" 뉘앙스가 빠져 보완했습니다. 선행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/SabineRoom1/0/12/c-1/0",
+      "en": "You cross the cramped utility room, with its autowash, dispensers, water closet, towards the doorway. Through the doorway is a dark, warm room, lit only by the faint glow of a terminal screen. ",
+      "ko_orig": "당신은 비좁은 다용도실 안으로 들어가 자동세척기와 디스펜서, 개수대를 지나 문간으로 갑니다. 그 너머에는 덥고 어두운, 희미한 터미널 스크린만이 밝혀져 있는 방이 있습니다. ",
+      "proposed": "당신은 비좁은 다용도실을 가로질러 자동세척기와 디스펜서, 화장실을 지나 문간으로 갑니다. 문간 너머에는 희미한 터미널 화면 불빛만 비치는 어둡고 따뜻한 방이 있습니다. ",
+      "alternatives": [
+        "당신은 비좁은 다용도실을 가로질러 자동세척기와 디스펜서, 화장실을 지나 문간으로 갑니다. 문간 너머에는 희미한 터미널 스크린 불빛만 비치는 어둡고 더운 방이 있습니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "\"water closet\"(화장실)을 \"개수대\"로 오역한 부분을 교정하고 문장을 자연스럽게 다듬었습니다. 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/SabineRoom2/0/12/c-0/0",
+      "en": "A bunk is tucked into the wall, the blankets ruffled. A wall desk glitters with rows of vials and containers. A briefcase-lab sits open loaded with rows of reagents and compounds you do not recognise. In comparison, this room is clean, ordered, controlled.",
+      "ko_orig": "구석 벽에 있는 침대 위로 담요가 주름져 있습니다. 책상은 일렬로 세워져 있는 병과 용기의 빛들로 반짝입니다. 당신이 뭔지도 모르는 시약과 합성물들이 들어 있는 진료 가방도 보입니다. 전체적으로, 이 방은 깨끗하고 정돈되어 있습니다.",
+      "proposed": "벽에 붙은 침상 위에는 담요가 구겨져 있습니다. 벽면 책상은 일렬로 놓인 유리병과 용기들로 반짝입니다. 활짝 열린 휴대용 실험 가방 안에는 정체 모를 시약과 합성물이 줄지어 들어 있습니다. 바깥 방과 비교하면 이 방은 깨끗하고 정돈되어 있으며 통제된 느낌입니다.",
+      "alternatives": [
+        "벽에 붙은 침상 위로 담요가 구겨져 있습니다. 벽면 책상은 일렬로 놓인 유리병과 용기들로 반짝입니다. 정체 모를 시약과 합성물이 줄지어 담긴 휴대용 실험 가방도 열려 있습니다. 비교해 보면 이 방은 깨끗하고 정돈되어 있습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "\"briefcase-lab sits open\"과 \"In comparison\"(전체적으로→비교하면)의 의미를 더 정확히 반영하고 번역투를 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/SabineTerminal/0/4",
+      "en": "\"Yatagan were supposed to hide me, to protect me. After everything happened... I was desperate. And then after that, I was too tired to care.\" A noise, like waves, passes over the recording. \"But I'm done with them now. I want out. Screw the debt.\"",
+      "ko_orig": "\"야타간은 절 숨기려, 보호하려 했어요. 모든 일이 있고 난 뒤에... 전 좌절했었거든요. 그 다음은, 너무 지쳤었고요.\" 소음이 물결처럼 녹음 사이를 일렁입니다. \"하지만 이젠 끝내야겠어요. 전 나갈 거예요. 빚은 여기까지에요.\"",
+      "proposed": "\"야타간은 저를 숨겨 주고 보호해 주기로 되어 있었어요. 모든 일이 있고 난 뒤에... 전 절박했거든요. 그다음엔 너무 지쳐서 신경 쓸 힘도 없었고요.\" 소음이 물결처럼 녹음 사이를 일렁입니다. \"하지만 이제 그들과는 끝이에요. 나갈 거예요. 빚 따윈 상관없어요.\"",
+      "alternatives": [
+        "\"야타간은 절 숨겨 주고 보호해 주기로 했어요. 모든 일이 있고 난 뒤에... 전 절박했거든요. 그다음엔 너무 지쳐서 신경 쓸 수도 없었고요.\" 소음이 물결처럼 녹음 사이를 일렁입니다. \"하지만 이제 그들과는 끝이에요. 나갈 거예요. 빚 따윈 상관없어요.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "맞춤법 오류(\"여기까지에요\"→\"여기까지예요\")와 원문 오역(\"were supposed to\", \"desperate\", \"Screw the debt\")을 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/SabineTerminal/0/6",
+      "en": "\"But I need insurance, something I can hold against them. I have my suspicions, but I can't be sure. I need information. And, as you know, you need me.\" A pause. Something clicking in the dark.",
+      "ko_orig": "\"하지만 안전 장치가 필요해요. 뭔가 그들에게 대항할 수 있는 수단이요. 의심쩍은 건 있지만, 확실하진 않아요. 전 정보가 필요해요. 당신도 알다시피, 당신은 제가 필요하고요.\" 말이 잠시 멈춥니다. 지직거리는 소리가 울립니다.",
+      "proposed": "\"하지만 안전장치가 필요해요. 그들에게 들이밀 수 있는 무언가요. 의심 가는 건 있지만 확실하진 않아요. 전 정보가 필요해요. 당신도 알다시피, 당신은 제가 필요하고요.\" 잠시 침묵이 흐릅니다. 어둠 속에서 무언가 딸깍거리는 소리가 납니다.",
+      "alternatives": [
+        "\"하지만 안전장치가 필요해요. 그들에게 대항할 수 있는 수단이요. 의심 가는 건 있지만 확실하진 않아요. 전 정보가 필요해요. 당신도 알다시피, 당신은 제가 필요하고요.\" 잠시 멈춥니다. 어둠 속에서 무언가 딸깍거리는 소리가 들립니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "\"Something clicking in the dark.\"를 \"지직거리는 소리가 울립니다.\"로 오역한 부분을 바로잡고 \"안전 장치\"→\"안전장치\" 띄어쓰기를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/SabineTerminal/0/26/c-1/2",
+      "en": "Who does Sabine need to hide from? And what debt do they owe to Yatagan? You try to assemble the pieces, but too many are missing. The only thing you know is that without Stabilizer your body will die. You glance at the briefcase lab on the desk, its glassware glinting in the dark.",
+      "ko_orig": "사빈은 누구로부터 숨으려 하는 건가요? 야타간에 졌다는 빚은 뭐죠? 당신은 퍼즐을 맞춰보려 하지만, 너무 많은 게 빠져 있습니다. 당신이 아는 건, 안정제가 없으면 당신은 죽을 거라는, 지극히 단순한 사실 하나뿐입니다. 당신은 책상 위의 가방을 바라봅니다. 유리가 어둠 속에서 반짝입니다.",
+      "proposed": "사빈은 누구에게서 숨으려는 걸까요? 야타간에 진 빚은 또 무엇일까요? 퍼즐을 맞춰 보려 하지만 빠진 조각이 너무 많습니다. 확실한 건 안정제가 없으면 몸이 죽는다는 사실 하나뿐입니다. 책상 위 실험 가방으로 시선이 갑니다. 어둠 속에서 유리 기구가 반짝입니다.",
+      "alternatives": [
+        "사빈은 누구로부터 숨으려 하는 것일까요? 야타간에 진 빚은 또 무엇일까요? 퍼즐을 맞춰 보려 하지만 빠진 조각이 너무 많습니다. 확실한 건 안정제가 없으면 몸이 죽는다는 사실 하나뿐입니다. 당신은 책상 위의 실험 가방을 바라봅니다. 어둠 속에서 유리 기구가 반짝입니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "style"
+      ],
+      "reason": "나레이션이 하십시오체인데 앞의 두 의문문만 해요체(\"건가요?\", \"뭐죠?\")로 되어 있어 어투를 통일하고, 중복되는 \"당신은\" 및 어색한 표현(\"briefcase lab\"→\"실험 가방\")을 다듬었습니다."
+    }
+  ]
+}

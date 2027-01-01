@@ -1,0 +1,153 @@
+{
+  "batch_id": "story-022",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:15:01Z",
+  "items": [
+    {
+      "uid": "story:root/2/EthanExplainsMay/0/10",
+      "en": "\"No!\"",
+      "ko_orig": "\"안돼!\"",
+      "proposed": "\"안 돼!\"",
+      "alternatives": [
+        "\"안 돼!\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "부정 부사 '안'과 용언 '돼' 사이 띄어쓰기 오류 교정."
+    },
+    {
+      "uid": "story:root/2/EthanContract99/0/0",
+      "en": "\"You still don't get it, do you Sleeper?\" Ethan spits. \"When they canceled that contract, I lost everything. My reputation, my payout, any way of getting off this shitty station. EVERYTHING.\"",
+      "ko_orig": "\"아직 감을 못 잡았구나, 슬리퍼?\" 에단이 침을 퉤 뱉습니다. \"그 놈들이 계약을 파기했을 때, 난 모든 걸 다 잃었어. 내 명성, 내 보수, 이 좆같은 정거장에서 나갈 방법까지. 전부 다.\"",
+      "proposed": "\"아직 감을 못 잡았구나, 슬리퍼?\" 에단이 침을 퉤 뱉습니다. \"그놈들이 계약을 파기했을 때, 난 모든 걸 다 잃었어. 내 명성, 내 보수, 이 좆같은 정거장에서 나갈 방법까지. 전부 다.\"",
+      "alternatives": [
+        "\"아직 감을 못 잡았구나, 슬리퍼?\" 에단이 침을 퉤 뱉습니다. \"그놈들이 계약을 파기했을 때, 난 모든 걸 다 잃었어. 내 명성, 내 보수, 이 좆같은 정거장에서 나갈 방법까지. 전부 다.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'그놈들이'는 한 단어로 붙여 씀('그 놈들이' 띄어쓰기 오류 교정)."
+    },
+    {
+      "uid": "story:root/2/EthanCallsMaywick299/0/8",
+      "en": "\"He's lying.\"",
+      "ko_orig": "\"그건 거짓말이야.\"",
+      "proposed": "\"그는 거짓말하는 거야.\"",
+      "alternatives": [
+        "\"그는 거짓말을 하고 있어.\"",
+        "\"놈은 거짓말하는 거야.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 \"He's lying.\"의 주어(메이윅)가 '그건'으로 번역되어 지시 대상이 흐려짐. 사람 주어로 교정."
+    },
+    {
+      "uid": "story:root/2/KeepHimTaking99/0/21",
+      "en": "He moves smoothly, his rifle trained on the static Ethan. You are frozen in fear, your damage stopping you running even if you could.  ",
+      "ko_orig": "그는 부드럽게 다가와서, 이미 멈춰버린 에단에게 라이플을 겨눕니다. 당신은 공포로 인해 굳어 있습니다. 만약 그렇지 않더라도 다리에 입은 총상 때문에 도망치지도 못 하겠지만요.  ",
+      "proposed": "그는 부드럽게 다가와서, 이미 멈춰버린 에단에게 라이플을 겨눕니다. 당신은 공포로 인해 굳어 있습니다. 만약 그렇지 않더라도 다리에 입은 총상 때문에 도망치지도 못하겠지만요.  ",
+      "alternatives": [
+        "그는 부드럽게 다가와서, 이미 멈춰버린 에단에게 라이플을 겨눕니다. 당신은 공포로 인해 굳어 있습니다. 만약 그렇지 않더라도 다리에 입은 총상 때문에 도망치지도 못하겠지만요.  "
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'도망치지도 못하겠지만요'에서 보조용언 '못하다'는 붙여 씀('못 하겠지만요' 띄어쓰기 오류 교정). 후행 공백 2칸 보존."
+    },
+    {
+      "uid": "story:root/2/KeepHimTaking99/0/24",
+      "en": "He doesn't say a word, but his eyes meet yours and they are glowing. And then the tinnitus starts, white hot and impossible to escape. How is he doing it? You clasp your hands to either side of your head in pain. ",
+      "ko_orig": "한 마디 말도 없이, 그는 그저 당신의 눈을 바라봅니다. 그의 눈이 반짝이는 걸 마지막으로, 갑자기 머릿속에서 미친 듯이 이명이 울립니다. 대체 뭘 한 거죠? 당신은 고통에 몸부림치며 머리를 양손으로 감싸쥡니다. ",
+      "proposed": "한마디 말도 없이, 그는 그저 당신의 눈을 바라봅니다. 그의 눈이 반짝이는 걸 마지막으로, 갑자기 머릿속에서 미친 듯이 이명이 울립니다. 대체 뭘 한 거죠? 당신은 고통에 몸부림치며 머리를 양손으로 감싸 쥡니다. ",
+      "alternatives": [
+        "한마디 말도 없이, 그는 그저 당신의 눈을 바라봅니다. 그의 눈이 반짝이는 걸 마지막으로, 갑자기 머릿속에서 미친 듯이 이명이 울립니다. 대체 뭘 한 거죠? 당신은 고통에 몸부림치며 머리를 양손으로 감싸 쥡니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'한마디'는 붙여 쓰고, '감싸 쥡니다'는 띄어 씀. 후행 공백 1칸 보존."
+    },
+    {
+      "uid": "story:root/2/KillMay/16",
+      "en": "You know how this works. As long as you keep your eyes on the stars you'll stay here, among the people of the Eye.  ",
+      "ko_orig": "알 것 같습니다. 별들을 바라보는 한, 당신은 언제나 여기에 있을 겁니다. 눈에서, 그리고 눈에서 살아가는 사람들 사이에서요.  ",
+      "proposed": "알 것 같습니다. 별들을 바라보는 한, 당신은 여기에 머물 겁니다. 엘린의 눈의 사람들 사이에서요.  ",
+      "alternatives": [
+        "알 것 같습니다. 별들을 바라보는 한, 당신은 언제나 여기에 있을 겁니다. 엘린의 눈 사람들 사이에서요.  ",
+        "알 것 같습니다. 별들을 바라보는 한, 당신은 여기에 머물 겁니다. 엘린의 눈에서, 그리고 이곳 사람들 사이에서요.  "
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "확정 용어집 위반: 'The Eye' 단독 표기는 '눈'이 아니라 '엘린의 눈'으로 통일. 후행 공백 2칸 보존."
+    },
+    {
+      "uid": "story:root/2/KillMay/28",
+      "en": "So you keep looking at those stars.  ",
+      "ko_orig": "그러니 지금은… 당신은 그저 별들을 바라볼 뿐입니다.  ",
+      "proposed": "그러니 지금은... 당신은 그저 별들을 바라볼 뿐입니다.  ",
+      "alternatives": [
+        "그러니 지금은... 당신은 그저 별들을 바라볼 뿐입니다.  "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "style"
+      ],
+      "reason": "비표준 유니코드 말줄임표('…')를 폰트/규칙 기준 ASCII('...')로 교체. 후행 공백 2칸 보존."
+    },
+    {
+      "uid": "story:root/2/KillMay/31",
+      "en": "You keep watching those whirling, impossible systems of orbits and passages, those vast objects made insignificant by distance.  ",
+      "ko_orig": "별들은 한없이 회전합니다. 도저히 현실이라고는 믿어지지 않는, 복잡한 궤도와 항적들로요. 그토록 큰 존재라고는 믿어지지 않을 만큼 작아보이게 하는, 머나먼 거리 너머에서요.  ",
+      "proposed": "별들은 한없이 회전합니다. 도저히 현실이라고는 믿어지지 않는 궤도와 항적들로요. 머나먼 거리 때문에 하찮아 보일 만큼 작아진 거대한 천체들을, 당신은 계속 지켜봅니다.  ",
+      "alternatives": [
+        "별들은 한없이 회전합니다. 도저히 현실이라고는 믿어지지 않는, 복잡한 궤도와 항적들로요. 머나먼 거리 때문에 하찮아 보일 만큼 작아진 그 거대한 천체들을요.  "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "'작아보이게' 띄어쓰기 오류 교정 및 원문(\"made insignificant by distance\")의 어색한 번역투 문장 다듬기. 후행 공백 2칸 보존."
+    },
+    {
+      "uid": "story:root/2/KillMay/34",
+      "en": "You watch them for a lifetime. For a moment.  ",
+      "ko_orig": "당신은 영원으로 느껴지는 잠깐동안, 잠깐으로 느껴지는 영원동안 그 별들을 바라봅니다.  ",
+      "proposed": "당신은 영원으로 느껴지는 잠깐 동안, 잠깐으로 느껴지는 영원 동안 그 별들을 바라봅니다.  ",
+      "alternatives": [
+        "당신은 영원으로 느껴지는 잠깐 동안, 잠깐으로 느껴지는 영원 동안 그 별들을 바라봅니다.  "
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'잠깐 동안', '영원 동안' 띄어쓰기 오류 교정. 후행 공백 2칸 보존."
+    },
+    {
+      "uid": "story:root/2/KillMay/46",
+      "en": "But it too fades, until it is a few voices, and then a couple, and then only one.  ",
+      "ko_orig": "하지만 목소리들은 너무나 희미합니다. 목소리들이 줄어들다가, 둘, 그리고 마침내 하나만 남기 전까지는요.  ",
+      "proposed": "하지만 그마저도 점점 잦아들어, 몇 개의 목소리로, 이어서 둘로, 그리고 마침내 단 하나만 남습니다.  ",
+      "alternatives": [
+        "하지만 그 소리마저 희미해져, 몇 개의 목소리로, 이어서 둘로, 그리고 마침내 단 하나만 남습니다.  "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문(\"But it too fades, until it is a few voices, and then a couple, and then only one.\")은 소리가 점점 잦아들어 마침내 하나만 남는 흐름인데, 기존 번역('~남기 전까지는요')은 의미가 뒤집히고 부자연스러움. 후행 공백 2칸 보존."
+    }
+  ]
+}

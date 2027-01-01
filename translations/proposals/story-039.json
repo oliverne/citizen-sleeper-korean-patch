@@ -1,0 +1,118 @@
+{
+  "batch_id": "story-039",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:16:20Z",
+  "items": [
+    {
+      "uid": "story:root/2/FegnyFeng/0/0",
+      "en": "\"You forget, Havenage come in and out of there all cycle, I should be able to get in. As long as no-one I know sees me.\" He grimaces playfully.",
+      "ko_orig": "\"해븐에이지에서 저길 계속 들락날락한다는 건, 나도 들어갈 수 있다는 거 아니겠어? 날 아는 사람이랑만 안 마주치면 돼.\" 그가 장난스럽게 웃습니다.",
+      "proposed": "\"잊었어? 해븐에이지 사람들은 사이클 내내 저길 들락날락하니까 나도 들어갈 수 있을 거야. 날 아는 사람한테만 안 들키면 돼.\" 그가 장난스럽게 얼굴을 찌푸립니다.",
+      "alternatives": [
+        "\"잊었어? 해븐에이지에서 사이클 내내 저길 들락날락하니까 나도 들어갈 수 있을 거야. 날 아는 사람한테만 안 마주치면 돼.\" 그가 장난스럽게 찡그립니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "원문 'grimaces playfully'는 웃음이 아니라 장난스럽게 찡그리는 표정이며, 'You forget'과 'all cycle'의 뉘앙스가 원 번역에서 다소 생략되었습니다."
+    },
+    {
+      "uid": "story:root/2/FegnyFeng/0/6",
+      "en": "He pulls a handful of ripperworms from his pocket and hands them to you. \"These are the last of my little helpers I managed to salvage, so make them count. I modified them slightly, this time they'll feed their data threads back into the system that they are tunneling into, creating a nasty little feedback loop.\"",
+      "ko_orig": "펭이 주머니에서 리퍼웜 몇 개를 한 움큼 꺼내 건넵니다. \"간신히 건져 낸 마지막 꼬마 일꾼들이야. 헛되이 쓰지 마. 조금 손봐 뒀거든. 이번엔 침투한 시스템으로 데이터 스레드를 되먹임해서 아주 골치 아픈 순환 오류를 일으킬 거야.\"",
+      "proposed": "펭이 주머니에서 리퍼웜을 한 움큼 꺼내 건넵니다. \"간신히 건져 낸 마지막 꼬마 일꾼들이야. 헛되이 쓰지 마. 조금 손봐 뒀거든. 이번엔 침투한 시스템으로 데이터 스레드를 되먹임해서 아주 골치 아픈 순환 오류를 일으킬 거야.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'몇 개를 한 움큼'은 수량 표현이 중복되어 어색합니다."
+    },
+    {
+      "uid": "story:root/2/MissClarityFeng/0/2",
+      "en": "\"I'll leave a tracker running on the terminal here, so come back here if you want to see my progress.\" He affectionately pats the top of the screen.",
+      "ko_orig": "\"여기 이 터미널에 추적기도 놔둘게. 진행 상황을 보고 싶으면 여기서 보면 돼.\" 그가 꽤 애정이 담긴 손길로 터미널의 위를 쓰다듬습니다.",
+      "proposed": "\"여기 이 터미널에 추적기도 켜 둘게. 진행 상황을 보고 싶으면 여기로 돌아오면 돼.\" 그가 애정이 담긴 손길로 화면 위를 토닥입니다.",
+      "alternatives": [
+        "\"여기 이 터미널에 추적기를 켜 둘게. 진행 상황을 보고 싶으면 이곳으로 돌아와 확인해.\" 그가 애정이 담긴 손길로 화면 위를 토닥입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'터미널의 위를'은 번역투 표현이며, 'pats'는 쓰다듬는 것보다 토닥이는 느낌에 가깝습니다. '여기'의 중복도 줄여 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/FengGoestoSetUp/0/0",
+      "en": "Feng gets up. \"It's all in place, you just need to make your own preparations, then slot that worm.\" He stretches. \"Just don't wait too long, I'm getting bored of all this sneaking around.\"",
+      "ko_orig": "펭이 일어납니다. \"지금은 이게 다야. 너도 준비를 마치고 난 다음, 리퍼웜을 꽂으면 돼.\" 그가 기지개를 쭉 폅니다. \"너무 오래 기다리게 하진 말라고. 여기 숨어 있는 것도 질리잖아.\"",
+      "proposed": "펭이 일어납니다. \"준비는 다 됐어. 너도 준비를 마친 다음, 리퍼웜을 꽂으면 돼.\" 그가 기지개를 쭉 폅니다. \"너무 오래 기다리게 하진 말라고. 여기 숨어 있는 것도 질리잖아.\"",
+      "alternatives": [
+        "펭이 일어납니다. \"준비는 다 끝났어. 이제 너도 준비를 마치고 리퍼웜을 꽂으면 돼.\" 그가 기지개를 쭉 폅니다. \"너무 오래 기다리게 하진 말라고. 여기 숨어 있는 것도 질리잖아.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'It's all in place'는 '준비는 다 갖춰져 있다'는 뜻인데 기존 '지금은 이게 다야'로 번역되어 의미가 어긋납니다."
+    },
+    {
+      "uid": "story:root/2/FengGoestoSetUp/0/4",
+      "en": "He stands up. \"Oh and, one last thing.\" He lowers his voice. \"If I get caught. Or you can't reach me, or we run out of time. There's one thing I need you to do.\"",
+      "ko_orig": "그가 다시 허리를 세웁니다. \"아 참, 마지막 하나만 더.\" 그가 목소리를 낮춥니다. \"내가 잡히면, 아니면 네가 날 찾을 수 없다면, 마지막으로 시간이 다 된다면… 날 위해 하나만 해줘.\"",
+      "proposed": "그가 다시 허리를 세웁니다. \"아 참, 마지막 하나만 더.\" 그가 목소리를 낮춥니다. \"내가 잡히면, 아니면 네가 날 찾을 수 없다면, 혹은 시간이 다 되면... 날 위해 하나만 해 줘.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "consistency"
+      ],
+      "reason": "비표준 유니코드 말줄임표('…')를 ASCII '...'로 교체하고, 같은 씬의 띄어쓰기 일관성('해줘' -> '해 줘')을 맞췄습니다. '마지막으로 시간이 다 된다면'도 '혹은 시간이 다 되면'으로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/FengDataMustGetOut/4",
+      "en": "\"No matter what, Hardin isn't snaking away this time.\" He grins.",
+      "ko_orig": "\"그게 뭐든, 하딘이 더는 숨을 수는 없게 되겠지.\" 그가 활짝 웃습니다.",
+      "proposed": "\"무슨 일이 있어도 이번엔 하딘이 더는 빠져나갈 수 없겠지.\" 그가 활짝 웃습니다.",
+      "alternatives": [
+        "\"어떻게 되든 하딘이 이번엔 빠져나갈 수 없겠지.\" 그가 활짝 웃습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'No matter what'은 '그게 뭐든'이 아니라 '무슨 일이 있어도'라는 의미입니다. 'snaking away'도 숨는 것보다 빠져나가는 뉘앙스가 원문에 가깝습니다."
+    },
+    {
+      "uid": "story:root/2/FengDataMustGetOut/6",
+      "en": "\"I've got a bit more to do here, but the moment you slot that first worm I'll make my move.\" He gives you a parting smile and turns back to the terminal.",
+      "ko_orig": "\"할 일이 아주 조금 남았거든. 어쨌든 첫 리퍼웜을 꽂는다면 난 바로 움직일 거야.\" 그가 작별의 미소를 보이고, 터미널로 돌아섭니다.",
+      "proposed": "\"할 일이 아주 조금 남았거든. 첫 번째 리퍼웜을 꽂는 즉시 난 바로 움직일 거야.\" 그가 작별의 미소를 보이고 터미널로 돌아섭니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'the moment you slot'은 가정('꽂는다면')이 아니라 시점('꽂는 즉시')을 강조합니다."
+    },
+    {
+      "uid": "story:root/2/FengSceneConSecStart/4",
+      "en": "As you slot the worm a thread jumps up out of the facility, it unspools in front of you, releasing its data like ink in water.",
+      "ko_orig": "리퍼웜을 꽂자 스레드 하나가 훅 날아옵니다. 당신의 앞에서 풀어지더니 물 속에 떨어뜨린 잉크 방울처럼 데이터를 흐물흐물 풀어내는군요.",
+      "proposed": "리퍼웜을 꽂자 시설에서 스레드 하나가 훅 솟아오릅니다. 당신 앞에서 풀려나더니 물속에 떨어뜨린 잉크처럼 데이터를 퍼뜨립니다.",
+      "alternatives": [
+        "리퍼웜을 꽂자 시설에서 스레드 하나가 튀어 오릅니다. 당신 앞에서 풀어지더니 물속에 떨어진 잉크처럼 데이터를 퍼뜨립니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "typo",
+        "style"
+      ],
+      "reason": "나레이션 종결 어미가 기존 하십시오체('~합니다/~입니다')에서 갑자기 '~군요'로 바뀌어 톤 일관성이 깨집니다. 또한 '물 속에'는 '물속에'가 표준 맞춤법이며, 긴박한 잠입 도입부에 '흐물흐물'은 다소 가볍게 들립니다."
+    }
+  ]
+}

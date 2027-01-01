@@ -1,0 +1,168 @@
+{
+  "batch_id": "story-010",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:14:28Z",
+  "items": [
+    {
+      "uid": "story:root/2/GoOrStay/0/12/c-1/5",
+      "en": "You stay away from the trail and work your way through the overgrowth. Perhaps it is all over? Ankhita seems to know how to handle herself. The image of her lying bleeding in the dirt jumps into your mind. You push it away and keep trudging onward. ",
+      "ko_orig": "당신은 흔적을 피해 덤불 아래로 파고듭니다. 혹시 벌써 다 끝난 걸까요? 안키타는 이런 상황에 능숙해보였습니다. 갑자기 당신은 안키타가 피를 흘리며 쓰러져 있는 모습을 상상하고 맙니다. 당신은 그 생각을 밀어내고 무거운 발걸음을 계속 옮깁니다. ",
+      "proposed": "당신은 흔적을 피해 덤불 아래로 파고듭니다. 혹시 벌써 다 끝난 걸까요? 안키타는 이런 상황에 능숙해 보였습니다. 갑자기 당신은 안키타가 피를 흘리며 쓰러져 있는 모습을 상상하고 맙니다. 당신은 그 생각을 밀어내고 무거운 발걸음을 계속 옮깁니다. ",
+      "alternatives": [
+        "당신은 흔적을 피해 덤불 아래로 파고듭니다. 혹시 벌써 다 끝난 걸까요? 안키타는 이런 상황에 능숙해 보였습니다. 갑자기 안키타가 피를 흘리며 쓰러져 있는 모습이 떠오릅니다. 당신은 그 생각을 밀어내고 무거운 발걸음을 계속 옮깁니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류 교정: '능숙해보였습니다' -> '능숙해 보였습니다'."
+    },
+    {
+      "uid": "story:root/2/ArriveWithAnkhitaLate/0/0",
+      "en": "Up ahead there is a faint glow from the collapsed stack. Ankhita leads you around the side to a broken tank. You both step through the opening, trying to avoid the broken glass that sits among the moss and algae.",
+      "ko_orig": "저 앞에 스택 안에서 희미한 불빛이 새어 나옵니다. 안키타가 당신을 부서진 탱크의 측면으로 데리고 갑니다. 당신 둘은 개구부를 통해 들어갑니다. 이끼와 조류 속에 숨어 있는 부서진 유리를 밟지 않게 조심하면서요.",
+      "proposed": "저 앞 무너진 스택 안에서 희미한 불빛이 새어 나옵니다. 안키타가 당신을 부서진 탱크의 측면으로 데리고 갑니다. 두 사람은 개구부를 통해 들어갑니다. 이끼와 해조류 속에 숨어 있는 부서진 유리를 밟지 않게 조심하면서요.",
+      "alternatives": [
+        "저 앞 무너진 스택 안에서 희미한 불빛이 새어 나옵니다. 안키타가 당신을 부서진 탱크의 측면으로 데리고 갑니다. 두 사람은 이끼와 해조류 속에 숨어 있는 깨진 유리를 밟지 않으려 조심하며 개구부를 통해 들어갑니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "mistranslation"
+      ],
+      "reason": "확정 용어 위반('algae' -> '조류' 대신 '해조류') 교정 및 누락된 'collapsed'(무너진) 반영."
+    },
+    {
+      "uid": "story:root/2/ArriveWithAnkhitaLate/0/4",
+      "en": "Ankhita reaches the edge of the tank, where it meets the central drum, and holds up a hand for you to stop. You inch forward and look over the edge.",
+      "ko_orig": "안키타가 중앙 드럼과 연결되는 탱크의 끝단에 다다르자, 당신에게 정지하라는 신호를 보냅니다. 당신은 나아가다 멈추고 끝단 너머에 무엇이 있는지 봅니다.",
+      "proposed": "안키타가 중앙 드럼과 연결되는 탱크의 끝단에 다다르자, 당신에게 정지하라는 신호를 보냅니다. 당신은 조금씩 앞으로 나아가 끝단 너머에 무엇이 있는지 봅니다.",
+      "alternatives": [
+        "안키타가 중앙 드럼과 연결되는 탱크의 끝단에 다다르자, 당신에게 멈추라는 신호를 보냅니다. 당신은 조금씩 앞으로 기어가 끝단 너머를 내려다봅니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'You inch forward and look over the edge'는 멈추는 것이 아니라 조금씩 앞으로 나아가 내려다보는 동작이므로 '나아가다 멈추고'를 교정."
+    },
+    {
+      "uid": "story:root/2/ArriveWithAnkhitaLate/0/14",
+      "en": "In a faint circle of light, descending down through the drum, The sleeper lies slumped at an odd angle. They are surrounded by crates, and beside them, on one of the mossy islands, there is an object. A cylinder set on a tarp. It is connected to the sleeper's head. You flinch.",
+      "ko_orig": "드럼의 아래를 희미하게 비추는 빛 아래로, 상자들에 둘러싸인 슬리퍼가 기괴한 자세로 누워 있습니다. 근처 이끼섬 중 하나 위에는 방수포에 싸인 실린더 형태의 물건이 놓여 있습니다. 그 실린더는 슬리퍼의 머리와 연결되어 있습니다. 당신은 움찔하고 몸을 떱니다.",
+      "proposed": "드럼의 아래를 희미하게 비추는 빛 아래로, 상자들에 둘러싸인 슬리퍼가 기괴한 자세로 누워 있습니다. 근처 이끼섬 중 하나 위에는 방수포 위에 놓인 실린더 형태의 물건이 있습니다. 그 실린더는 슬리퍼의 머리와 연결되어 있습니다. 당신은 움찔하고 몸을 떱니다.",
+      "alternatives": [
+        "드럼의 아래를 희미하게 비추는 빛 아래로, 상자들에 둘러싸인 슬리퍼가 기괴한 자세로 누워 있습니다. 근처 이끼섬 중 하나 위에는 방수포 위에 놓인 실린더 형태의 물건이 있습니다. 그 실린더는 슬리퍼의 머리와 연결되어 있습니다. 당신은 움찔합니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "오역 교정: 'A cylinder set on a tarp'는 방수포에 싸여 있는 것이 아니라 방수포 위에 놓여 있는 상태."
+    },
+    {
+      "uid": "story:root/2/ArriveWithAnkhitaLate/0/16",
+      "en": "Are they one of the others? One of the ones that escaped with you? You squint, trying to recognise them. They are twisted, broken open, wrong. You look away.",
+      "ko_orig": "그들이 당신과 함께 탈출했던 다른 나머지 중 하나였을까요? 당신은 눈을 가늘게 뜨고 그를 알아보려 노력합니다. 그 슬리퍼는 뒤틀려 있고, 부서진 데다, 고장난 것처럼 보입니다. 당신은 눈을 돌리고 맙니다.",
+      "proposed": "저 슬리퍼는 당신과 함께 탈출했던 다른 이들 중 하나였을까요? 당신은 눈을 가늘게 뜨고 알아보려 노력합니다. 그 슬리퍼는 뒤틀려 있고, 부서진 데다, 고장 난 것처럼 보입니다. 당신은 눈을 돌리고 맙니다.",
+      "alternatives": [
+        "저 사람은 당신과 함께 탈출했던 다른 이들 중 하나일까요? 당신은 눈을 가늘게 뜨고 알아보려 노력합니다. 슬리퍼는 뒤틀려 있고, 부서진 데다, 고장 난 것처럼 보입니다. 당신은 눈을 돌리고 맙니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "단수 'they'(쓰러진 슬리퍼)를 '그들이'와 '그를'로 혼용한 오역과 띄어쓰기 오류('고장난' -> '고장 난') 교정."
+    },
+    {
+      "uid": "story:root/2/ArriveWithAnkhitaLate/0/28",
+      "en": "\"Who is...\"",
+      "ko_orig": "\"누가...\"",
+      "proposed": "\"누구...\"",
+      "alternatives": [
+        "\"저건 누구...\"",
+        "\"누군지...\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "직전 문맥상 쓰러진 슬리퍼의 정체를 묻는 'Who is...'를 '누가...'로 옮겨 부자연스러움."
+    },
+    {
+      "uid": "story:root/2/AnkhitaGoesForIt/0/0",
+      "en": "You turn to Ankhita to speak but she is already gone. She drops off the edge of the tank and lands on one of the mossy islands, her armor letting out a hiss as it absorbs the impact.",
+      "ko_orig": "당신은 안키타를 향해 말하지만 그녀는 벌써 나아가고 있습니다. 그녀는 탱크의 가장자리에서 이끼섬 중 하나로 뛰어 내립니다. 그녀의 장갑이 쉿 하는 소리를 내며 충격을 흡수합니다.",
+      "proposed": "당신은 말하려 안키타를 향해 돌아보지만 그녀는 벌써 나아가고 있습니다. 그녀는 탱크의 가장자리에서 이끼섬 중 하나로 뛰어내립니다. 그녀의 장갑이 쉿 하는 소리를 내며 충격을 흡수합니다.",
+      "alternatives": [
+        "당신은 말하려고 안키타 쪽으로 고개를 돌리지만 그녀는 벌써 움직이고 있습니다. 그녀는 탱크의 가장자리에서 이끼섬 중 하나로 뛰어내립니다. 그녀의 장갑이 쉿 하는 소리를 내며 충격을 흡수합니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "오역('turn to Ankhita to speak' -> 말하기도 전에 이미 떠난 상황) 및 띄어쓰기 오류('뛰어 내립니다' -> '뛰어내립니다') 교정."
+    },
+    {
+      "uid": "story:root/2/AnkhitaGoesForIt/0/8",
+      "en": "\"Shit.\" You hear the shout from one of the tanks high on the far wall. Ankhita reaches over and wraps a hand around the thick connection between the shipmind and the sleeper. What is she doing?",
+      "ko_orig": "\"빌어먹을.\" 총격은 벽 높이 위 다른 탱크 쪽에서 들립니다. 안키타가 날아간 곳에서 쉽마인드와 슬리퍼를 연결하고 있는 굵은 케이블을 붙잡습니다. 뭘 하려는 거죠?",
+      "proposed": "\"빌어먹을.\" 멀리 벽 높이 있는 탱크 중 하나에서 고함 소리가 들립니다. 안키타가 손을 뻗어 쉽마인드와 슬리퍼를 연결하고 있는 굵은 케이블을 붙잡습니다. 뭘 하려는 거죠?",
+      "alternatives": [
+        "\"빌어먹을.\" 멀리 벽 높은 곳의 탱크 중 하나에서 고함 소리가 들립니다. 안키타가 손을 뻗어 쉽마인드와 슬리퍼를 연결하는 굵은 케이블을 붙잡습니다. 뭘 하려는 거죠?"
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "명백한 오역: 'You hear the shout'를 '총격은'으로 잘못 번역하고, 'reaches over'도 '날아간 곳에서'로 왜곡함."
+    },
+    {
+      "uid": "story:root/2/AshtonComesOut/7",
+      "en": "He throws it down onto the moss. As you lean out to watch, you see him catch your eye, clocking your presence. ",
+      "ko_orig": "그는 총을 멀리 던져버립니다. 당신은 여전히 몸을 숨긴 채로, 상체를 조금 내밀어서 그의 모습을 봅니다. ",
+      "proposed": "그는 총을 이끼 위로 던져 버립니다. 보려고 몸을 내미는 순간, 그가 당신과 눈이 마주치며 당신의 존재를 알아차립니다. ",
+      "alternatives": [
+        "그는 총을 이끼 위로 던집니다. 당신이 지켜보려 몸을 내밀자, 그가 당신과 눈을 맞추며 당신의 존재를 눈치챕니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "핵심 내용 누락 및 오역: 'onto the moss'(이끼 위로)를 '멀리'로 오역했고, 애쉬턴이 주인공과 눈이 마주쳐 존재를 눈치챈다는 문장('catch your eye, clocking your presence')이 통째로 빠짐."
+    },
+    {
+      "uid": "story:root/2/AshtonComesOut/10",
+      "en": "\"What are you up to here Ashton, you sicko.\" She stands, keeping her sidearm trained on his head. \"You ripped my shipmind for what, some freakish experiment?\"",
+      "ko_orig": "\"애쉬턴, 미친 놈 같으니라고. 여기서 뭘 하는 거지?\" 그녀가 총구를 애쉬턴의 머리에 조준한 채로 일어섭니다. \"고작 변태 같은 실험이나 하려고 내 쉽마인드를 도려갔겠다?\"",
+      "proposed": "\"애쉬턴, 미친놈 같으니라고. 여기서 뭘 하는 거지?\" 그녀가 총구를 애쉬턴의 머리에 조준한 채로 일어섭니다. \"고작 변태 같은 실험이나 하려고 내 쉽마인드를 뜯어 갔겠다?\"",
+      "alternatives": [
+        "\"애쉬턴, 미친놈 같으니라고. 여기서 뭘 하는 거지?\" 그녀가 총구를 애쉬턴의 머리에 조준한 채로 일어섭니다. \"고작 괴상한 실험이나 하려고 내 쉽마인드를 뜯어 갔겠다?\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "띄어쓰기 오류('미친 놈' -> '미친놈') 및 어색한 동사 표현('도려갔겠다' -> '뜯어 갔겠다') 교정."
+    },
+    {
+      "uid": "story:root/2/AshtonComesOut/45",
+      "en": "When you crawl back to the edge Ashton is bleeding into the water, the red and the green. Ankhita is standing at the center of the drum, the severed connection in her hand. The water drips endlessly. Drip after drip after drip.",
+      "ko_orig": "당신이 가장자리로 다시 고개를 내밀었을 때, 애쉬턴은 붉은빛, 초록빛으로 범벅이 되어버린 물 속에 누워서 피를 흘리고 있습니다. 안키타는 드럼 한가운데에 묵묵히 서 있습니다. 손에는 여전히 연결선을 꼭 쥐고 있습니다. 물방울이 떨어지는 소리만이 한없이 울려퍼집니다. 똑, 똑. 다시 똑, 똑.",
+      "proposed": "당신이 가장자리로 다시 고개를 내밀었을 때, 애쉬턴은 붉은빛, 초록빛으로 범벅이 되어버린 물속에 누워서 피를 흘리고 있습니다. 안키타는 드럼 한가운데에 묵묵히 서 있습니다. 손에는 끊어진 연결선을 꼭 쥐고 있습니다. 물방울이 떨어지는 소리만이 한없이 울려 퍼집니다. 똑, 똑. 다시 똑, 똑.",
+      "alternatives": [
+        "당신이 가장자리로 다시 기어 가 내려다보았을 때, 애쉬턴은 붉은빛과 초록빛이 뒤섞인 물속에 누워 피를 흘리고 있습니다. 안키타는 드럼 한가운데에 묵묵히 서 있습니다. 손에는 끊어진 연결선을 꼭 쥐고 있습니다. 물방울이 끊임없이 떨어집니다. 똑, 똑. 다시 똑, 똑."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "핵심 정보 누락('the severed connection' -> 끊어진 연결선) 및 띄어쓰기 오류('물 속에' -> '물속에', '울려퍼집니다' -> '울려 퍼집니다') 교정."
+    }
+  ]
+}

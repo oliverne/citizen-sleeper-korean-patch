@@ -1,0 +1,193 @@
+{
+  "batch_id": "story-073",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:18:35Z",
+  "items": [
+    {
+      "uid": "story:root/2/ByeAnkhita22/0/19/c-0/0",
+      "en": "He smiles. \"OK, but I'll need some help from time to time.\" ",
+      "ko_orig": "그가 미소를 짓습니다. \"알겠다니까. 하지만 좀 많이 도와달라고.\" ",
+      "proposed": "그가 미소를 짓습니다. \"알겠어. 하지만 가끔씩 좀 도와줘야 해.\" ",
+      "alternatives": [
+        "그가 미소를 짓습니다. \"알겠어. 하지만 때때로 좀 도와줘야 할 거야.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'from time to time'은 '가끔씩/때때로'라는 뜻인데 '좀 많이'로 오역되었습니다."
+    },
+    {
+      "uid": "story:root/2/MoritzEndingNow/3",
+      "en": "As you glide around the soft curve of the Hub, you catch glimpses of the distant stars flickering through the windows. They are beautiful, it's true, but by now you think of them as a distraction. ",
+      "ko_orig": "당신은 허브의 완만한 내리막길을 날아갑니다. 옆쪽 유리창으로는 아득히 먼 별들이 이따금 반짝이며 빛을 냅니다. 아름답습니다. 분명하게도요. 하지만 지금으로서는 당신은 저 별들을 동경할 이유가 없습니다. ",
+      "proposed": "당신은 허브의 완만한 곡선을 따라 미끄러지듯 나아갑니다. 창밖으로는 아득히 먼 별들이 이따금 반짝입니다. 분명 아름답습니다. 하지만 이제 당신에게 저 별들은 마음을 흩뜨리는 것에 불과합니다. ",
+      "alternatives": [
+        "당신은 허브의 완만한 곡선을 따라 미끄러지듯 나아갑니다. 창밖으로는 아득히 먼 별들이 이따금 반짝입니다. 분명 아름답지만, 이제 당신은 그것들이 마음을 흩뜨리는 것뿐이라고 생각합니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "'soft curve'가 '내리막길'로 옮겨졌고, 'distraction(주의를 흩뜨리는 것)'의 의미가 '동경할 이유가 없다'로 바뀌어 원문 뉘앙스가 달라졌습니다."
+    },
+    {
+      "uid": "story:root/2/MoritzEndingNow/9",
+      "en": "No, your place is here, among the people you know and the problems you know. ",
+      "ko_orig": "그래요, 당신이 있을 곳은 여기입니다. 당신이 알고 있는 친구들, 당신이 알고 있는 문제들이 있는 여기, 눈이요. ",
+      "proposed": "아니요, 당신이 있을 곳은 여기입니다. 당신이 아는 사람들, 당신이 아는 문제들이 있는 바로 이곳이요. ",
+      "alternatives": [
+        "아니요, 당신이 있을 곳은 여기입니다. 당신이 아는 사람들, 당신이 아는 문제들이 있는 이곳 엘린의 눈이요. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "mistranslation"
+      ],
+      "reason": "확정 용어집상 정거장 단독 표기 '눈'은 허용되지 않으며(엘린의 눈으로 통일), 원문에도 없는 표현입니다. 'No,'는 '아니요,', 'people'은 '사람들'로 바로잡았습니다."
+    },
+    {
+      "uid": "story:root/2/MoritzEndingNow/12",
+      "en": "You wish Ankhita and Bliss the best of luck out in the Belt, but as you do you focus on the Eye, on the vast spinning rim that rotates around its hub, on its buildings and flashing lights, on its people and places. ",
+      "ko_orig": "안키타와 블리스가 부디, 스타워드 벨트에서 행운을 찾을 수 있기를 당신은 진심으로 빕니다. 하지만 당신은 다시 한번 눈에 마음을 쏟을 겁니다. 가운데에 자리잡은 거대한 허브, 그 허브의 주위를 둘러싼 테두리, 높고 낮게 솟은 건물들과 반짝이는 불빛, 당신이 사랑하는 곳과 친구들이 있는 여기에요. ",
+      "proposed": "안키타와 블리스가 부디 스타워드 벨트에서 행운을 찾기를 당신은 진심으로 빕니다. 그러면서도 당신은 엘린의 눈에 마음을 둡니다. 허브 주위를 도는 거대한 테두리, 건물들과 반짝이는 불빛, 이곳의 사람들과 장소들이 있는 여기예요. ",
+      "alternatives": [
+        "안키타와 블리스가 스타워드 벨트에서 행운을 찾기를 당신은 진심으로 빕니다. 그러면서도 당신의 시선은 엘린의 눈에 머뭅니다. 허브 주위를 도는 거대한 테두리, 그 위의 건물들과 반짝이는 불빛, 이곳의 사람들과 장소들에요. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "정거장을 단독 '눈'으로 표기한 부분을 확정 용어 '엘린의 눈'으로 통일하고, 띄어쓰기('자리잡은') 및 맞춤법 오류('여기에요' -> '여기예요')를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/LeavingWithBliss/0/4",
+      "en": "Moritz looks like he might pass out. \"I get it,\" he steels himself, \"It's the right decision.\" ",
+      "ko_orig": "잠깐, 모리츠가 진짜 기절할 것처럼 보였는데요. \"알겠어.\" 그가 마음을 굳게 먹습니다. \"옳은 선택이야.\" ",
+      "proposed": "모리츠는 당장이라도 기절할 것만 같습니다. \"알겠어.\" 그가 마음을 굳게 먹습니다. \"옳은 선택이야.\" ",
+      "alternatives": [
+        "모리츠는 금방이라도 기절할 것만 같습니다. \"알겠어.\" 그가 마음을 굳게 먹습니다. \"옳은 선택이야.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "style",
+        "consistency"
+      ],
+      "reason": "다른 문장의 차분한 2인칭 나레이션(~합니다/~입니다)과 달리 '잠깐, ... 진짜 기절할 것처럼 보였는데요.'처럼 구어체·경박한 어조로 튀어 일관성을 해칩니다."
+    },
+    {
+      "uid": "story:root/2/LeavingWithBliss/0/19/c-0/0",
+      "en": "\"Hey, thank you, for working with me these past cycles.\" He smiles a shaky smile. \"I learned a lot.\" ",
+      "ko_orig": "\"내가 고맙지. 계속 같이 일해줘서.\" 그가 위태로운 미소를 짓습니다. \"많이 배웠어.\" ",
+      "proposed": "\"내가 고맙지. 지난 몇 사이클 동안 같이 일해줘서.\" 그가 떨리는 미소를 짓습니다. \"많이 배웠어.\" ",
+      "alternatives": [
+        "\"내가 고맙지. 지난 사이클들 동안 함께 일해줘서.\" 그가 떨리는 미소를 짓습니다. \"많이 배웠어.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "원문 'these past cycles'가 '계속'으로 축약되어 확정 용어 '사이클'이 누락되었습니다."
+    },
+    {
+      "uid": "story:root/2/MoritzBye/0/3",
+      "en": "Ankhita comes back across the bay, the final crate stowed. \"You coming then, Sleeper?\"",
+      "ko_orig": "마지막 상자를 실은 안키타가 다시 이 쪽으로 다가옵니다. \"그럼 같이 가기로 한 거지, 슬리퍼?\"",
+      "proposed": "마지막 상자를 실은 안키타가 다시 이쪽으로 다가옵니다. \"그럼 같이 가기로 한 거지, 슬리퍼?\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'이 쪽으로'는 한 단어 '이쪽으로'로 붙여 써야 합니다."
+    },
+    {
+      "uid": "story:root/2/LastSpeech/0/2",
+      "en": "\"And I realized, I've been like that for a long time. Focussed. Stubborn. Willing to get the job done at any cost.\" She pauses. This is hard for her, but you don't want to interrupt. \"Well, I'm sick of paying the cost.\"",
+      "ko_orig": "\"그러고 나서야 깨달았어. 아주 오랫동안, 이렇게 살아왔다는걸. 앞만 바라보고, 조금도 옆을 바라보지 않고, 어떤 대가를 치르더라도 임무를 완수하려 하면서.\" 그녀가 다시 말을 멈춥니다. 이런 말들을 하는 건 그녀에게 힘겨운 일일 겁니다. 하지만 당신은 그 노력을 방해하고 싶지 않아 가만히 있습니다. \"이제, 대가를 치르는 건 지긋지긋해.\"",
+      "proposed": "\"그러고 나서야 깨달았어. 아주 오랫동안, 이렇게 살아왔다는 걸. 앞만 바라보고, 조금도 옆을 바라보지 않고, 어떤 대가를 치르더라도 임무를 완수하려 하면서.\" 그녀가 다시 말을 멈춥니다. 이런 말들을 하는 건 그녀에게 힘겨운 일일 겁니다. 하지만 당신은 그 노력을 방해하고 싶지 않아 가만히 있습니다. \"이제, 대가를 치르는 건 지긋지긋해.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "의존명사 '걸'은 앞말과 띄어 써야 합니다('살아왔다는걸.' -> '살아왔다는 걸.')."
+    },
+    {
+      "uid": "story:root/2/RikoScene1/0/8",
+      "en": "\"Peaceful, isn't it?\" Distracted by the green, you missed the woman standing at a lab bench, camouflaged by the dappled light. \"Welcome to my sanctuary.\" She smiles. \"Come, let's talk,\" she says and beckons you closer.",
+      "ko_orig": "\"평화롭지 않나요?\" 풀잎으로 가려져 있던 곳에, 한 여자가 벤치 앞에 서 있습니다. 얼룩덜룩한 햇살을 받으면서요. \"내 안식처에 온 걸 환영해요.\" 그녀가 미소를 보입니다. \"이리 와서 이야기하죠.\" 그녀가 당신을 가까이 부릅니다.",
+      "proposed": "\"평화롭지 않나요?\" 초록빛에 정신이 팔린 탓에, 얼룩덜룩한 햇살 속에 숨어 실험대 앞에 서 있던 여자를 미처 보지 못했습니다. \"내 안식처에 온 걸 환영해요.\" 그녀가 미소를 보입니다. \"이리 와서 이야기하죠.\" 그녀가 당신을 가까이 부릅니다.",
+      "alternatives": [
+        "\"평화롭지 않나요?\" 초록빛에 시선을 빼앗긴 탓에, 당신은 얼룩덜룩한 햇살 속에 섞여 실험대 앞에 서 있던 여자를 미처 보지 못했습니다. \"내 안식처에 온 걸 환영해요.\" 그녀가 미소를 보입니다. \"이리 와서 이야기하죠.\" 그녀가 당신을 가까이 부릅니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "원문 'Distracted by the green, you missed'와 'lab(실험대)' 정보가 누락되어 보완했습니다."
+    },
+    {
+      "uid": "story:root/2/RikoScene1/0/12",
+      "en": "\"What is this place?\"",
+      "ko_orig": "\"여긴 뭔가요?\"",
+      "proposed": "\"여긴 어떤 곳인가요?\"",
+      "alternatives": [
+        "\"여긴 어디인가요?\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "장소를 묻는 대사로 '여긴 뭔가요?'보다 '여긴 어떤 곳인가요?'가 더 자연스럽습니다."
+    },
+    {
+      "uid": "story:root/2/RikoScene1/0/18",
+      "en": "\"Who are you?\"",
+      "ko_orig": "\"당신은 누굽니까?\"",
+      "proposed": "\"누구신가요?\"",
+      "alternatives": [
+        "\"당신은 누구세요?\"",
+        "\"누구시죠?\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "style"
+      ],
+      "reason": "같은 장면의 주인공 대사가 모두 해요체('뭐죠?', '프로그램이요?')인데 여기만 하십시오체('누굽니까?')로 어투가 어긋납니다."
+    },
+    {
+      "uid": "story:root/2/RikoScene1/0/22/c-1/0",
+      "en": "\"Of course, my apologies.\" ",
+      "ko_orig": "\"내 정신좀 봐, 미안해요.\" ",
+      "proposed": "\"내 정신 좀 봐, 미안해요.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "보조사 '좀'은 앞말과 띄어 써야 합니다('정신좀' -> '정신 좀')."
+    },
+    {
+      "uid": "story:root/2/RikoIntro/0/14/c-0/0",
+      "en": "She looks surprised. \"You've been working in the compound for a while now, I'm surprised you don't know more.\" ",
+      "ko_orig": "그녀가 놀란 듯합니다. \"이 복합에서 그래도 얼마 동안 일했을 건데, 아직 자세히 알지 못한다니 놀랍군요.\" ",
+      "proposed": "그녀가 놀란 듯합니다. \"이 단지에서 꽤 일했을 텐데, 아직 잘 모른다니 놀랍군요.\" ",
+      "alternatives": [
+        "그녀가 놀란 듯합니다. \"이 단지에서 한동안 일하셨을 텐데, 아직 자세히 모른다니 놀랍군요.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "awkward",
+        "consistency"
+      ],
+      "reason": "앞 씬(RikoScene1/0/4)에서 'compound'를 '단지'로 옮겼는데 여기서는 '복합'으로 잘려 비문이 되었습니다. 어색한 '일했을 건데'도 함께 다듬었습니다."
+    }
+  ]
+}

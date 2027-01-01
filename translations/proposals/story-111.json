@@ -1,0 +1,161 @@
+{
+  "batch_id": "story-111",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:20:27Z",
+  "items": [
+    {
+      "uid": "story:root/2/CouncilProblems/0/4",
+      "en": "\"The flotilla is to blame. The refugees are opportunists. The Eye must be defended.\" She shakes her head. \"And now you are telling me they brought something to the Eye that will cause its collapse...\"",
+      "ko_orig": "\"모든 문제는 난민선단 때문이다. 난민들은 비겁한 기회주의자다. 그들로부터 눈을 보호해야 한다.\" 그녀가 고개를 젓습니다. \"그리고 이젠, 난민들이 눈을 무너뜨릴 무언가를 가지고 왔다고...\"",
+      "proposed": "\"모든 문제는 난민선단 때문이다. 난민들은 비겁한 기회주의자다. 그들로부터 엘린의 눈을 보호해야 한다.\" 그녀가 고개를 젓습니다. \"그리고 이젠, 난민들이 엘린의 눈을 무너뜨릴 무언가를 가지고 왔다고...\"",
+      "alternatives": [
+        "\"모든 문제는 난민선단 때문이다. 난민들은 기회주의자다. 엘린의 눈을 보호해야 한다.\" 그녀가 고개를 젓습니다. \"그리고 이젠, 난민들이 엘린의 눈을 무너뜨릴 무언가를 가지고 왔다고...\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 단독으로 쓰인 'The Eye'의 번역 '눈'을 '엘린의 눈'으로 통일(2곳)."
+    },
+    {
+      "uid": "story:root/2/CouncilProblems/0/14",
+      "en": "\"The Eye SHOULD be defended.\"",
+      "ko_orig": "\"우린 눈을 보호해야 해요.\"",
+      "proposed": "\"우린 엘린의 눈을 보호해야 해요.\"",
+      "alternatives": [
+        "\"엘린의 눈은 보호해야 해요.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 'The Eye'의 번역 '눈'을 '엘린의 눈'으로 통일."
+    },
+    {
+      "uid": "story:root/2/HeleneRetort/0/5",
+      "en": "\"One. The flux events, the very same destabilizing waves that collapsed the colonies on the moons of Ember, have reached the station.\" He holds up a stubby finger.  ",
+      "ko_orig": "\"하나, 엠버의 위성들을 무너뜨렸던 파괴적이고 강대했던 그 파동, 흐름이 여기 눈에도 덮쳐오고 있소.\" 그가 굳은살이 박힌 검지를 들어보입니다.  ",
+      "proposed": "\"하나, 엠버의 위성들을 무너뜨렸던 파괴적이고 강대했던 그 파동, 흐름이 여기 엘린의 눈에도 덮쳐오고 있소.\" 그가 굳은살이 박힌 검지를 들어보입니다.  ",
+      "alternatives": [
+        "\"하나, 엠버의 위성들을 무너뜨렸던 파괴적이고 강대했던 그 파동, 흐름이 여기 엘린의 눈에도 덮쳐오고 있소.\" 그가 뭉툭한 검지를 들어보입니다.  "
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "정거장 'the station'(엘린의 눈)을 지칭하는 '눈'을 확정 용어 '엘린의 눈'으로 통일. 후행 공백 2칸 보존."
+    },
+    {
+      "uid": "story:root/2/HeleneRetort/0/11",
+      "en": "\"Three. This shadow protocol will do the very same thing it did to Ember's Song, Step and Hearth, and quickly. In short, it'll shut down everything keeping this place alive.\" A third finger pops up.  ",
+      "ko_orig": "\"셋째. 그림자 프로토콜은 엠버의 노래, 걸음, 불꽃에서 벌어진 일을 이곳에서도 빠르게 되풀이할 겁니다. 한마디로 이 정거장의 생명을 지탱하는 모든 시스템을 꺼 버리는 거죠.\" 세 번째 손가락이 펴집니다.  ",
+      "proposed": "\"셋째. 그림자 프로토콜은 엠버의 노래, 엠버의 걸음, 엠버의 불꽃에서 벌어진 일을 이곳에서도 빠르게 되풀이할 거요. 한마디로 이 정거장의 생명을 지탱하는 모든 시스템을 꺼 버리는 거지.\" 세 번째 손가락이 펴집니다.  ",
+      "alternatives": [
+        "\"셋째. 그림자 프로토콜은 엠버의 노래, 엠버의 걸음, 엠버의 불꽃에서 벌어진 일을 이곳에서도 빠르게 되풀이할 것이오. 한마디로 이 정거장의 생명을 지탱하는 모든 시스템을 꺼 버리는 거지.\" 세 번째 손가락이 펴집니다.  "
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "확정 용어집에 따라 단독 위성명 '걸음', '불꽃'을 '엠버의 걸음', '엠버의 불꽃'으로 통일하고, 같은 씬에서 솔이 일관되게 사용하는 하오체/해라체 어투를 맞추기 위해 해요체('~겁니다', '~거죠')를 교정. 후행 공백 2칸 보존."
+    },
+    {
+      "uid": "story:root/2/HeleneChipsIn/0/2",
+      "en": "Helene turns to Sol. \"Did you manage to put up any kind of resistance on Ember's Hearth?\"",
+      "ko_orig": "헬렌이 솔을 바라봅니다. \"불꽃에 있을 때, 어떤 방어책이라도 마련해보셨었나요?\"",
+      "proposed": "헬렌이 솔을 바라봅니다. \"엠버의 불꽃에 있을 때, 어떤 방어책이라도 마련해보셨나요?\"",
+      "alternatives": [
+        "\"엠버의 불꽃에 있을 때, 어떤 방어책이라도 마련해보셨었나요?\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 'Ember's Hearth'의 번역 '불꽃'을 '엠버의 불꽃'으로 통일하고 이중 과거 표현('마련해보셨었나요')을 자연스럽게 정리."
+    },
+    {
+      "uid": "story:root/2/HeleneChipsIn/0/7",
+      "en": "Helene looks at you. \"And I imagine you, Sleeper, and whoever helped you uncover this, might be able to figure out a countermeasure?\"",
+      "ko_orig": "헬렌이 당신 쪽으로 고개를 돌립니다. \"그래서 내 생각에… 슬리퍼, 그리고 당신이 정체를 밝히지 않은 누군가가, 함께 이 사실을 밝혀냈으니 대응책도 찾아낼 수 있겠어요?\"",
+      "proposed": "헬렌이 당신 쪽으로 고개를 돌립니다. \"그래서 내 생각에… 슬리퍼, 그리고 이걸 밝혀내는 데 도움을 준 누군가가 함께라면 대응책도 찾아낼 수 있겠어요?\"",
+      "alternatives": [
+        "헬렌이 당신 쪽으로 고개를 돌립니다. \"그래서 내 생각에… 슬리퍼, 그리고 당신이 이걸 밝혀내도록 도운 누군가가 함께 대응책도 찾아낼 수 있겠어요?\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'whoever helped you uncover this'(이걸 밝혀내는 데 도움을 준 누군가)를 '당신이 정체를 밝히지 않은 누군가'로 오역한 부분 교정."
+    },
+    {
+      "uid": "story:root/2/SolCutsIn/0/0",
+      "en": "\"If you'll forgive me.\" Sol cuts in. \"Part of why I was able to save as many as I could on Ember's Hearth was that I gave up hope early.\" Sol shifts his weight, his suit hissing. ",
+      "ko_orig": "\"끼어들어서 미안하네만.\" 솔이 끼어듭니다. \"불꽃에서 내가 최대한 많은 사람을 구할 수 있었던 이유 중 하나는, 내가 희망을 빨리 버렸기 때문이오.\" 솔이 체중을 반대쪽으로 싣습니다. 슈트가 쉬익 소리를 냅니다. ",
+      "proposed": "\"끼어들어서 미안하네만.\" 솔이 끼어듭니다. \"엠버의 불꽃에서 내가 최대한 많은 사람을 구할 수 있었던 이유 중 하나는, 내가 희망을 빨리 버렸기 때문이오.\" 솔이 체중을 반대쪽으로 싣습니다. 슈트가 쉬익 소리를 냅니다. ",
+      "alternatives": [
+        "\"끼어들어서 미안하네만.\" 솔이 끼어듭니다. \"엠버의 불꽃에서 최대한 많은 사람을 구할 수 있었던 이유 중 하나는, 내가 희망을 빨리 버렸기 때문이오.\" 솔이 체중을 반대쪽으로 싣습니다. 슈트가 쉬익 소리를 냅니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 'Ember's Hearth'의 번역 '불꽃'을 '엠버의 불꽃'으로 통일. 후행 공백 1칸 보존."
+    },
+    {
+      "uid": "story:root/2/SolCutsIn/0/15",
+      "en": "Helene listens in silence, making calculations. She looks out at the bulk of the Pilgrim Seed which, despite all its vastness, is dwarfed by the Eye as a whole. Something flickers in her eyes. She opens her mouth to speak. She stops, frozen.",
+      "ko_orig": "헬렌이 머릿속으로 상황을 가정하면서 조용히 솔의 말을 듣습니다. 헬렌도 솔을 따라 필그림 시드를 바라봅니다. 분명히 거대한 우주선임에도 불구하고, 그보다 훨씬 큰 눈 앞에선 콩 한 알이나 다름없어 보이는군요. 그녀의 눈이 일순 반짝입니다. 그녀는 입을 열어 말하려는 순간 갑자기 굳어지고 맙니다.",
+      "proposed": "헬렌이 머릿속으로 상황을 가정하면서 조용히 솔의 말을 듣습니다. 헬렌도 솔을 따라 필그림 시드를 바라봅니다. 분명히 거대한 우주선임에도 불구하고, 그보다 훨씬 큰 엘린의 눈 앞에선 콩 한 알이나 다름없어 보이는군요. 그녀의 눈이 일순 반짝입니다. 그녀가 입을 열어 말하려는 순간 갑자기 굳어지고 맙니다.",
+      "alternatives": [
+        "헬렌이 머릿속으로 상황을 가정하면서 조용히 솔의 말을 듣습니다. 헬렌도 솔을 따라 필그림 시드를 바라봅니다. 분명히 거대한 우주선임에도 불구하고, 그보다 훨씬 큰 엘린의 눈 앞에선 콩 한 알이나 다름없어 보이는군요. 그녀의 눈이 일순 반짝입니다. 그녀는 입을 열어 말하려는 순간 갑자기 굳어지고 맙니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "awkward"
+      ],
+      "reason": "확정 용어집에 따라 'the Eye'의 번역 '눈'을 '엘린의 눈'으로 통일하고 어색한 조사('그녀는 ... 순간')를 '그녀가 ... 순간'으로 교정."
+    },
+    {
+      "uid": "story:root/2/SolCutsIn/0/29",
+      "en": "\"We evacuate the Eye.\"",
+      "ko_orig": "\"눈에서 탈출해야 해요.\"",
+      "proposed": "\"엘린의 눈에서 탈출해야 해요.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 'the Eye'의 번역 '눈'을 '엘린의 눈'으로 통일."
+    },
+    {
+      "uid": "story:root/2/SolCutsIn/0/33/c-1/0",
+      "en": "Helene freezes. \"Evacuate.\" She stares at you with wide eyes. She glances at her slate, the flux data still scrolling.",
+      "ko_orig": "헬렌이 얼어붙습니다. \"탈출...\" 그녀는 눈을 크게 뜨고, 여전히 흐름 데이터가 띄워진 태블릿을 바라봅니다..",
+      "proposed": "헬렌이 얼어붙습니다. \"탈출...\" 그녀는 눈을 크게 뜨고, 여전히 흐름 데이터가 띄워진 태블릿을 바라봅니다.",
+      "alternatives": [
+        "헬렌이 얼어붙습니다. \"탈출...\" 그녀는 눈을 크게 뜨고 당신을 바라보다가, 여전히 흐름 데이터가 띄워진 태블릿으로 시선을 돌립니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "문장 끝의 이중 마침표('바라봅니다..') 오타 교정."
+    },
+    {
+      "uid": "story:root/2/EvacHelene/0/2",
+      "en": "\"If we do this, there will be panic. Chaos. Hundreds will die in the rush alone.\" She closes her eyes. \"You both act like this is so simple.\"",
+      "ko_orig": "\"탈출? 모든 게 혼돈에 빠져 미쳐 돌아갈 거예요. 혼자서 달아나려다 죽는 사람만 수백 명은 될 거예요.\" 그녀가 눈을 질끈 감습니다. \"참 간단한 일이라는 듯 말하는군요, 둘 다.\"",
+      "proposed": "\"탈출? 모든 게 혼돈에 빠져 미쳐 돌아갈 거예요. 몰려드는 혼란만으로도 수백 명이 죽을 거예요.\" 그녀가 눈을 질끈 감습니다. \"참 간단한 일이라는 듯 말하는군요, 둘 다.\"",
+      "alternatives": [
+        "\"탈출? 모든 게 혼돈에 빠져 미쳐 돌아갈 거예요. 대피 소동만으로도 수백 명이 죽을 거예요.\" 그녀가 눈을 질끈 감습니다. \"참 간단한 일이라는 듯 말하는군요, 둘 다.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'in the rush alone'(그 대피 소동/혼란만으로도)의 'alone'을 '혼자서 달아나려다'로 오역한 부분 교정."
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "batch_id": "story-118",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:20:34Z",
+  "items": [
+    {
+      "uid": "story:root/2/NavigatorMoment/0/0",
+      "en": "As you watch them doing this you feel a tug. A thread pulling at you.",
+      "ko_orig": "그걸 보고 있는데 뭔가, 어떤 스레드가 당신을 당기는 게 느껴집니다.",
+      "proposed": "그걸 보고 있는데 무언가 잡아당기는 느낌이 듭니다. 실 한 가닥이 당신을 당기는 듯합니다.",
+      "alternatives": [
+        "그걸 보고 있는데 무언가 당기는 느낌이 듭니다. 보이지 않는 실이 당신을 잡아당기는 듯합니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 'thread'는 문맥상 IT 용어 '스레드'가 아니라 '실(연결의 실)'을 의미합니다."
+    },
+    {
+      "uid": "story:root/2/ListenToDrive/0/6",
+      "en": "Another drive spins up, and another, giving the voice a richer, multi-tonal sound. \"I had forgotten what it felt like to speak like this.\" The drives skip. \"There is a certain quality to it, a certain physicality.\" ",
+      "ko_orig": "드라이브 하나가 추가로 돌아가더니 목소리의 톤이 꽤 풍부하게 바뀝니다. \"이런 식으로 말하는 게 어떤 기분인지 잊고 있었는데.\" 드라이브가 휙 빠르게 돌아갑니다. \"물리적인 장비를 이런 식으로 다룰 때… 특유의 느낌이 있단 말이지.\" ",
+      "proposed": "드라이브 하나가 추가로 돌아가고, 또 하나가 돌아가며 목소리가 더 풍부하고 다층적으로 변합니다. \"이런 식으로 말하는 게 어떤 기분인지 잊고 있었는데.\" 드라이브가 휙 빠르게 돌아갑니다. \"특유의 질감 같은 게 있지. 물리적인 감각 말이야.\" ",
+      "alternatives": [
+        "드라이브가 하나, 또 하나 돌아가며 목소리가 한층 풍부하고 다층적인 소리로 바뀝니다. \"이런 식으로 말하는 게 어떤 기분인지 잊고 있었는데.\" 드라이브가 휙 돌아갑니다. \"특유의 느낌이 있지. 물리적인 실감 같은 것 말이야.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "원문 'There is a certain quality to it, a certain physicality.'에 없는 '물리적인 장비를 다룬다'는 표현이 과하게 의역되어 있습니다. 후행 공백 1칸을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/NaviIssues/0/0",
+      "en": "The drives squawk in unison. \"Did you imagine the flux, the shadow protocol, that they were just a problem for the people of this station?\" A high whining begins. \"They are all the more dangerous to us.\" ",
+      "ko_orig": "드라이브들이 일제히 끼익 소리를 냅니다. \"흐름와 그림자 프로토콜이 이 정거장 사람들만의 문제라고 생각했나?\" 날카로운 윙윙거림이 시작됩니다. \"우리한테는 훨씬 더 위험해.\" ",
+      "proposed": "드라이브들이 일제히 끼익 소리를 냅니다. \"플럭스와 그림자 프로토콜이 이 정거장 사람들만의 문제라고 생각했나?\" 날카로운 윙윙거림이 시작됩니다. \"우리한테는 훨씬 더 위험해.\" ",
+      "alternatives": [
+        "드라이브들이 일제히 끼익 소리를 냅니다. \"플럭스와 그림자 프로토콜이 이 정거장 사람들만의 문제라고 생각했나?\" 날카로운 윙윙거림이 시작됩니다. \"우리한테는 훨씬 더 위험해.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "terminology"
+      ],
+      "reason": "조사 오류('흐름와' -> '흐름과')가 있으며, 용어집의 flux 표기('플럭스')에 맞춰 교정했습니다. 후행 공백 1칸을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/NaviIssues/0/6",
+      "en": "\"For the moment I have found myself a safe haven here in the core. The shadow has yet to breach this facility, although that is a temporary state of affairs.\" The rumble stops. \"My predictions do not point to good outcomes.\" ",
+      "ko_orig": "\"어느 순간 여기 중앙 시스템 쪽이 아직 안전하단 걸 깨닫고 여기로 왔어. 그림자는 아직 여기까지 닥쳐오진 않았어. 아마 조만간일 것 같긴 하지만.\" 덜커덕거리는 소리가 잠시 멈췄다 이어집니다. \"내 예측으로는 좋은 결말은 딱히 없을 것 같아.\" ",
+      "proposed": "\"당분간은 이곳 중앙 시스템이 안전한 피난처야. 그림자는 아직 여기까지 닥쳐오지 않았어. 아마 일시적인 상태겠지만.\" 덜커덕거리는 소리가 멈춥니다. \"내 예측으로는 좋은 결과가 나오지 않을 것 같아.\" ",
+      "alternatives": [
+        "\"지금은 이곳 중앙 시스템이 안전한 안식처가 되어 주고 있어. 그림자는 아직 이 시설을 뚫지 못했지만, 어디까지나 일시적인 상태지.\" 덜커덕거리는 소리가 멈춥니다. \"내 예측은 좋은 결과를 가리키지 않아.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "'For the moment'는 '어느 순간'이 아니라 '당분간/지금은'이라는 뜻입니다. 후행 공백 1칸을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/NavigatorHmm/0/0",
+      "en": "You explain to Navigator about Peake's plan, about Gardener's resistance to the shadow, and how by seeding key systems you will protect them from its advance. The drives hum thoughtfully as you speak.",
+      "ko_orig": "당신은 내비게이터에게 피크의 계획을 설명합니다. 가드너가 그림자 프로토콜을 잡을 수 있다는 것도, 침식당하기 전에 핵심 시스템들에 가드너를 확산시켜서 그림자 프로토콜을 막을 거란 것도요. 당신이 말하는 동안, 드라이브가 생각에 잠긴 듯이 윙윙거립니다.",
+      "proposed": "당신은 내비게이터에게 피크의 계획을 설명합니다. 가드너가 그림자 프로토콜에 저항성을 지녔다는 것도, 핵심 시스템들에 포자를 심어 그 전진을 막을 거라는 것도요. 당신이 말하는 동안, 드라이브가 생각에 잠긴 듯이 윙윙거립니다.",
+      "alternatives": [
+        "당신은 내비게이터에게 피크의 계획을 설명합니다. 가드너가 그림자 프로토콜에 저항할 수 있다는 것도, 핵심 시스템들에 포자를 심어 확산시키면 그림자 프로토콜의 침공을 막을 수 있다는 것도요. 당신이 말하는 동안, 드라이브가 생각에 잠긴 듯이 윙윙거립니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "원문 'Gardener's resistance to the shadow'는 그림자를 '잡는다'기보다 '저항한다/저항성이 있다'는 의미입니다."
+    },
+    {
+      "uid": "story:root/2/ByeNavi/0/3",
+      "en": "\"You have notable persistence, Sleeper. Even with such poor probabilities of success. I will be curious to see the outcome.\" The drives squeal, the motors giving out. \"This cannot be sustained much longer.\"  ",
+      "ko_orig": "\"네 근성도 알아줄 만해, 슬리퍼. 내가 봤을 땐 성공할 가능성도 희박해 보이는데. 어떤 결과가 나올지...\" 드라이브에서 순간 이상한 소음이 납니다. \"이렇게 오래 얘기하긴 쉽지 않네.\"  ",
+      "proposed": "\"네 근성도 알아줄 만해, 슬리퍼. 내가 봤을 땐 성공할 가능성도 희박해 보이는데. 어떤 결과가 나올지 궁금하군.\" 드라이브가 끼익거리며 모터가 힘을 잃어 갑니다. \"이렇게 오래 유지하긴 어렵겠어.\"  ",
+      "alternatives": [
+        "\"근성이 대단하군, 슬리퍼. 성공 가능성이 이렇게 희박한데도 말이야. 어떤 결과가 나올지 궁금하네.\" 드라이브가 끼익거리며 모터가 한계에 다다릅니다. \"더는 오래 버티지 못하겠어.\"  "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "'I will be curious to see the outcome.'의 술어('궁금하군')가 누락되었고, 'motors giving out'이 '이상한 소음이 납니다'로 지나치게 약화되었습니다. 후행 공백 2칸을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/LookingatHardware/0/11",
+      "en": "They glance at you. \"That's it. All the facilities seeded.\" They sigh. \"We either just ensured the Eye's survival or stuffed a whole lot of soil into one of its most important computers.\" They laugh weakly.",
+      "ko_orig": "피크가 당신을 바라봅니다. \"다 됐어. 이제 모든 시스템들에 다 포자를 심었으니까.\" 피크가 한숨을 쉽니다. \"우린 눈을 다가오는 파멸로부터 구한 거거나, 아니면 그냥 중요한 컴퓨터들에 멀치를 왕창 구겨넣었을 뿐이거나, 둘 중에 하나가 정해지겠지.\" 피크가 살짝 웃습니다.",
+      "proposed": "피크가 당신을 바라봅니다. \"다 됐어. 이제 모든 시스템에 다 포자를 심었으니까.\" 피크가 한숨을 쉽니다. \"우린 엘린의 눈을 구한 거거나, 아니면 그냥 가장 중요한 컴퓨터 중 하나에 흙을 왕창 구겨 넣은 거거나 둘 중 하나겠지.\" 피크가 살짝 웃습니다.",
+      "alternatives": [
+        "피크가 당신을 바라봅니다. \"다 됐어. 이제 모든 시설에 다 포자를 심었어.\" 피크가 한숨을 쉽니다. \"우린 엘린의 눈이 살아남도록 만든 거거나, 아니면 가장 중요한 컴퓨터 중 하나에 흙을 왕창 구겨 넣은 셈이겠지.\" 피크가 힘없이 웃습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "mistranslation"
+      ],
+      "reason": "확정 용어 위반('눈' -> '엘린의 눈')이며, 'one of its most important computers'(가장 중요한 컴퓨터 중 하나) 및 'soil'(흙)을 원문에 맞게 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/LookingatHardware/0/27/c-1/0",
+      "en": "You wait for a moment, following the blinking lights. You wonder what might be tucked away in such a structure, what secrets it might hold, what histories? It's an intriguing prospect, but while you watch the lights you realize something.",
+      "ko_orig": "당신은 잠시 멈춰서서 깜빡이는 불빛들을 돌아봅니다. 이 건물 안에 또 무엇이, 어떤 비밀이, 어떤 역사가 숨어 있을까요? 호기심을 불러 일으키는 모습입니다만, 그저 불빛들을 바라보다보니 문득 강렬하게 드는 생각이 하나 있습니다.",
+      "proposed": "당신은 잠시 멈춰 서서 깜빡이는 불빛들을 돌아봅니다. 이 건물 안에 또 무엇이, 어떤 비밀이, 어떤 역사가 숨어 있을까요? 호기심을 불러일으키는 모습입니다만, 그저 불빛들을 바라보다 보니 문득 강렬하게 드는 생각이 하나 있습니다.",
+      "alternatives": [
+        "당신은 잠시 멈춰 서서 깜빡이는 불빛들을 바라봅니다. 이 구조물 안에 또 무엇이, 어떤 비밀이, 어떤 역사가 숨어 있을까요? 흥미로운 생각입니다만, 불빛들을 바라보다 보니 문득 깨닫는 게 있습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "맞춤법/띄어쓰기 오류('멈춰서서' -> '멈춰 서서', '불러 일으키는' -> '불러일으키는', '바라보다보니' -> '바라보다 보니')를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/SolShortTalk/0/0",
+      "en": "Sol settles beside you, flinching a little but making himself comfortable on the crate. \"Seems the word got out, this way or that.\" He nods towards the welders a little way off, one of them wearing shipyard overalls. \"We've had people flowing in from the Eye, looking for a place.\"",
+      "ko_orig": "솔이 당신 옆에 앉습니다. 상자 위에서 조금 불편한 듯 몸을 움직이더니 이내 편안한 자세를 찾습니다. \"하고 싶은 말은...\" 그가 멀리 용접공들을 향해 인사를 건넵니다. 그중 하나는 조선소의 작업복을 입고 있습니다. \"눈에서 수많은 사람들이 흘러들어오고 있어. 새로운 곳을 찾아서.\"",
+      "proposed": "솔이 당신 옆에 앉습니다. 상자 위에서 조금 불편한 듯 몸을 움직이더니 이내 편안한 자세를 찾습니다. \"이래저래 소문이 퍼진 모양이야.\" 그가 멀리 용접공들을 향해 고개를 끄덕입니다. 그중 하나는 조선소의 작업복을 입고 있습니다. \"엘린의 눈에서 수많은 사람들이 흘러들어오고 있어. 새로운 곳을 찾아서.\"",
+      "alternatives": [
+        "솔이 당신 옆에 앉습니다. 상자 위에서 조금 불편한 듯 몸을 움직이더니 이내 편안한 자세를 찾습니다. \"이래저래 소문이 퍼진 모양이군.\" 그가 멀리 용접공들을 향해 고개를 끄덕입니다. 그중 하나는 조선소 작업복을 입고 있습니다. \"엘린의 눈에서 사람들이 흘러들어오고 있어. 머물 곳을 찾아서.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "\"Seems the word got out, this way or that.\"을 \"하고 싶은 말은...\"으로 번역한 명백한 오역과 확정 용어 위반('눈에서' -> '엘린의 눈에서')을 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/SolShortTalk/0/16/c-0/0",
+      "en": "\"Good for those that can get a place, maybe.\" Sol frowns. \"But none of this is good for anyone. We were supposed to stay here. Not keep running.\"",
+      "ko_orig": "\"자리를 얻은 사람들에겐 좋을지도 모르지.\" 솔이 얼굴을 찌푸립니다. \"하지만 이 상황은 누구에게도 좋은 게 아니야. 우린 이곳에 정착하려고 왔지, 계속 도망치려고 온 게 아니거든.\"",
+      "proposed": "\"자리를 얻은 사람들에겐 좋을지도 모르지.\" 솔이 얼굴을 찌푸립니다. \"하지만 이 상황은 누구에게도 좋은 게 아니네. 우린 이곳에 정착하려고 왔지, 계속 도망치려고 온 게 아니거든.\"",
+      "alternatives": [
+        "\"자리를 얻은 사람들에겐 좋을지도 모르지.\" 솔이 얼굴을 찌푸립니다. \"하지만 이 상황은 누구에게도 좋은 게 아니네. 우린 이곳에 머물려고 했지, 계속 도망치려고 했던 게 아니야.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "솔의 다른 대사(SolPurgeScene, SolongTalk, SolShortTalk/0/16/c-1/0)의 어투(하게체: ~군, ~네)와 일관되도록 조정했습니다."
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "batch_id": "story-121",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:21:09Z",
+  "items": [
+    {
+      "uid": "story:root/2/PetrPurgeScene/13",
+      "en": "Among these Singer crews, recognisable for their specialist clothing and often shorn heads, you see the occasional refugee. A paying passenger, or a replacement engineer or pilot perhaps, come from the Eye to seek fortune with the Singers. ",
+      "ko_orig": "노래꾼들의 독특한 복장이나 박박 깎은 머리랑은 확연히 구별되는 사람들이 조금씩 섞여 있습니다. 비용을 지불한 승객, 아니면 기술자나 조종사의 자리를 메우려고 들어온 사람들입니다. 노래꾼들과 함께 기회를 찾아 눈을 떠나려는 사람들이요. ",
+      "proposed": "노래꾼들의 독특한 복장이나 박박 깎은 머리랑은 확연히 구별되는 사람들이 조금씩 섞여 있습니다. 비용을 지불한 승객, 아니면 기술자나 조종사의 자리를 메우려고 들어온 사람들입니다. 노래꾼들과 함께 기회를 찾아 엘린의 눈을 떠나려는 사람들이요. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "확정 용어 기준에 따라 'the Eye'는 단독 '눈' 대신 '엘린의 눈'으로 통일합니다."
+    },
+    {
+      "uid": "story:root/2/PetrPurgeScene/16",
+      "en": "Most of the crews have two or three of these additions, some more, and you can't help but wish that, whatever reason brings them to throw their lot in with the Singer crews, they will have safe passage. You feel a strange attachment to these citizens of the Eye, setting out for the first time. ",
+      "ko_orig": "대부분의 선원들 곁에는 새로 합류한 사람이 두세 명씩, 때로는 그보다 더 많이 있습니다. 무슨 사정으로 노래의 선원들과 운명을 함께하기로 했든 모두 무사히 항해하기를 바랍니다. 처음으로 이곳을 떠나는 엘린의 눈 주민들에게 기묘한 애착이 느껴집니다. ",
+      "proposed": "대부분의 선원들 곁에는 새로 합류한 사람이 두세 명씩, 때로는 그보다 더 많이 있습니다. 무슨 사정으로 노래꾼 선원들과 운명을 함께하기로 했든 모두 무사히 항해하기를 바랍니다. 처음으로 이곳을 떠나는 엘린의 눈 주민들에게 기묘한 애착이 느껴집니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "확정 용어 기준에 따라 'Singers'는 '노래꾼들'을 유지해야 하므로 '노래의 선원들'을 '노래꾼 선원들'로 통일합니다."
+    },
+    {
+      "uid": "story:root/2/EndOfAxis/3",
+      "en": "But as you imagine it you know that a fantasy is all it is. Perhaps you'll leave with the flotilla, but the Singer's path will not be yours. You know that now. ",
+      "ko_orig": "그리고, 그게 공상에 불과하다는 건 당신 스스로가 제일 잘 알고 있습니다. 혹시라도 난민들과 함께 눈을 떠나게 되더라도, 노래꾼들의 길을 따라가지는 않을 거니까요. ",
+      "proposed": "그리고, 그게 공상에 불과하다는 건 당신 스스로가 제일 잘 알고 있습니다. 혹시라도 난민들과 함께 엘린의 눈을 떠나게 되더라도, 노래꾼들의 길을 따라가지는 않을 거니까요. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "확정 용어 기준에 따라 'The Eye'를 가리키는 단독 '눈'을 '엘린의 눈'으로 통일합니다."
+    },
+    {
+      "uid": "story:root/2/EndOfAxis/6",
+      "en": "You look around at the quietening axis. There is a sense of anticipation to the Singer crews. You wish them well. ",
+      "ko_orig": "점차 조용해지는 도킹 연결축을 둘러봅니다. 노래 출신 선원들 사이에는 출발을 앞둔 기대감이 감돕니다. 당신은 그들의 앞날에 행운을 빕니다. ",
+      "proposed": "점차 조용해지는 도킹 연결축을 둘러봅니다. 노래꾼 선원들 사이에는 출발을 앞둔 기대감이 감돕니다. 당신은 그들의 앞날에 행운을 빕니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "확정 용어 기준에 따라 'Singers'는 '노래꾼들'을 유지해야 하므로 '노래 출신 선원들'을 '노래꾼 선원들'로 통일합니다."
+    },
+    {
+      "uid": "story:root/2/EndOfAxis/9",
+      "en": "You make your way towards the shuttle dock, ready to take your last trip back to the Eye. Not ready to face up to what comes next. ",
+      "ko_orig": "당신은 다시 눈으로 돌아갈 준비를 하기 위해 셔틀 도크로 들어갑니다. 앞으로 다가올 일에 대한 준비는 전혀 되어 있지 않지만요. ",
+      "proposed": "당신은 다시 엘린의 눈으로 돌아갈 준비를 하기 위해 셔틀 도크로 들어갑니다. 앞으로 다가올 일에 대한 준비는 전혀 되어 있지 않지만요. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "확정 용어 기준에 따라 'the Eye'는 단독 '눈' 대신 '엘린의 눈'으로 통일합니다."
+    },
+    {
+      "uid": "story:root/2/TalaAxis/0/0",
+      "en": "And then one of them catches your eye, crossing the axis with a crew, carrying a large bag and a nervous look. ",
+      "ko_orig": "그러다 한 무리의 선원들에게 당신의 눈길이 멎습니다. 그 사이에, 큰 배낭을 맨 채 불안한 표정의 사람이 한 명 보입니다. ",
+      "proposed": "그러다 한 무리의 선원들에게 당신의 눈길이 멎습니다. 그 사이에, 큰 배낭을 멘 채 불안한 표정의 사람이 한 명 보입니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "맞춤법 교정: 가방이나 배낭을 어깨에 거는 것은 '매다'가 아니라 '메다'입니다."
+    },
+    {
+      "uid": "story:root/2/TalaExplain/0/0",
+      "en": "She sighs. \"Do you remember me mentioning my family, Sleeper? My brother?\" You think back to your girolle-blurred conversations in the back of the Bantayan. ",
+      "ko_orig": "탈라가 한숨을 쉽니다. \"전에 우리 가족 얘기했던 거 기억나, 슬리퍼? 형제 얘기도?\" 당신은 반타얀 뒤편에서 꾀꼬리버섯 술에 취해 나눴던 대화를 떠올립니다. ",
+      "proposed": "탈라가 한숨을 쉽니다. \"전에 우리 가족 얘기했던 거 기억나, 슬리퍼? 형제 얘기도?\" 당신은 반타얀 뒤편에서 꾀꼬리버섯주에 취해 나눴던 대화를 떠올립니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "확정 용어 기준에 따라 'girolle' 술 표기를 '꾀꼬리버섯주'로 통일합니다."
+    },
+    {
+      "uid": "story:root/2/YesBar/0/12",
+      "en": "\"I better be going.\" She nods at the crew nearby. \"Not a good start to keep my guys waiting.\" She lifts the bag onto her shoulder. ",
+      "ko_orig": "\"가야겠어.\" 그녀가 선원들을 향해 고갯짓합니다. \"시작부터 기다리게 하긴 좀 그래서.\" 그녀가 어깨에 배낭을 짊어맵니다. ",
+      "proposed": "\"가야겠어.\" 그녀가 선원들을 향해 고갯짓합니다. \"시작부터 기다리게 하긴 좀 그래서.\" 그녀가 어깨에 배낭을 짊어멥니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "맞춤법 교정: 배낭을 어깨에 지는 것은 '짊어매다'가 아니라 '짊어메다'입니다."
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "batch_id": "story-067",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:17:44Z",
+  "items": [
+    {
+      "uid": "story:root/2/BlissGetsaPing/0/0",
+      "en": "You look over at Bliss, who is already gliding over to her management console. She twirls a little as she crosses the cavernous bay. No one you've ever met moves as well in zero-G as she does. It's like she was born into it.",
+      "ko_orig": "블리스는 이미 관리 콘솔 쪽으로 빙글거리면서 날아가고 있습니다. 무중력 상태에서 저런 식으로 능수능란하게 움직이는 사람은 본 적도 없습니다. 혹시 여기서 태어났다고 말해도 믿어버릴 것 같군요.",
+      "proposed": "블리스를 바라보니, 그녀는 이미 관리 콘솔 쪽으로 미끄러지듯 이동하고 있습니다. 거대한 도크를 가로지르며 살짝 한 바퀴 돕니다. 지금까지 만난 사람 중 무중력 상태에서 그녀만큼 능숙하게 움직이는 사람은 없습니다. 마치 처음부터 그 안에서 태어난 것 같습니다.",
+      "alternatives": [
+        "블리스를 바라보니 이미 관리 콘솔 쪽으로 미끄러지듯 이동하고 있습니다. 거대한 도크를 가로지르며 살짝 한 바퀴 돕니다. 무중력 상태에서 그녀만큼 능숙하게 움직이는 사람은 본 적이 없습니다. 처음부터 그 안에서 태어난 것 같습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'She twirls a little as she crosses the cavernous bay.'가 빠져 있고 '빙글거리면서'가 우아한 유영 느낌과 어긋나며, 끝맺음('-군요')이 서술 톤과 다소 어색합니다."
+    },
+    {
+      "uid": "story:root/2/BlissGetsaPing/0/20/c-1/0",
+      "en": "Moritz raises his eyebrows but stays quiet. He doesn't want to get involved. ",
+      "ko_orig": "모리츠도 그 말을 들은 것 같지만 가만히 있습니다. 괜히 휘말리기 싫은 모양입니다. ",
+      "proposed": "모리츠가 눈썹을 치켜올리지만 가만히 있습니다. 괜히 휘말리기 싫은 모양입니다. ",
+      "alternatives": [
+        "모리츠가 눈썹을 치켜올리면서도 가만히 있습니다. 괜히 휘말리기 싫은 모양입니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'raises his eyebrows'의 표정 묘사를 살리고 뒤의 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/MoneyTroubleBliss/0/0",
+      "en": "Bliss calls you over. \"Look at this, just look.\" She spins the terminal screen and you see the details for the Bay's account. You see an entry for the Ember's Wake, a repair fee paid in full the moment you finished-up the job, but then directly after, the whole amount was transferred back out into an unknown account.",
+      "ko_orig": "블리스가 당신을 부릅니다. \"이것 좀 봐, 잘 보라고.\" 그녀가 터미널 화면을 돌려 화물칸 계좌의 내역을 보여 줍니다. 엠버스 웨이크의 수리비가 작업이 끝나자마자 전액 입금된 기록이 있습니다. 그런데 바로 다음 항목을 보니 그 돈이 모두 정체불명의 계좌로 빠져나갔습니다.",
+      "proposed": "블리스가 당신을 부릅니다. \"이것 좀 봐, 잘 보라고.\" 그녀가 터미널 화면을 돌려 도크 계좌의 내역을 보여 줍니다. 엠버즈 웨이크의 수리비가 작업이 끝나자마자 전액 입금된 기록이 있습니다. 그런데 바로 다음 항목을 보니 그 돈이 모두 정체불명의 계좌로 빠져나갔습니다.",
+      "alternatives": [
+        "블리스가 당신을 부릅니다. \"이것 좀 봐, 잘 보라고.\" 그녀가 터미널 화면을 돌려 도크 계좌의 내역을 보여 줍니다. 엠버스 웨이크의 수리비가 작업이 끝나자마자 전액 입금된 기록이 있습니다. 그런데 바로 다음 항목을 보니 그 돈이 모두 정체불명의 계좌로 빠져나갔습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "같은 배치 내 표기와 통일하기 위해 '화물칸'을 '도크'로, '엠버스 웨이크'를 '엠버즈 웨이크'로 맞췄습니다."
+    },
+    {
+      "uid": "story:root/2/BlissPartnerRippedYouOff/0/10",
+      "en": "\"What's that for?\"",
+      "ko_orig": "\"뭐하려고?\"",
+      "proposed": "\"뭐 하려고?\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'뭐 하려고?'의 띄어쓰기 오류를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/SmashySmashy/0/4",
+      "en": "Bliss brings the wrench down on the terminal, hard. You flinch backwards as a hail of computer parts spill up into the bay in a glittering arc; fragments of screen, memory, sections of the casing.",
+      "ko_orig": "블리스가 렌치를 들어 터미널을 있는 힘껏 내려칩니다. 화면과 메모리, 외장 조각들이 반짝이는 호를 그리며 화물칸 사방으로 튀어 오르자 당신은 움찔하며 뒤로 물러납니다.",
+      "proposed": "블리스가 렌치를 들어 터미널을 있는 힘껏 내려칩니다. 화면과 메모리, 외장 조각들이 반짝이는 호를 그리며 도크 사방으로 튀어 오르자 당신은 움찔하며 뒤로 물러납니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "같은 배치 내 'bay' 표기를 '도크'로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/SmashySmashy/0/6",
+      "en": "When Bliss is done she clips the wrench to her tool belt. \"Try backdooring your way into that, you shit.\" Moritz drifts out from his hiding place amongst the racks.",
+      "ko_orig": "싹 박살내버리고 난 다음 블리스는 렌치를 허리춤의 공구 벨트에 걸며 말합니다. \"백도어 또 심어보든가, 병신아.\" 작업대 쪽에 숨어 있던 모리츠가 블리스에게 날아갑니다.",
+      "proposed": "다 끝낸 블리스는 렌치를 공구 벨트에 걸며 말합니다. \"어디 이걸로 백도어 또 심어 보든가, 개자식아.\" 선반 사이에 숨어 있던 모리츠가 천천히 떠 나옵니다.",
+      "alternatives": [
+        "다 끝낸 블리스는 렌치를 허리춤의 공구 벨트에 걸며 말합니다. \"백도어 또 심어 보든가, 개자식아.\" 선반 사이에 숨어 있던 모리츠가 둥실 떠 나옵니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'drifts out from his hiding place amongst the racks'가 '블리스에게 날아갑니다'로 과역되었으며, '박살내버리고/심어보든가' 띄어쓰기와 표현을 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/SmashySmashy/0/11",
+      "en": "Bliss shakes her head. \"No.\" She sighs. \"I've got it. You go get me a new terminal, cheapest you can find. Cobble one together from pieces at the Ort Exchange if you have to.\"",
+      "ko_orig": "블리스가 고개를 흔듭니다. \"아니.\" 그녀가 한숨을 쉽니다. \"됐으니까, 가서 터미널이나 새로 사와. 최대한 싼 걸로. 잘 안 되면 쓰레기 거래소에서 부품 사서 조립하든가.\"",
+      "proposed": "블리스가 고개를 흔듭니다. \"아니.\" 그녀가 한숨을 쉽니다. \"됐으니까, 가서 터미널이나 새로 사 와. 최대한 싼 걸로. 잘 안 되면 오르트 거래소에서 부품 사서 조립하든가.\"",
+      "alternatives": [
+        "블리스가 고개를 흔듭니다. \"아니.\" 그녀가 한숨을 쉽니다. \"됐으니까, 가서 터미널이나 새로 사 와. 최대한 싼 걸로. 잘 안 되면 쓰레기 거래소에서 부품 사서 조립하든가.\"",
+        "블리스가 고개를 흔듭니다. \"아니.\" 그녀가 한숨을 쉽니다. \"됐으니까, 가서 터미널이나 새로 사 와. 최대한 싼 걸로. 잘 안 되면 오르트 거래소에서 부품 사서 조립하든가.\""
+      ],
+      "confidence": "low",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "고유 지명 'Ort Exchange'가 '쓰레기 거래소'로 의역되어 있습니다. 게임 내 다른 씬의 표기('오르트 거래소' vs '쓰레기 거래소')와 통일 여부를 인간 검토로 확정할 필요가 있습니다. '사 와' 띄어쓰기도 함께 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/CleanSweep/0/16/c-1/0",
+      "en": "\"Not really.\" She stares at the sweep panel. \"Just don't seem to be able to extricate myself from this shit. No matter how hard I try.\" ",
+      "ko_orig": "\"진짜로는 아니.\" 그녀가 발사기들을 바라봅니다. \"그냥, 아무리 노력해도 이 개 같은 상황 속에서 빠져나올 수가 없는 게 아닐까 싶은 생각이 들어서 그래.\" ",
+      "proposed": "\"아니, 별로.\" 그녀가 청소 패널을 응시합니다. \"아무리 애써도 이 개 같은 상황에서 벗어날 수가 없는 것 같아.\" ",
+      "alternatives": [
+        "\"사실 그렇지 않아.\" 그녀가 청소 패널을 응시합니다. \"아무리 애써도 이 개 같은 상황에서 벗어날 수가 없는 것 같아.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'sweep panel'이 '발사기들'로 오역되었고, '\"진짜로는 아니.\"'와 끝 문장이 번역투로 어색합니다."
+    },
+    {
+      "uid": "story:root/2/BlissKeepsGoing/0/6",
+      "en": "\"Im in.\"",
+      "ko_orig": "\"나도 함께.\"",
+      "proposed": "\"나도 할게.\"",
+      "alternatives": [
+        "\"나도 끼겠어.\"",
+        "\"나도 참여할게.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'\"Im in.\"'에 비해 '\"나도 함께.\"'는 어색한 생략형이므로 자연스러운 구어체로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/BlissOut/0/14/c-1/0",
+      "en": "She looks away. \"See you in a few cycles. Moritz will let you know.\" She kicks off into the bay to finish cleaning up. ",
+      "ko_orig": "그녀가 고개를 떨어뜨립니다. \"몇 사이클 뒤에 보자. 모리츠한테 알려주라고 할게.\" 그녀는 청소를 마무리짓기 위해 벽을 박차고 앞으로 갑니다. ",
+      "proposed": "그녀가 시선을 돌립니다. \"몇 사이클 뒤에 보자. 모리츠한테 알려 주라고 할게.\" 그녀는 청소를 마무리 짓기 위해 벽을 박차고 앞으로 갑니다. ",
+      "alternatives": [
+        "그녀가 시선을 피합니다. \"몇 사이클 뒤에 보자. 모리츠한테 알려 주라고 할게.\" 그녀는 청소를 마무리 짓기 위해 벽을 박차고 앞으로 갑니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'looks away'를 '고개를 떨어뜨립니다'보다 원문에 가까운 '시선을 돌립니다'로 수정하고 '알려 주라고', '마무리 짓기' 띄어쓰기를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/MoritzJob1Scene1/0/8",
+      "en": "\"I'm sorry.\"",
+      "ko_orig": "\"유감이군.\"",
+      "proposed": "\"미안해.\"",
+      "alternatives": [
+        "\"죄송해.\"",
+        "\"미안.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "같은 씬에서 모리츠에게 반말을 쓰는 화자 어투와 어긋나며, 실패에 대한 사과 문맥('I'm sorry.')에 '\"유감이군.\"'은 지나치게 냉담하고 어색합니다."
+    },
+    {
+      "uid": "story:root/2/MoritzSettles/0/14/c-0/0",
+      "en": "\"Bliss's Ex. He's stirring things up with her.\" He frowns. ",
+      "ko_orig": "\"블리스의 전 동업자. 그가 다 조져놨지.\" 그가 얼굴을 찌푸립니다. ",
+      "proposed": "\"블리스의 전 동업자. 또 문제를 일으키고 있거든.\" 그가 얼굴을 찌푸립니다. ",
+      "alternatives": [
+        "\"블리스의 전 동업자. 또 훼방을 놓고 있거든.\" 그가 얼굴을 찌푸립니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'He's stirring things up with her.'의 진행 뉘앙스를 살리고 어색한 대명사('그가 다 조져놨지.')를 자연스럽게 교정했습니다."
+    }
+  ]
+}

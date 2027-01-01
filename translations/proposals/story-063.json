@@ -1,0 +1,148 @@
+{
+  "batch_id": "story-063",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:17:46Z",
+  "items": [
+    {
+      "uid": "story:root/2/DidntMeetCastorHooded/0/14/c-0/0",
+      "en": "\"Sadly no, but I know you. Or at least I have seen you passing through the Lowend. You shouldn't rush through so much. The Lowend's pleasures tend to reward the wanderer.\"",
+      "ko_orig": "\"슬프게도 아니지만, 나는 자넬 아네. 최소한 로우엔드에서 자네가 지나가는 걸 보긴 했지. 가끔은 로우엔드에서 여기저기 돌아보는 것도 좋을 거야. 생각보다 낯선 이에게 친절한 곳이네.\"",
+      "proposed": "\"슬프게도 아니지만, 나는 자넬 아네. 최소한 로우엔드를 지나가는 걸 보긴 했지. 그렇게 서둘러 지나갈 필요 없네. 로우엔드의 즐거움은 방랑자에게 보답하는 법이거든.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 \"You shouldn't rush through so much. The Lowend's pleasures tend to reward the wanderer.\"가 지나치게 의역되어 핵심 뉘앙스(서두르지 말라, 즐거움이 방랑자에게 보답한다)가 누락됨."
+    },
+    {
+      "uid": "story:root/2/CastorKicksOff/0",
+      "en": "He looks around, but the platform is clear. \"We should be quick in our conversation, but I don't wish to unsettle you. I deal in data, and I believe you might have need of some.\"",
+      "ko_orig": "그가 주위를 살핍니다. 플랫폼 주변에는 아무도 없습니다. \"자넬 불안하게 하고 싶진 않지만, 우리 대화를 좀 서둘러야 하네. 난 데이터를 사고 파는 장사치일세. 자네에게 도움이 될 만한 것도 좀 있지.\"",
+      "proposed": "그가 주위를 살핍니다. 플랫폼 주변에는 아무도 없습니다. \"자넬 불안하게 하고 싶진 않지만, 우리 대화를 좀 서둘러야 하네. 난 데이터를 사고파는 장사치일세. 자네에게 도움이 될 만한 것도 좀 있지.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "합성동사 \"사고파는\"의 띄어쓰기 오류 교정."
+    },
+    {
+      "uid": "story:root/2/CastorExplainsSomething/0/0",
+      "en": "Castor walks out to stand beside you on the platform. The tell-tale clunk of magnetic boots accompanies his slow crossing. He notices you looking at them. \"I don't much like it up here,\" he explains. \"I hear there was some trouble at the Havenage shipyard when they announced the results of the crew lottery.\"",
+      "ko_orig": "캐스터가 걸어나와 당신의 옆에 섭니다. 그가 신고 있는 신발은 자성을 띤 모양입니다. 걸을 때마다 바닥에 둔탁하게 부딪치는 소리가 상당히 시선을 끕니다. 그도 그것을 눈치채고 말합니다. \"여기까지 올라오고 싶진 않았네만.\" 그가 설명합니다. \"해븐에이지가 조선소에서 선원 추첨 결과를 발표할 때, 말썽이 좀 있었다고 들어서 말이야.\"",
+      "proposed": "캐스터가 걸어나와 당신의 옆에 섭니다. 그가 신고 있는 신발은 자성을 띤 모양입니다. 걸을 때마다 바닥에 둔탁하게 부딪치는 소리가 상당히 시선을 끕니다. 그도 그것을 눈치채고 말합니다. \"이 위쪽은 별로 좋아하지 않네만.\" 그가 설명합니다. \"해븐에이지 조선소에서 선원 추첨 결과를 발표할 때, 말썽이 좀 있었다고 들어서 말이야.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "\"해븐에이지가 조선소에서\"는 조사 오타(\"가\")가 섞인 명백한 오류이며, \"I don't much like it up here\"는 \"여기까지 올라오고 싶진 않았네만\"보다 \"이 위쪽은 별로 좋아하지 않네만\"이 정확함."
+    },
+    {
+      "uid": "story:root/2/IKnowCastor/0/0",
+      "en": "\"I know.\" He sighs, meeting your eye, \"An ugly business, Celis are too used to the way things work in the Core. Exploitation is the only logic they know.\" He gestures out at the Sidereal. \"You know why they built this monstrosity on the Eye?\"",
+      "ko_orig": "\"알고 있네.\" 그가 한숨을 쉬고는 당신과 눈을 마주합니다. \"추악하기 짝이 없지. 중심계에서 해먹던 수작이랑 어쩜 그리 똑같은지. 이용하고 착취하는 게 셀리스가 신봉하는 유일한 논리일 테야.\" 그가 사이디어리얼 쪽을 가리킵니다. \"왜 굳이 눈에서 저 흉물덩어리를 건조했는지 아는가?\"",
+      "proposed": "\"알고 있네.\" 그가 한숨을 쉬고는 당신과 눈을 마주칩니다. \"추악하기 짝이 없지. 중심계에서 해먹던 수작이랑 어쩜 그리 똑같은지. 이용하고 착취하는 게 셀리스가 신봉하는 유일한 논리일 테야.\" 그가 사이디어리얼 쪽을 가리킵니다. \"왜 굳이 엘린의 눈에서 저 흉물덩어리를 건조했는지 아는가?\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "확정 용어집에 따라 단독 \"the Eye\"는 \"눈\"이 아니라 \"엘린의 눈\"으로 통일해야 함. 함께 어색한 표현 \"눈을 마주합니다\"를 \"눈을 마주칩니다\"로 교정."
+    },
+    {
+      "uid": "story:root/2/CelisPower/0/4",
+      "en": "\"But you, Sleeper, can do something about that. You are like me, you deal with data. You can read it right out of the air. With someone like you on that ship secrecy isn't a problem. You can ping back whatever I need whenever I need it. As long as you are on board.\"",
+      "ko_orig": "\"하지만 자네라면, 슬리퍼인 자네라면 뒤집을 수 있네. 자네는 아무것도 없이 허공에서조차 데이터를 읽어들일 수 있지. 자네가 저 우주선에 타 있다면 기밀 엄수 같은 건 어림도 없는 소리일 거야. 내가 필요할 때, 내가 원하는 데이터를 자네가 나에게 보내줄 수 있을 걸세. 자네가 저기 타 있는 한 말이야.\"",
+      "proposed": "\"하지만 자네라면, 슬리퍼인 자네라면 뒤집을 수 있네. 자네도 나처럼 데이터를 다루지. 허공에서조차 데이터를 읽어 들일 수 있잖아. 자네가 저 우주선에 타 있다면 기밀 엄수 같은 건 어림도 없는 소리일 거야. 내가 필요할 때, 내가 원하는 데이터를 자네가 나에게 보내줄 수 있을 걸세. 자네가 저기 타 있는 한 말이야.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "원문의 \"You are like me, you deal with data.\" 문장이 누락되어 복원하고, \"읽어들일\"의 띄어쓰기를 교정."
+    },
+    {
+      "uid": "story:root/2/BeSureSleeper/2",
+      "en": "\"Either way, I recommend you stop asking around up here. You are bringing a lot of attention to yourself.\" Castor glances around, as if to emphasize his point. \"There are only a handful of cycles until departure, Sleeper. Make your decision.\"",
+      "ko_orig": "\"또, 여기서 서성거리는 건 그만두는 게 좋을 거야. 자넨 이미 지나치게 이목을 끌고 있어.\" 말을 강조하는 느낌으로 캐스터가 주위를 두리번거립니다. \"출발까진 기껏 해야 몇 사이클 남았을 터야. 그 사이에 결정해야 하네, 슬리퍼.\"",
+      "proposed": "\"또, 여기서 서성거리는 건 그만두는 게 좋을 거야. 자넨 이미 지나치게 이목을 끌고 있어.\" 말을 강조하는 느낌으로 캐스터가 주위를 두리번거립니다. \"출발까진 기껏해야 몇 사이클 남았을 뿐이야. 그 사이에 결정해야 하네, 슬리퍼.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "부사 \"기껏해야\" 띄어쓰기 오류 교정 및 어색한 문말 \"남았을 터야\"를 자연스러운 \"남았을 뿐이야\"로 수정."
+    },
+    {
+      "uid": "story:root/2/BeSureSleeper/4",
+      "en": "With that Castor marches back off the platform, the sound of his mag-boots fading away, leaving you to contemplate the Sidereal Horizon and the part it may play in your future.",
+      "ko_orig": "그 말을 끝으로 캐스터는, 자석화의 쿵쿵거리는 소리와 함께 플랫폼을 떠납니다. 사이디어리얼 호라이즌에 과연 당신의 미래가 있을지, 상념에 빠진 당신을 뒤로 하고요.",
+      "proposed": "그 말을 끝으로 캐스터는 자석화의 쿵쿵거리는 소리와 함께 플랫폼을 떠납니다. 사이디어리얼 호라이즌에 과연 당신의 미래가 있을지, 상념에 빠진 당신을 남겨둔 채 말입니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "awkward"
+      ],
+      "reason": "지문 톤(-습니다/-입니다)에 비해 어색한 구어적 종결(\"뒤로 하고요.\")을 자연스러운 서술체로 정리."
+    },
+    {
+      "uid": "story:root/2/GettingYourTicket/0/0",
+      "en": "Castor's meeting place is an atrium high in the Lowend, above which you can see the Hub, and the wheeling stars beyond. \"Forgive me, Sleeper, for choosing an unusual place, but Celis is already buzzing with news of the breach. I wish to be discreet.\"",
+      "ko_orig": "캐스터가 정한 장소는 로우엔드 높이에 있는 아트리움입니다. 위를 올려다보면 하늘을 도는 별들 사이에 자리잡은 허브가 보입니다. \"장소가 좀 난해하더라도 양해해주게, 슬리퍼. 벌써 셀리스가 침입자를 잡겠다고 난리니 신중해야겠다 싶어서 말이야.\"",
+      "proposed": "캐스터가 정한 장소는 로우엔드 높은 곳에 있는 아트리움입니다. 위를 올려다보면 하늘을 도는 별들 사이에 자리 잡은 허브가 보입니다. \"장소가 좀 별나더라도 양해해주게, 슬리퍼. 벌써 셀리스가 침입자를 잡겠다고 난리니 신중해야겠다 싶어서 말이야.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "\"high in the Lowend\"가 \"로우엔드 높이에 있는\"으로 직역 오역되어 의미가 불분명함(\"로우엔드 높은 곳에 있는\"). 또한 \"unusual place\"는 \"난해하더라도\"보다 \"별나더라도\"가 자연스럽고, \"자리 잡은\" 띄어쓰기도 교정."
+    },
+    {
+      "uid": "story:root/2/ProcessingData2/0/12",
+      "en": "\"Hurry it up.\"",
+      "ko_orig": "\"하세요.\"",
+      "proposed": "\"서두르세요.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "\"Hurry it up.\"에서 \"서두르다/빨리\"의 의미가 통째로 누락된 명백한 오역."
+    },
+    {
+      "uid": "story:root/2/TheDie2/0/0",
+      "en": "He passes you the square and you rest it in your palm, a small, white, perfect cube.",
+      "ko_orig": "그가 큐브를 당신의 손에 쥐어줍니다. 완벽한 정육면체로군요.",
+      "proposed": "그가 큐브를 건네자 당신은 손바닥 위에 올려놓습니다. 작고 흰, 완벽한 정육면체입니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "mistranslation"
+      ],
+      "reason": "지문 어투(-습니다/-입니다)와 동떨어진 \"-로군요.\" 어투를 통일하고, 생략된 원문의 묘사(작고 흰, 손바닥 위)를 복원."
+    },
+    {
+      "uid": "story:root/2/TheDie2/0/6",
+      "en": "Suddenly you feel a sharp pain, and flinch. The cube jumps from your hand and rattles along the walkway. You look at Castor apologetically.",
+      "ko_orig": "갑자기 날카로운 고통이 느껴져서 당신은 움찔거리며 큐브를 떨어뜨립니다. 당신은 캐스터에게 사과를 표하려 합니다.",
+      "proposed": "갑자기 날카로운 고통이 느껴져 당신은 움찔거리며 큐브를 떨어뜨립니다. 큐브가 손에서 튀어 나가 통로를 따라 덜그럭거립니다. 당신은 미안한 얼굴로 캐스터를 바라봅니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "생략된 묘사(\"jumps from your hand and rattles along the walkway\")를 복원하고, 번역투의 어색한 표현(\"사과를 표하려 합니다\")을 원문에 맞게 교정."
+    }
+  ]
+}

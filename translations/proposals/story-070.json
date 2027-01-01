@@ -1,0 +1,143 @@
+{
+  "batch_id": "story-070",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:17:44Z",
+  "items": [
+    {
+      "uid": "story:root/2/AirlockOpens/0/25/c-0/0",
+      "en": "\"I'll stop worrying when the chits are in my hands... and I'm giving them to a Gimbal bartender.\"",
+      "ko_orig": "\"내 손에 칫이 들어오면 그럴게… 짐벌 라운지 바텐더한테 그대로 쏟아부어버려야지.\"",
+      "proposed": "\"내 손에 칫이 들어오면 그럴게... 짐벌 라운지 바텐더한테 그대로 쏟아부어버려야지.\"",
+      "alternatives": [
+        "\"내 손에 칫이 들어오면 그럴게... 짐벌 바텐더한테 그대로 쏟아부어버려야지.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "typo"
+      ],
+      "reason": "원문 및 배치 내 다른 문장들과 일관되도록 유니코드 말줄임표('…')를 ASCII '...'로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/CheckTheConsole/0/2",
+      "en": "And there it is. Almost a thousand cryo, sat in the Bay's transfer account. \"Well?\" Bliss calls, \"Have we been screwed again?\"",
+      "ko_orig": "어라, 이게… 천 크리오요? 천 크리오가 계좌에 들어 있습니다. \"어때?\" 블리스가 부릅니다. \"우리 또 물먹었어?\"",
+      "proposed": "그리고 거기에 있습니다. 거의 천 크리오가 도크의 이체 계좌에 들어 있습니다. \"어때?\" 블리스가 부릅니다. \"우리 또 물먹었어?\"",
+      "alternatives": [
+        "\"그리고 거기에 있습니다. 도크 이체 계좌에 거의 천 크리오가 들어 있습니다. \\\"어때?\\\" 블리스가 부릅니다. \\\"우리 또 물먹었어?\\\"\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "style",
+        "typo"
+      ],
+      "reason": "원문 'And there it is. Almost a thousand cryo, sat in the Bay's transfer account.'를 '어라, 이게… 천 크리오요?'로 오역하여 'Almost' 의미가 누락되고 나레이션 어투('~습니다')가 깨졌으며, 유니코드 말줄임표('…')도 혼용되었습니다."
+    },
+    {
+      "uid": "story:root/2/BlissCelebrates/0/4",
+      "en": "She kicks off and joins you at the terminal. ",
+      "ko_orig": "그녀가 이 쪽으로 와 당신과 함께 콘솔을 들여다봅니다. ",
+      "proposed": "그녀가 이쪽으로 와 당신과 함께 터미널을 들여다봅니다. ",
+      "alternatives": [
+        "그녀가 이쪽으로 와 당신과 함께 콘솔을 들여다봅니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "consistency"
+      ],
+      "reason": "'이 쪽으로'는 '이쪽으로'가 올바른 띄어쓰기이며, 원문 'terminal'에 맞춰 '터미널'로 통일했습니다. 후행 공백은 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/BlissCelebrates/0/8/1/b/2",
+      "en": "\"All from one job.\" She whistles. \"turns out we didn't need those other jobs.\" She laughs.",
+      "ko_orig": "\"결국 딱 한 방이었네.\" 그녀가 휘파람을 붑니다. \"결론적으로 다른 일은 필요도 없었나봐.\" 그녀가 웃음을 터뜨립니다.",
+      "proposed": "\"결국 딱 한 방이었네.\" 그녀가 휘파람을 붑니다. \"알고 보니 다른 일은 필요도 없었네.\" 그녀가 웃음을 터뜨립니다.",
+      "alternatives": [
+        "\"결국 딱 한 방이었네.\" 그녀가 휘파람을 붑니다. \"다른 일은 필요도 없었나 봐.\" 그녀가 웃음을 터뜨립니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'결국'/'결론적으로'의 중복을 덜고 원문 'turns out'의 뉘앙스를 살렸으며, 기존 '없었나봐'의 띄어쓰기 오류도 함께 바로잡았습니다."
+    },
+    {
+      "uid": "story:root/2/BlissCelebrates/0/13",
+      "en": " \"Here.\" She loads a stack of blank chits into the terminal and transfers a chunk of the cryo to them, \"This is your cut.\"",
+      "ko_orig": " \"여기.\" 그녀가 빈 칫 한 무더기를 터미널 쪽에 넣고, 크리오를 왕창 그 안에 전송합니다. \"네 몫이야.\"",
+      "proposed": " \"여기.\" 그녀가 빈 칫 한 무더기를 터미널에 넣고 크리오의 상당 부분을 옮겨 담습니다. \"네 몫이야.\"",
+      "alternatives": [
+        " \"여기.\" 그녀가 빈 칫 한 무더기를 터미널에 넣고 크리오 일부를 옮겨 담습니다. \"네 몫이야.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "awkward"
+      ],
+      "reason": "'왕창'은 건조한 나레이션 톤에 다소 어긋나는 구어체이므로 자연스럽게 다듬었습니다. 선행 공백은 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/BlissCelebrates/0/17",
+      "en": "\"When you first met me, I was on the edge of giving up. All it would have taken was one more push. But now? Now this place is sparking again. Work is coming in, there are funds in the accounts. Even Moritz has a spring in his step.\" You both look over at him happily racking up tools. \"That's because of you.\" She punches you on the arm. \"He likes you.\"",
+      "ko_orig": "\"널 처음 봤을 때, 난 진짜 포기하기 직전이었어. 누가 딱 한번만 더 밀었으면 그대로 떨어져버렸을 거야. 그치만, 이제 다시 불꽃이 타오르기 시작한 것 같아. 일들도 들어오고, 자금도 충분하지. 거기다 모리츠가 발에 스프링이라도 단 것 같네.\" 블리스가 덧붙인 마지막 말에 당신은 모리츠 쪽을 쳐다봅니다. 행복한 듯이 통통 튀어오르며 공구를 정리 중이군요. \"다 네 덕분이야.\" 그녀가 당신을 탕 칩니다. \"널 마음에 들어하더라.\"",
+      "proposed": "\"널 처음 봤을 때, 난 진짜 포기하기 직전이었어. 누가 딱 한 번만 더 밀었으면 그대로 떨어져 버렸을 거야. 그치만, 이제 다시 불꽃이 타오르기 시작한 것 같아. 일들도 들어오고, 자금도 충분하지. 거기다 모리츠가 발에 스프링이라도 단 것 같네.\" 당신과 블리스는 기분 좋게 공구를 정리하는 모리츠를 함께 바라봅니다. \"다 네 덕분이야.\" 그녀가 당신의 팔을 툭 칩니다. \"널 마음에 들어 하더라.\"",
+      "alternatives": [
+        "\"널 처음 봤을 때, 난 진짜 포기하기 직전이었어. 누가 딱 한 번만 더 밀었으면 그대로 떨어져 버렸을 거야. 그치만, 이제 다시 활기가 도는 것 같아. 일들도 들어오고, 자금도 충분하지. 거기다 모리츠도 발걸음이 가벼워 보이네.\" 당신과 블리스는 기분 좋게 공구를 정리하는 모리츠를 함께 바라봅니다. \"다 네 덕분이야.\" 그녀가 당신의 팔을 툭 칩니다. \"널 마음에 들어 하더라.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward",
+        "style"
+      ],
+      "reason": "'한번만'→'한 번만', '마음에 들어하더라'→'마음에 들어 하더라' 띄어쓰기 오류를 교정하고, 원문 'You both look over'에서 빠진 '블리스' 주체 및 나레이션 어투('~중이군요'→'~니다')를 바로잡았으며, '당신을 탕 칩니다'를 '당신의 팔을 툭 칩니다'로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/BlissFuture/0/0",
+      "en": "\"From here on out it's going to be a little easier. I'm going to look for some component contracts, stuff that will keep us inside the bay, not out in the black. No need to risk our necks if we don't need to.\"",
+      "ko_orig": "\"앞으로는 좀 수월해질 거야. 우주선 밖의 깜깜한 허공까지 나갈 필요 없이 화물칸 안에서 처리할 수 있는 부품 수리 계약을 찾아볼 생각이야. 굳이 목숨 걸 일이 아니라면 위험을 감수할 필요는 없잖아.\"",
+      "proposed": "\"앞으로는 좀 수월해질 거야. 깜깜한 우주 공간까지 나갈 필요 없이 도크 안에서 처리할 수 있는 부품 수리 계약을 찾아볼 생각이야. 굳이 목숨 걸 일이 아니라면 위험을 감수할 필요는 없잖아.\"",
+      "alternatives": [
+        "\"앞으로는 좀 수월해질 거야. 우주 공간까지 나갈 필요 없이 도크 안에서 처리할 수 있는 부품 수리 계약을 찾아볼 생각이야. 굳이 목숨 걸 일이 아니라면 위험을 감수할 필요는 없잖아.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "같은 씬의 다른 문장들에서 'the bay'를 모두 '도크'로 번역했으나 여기만 '화물칸'으로 오역했습니다. 'out in the black'도 '우주선 밖'이 아닌 도크 밖 '깜깜한 우주 공간'으로 바로잡았습니다."
+    },
+    {
+      "uid": "story:root/2/BlissFuture/0/2",
+      "en": "\"You want to cash out? That's fine. But there will always be work for you here when you need it.\"",
+      "ko_orig": "\"투자금을 빼서 나가고 싶다면 그렇게 해. 그래도 일거리가 필요해지면 이곳에는 언제든 네 자리가 있어.\"",
+      "proposed": "\"그냥 몫을 챙겨 떠나고 싶다면 그렇게 해. 그래도 일거리가 필요해지면 이곳에는 언제든 네 자리가 있어.\"",
+      "alternatives": [
+        "\"그냥 정산하고 빠지고 싶다면 그렇게 해. 그래도 일거리가 필요해지면 이곳에는 언제든 네 자리가 있어.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'cash out'은 기존에 없는 '투자금' 회수가 아니라 몫을 정산받아 관계를 정리하는 의미에 가깝습니다."
+    },
+    {
+      "uid": "story:root/2/MoritzGoesAgain/0",
+      "en": "\"She saved me, y'know that? I hope you never have to feel what it is like to not repay that kind of kindness.\"",
+      "ko_orig": "\"날 구해줬다고 했잖아, 기억해? 넌 이런 일을 겪지 않길 바라. 선의를 베푼 사람한테 아무것도 갚을 게 없는 이런 경험을.\"",
+      "proposed": "\"날 구해 줬어, 그거 알아? 넌 그런 선의를 갚지 못하는 게 어떤 기분인지 평생 겪지 않길 바라.\"",
+      "alternatives": [
+        "\"날 구해 줬어, 알아? 넌 그런 선의를 갚지 못한다는 게 어떤 기분인지 평생 겪지 않길 바라.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'to not repay that kind of kindness'를 '아무것도 갚을 게 없는'으로 오역하여 은혜를 갚지 못해 느끼는 무력감/죄책감의 의미가 왜곡되었습니다. 앞 문장 'She saved me, y'know that?'도 원문에 맞게 고쳤습니다."
+    }
+  ]
+}

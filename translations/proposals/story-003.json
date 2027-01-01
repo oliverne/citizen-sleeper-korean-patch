@@ -1,0 +1,92 @@
+{
+  "batch_id": "story-003",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:14:23Z",
+  "items": [
+    {
+      "uid": "story:root/2/DragosThawed/0/6",
+      "en": "You struggle to read his expression beneath the tech, but he seems lost in memory for a moment. Or perhaps he is just figuring out what to do with you.",
+      "ko_orig": "당신은 고글 너머 드라고스의 의도를 이해하려 해보지만, 그는 옛날 생각을 하는 중인 것 같습니다. 아니면 당신을 어떻게 처리할지 궁리 중일 수도 있습니다.",
+      "proposed": "당신은 장비 너머로 드라고스의 표정을 읽으려 애쓰지만, 그는 잠시 기억에 잠긴 듯합니다. 아니면 당신을 어떻게 처리할지 궁리 중일 수도 있습니다.",
+      "alternatives": [
+        "당신은 장비 너머 드라고스의 표정을 읽으려 해보지만, 그는 잠시 기억에 잠긴 것 같습니다. 아니면 당신을 어떻게 처리할지 궁리 중일 수도 있습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'read his expression beneath the tech'는 '고글 너머 의도를 이해하려 하다'가 아니라 '장비 너머로 표정을 읽으려 하다'에 가깝고, 'for a moment' 뉘앙스도 누락되어 있습니다."
+    },
+    {
+      "uid": "story:root/2/DragosExplains/0/8",
+      "en": "\"But for now, Sleeper, you are one of the lucky ones.\" Dragos glances up and away, towards the glassy dome of the yard. \"The Eye is the best place you could be right now.\"",
+      "ko_orig": "\"하지만 당장은, 자네는 운이 좋은 편이네.\" 드라고스는 투명한 돔을 향해 고개를 흘긋 돌립니다. \"눈은 지금의 자네를 위해서는 최고의 장소니까.\"",
+      "proposed": "\"하지만 당장은, 슬리퍼, 자네는 운이 좋은 편이네.\" 드라고스는 고철장의 투명한 돔 쪽으로 고개를 흘긋 돌립니다. \"지금 자네에게는 엘린의 눈이 최고의 장소니까.\"",
+      "alternatives": [
+        "\"하지만 당장은, 슬리퍼, 자네는 운이 좋은 편이네.\" 드라고스는 고철장의 투명한 돔 쪽으로 고개를 흘긋 돌립니다. \"엘린의 눈은 지금의 자네에게 최고의 장소니까.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "awkward"
+      ],
+      "reason": "확정 용어집에 따라 단독 'The Eye'는 '눈'이 아니라 '엘린의 눈'으로 통일해야 합니다. '지금의 자네를 위해서는 최고의 장소니까'라는 번역투와 누락된 '슬리퍼', '고철장의'도 함께 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/DragosExplains/0/12",
+      "en": "\"The Eye?\"",
+      "ko_orig": "\"눈이라고요?\"",
+      "proposed": "\"엘린의 눈이라고요?\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 단독 'The Eye'는 '눈'이 아니라 '엘린의 눈'으로 통일해야 합니다."
+    },
+    {
+      "uid": "story:root/2/DragosOut/0/0",
+      "en": "Dragos impatiently shifts his weight. \"Look, I've got things to be getting on with,\" he trails off. \"There's an old freight container I've been using as storage out in the stacks. We haven't been pulling in much valuable scrap these days so you are welcome to it.\"",
+      "ko_orig": "드라고스가 조바심이 나는 것처럼 몸을 휙 돌립니다. \"이보게, 나는 하던 일을 하러 가보아야 하네.\" 그가 중얼거립니다. \"저기 화물용 컨테이너를 쌓아 놓은 곳 보이나? 내가 창고로 쓰던 낡은 게 하나 있네. 요즘엔 딱히 채워 넣을 고철도 없었으니, 자네가 좀 써도 되겠지.\"",
+      "proposed": "드라고스가 조바심이 난 듯 몸의 무게를 옮겨 딛습니다. \"이보게, 나는 하던 일을 하러 가봐야 하네.\" 그가 말끝을 흐립니다. \"저기 화물용 컨테이너를 쌓아 놓은 곳 보이나? 내가 창고로 쓰던 낡은 게 하나 있네. 요즘엔 딱히 채워 넣을 고철도 없었으니, 자네가 좀 써도 되겠지.\"",
+      "alternatives": [
+        "드라고스가 조바심이 난 듯 발을 옮겨 딛습니다. \"이보게, 나는 하던 일을 하러 가봐야 하네.\" 그가 말끝을 흐립니다. \"저기 화물용 컨테이너를 쌓아 놓은 곳 보이나? 내가 창고로 쓰던 낡은 게 하나 있네. 요즘엔 딱히 값나가는 고철도 별로 안 들어오니, 자네가 좀 써도 되겠지.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'shifts his weight'는 '몸을 휙 돌립니다'보다 '몸의 무게를 옮겨 딛습니다'에 가깝고, 'he trails off'는 '중얼거립니다'가 아니라 '말끝을 흐립니다'입니다. '가보아야 하네'도 '가봐야 하네'가 더 자연스럽습니다."
+    },
+    {
+      "uid": "story:root/2/DragosWork/0/16/c-1/0",
+      "en": "\"OK.\" ",
+      "ko_orig": "\"알겠습니다.\" ",
+      "proposed": "\"알겠네.\" ",
+      "alternatives": [
+        "\"좋네.\" ",
+        "\"그래.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "mistranslation"
+      ],
+      "reason": "플레이어가 'Happy to.'(\"기꺼이요.\")라고 답한 뒤 드라고스가 대답하는 대사인데, 기존 번역은 화자를 플레이어로 오인해 존댓말(\"알겠습니다.\")로 번역되어 있습니다. 씬 전체의 드라고스 말투(하게체/반말)에 맞춰 교정합니다. 후행 공백도 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/HelpDragos/0/0",
+      "en": "He pauses, thinking of something else to add. \"Look, just come down to the yard when you are feeling fresher. There's plenty to do.\"",
+      "ko_orig": "드라고스는 무슨 말을 더 할지 잠시 생각합니다. \"몸이 좀 나아지면 처리장으로 내려오게. 할 일이 많으니까.\"",
+      "proposed": "드라고스는 무슨 말을 더 할지 잠시 생각합니다. \"몸이 좀 나아지면 고철장으로 내려오게. 할 일이 많으니까.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "앞선 드라고스 씬들(DragosScene1/0/4, DragosThawed/0/4, DragosWork/0/2)에서는 'yard'를 일관되게 '고철장'으로 번역하고 있으므로 '처리장'을 '고철장'으로 통일합니다."
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "batch_id": "story-117",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:20:37Z",
+  "items": [
+    {
+      "uid": "story:root/2/CastorEscape/0/0",
+      "en": "You run from the cold grip of whatever power Castor had over you, the signals that locked you into this body of yours, that broke the connections, and crawled up your spine. ",
+      "ko_orig": "당신은 계속 달아납니다. 당신의 연결을 차단하던, 당신의 척추를 타고 스멀스멀 올라오던 불분명한 출처의 힘, 당신을 조종하던 캐스터의 차가운 손아귀로부터요. ",
+      "proposed": "당신은 계속 달아납니다. 당신을 이 몸에 가두고, 연결을 차단하고, 척추를 타고 스멀스멀 올라오던 신호들, 캐스터가 휘두르던 정체 모를 힘의 차가운 손아귀로부터요. ",
+      "alternatives": [
+        "당신은 계속 달아납니다. 당신을 이 몸에 가두고 연결을 차단한 채 척추를 타고 스멀스멀 올라오던 신호들, 캐스터가 휘두르던 알 수 없는 힘의 차가운 손아귀로부터요. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 'locked you into this body of yours'가 누락되어 있고 '당신의'가 한 문장에 세 번 반복됩니다. 누락된 의미를 복원하고 중복 표현을 정리했습니다."
+    },
+    {
+      "uid": "story:root/2/CastorEscape/0/18",
+      "en": "\"We have to finish this, Sleeper.\" They meet your eye. \"We have to complete the seeding of the systems. We have to set Gardener free.\"",
+      "ko_orig": "\"끝내야만 해, 슬리퍼.\" 피크가 당신을 바라봅니다. \"포자를 뿌리고, 가드너를 시스템들에 풀어줘야 해.\"",
+      "proposed": "\"끝내야만 해, 슬리퍼.\" 피크가 당신과 눈을 맞춥니다. \"시스템들에 포자 심는 걸 마쳐야 해. 가드너를 풀어줘야 해.\"",
+      "alternatives": [
+        "\"끝내야만 해, 슬리퍼.\" 피크가 당신과 눈을 맞춥니다. \"시스템에 포자를 다 심어야 해. 가드너를 해방해야 해.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문은 '시스템들에 포자 심는 것을 완료하는 것'과 '가드너를 풀어주는 것' 두 문장인데 기존 번역은 '가드너를 시스템들에 풀어줘야 해'로 합쳐져 의미가 어긋납니다."
+    },
+    {
+      "uid": "story:root/2/PeakeResponse/3",
+      "en": "You stand together. \"The final control facility is here, I found it.\" Peake looks at you grimly. \"I can take you as soon as you are ready.\" ",
+      "ko_orig": "당신들은 함께 일어납니다. \"마지막, 중앙 제어 시설만 남았어. 내가 찾아낸.\" 피크의 표정이 일순 우울해보입니다. \"너만 준비되면 바로 가는 거야.\" ",
+      "proposed": "당신들은 함께 일어납니다. \"마지막 제어 시설이 여기 있어. 내가 찾아냈어.\" 피크가 굳은 표정으로 당신을 바라봅니다. \"준비되면 바로 데려다줄게.\" ",
+      "alternatives": [
+        "당신들은 함께 일어납니다. \"마지막 제어 시설이 여기 있어. 내가 찾아냈어.\" 피크의 표정이 침통해 보입니다. \"너만 준비되면 바로 데려다줄게.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "'우울해보입니다'의 띄어쓰기 오류('우울해 보입니다')와 어색한 도치 어순('내가 찾아낸.')을 자연스럽게 다듬고, 'grimly'의 뉘앙스를 반영했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeFacility/0/4",
+      "en": "\"Sleeper, here!\" Peake calls to you from across the flickering corridor. \"An elevator to the core.\" They smile. \"This is it.\"",
+      "ko_orig": "\"슬리퍼, 여기야!\" 피크가 불이 깜빡이고 있는 저 너머 통로에서 당신을 부릅니다. \"중앙 제어 시스템으로 가는 엘리베이터야.\" 그가 미소를 짓습니다. \"타기만 하면 돼.\"",
+      "proposed": "\"슬리퍼, 여기야!\" 피크가 불이 깜빡이고 있는 저 너머 통로에서 당신을 부릅니다. \"중앙 제어 시스템으로 가는 엘리베이터야.\" 피크가 미소를 짓습니다. \"타기만 하면 돼.\"",
+      "alternatives": [
+        "\"슬리퍼, 여기야!\" 피크가 불이 깜빡이는 저 너머 통로에서 당신을 부릅니다. \"중앙 제어 시스템으로 가는 엘리베이터야.\" 피크가 미소를 짓습니다. \"바로 이거야.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "원문에서 Peake는 they/them으로 지칭되며 다른 대사에서도 중립적으로 번역되는데, 이 줄에서만 '그가'로 번역되어 일관성이 떨어집니다."
+    },
+    {
+      "uid": "story:root/2/PeakeFacility/0/6",
+      "en": "It has been a long set of cycles hunting for a path through the derelict layers of old Solheim offices and workshops, but finally, here it is, the path down to the core. You rush over to Peake.",
+      "ko_orig": "솔하임의 낡은 사무실과 작업실을 전전하며 다 무너져가는 층계들 사이에서 길을 찾으려고 노력한지 꽤 많은 사이클이 흘렀습니다. 마침내 목적지로 가는 길이로군요. 당신은 피크를 향해 달려갑니다.",
+      "proposed": "솔하임의 낡은 사무실과 작업실을 전전하며 다 무너져가는 층계들 사이에서 길을 찾으려고 노력한 지 꽤 많은 사이클이 흘렀습니다. 마침내 목적지로 가는 길이로군요. 당신은 피크를 향해 달려갑니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "의존명사 '지' 띄어쓰기 오류('노력한지' -> '노력한 지')를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeFacility/0/8",
+      "en": "As you do, the doors grind open, the dingy looking elevator flickering as they do. You look at Peake, who nervously gestures for you to get in.",
+      "ko_orig": "당신이 도착하자 문이 끼긱거리면서 열립니다. 거무스름한 내부에 불이 불안하게 깜빡거립니다. 당신은 피크를 바라봅니다. 피크는 약간 불안한 손짓으로 당신에게 타라고 손짓하고 있습니다.",
+      "proposed": "당신이 도착하자 문이 끼긱거리면서 열립니다. 거무스름한 내부에 불이 불안하게 깜빡거립니다. 당신은 피크를 바라봅니다. 피크가 조금 긴장한 듯 당신에게 타라고 손짓합니다.",
+      "alternatives": [
+        "당신이 도착하자 문이 끼긱거리면서 열립니다. 거무스름한 내부에 불이 불안하게 깜빡거립니다. 당신은 피크를 바라봅니다. 피크가 불안한 듯 타라고 손짓합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "한 문장에 '손짓으로'와 '손짓하고'가 중복되어 어색하므로 자연스럽게 정리했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeFacility/0/22/c-1/0",
+      "en": "The elevator bounces a little but stays stable. You glance back to see Peake watching you nervously. They follow you in, sheepishly. \"Just a little nervous.\"",
+      "ko_orig": "엘리베이터가 조금 덜컹이지만, 그래도 튼튼해보입니다. 피크 쪽을 바라보자 불안한 시선으로 당신을 바라보고 있었군요. 피크도 아무 일도 없다는 듯이 따라 들어옵니다. \"아주 살짝 불안했을 뿐이야.\"",
+      "proposed": "엘리베이터가 조금 덜컹이지만, 그래도 튼튼해 보입니다. 뒤를 돌아보자 피크가 불안한 시선으로 당신을 바라보고 있습니다. 피크는 머쓱해하며 따라 들어옵니다. \"아주 살짝 불안했을 뿐이야.\"",
+      "alternatives": [
+        "엘리베이터가 조금 덜컹이지만, 그래도 튼튼해 보입니다. 뒤를 돌아보자 피크가 불안한 시선으로 당신을 바라보고 있습니다. 피크도 머쓱하게 따라 들어옵니다. \"아주 살짝 불안했을 뿐이야.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "'튼튼해보입니다'의 띄어쓰기 오류를 교정하고, 'sheepishly'를 문맥에 맞게 '머쓱해하며'로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/ElevatorSceneBaybee/0",
+      "en": "Peake reaches over and punches the button for the lowest level, flinching a little as the doors grind closed.",
+      "ko_orig": "피크가 손을 뻗어 최하층의 버튼을 누릅니다. 엘리베이터가 조금 움찔거리더니 문이 다시 끼긱거리면서 닫힙니다.",
+      "proposed": "피크가 손을 뻗어 최하층의 버튼을 누릅니다. 문이 다시 끼긱거리면서 닫히자 피크가 조금 움찔거립니다.",
+      "alternatives": [
+        "피크가 손을 뻗어 최하층 버튼을 누릅니다. 문이 끼긱거리며 닫히자 피크가 조금 움찔합니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문에서 'flinching a little'의 주체는 엘리베이터가 아니라 피크입니다."
+    },
+    {
+      "uid": "story:root/2/ElevatorSceneBaybee/4",
+      "en": "\"I'd feel more comfortable if we spoke.\" Peake raises their voice over the noise. \"It's not going to be a short trip.\"",
+      "ko_orig": "\"말이라도 하는게 좀 낫겠네.\" 피크가 소음을 뚫으려 목소리를 키웁니다. \"금방 도착할 것 같진 않으니까.\"",
+      "proposed": "\"말이라도 하는 게 좀 낫겠네.\" 피크가 소음을 뚫으려 목소리를 키웁니다. \"금방 도착할 것 같진 않으니까.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "의존명사 '게' 띄어쓰기 오류('하는게' -> '하는 게')를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/SenetStatChatPeake/0",
+      "en": "Peake thinks. \"Maybe, once.\" They frown. \"Could have been mentioned in an XPR news packet, the kind the central administration sent out to us. Something about market analytics I think.\"",
+      "ko_orig": "피크가 잠시 생각합니다. \"한 번쯤은 들은 것 같아.\" 그가 눈살을 찌푸립니다. \"중앙 행정부에서 우리에게 보내 주던 XPR 뉴스 자료에 나왔던 것 같아. 아마 시장 분석에 관한 내용이었을 거야.\"",
+      "proposed": "피크가 잠시 생각합니다. \"한 번쯤은 들은 것 같아.\" 피크가 눈살을 찌푸립니다. \"중앙 행정부에서 우리에게 보내 주던 XPR 뉴스 자료에 나왔던 것 같아. 아마 시장 분석에 관한 내용이었을 거야.\"",
+      "alternatives": [
+        "피크가 잠시 생각합니다. \"한 번쯤은 들은 것 같아.\" 눈살을 찌푸립니다. \"중앙 행정부에서 우리에게 보내 주던 XPR 뉴스 자료에 나왔던 것 같아. 아마 시장 분석에 관한 내용이었을 거야.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "원문에서 Peake는 they/them으로 지칭되며 다른 줄에서는 이름이나 주어 생략으로 중립 처리되는데, 이 줄에서만 '그가'로 번역되어 일관성이 떨어집니다."
+    },
+    {
+      "uid": "story:root/2/EsheChatPeake/0/0",
+      "en": "Peake pauses. \"I was thinking more like small talk. Elevator talk.\" They sigh. \"She is... packing.\" They rub their eyes. \"Once Eshe has set her mind on something... well, you know her now. You know what I mean.\"",
+      "ko_orig": "피크가 흠칫합니다. \"난 좀 더 가벼운 대화를 생각했는데. 엘리베이터에서 나눌 만한 시시한 잡담...\" 피크가 한숨을 쉽니다. \"그녀는… 계속 짐을 꾸리고 있어.\" 피크가 눈가를 문지릅니다. \"그녀가 마음을 먹으면… 음, 내 말이 무슨 뜻인지, 이제 너도 에쉬를 알 만큼 알겠지.\"",
+      "proposed": "피크가 잠시 멈춥니다. \"난 좀 더 가벼운 대화를 생각했는데. 엘리베이터에서 나눌 만한 시시한 잡담...\" 피크가 한숨을 쉽니다. \"그녀는... 계속 짐을 꾸리고 있어.\" 피크가 눈가를 문지릅니다. \"그녀가 마음을 먹으면... 음, 내 말이 무슨 뜻인지, 이제 너도 에쉬를 알 만큼 알겠지.\"",
+      "alternatives": [
+        "피크가 잠시 멈칫합니다. \"난 좀 더 가벼운 대화를 생각했는데. 엘리베이터에서 나눌 만한 시시한 잡담...\" 피크가 한숨을 쉽니다. \"그녀는... 계속 짐을 꾸리고 있어.\" 피크가 눈가를 문지릅니다. \"그녀가 마음을 먹으면... 음, 내 말이 무슨 뜻인지, 이제 너도 에쉬를 알 만큼 알겠지.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "한 문장 안에서 ASCII 말줄임표('...')와 유니코드 말줄임표('…')가 혼용되어 통일했고, 'pauses'를 '흠칫합니다' 대신 '멈춥니다'로 바로잡았습니다."
+    },
+    {
+      "uid": "story:root/2/ElevatorArrival/0/12",
+      "en": "Despite the decay, the warped panels and water leaks, it is still running, just as it has for decades and decades, since the station was first spun up. You wonder how long it has been since anyone has been in this room.",
+      "ko_orig": "구부러진 패널, 어디선가 줄줄 새는 물, 무너져가는 풍경이지만 여전히 작동하고 있습니다. 아주 오래 전, 눈이 처음 회전을 시작할 때부터 지금까지요. 여기에 마지막으로 누가 들어온 게 얼마나 오래 전이려나요.",
+      "proposed": "구부러진 패널, 어디선가 줄줄 새는 물, 무너져 가는 풍경이지만 여전히 작동하고 있습니다. 아주 오래전, 정거장이 처음 회전을 시작할 때부터 지금까지요. 여기에 마지막으로 누가 들어온 게 얼마나 오래전일까요.",
+      "alternatives": [
+        "구부러진 패널, 어디선가 줄줄 새는 물, 무너져 가는 풍경이지만 여전히 작동하고 있습니다. 아주 오래전, 엘린의 눈이 처음 회전을 시작할 때부터 지금까지요. 여기에 마지막으로 누가 들어온 게 얼마나 오래전일까요."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "typo"
+      ],
+      "reason": "원문의 'the station'을 단독 '눈'으로 옮겨 의미가 모호하며, '오래 전'은 붙여 쓰는 것이 맞춤법에 맞습니다('오래전')."
+    },
+    {
+      "uid": "story:root/2/ElevatorArrival/0/14",
+      "en": "You exchange wide-eyed looks with Peake. This place is a still-living piece of history.",
+      "ko_orig": "이곳은 눈의 역사의 산증인이로군요. 당신들은 서로 눈을 크게 뜨고 시선을 교환합니다.",
+      "proposed": "이곳은 아직 살아 있는 역사의 한 조각입니다. 당신들은 서로 눈을 크게 뜨고 시선을 교환합니다.",
+      "alternatives": [
+        "이곳은 살아 숨 쉬는 역사의 현장입니다. 당신들은 서로 눈을 크게 뜨고 시선을 교환합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "terminology"
+      ],
+      "reason": "원문에 없는 단독 '눈의 역사' 표현을 사용해 신체 부위와 혼동되므로 원문에 충실하게 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/ElevatorArrival/0/28/c-1/0",
+      "en": "Peake stares. \"One of the central facilities of the station, the primary one for the rim it looks like.\" They shake their head. \"The heart of this place.\"",
+      "ko_orig": "피크가 주위를 둘러봅니다. \"눈의 중앙 시설 중 하나. 테두리에 있는 것 중 가장 큰 것 아닐까.\" 피크가 고개를 젓습니다. \"정거장의 심장.\"",
+      "proposed": "피크가 주위를 둘러봅니다. \"정거장의 중앙 시설 중 하나. 테두리에 있는 것 중 가장 큰 것 아닐까.\" 피크가 고개를 젓습니다. \"정거장의 심장.\"",
+      "alternatives": [
+        "피크가 주위를 둘러봅니다. \"엘린의 눈의 중앙 시설 중 하나. 테두리에 있는 것 중 가장 큰 것 아닐까.\" 피크가 고개를 젓습니다. \"정거장의 심장.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "단독 '눈' 표기 대신 원문('of the station')과 뒷문장('정거장의 심장')에 맞춰 '정거장의 중앙 시설'로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeSeeds/2",
+      "en": "They cross to the server and start packing the mulch deep into the machinery, pushing fistfuls deep into gaps in the paneling, laying it across hardware.",
+      "ko_orig": "피크는 서버 쪽으로 가더니 기계들의 패널 사이 벌어진 틈으로 그 멀치를 꽉꽉 쑤셔넣기 시작합니다.",
+      "proposed": "피크는 서버 쪽으로 가더니 기계 패널 사이의 벌어진 틈으로 그 부식토를 한 움큼씩 꽉꽉 쑤셔 넣기 시작합니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "typo"
+      ],
+      "reason": "바로 앞 문장(PeakeSeeds/0)에서 같은 원문 단어 'mulch'를 '부식토'로 번역했는데 이 줄에서는 '멀치'로 혼용했습니다. '쑤셔넣기'의 띄어쓰기도 함께 교정했습니다."
+    }
+  ]
+}

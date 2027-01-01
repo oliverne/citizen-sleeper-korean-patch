@@ -1,0 +1,177 @@
+{
+  "batch_id": "story-043",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:16:37Z",
+  "items": [
+    {
+      "uid": "story:root/2/HardinStartsUp/0/6",
+      "en": "\"That was his job.\"",
+      "ko_orig": "\"그게 그의 일이니까요.\"",
+      "proposed": "\"그건 그의 일이었어요.\"",
+      "alternatives": [
+        "\"그건 그의 일이었으니까요.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "원문은 과거형 단정(\"That was his job.\")인데 기존 번역은 현재형 이유(\"~일이니까요.\")로 옮겨 어감이 다소 어긋납니다."
+    },
+    {
+      "uid": "story:root/2/HardinStartsUp/0/22/c-1/0",
+      "en": "\"We will see what the council has to say about that.\" ",
+      "ko_orig": "\"의회에서도 그렇게 말하나 두고 보자고.\" ",
+      "proposed": "\"의회에서 뭐라고 하는지 두고 보자고.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "\"what the council has to say about that\"는 \"의회가 그 일에 대해 뭐라고 할지\"라는 뜻인데, 기존 번역은 \"의회에서도 그렇게 말하나\"로 오역되었습니다. 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/SelfImportantHaveanage/0/2",
+      "en": "\"This place was hard fought for, Sleeper, it took work, diplomacy and strength to stop the Eye descending into chaos after Solheim collapsed. Not blind conviction or self-interest.\"",
+      "ko_orig": "\"솔하임이 붕괴하고 말이야, 눈까지 무너지는 걸 막기 위해 우리 모두 힘겹게 싸우고 있네. 그걸 이루는 건 힘과 외교, 노력이야. 눈먼 신념, 이기주의는 아무런 도움도 되지 않아.\"",
+      "proposed": "\"이곳은 힘들게 지켜 낸 곳이야, 슬리퍼. 솔하임이 붕괴한 뒤 엘린의 눈이 혼란에 빠지는 걸 막기 위해 노력과 외교, 힘이 필요했지. 눈먼 신념이나 이기심이 아니라.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "mistranslation"
+      ],
+      "reason": "확정 용어집 위반(`the Eye` -> `눈`을 `엘린의 눈`으로 통일) 및 시제/어휘 오역(\"was hard fought for\"/\"it took\"가 현재형 \"싸우고 있네\"로, \"descending into chaos\"가 \"무너지는\"으로 옮겨짐)을 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/SelfImportantHaveanage/0/16/c-1/0",
+      "en": "\"I know all about the background of our mutual friend Sleeper, don't you worry about that. His parents would be sickened by the damage he is trying to do to the institution they helped found.\" ",
+      "ko_orig": "\"우리 친구에 대해서라면, 자네보다 내가 아는 게 더 많으니 걱정 말게, 슬리퍼. 아, 그의 부모님이 알면 대체 얼마나 슬퍼하실지 모르겠군. 당신들이 한 땀씩 공들여 세운 이곳을 정작 당신의 아드님이 무너뜨리려 하고 있다는 사실에 말이야.\" ",
+      "proposed": "\"우리 친구의 배경에 대해서라면 내가 잘 알고 있으니 걱정 말게, 슬리퍼. 부모님이 세우는 데 힘을 보탠 이 기관에 그 아들이 입히려는 피해를 아신다면 치를 떠실 거야.\" ",
+      "alternatives": [
+        "\"우리 친구에 대해서라면 자네가 걱정할 필요 없을 만큼 잘 알고 있네, 슬리퍼. 부모님이 세우는 데 힘을 보탠 기관에 그 아들이 입히려는 피해를 알면 얼마나 역겨워하실지 모르겠군.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "기존 번역은 원문에 없는 과도한 의역(\"한 땀씩 공들여 세운\")과 갑작스러운 청자 전환(\"당신들\")으로 부자연스럽고, \"sickened\"의 어감도 약화되었습니다. 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/ErlinHistoryHardin/0/24/c-0/0",
+      "en": "\"Take a good look at yourself Sleeper, before it's too late.\" He smiles. ",
+      "ko_orig": "\"너 자신을 똑바로 돌아보게, 슬리퍼. 너무 늦기 전에.\" 하딘이 웃습니다. ",
+      "proposed": "\"자네 자신부터 똑바로 돌아보게, 슬리퍼. 너무 늦기 전에.\" 하딘이 웃습니다. ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 씬 전반에서 하딘이 주인공에게 일관되게 `자네`를 쓰므로 `너 자신`을 `자네 자신`으로 통일했습니다. 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/HardinGoes/0/2",
+      "en": "As they do something catches your eye among one of the server stacks: A crumpled, hand-printed box of synthetic chewing gum, a penguin character grinning from the brightly coloured card. And scrawled onto it, a speech bubble reading, \"take me to Tambour.\" ",
+      "ko_orig": "요원들이 분주히 움직이기 시작합니다. 그때, 당신의 눈에 뭔가 보입니다. 서버 스택 위에 있는 작고 구겨진 껌 상자인데요. 상표인 듯한 펭귄이 밝은 배경 위에서 활짝 웃고 있습니다. 어라, 뭔가 휘갈겨져 있습니다. 그게... \"날 탬버로 데려가줘.\" ",
+      "proposed": "그사이 서버 더미 하나에서 무언가가 당신의 눈에 띕니다. 구겨진 손인쇄 합성 껌 상자입니다. 밝은색 포장지 위에서 펭귄 캐릭터가 활짝 웃고 있고, 그 위에 휘갈겨 쓴 말풍선이 보입니다. \"날 탬버로 데려가 줘.\" ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "mistranslation"
+      ],
+      "reason": "구어체 해설 투(\"~상자인데요\", \"어라... 그게...\")가 건조하고 시적인 2인칭 SF 나레이션 톤에서 벗어나며, \"hand-printed\"와 \"synthetic\" 수식어가 누락되었습니다. 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/TalaStepsin/0/0",
+      "en": "A hand falls on your shoulder, but as you flinch away it pats reassuringly. You freeze in place.",
+      "ko_orig": "웬 손이 당신의 어깨를 덥석 잡습니다. 당신이 움찔하자, 그 손이 안심시키려는듯 당신의 어깨를 톡톡 두드립니다. 당신은 가만히 있습니다.",
+      "proposed": "웬 손이 당신의 어깨를 덥석 잡습니다. 당신이 움찔하자, 그 손이 안심시키려는 듯 어깨를 톡톡 두드립니다. 당신은 그 자리에 굳어 버립니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "띄어쓰기 오류(`안심시키려는듯` -> `안심시키려는 듯`)를 수정하고, \"freeze in place\"의 긴장감을 살려 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/TalaStepsin/0/3",
+      "en": "\"Out.\" The voice comes from behind you, spat out like a shot. You turn to see bright eyes, dark hair, a stare that could breach the wall and vent you all into hard vacuum.",
+      "ko_orig": "\"꺼져.\" 바 뒤에서 날카롭게 쏘는 듯한 목소리가 들립니다. 밝은 눈, 검은 머리카락, 벽을 박살내고 당신을 진공으로 날려보낼 수 있을 것 같은 강렬한 시선이 보입니다.",
+      "proposed": "\"꺼져.\" 등 뒤에서 총알처럼 쏘아붙이는 목소리가 들립니다. 돌아보니 밝은 눈과 검은 머리카락, 벽을 뚫고 모두를 진공 속으로 날려 버릴 듯한 강렬한 시선이 보입니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "\"from behind you\"를 \"바 뒤에서\"로 오역했고, \"박살내고\"/\"날려보낼\" 띄어쓰기도 함께 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/TalaStrikes/14",
+      "en": "\"He isn't coming back. We don't tolerate that kind of shit here.\" Tala flops onto the stool beside you. \"Let's get a look at you.\"",
+      "ko_orig": "\"저 인간은 다시 못 들어올 거야. 병신은 안 받는 게 우리 신조거든.\" 탈라가 당신 옆의 의자에 훌쩍 앉습니다. \"어디 좀 볼까.\"",
+      "proposed": "\"저 인간은 다시 못 들어올 거야. 우린 이런 짓거리는 절대 용납 안 하거든.\" 탈라가 당신 옆의 의자에 털썩 앉습니다. \"어디 좀 볼까.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "\"that kind of shit\"(행패/무례한 짓)을 장애 비하 표현(`병신`)으로 과역한 부분을 원문에 맞게 교정하고, \"flops\"도 `훌쩍` 대신 `털썩`으로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/TalaCare/0/0",
+      "en": "You don't feel the pain, only the string of status messages your body delivers concerning dermal damage and exposed structures. You do feel the care though, as Tala's bright eyes search your thick synthetic skin for splinters.",
+      "ko_orig": "당연히, 당신은 고통을 느끼지 못합니다. 당신의 몸이 외부에 손상이 있었음을 전달하는 상태 메시지 몇 줄이 다죠. 그래도 당신은 이 정성은 느낄 수 있습니다. 탈라의 밝은 눈빛이 당신의 합성 피부에서 파편들을 열심히 찾아내려 하고 있습니다.",
+      "proposed": "당신은 고통을 느끼지 못합니다. 피부 손상과 노출된 구조에 관한 상태 메시지 몇 줄이 몸에서 전달될 뿐입니다. 하지만 그 다정함만큼은 느껴집니다. 탈라의 밝은 눈이 당신의 두꺼운 합성 피부를 살피며 유리 파편을 찾습니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "구어체 종결(`~다죠`)을 2인칭 SF 나레이션 어투에 맞게 정돈하고, 생략된 \"dermal damage and exposed structures\"의 의미를 복원했습니다."
+    },
+    {
+      "uid": "story:root/2/WatchTheBar/0",
+      "en": "As Tala works you glance around The Overlook, the dim orange lights built into each table giving the scattered patrons a conspiratorial mood.",
+      "ko_orig": "탈라가 유리 파편들을 빼는 동안 당신은 오버룩을 둘러봅니다. 모든 테이블 위에 각각 있는 옅은 오렌지빛 등이 손님들에게, 무언가 음모라도 꾸며야 할 것 같은 분위기를 선사해줍니다.",
+      "proposed": "탈라가 유리 파편을 빼는 동안 당신은 오버룩을 둘러봅니다. 테이블마다 매립된 옅은 오렌지빛 조명 아래, 드문드문 앉은 손님들 사이로 은밀한 분위기가 감돕니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "\"모든 테이블 위에 각각 있는\", \"선사해줍니다\" 등 번역투 표현을 자연스러운 한국어 나레이션으로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/WatchTheBar/2",
+      "en": "You recognise a few from previous meetings but they all seem to have forgotten the recent confrontation as quickly as it arrived. Each seems in their own bubble, whiling away the hours in this repurposed dock with its meager distractions.",
+      "ko_orig": "아까 전의 대결을 봤던 사람들 몇 명이 여전히 남아 있지만, 그들은 모두 다 별 신경도 쓰지 않는 듯합니다. 모두들 자기들만의 세계에 갇혀있는 것 같군요. 어지간히 놀 게 없는 이 도크에서 몇 시간을 여기서 심심하게 때우면서요.",
+      "proposed": "전에 마주친 적 있는 얼굴이 몇 보이지만, 모두들 방금 벌어진 소동을 순식간에 잊어버린 듯합니다. 하나같이 자기만의 세계에 빠져, 별다른 즐길 거리도 없는 이 개조된 도크에서 시간을 보내고 있습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "\"recognise a few from previous meetings\"를 \"아까 전의 대결을 봤던 사람들\"로 오역했고, 구어체 어투(`~것 같군요.`, `~때우면서요.`)와 `repurposed dock` 표현도 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/WatchTheBar/4",
+      "en": "\"It's not as bad as it looks,\" says Tala, without making it clear if she means the bar or your wounds.",
+      "ko_orig": "\"보기만큼 나쁘진 않아.\" 탈라가 말합니다. 바에 대해서인지, 상처에 대해서인지 모르겠네요.",
+      "proposed": "\"보기만큼 나쁘진 않아.\" 탈라가 말합니다. 바를 두고 한 말인지, 당신의 상처를 두고 한 말인지는 분명하지 않습니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "style"
+      ],
+      "reason": "구어체 어미(`모르겠네요.`)를 건조한 2인칭 SF 나레이션 어투(`분명하지 않습니다.`)로 통일했습니다."
+    }
+  ]
+}

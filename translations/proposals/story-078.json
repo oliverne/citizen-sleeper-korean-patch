@@ -1,0 +1,270 @@
+{
+  "batch_id": "story-078",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:18:36Z",
+  "items": [
+    {
+      "uid": "story:root/2/BreakTheThread/20",
+      "en": "And you join the chorus. And together you sing the song of growing things. ",
+      "ko_orig": "그리고 당신도, 합창에 동참합니다. 당신은 모두와 함께 모든 자라나는 것에 대한 찬가를 모두에게 바칩니다. ",
+      "proposed": "그리고 당신도 합창에 동참합니다. 모두와 함께 자라나는 것들의 노래를 부릅니다. ",
+      "alternatives": [
+        "그리고 당신도 합창에 동참합니다. 그리고 함께 자라나는 것들의 노래를 부릅니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "'모두와 함께 / 모든 / 모두에게'처럼 '모두'가 세 번 중복되며, 원문 'sing the song of growing things'가 '바칩니다'로 의역되어 의미가 어색합니다."
+    },
+    {
+      "uid": "story:root/2/FollowTheThread/8",
+      "en": "You don't look back at Gardener. You don't dare risk it. Instead you follow the thread, delicately, carefully, like a diver following their lifeline back to the surface. ",
+      "ko_orig": "당신은 가드너 쪽으로 다시 시선을 돌리는 대신, 조심스럽게 스레드를 다시 따라갑니다. 수면 위로 다시 떠오르기 위해 생명줄을 부여잡고 헤엄치는 잠수부처럼요. ",
+      "proposed": "당신은 가드너 쪽을 돌아보지 않습니다. 감히 그럴 엄두가 나지 않습니다. 대신 생명줄을 따라 수면으로 떠오르는 잠수부처럼, 섬세하고 조심스럽게 스레드를 따라갑니다. ",
+      "alternatives": [
+        "당신은 가드너를 돌아보지 않습니다. 감히 그럴 위험을 감수하지 않습니다. 대신 생명줄을 따라 수면으로 떠오르는 잠수부처럼, 조심스럽게 스레드를 따라갑니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "'다시'가 세 번 반복되고 'You don't dare risk it.' 문장이 누락되어 원문의 긴장감이 약해집니다."
+    },
+    {
+      "uid": "story:root/2/FollowTheThread/11",
+      "en": "The river whirls around you, but it doesn't pull, it isn't jealous. Neither does it understand. It is, after all, just a river. It isn't a person, a flesh and blood person, with wants, with desires, with the capacity for love and hate. ",
+      "ko_orig": "당신의 주위를 에워싼 강들은 당신을 밀어내지도, 질시하지도 않습니다. 그건 그저, 강일 뿐입니다. 피와 살로 이뤄진, 무언가를 원하고 또 무언가를 거부하는, 사랑할 수도 있고 미워할 수도 있는, 살아 숨쉬는 사람은 여기에 없습니다. ",
+      "proposed": "강이 당신 주위를 소용돌이치지만, 잡아당기지도 질투하지도 않습니다. 이해하지도 못합니다. 결국 그저 강일 뿐이니까요. 욕망과 바람을 품고, 사랑하고 미워할 수 있는 피와 살을 지닌 사람이 아닙니다. ",
+      "alternatives": [
+        "강이 당신 주위를 소용돌이치지만, 잡아당기지도 질투하지도 않습니다. 이해하지도 못합니다. 결국 그냥 강일 뿐입니다. 무언가를 바라고 욕망하며, 사랑하고 미워할 수 있는 피와 살의 사람이 아니니까요. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'it doesn't pull'을 반의어인 '밀어내지도'로 오역했고, 'with wants, with desires'를 '원하고 거부하는'으로 오역했으며, 'Neither does it understand.'가 누락되었습니다."
+    },
+    {
+      "uid": "story:root/2/FollowTheThread/14",
+      "en": "It doesn't understand you, and you don't understand it. ",
+      "ko_orig": "당신은 그것들을 이해하지 못 할 겁니다. 그것들도 당신을 이해하지 못 할 거고요. ",
+      "proposed": "그것은 당신을 이해하지 못하고, 당신도 그것을 이해하지 못합니다. ",
+      "alternatives": [
+        "그것은 당신을 이해하지 못할 겁니다. 당신도 그것을 이해하지 못할 거고요. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'못 할' 띄어쓰기 오류('못할')가 두 번 있으며, 원문은 현재형(doesn't/don't)이고 단수 지칭(it: 강)입니다."
+    },
+    {
+      "uid": "story:root/2/TellRikoLies/2",
+      "en": "She paces slowly across the lab. \"Perhaps it is for the best. What would Hypha do if we knew there was a being who controlled our entire environment? A god?\" She shoots you a look.",
+      "ko_orig": "리코가 천천히 연구실 안을 거닙니다. \"어쩌면 이게 최선일지도 모르겠군요. 이 거대한 자연을 통제하는, 무언가 신적인 존재가 있단 걸 알면 하이파가 어떻게 될까요...\" 그녀가 당신을 바라봅니다.",
+      "proposed": "리코가 천천히 연구실 안을 거닙니다. \"어쩌면 이게 최선일지도 모르겠군요. 우리 환경 전체를 통제하는 존재가 있다는 걸 알면 하이파가 어떻게 될까요? 신 같은 존재 말이에요.\" 그녀가 당신을 힐끗 바라봅니다.",
+      "alternatives": [
+        "리코가 천천히 연구실 안을 거닙니다. \"어쩌면 이게 최선일지도 모르겠군요. 우리의 모든 환경을 통제하는 존재가 있다는 걸 알면 하이파가 어떻게 될까요? 신이라니요?\" 그녀가 당신을 바라봅니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'our entire environment'를 '이 거대한 자연'으로 오역했고, 'A god?'의 질문 뉘앙스를 살려 자연스럽게 정리했습니다."
+    },
+    {
+      "uid": "story:root/2/RikoQuestionsEnd/0/4",
+      "en": "\"I have other things to do.\"",
+      "ko_orig": "\"해야 할 일이 있습니다.\"",
+      "proposed": "\"해야 할 일이 있어요.\"",
+      "alternatives": [
+        "\"해야 할 일이 있습니다.\"",
+        "\"다른 할 일이 있어요.\""
+      ],
+      "confidence": "low",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 리코와의 대화에서 플레이어 대사가 대체로 해요체('여기 있어요.', '그러려고요.', '잠시 동안만요.', '잘 지내요, 리코.')로 쓰이는데, 이 선택지만 하십시오체('있습니다.')입니다."
+    },
+    {
+      "uid": "story:root/2/RikoQuestionsEnd/0/16",
+      "en": "\"For a while.\"",
+      "ko_orig": "\"잠시동안만요.\"",
+      "proposed": "\"잠시 동안만요.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'잠시동안만요'의 띄어쓰기 오류입니다('잠시 동안')."
+    },
+    {
+      "uid": "story:root/2/StayingHomeHypha/0/0",
+      "en": "\"I'm glad to hear it.\" Riko crosses back over to you and takes one of your hands in both of hers. \"Hypha needs new blood if it wants to survive. And...\" she squeezes, \"you are a good friend.\"",
+      "ko_orig": "\"잘 됐네요.\" 리코가 다가와 양손으로 당신의 손을 붙잡습니다. \"하이파가 살아남으려면 젊은 피가 필요할 때예요. 그리고...\" 그녀가 손을 꽉 쥡니다. \"당신은 우리 좋은 친구고요.\"",
+      "proposed": "\"잘됐네요.\" 리코가 다가와 양손으로 당신의 손을 붙잡습니다. \"하이파가 살아남으려면 새로운 피가 필요해요. 그리고...\" 그녀가 손을 꽉 쥡니다. \"당신은 좋은 친구고요.\"",
+      "alternatives": [
+        "\"잘됐네요.\" 리코가 다가와 양손으로 당신의 손을 붙잡습니다. \"하이파가 살아남으려면 젊은 피가 필요해요. 그리고...\" 그녀가 손을 꽉 쥡니다. \"당신은 좋은 친구고요.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'잘 됐네요'는 붙여 쓰는 것이 맞으며('잘됐네요'), 원문 'you are a good friend.'에 없는 '우리'가 들어가 어색합니다."
+    },
+    {
+      "uid": "story:root/2/StayingHomeHypha/0/4",
+      "en": "\"The feeling is mutual\"",
+      "ko_orig": "\"마찬가지입니다.\"",
+      "proposed": "\"마찬가지예요.\"",
+      "alternatives": [
+        "\"마찬가지입니다.\"",
+        "\"저도 그래요.\""
+      ],
+      "confidence": "low",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "리코와의 대화에서 다른 플레이어 선택지(해요체)와 어투를 맞출지 검토가 필요합니다."
+    },
+    {
+      "uid": "story:root/2/RikoEndEnd/2",
+      "en": "As she does you notice the 'crown' in her hand, and she places it on the bench with great care. You can't help but feel a little curious about what she intends to do with it.",
+      "ko_orig": "그녀의 손엔 여전히 '왕관'이 들려 있습니다. 조심스럽게 그걸 옆에 내려놓는군요. 그걸로 뭘 할 생각인지 작게나마 호기심이 생기는 걸 주체할 수가 없군요.",
+      "proposed": "그때 그녀의 손에 들린 '왕관'이 눈에 들어옵니다. 그녀가 조심스럽게 그것을 작업대 위에 내려놓습니다. 그걸로 뭘 할 생각인지 궁금해집니다.",
+      "alternatives": [
+        "그녀가 돌아가면서 손에 든 '왕관'이 눈에 띕니다. 그녀가 조심스럽게 그것을 벤치에 내려놓습니다. 그걸로 뭘 할 생각인지 약간 궁금해집니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "나레이션 어미가 '~습니다' 대신 '~군요'로 연속 두 번 바뀌어 문체가 흔들리고, '작게나마 호기심이 생기는 걸 주체할 수가 없군요'는 어색한 번역투입니다."
+    },
+    {
+      "uid": "story:root/2/RikoEndEnd/4",
+      "en": "Then you are out, breathing the air of the Greenway, fresh as a spring morning. The dappled light makes a patchwork of the greening landscape and you walk into it, sensing the movements of the Gardener's chorus all around. ",
+      "ko_orig": "당신은 밖으로 나와 봄날 아침의 것처럼 상쾌한 그린웨이의 공기를 들이마십니다. 당신이 내딛는 앞길에 나뭇잎에 가려 얼룩진 빛이 환하게 드리웁니다. 모든 곳에, 이 모든 푸르름에 가드너가 지휘하는 합창이 함께 하고 있군요. ",
+      "proposed": "당신은 밖으로 나와 봄날 아침처럼 상쾌한 그린웨이의 공기를 들이마십니다. 얼룩진 햇빛이 푸르러 가는 풍경을 조각보처럼 수놓고, 당신은 사방에서 가드너의 합창이 움직이는 것을 느끼며 그 속으로 걸어 들어갑니다. ",
+      "alternatives": [
+        "당신은 밖으로 나와 봄날 아침처럼 상쾌한 그린웨이의 공기를 들이마십니다. 얼룩진 빛이 푸르러 가는 풍경을 수놓고, 당신은 사방에서 가드너의 합창이 움직이는 것을 느끼며 그 안으로 걸어 들어갑니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward",
+        "style"
+      ],
+      "reason": "'봄날 아침의 것처럼'의 오기/어색한 표현과 '함께 하고 있군요'의 띄어쓰기 및 나레이션 어미('~군요') 불일치를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/TellRiko/0",
+      "en": "You tell Riko everything. You tell her about the Gardener, that strange farm administrator AI that has grown to be so much more. About the chorus, that impossible configuration of networked plants, and finally about the choice the Gardener offered you.",
+      "ko_orig": "당신은 리코에게 모든 것을 말해줍니다. 이 모든 것을 길러내고, 수많은 개체들의 합창을 이끌어내고, 불가능한 것처럼 보이는 살아 숨쉬는 네트워크를 만들어낸 가드너에 대해서요. 그리고 마지막으로 가드너가 당신에게 건넨 제안까지도요.",
+      "proposed": "당신은 리코에게 모든 것을 말해줍니다. 단순한 농장 관리 AI를 넘어 훨씬 더 큰 존재로 자라난 가드너에 대해서, 네트워크로 연결된 식물들의 불가능한 합창에 대해서요. 그리고 마지막으로 가드너가 당신에게 건넨 선택까지도요.",
+      "alternatives": [
+        "당신은 리코에게 모든 것을 말해줍니다. 본래 농장 관리 AI였지만 그 이상으로 자라난 기묘한 존재, 가드너에 대해서. 네트워크로 연결된 식물들이 이루는 불가능한 합창에 대해서. 그리고 마지막으로 가드너가 당신에게 건넨 선택에 대해서도요."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "'살아 숨쉬는' 띄어쓰기 오류('살아 숨 쉬는')가 있고, 원문의 'farm administrator AI'가 누락되었습니다."
+    },
+    {
+      "uid": "story:root/2/TellRiko/2",
+      "en": "She listens attentively, but her responses are hard to read, and you wonder if she might have made a different decision had she been in your place.",
+      "ko_orig": "그녀는 귀를 기울이고 있지만, 무슨 생각을 하는지는 잘 알 수가 없습니다. 어쩌면 그녀가 당신의 위치에 있었다면 그녀는 다른 선택을 했을까요?",
+      "proposed": "그녀는 귀를 기울여 듣지만, 반응을 읽기가 쉽지 않습니다. 만약 그녀가 당신의 입장이었다면 다른 선택을 했을지도 모른다는 생각이 듭니다.",
+      "alternatives": [
+        "그녀는 귀를 기울이지만 무슨 생각을 하는지 읽기 어렵습니다. 당신의 입장이었다면 다른 선택을 했을지도 모르겠다는 생각이 듭니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "한 문장에 '그녀'가 두 번 반복되어 어색하고, 간접 의문문 어투를 나레이션 흐름에 맞게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/TellRiko/4",
+      "en": "\"Thank you, Sleeper, for telling me. I know it isn't easy to say such things. People so often do not wish to hear strange truths.\" She looks away.",
+      "ko_orig": "\"말해줘서 고마워요, 슬리퍼. 무어라 말하기 쉽지 않은 이야기네요. 생각보다 더 자주, 사람들은 기묘한 진실이라면 거부하는 측면이 있죠.\" 그녀가 고개를 돌립니다.",
+      "proposed": "\"말해줘서 고마워요, 슬리퍼. 이런 이야기를 꺼내기 쉽지 않다는 거 알아요. 사람들은 기묘한 진실은 듣고 싶어 하지 않는 경우가 많으니까요.\" 그녀가 고개를 돌립니다.",
+      "alternatives": [
+        "\"말해줘서 고마워요, 슬리퍼. 이런 말을 하기 쉽지 않다는 걸 알아요. 사람들은 기묘한 진실을 듣고 싶어 하지 않는 경우가 많으니까요.\" 그녀가 고개를 돌립니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'생각보다 더 자주, 사람들은 기묘한 진실이라면 거부하는 측면이 있죠'는 'so often'의 직역투로 매우 어색합니다."
+    },
+    {
+      "uid": "story:root/2/TellRiko/6",
+      "en": "\"And thank you for returning to me, though I know you had your own reasons.\" She squeezes your hand reassuringly.",
+      "ko_orig": "\"그리고 이유가 뭐가 됐든, 다시 돌아와줘서 고마워요.\" 그녀가 안심한 듯 당신의 손을 꼭 쥡니다.",
+      "proposed": "\"그리고 나름의 이유가 있었겠지만, 다시 돌아와줘서 고마워요.\" 그녀가 안심시키려는 듯 당신의 손을 꼭 쥡니다.",
+      "alternatives": [
+        "\"그리고 당신 나름의 이유가 있었겠지만, 다시 돌아와줘서 고마워요.\" 그녀가 안심시키듯 당신의 손을 꼭 쥡니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'reassuringly'는 자신이 안심한 것('안심한 듯')이 아니라 상대를 안심시키려는 태도입니다."
+    },
+    {
+      "uid": "story:root/2/TellRiko/10",
+      "en": "Then suddenly, she stands and walks a little away, as if trying to escape an unpleasant thought. You worry that she knows all too well what it takes to make a choice like you did.",
+      "ko_orig": "갑자기 그녀는 좋지 않은 생각을 떨쳐내려는 듯 일어나서 주변을 거닙니다. 지금 당신이 내려야 했던 선택이, 그녀가 겪었던 과거의 어떤 일을 떠올리게 한 걸지도 모르겠네요.",
+      "proposed": "갑자기 그녀는 좋지 않은 생각을 떨쳐내려는 듯 일어나서 주변을 거닙니다. 지금 당신이 내려야 했던 선택이, 그녀가 겪었던 과거의 어떤 일을 떠올리게 한 걸지도 모르겠습니다.",
+      "alternatives": [
+        "갑자기 그녀는 좋지 않은 생각을 떨쳐내려는 듯 일어나 조금 떨어진 곳으로 걸어갑니다. 당신은 당신과 같은 선택을 내리는 데 무엇이 필요한지 그녀가 너무도 잘 알고 있을까 봐 걱정됩니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style"
+      ],
+      "reason": "나레이션 어미가 '~모르겠네요.'로 흔들려 앞뒤 씬의 '~습니다' 톤에 맞게 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/CastorPostCredits/0/4",
+      "en": "\"A strange choice.\" Castor stands beside you at the rail, watching the pinpricks of light from the Sidereal Horizon's drives disappear.",
+      "ko_orig": "\"기묘한 결정이군.\" 당신 뒤, 레일에 기댄 캐스터가 조용히 말합니다. 사이디어리얼 호라이즌의 엔진에서 나오는 우주의 작은 점처럼 남긴 불빛을 바라보면서요.",
+      "proposed": "\"기묘한 결정이군.\" 캐스터가 난간 옆 당신 곁에 서 있습니다. 사이디어리얼 호라이즌의 추진기에서 뿜어져 나온 바늘구멍 같은 불빛들이 사라지는 것을 바라보면서요.",
+      "alternatives": [
+        "\"기묘한 결정이군.\" 난간 옆 당신 곁에 선 캐스터가 사이디어리얼 호라이즌의 추진기 불빛들이 작은 점처럼 사라져 가는 것을 바라보며 말합니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "'stands beside you'를 '당신 뒤'로 오역했고, '우주의 작은 점처럼 남긴 불빛을' 부분이 문법적으로 비문입니다."
+    },
+    {
+      "uid": "story:root/2/CastorPostCredits/0/20/c-0/0",
+      "en": "\"About what?\" He squeezes your shoulder. ",
+      "ko_orig": "\"뭐 때문에?\" 그가 당신의 어깨를 툭툭 칩니다. ",
+      "proposed": "\"뭐 때문에?\" 그가 당신의 어깨를 꽉 쥡니다. ",
+      "alternatives": [
+        "\"뭐 때문에?\" 그가 당신의 어깨를 꼭 쥡니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'squeezes your shoulder'는 어깨를 가볍게 두드리는('툭툭 칩니다') 것이 아니라 꽉 쥐는 동작으로, 직전 문장의 묘하게 불편한 친밀감을 드러냅니다."
+    }
+  ]
+}

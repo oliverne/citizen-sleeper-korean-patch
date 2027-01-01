@@ -1,0 +1,195 @@
+{
+  "batch_id": "story-114",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:20:31Z",
+  "items": [
+    {
+      "uid": "story:root/2/FengEntry/0/6",
+      "en": "\"I could swear I closed this shutter when I left.\" Feng leans on a stack of servers near the entrance. \"Must be getting forgetful.\" He grins at you. ",
+      "ko_orig": "\"나갈 때 진짜 확실히 셔터를 닫았던 것 같은데.\" 펭이 입구 근처 서버 스택에 기대 당신들을 바라봅니다. \"뭐, 이 놈의 건망증.\" 그가 당신을 향해 씨익 웃어보입니다. ",
+      "proposed": "\"나갈 때 진짜 확실히 셔터를 닫았던 것 같은데.\" 펭이 입구 근처 서버 스택에 기대 당신들을 바라봅니다. \"뭐, 이놈의 건망증.\" 그가 당신을 향해 씨익 웃어 보입니다. ",
+      "alternatives": [
+        "\"나갈 때 진짜 확실히 셔터를 닫았던 것 같은데.\" 펭이 입구 근처 서버 스택에 기대 당신들을 바라봅니다. \"뭐, 이놈의 건망증.\" 그가 당신을 향해 씨익 웃어 보입니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "표준어 띄어쓰기 교정('이 놈의' -> '이놈의', '웃어보입니다' -> '웃어 보입니다')."
+    },
+    {
+      "uid": "story:root/2/FengFlux/0/6",
+      "en": "\"These past cycles I've been doing a total inventory of the core systems, from the hub to the rim.\" He grins. \"I've surprised myself to be honest, I didn't think I had it in me.\" ",
+      "ko_orig": "\"지난 사이클 동안 핵심 시스템들을 전부 조사해보고 다녔어. 허브에서 테두리까지.\" 그가 씨익 웃습니다. \"내가 이렇게 성실한 줄은 나도 몰랐는데, 일하면서도 계속 놀랍더지 뭐야.\" ",
+      "proposed": "\"지난 사이클 동안 핵심 시스템들을 전부 조사해보고 다녔어. 허브에서 테두리까지.\" 그가 씨익 웃습니다. \"내가 이렇게 성실한 줄은 나도 몰랐는데, 일하면서도 계속 놀랍지 뭐야.\" ",
+      "alternatives": [
+        "\"지난 사이클 동안 핵심 시스템들을 전부 조사해보고 다녔어. 허브에서 테두리까지.\" 그가 씨익 웃습니다. \"내가 이렇게 성실한 줄은 나도 몰랐는데, 일하면서도 계속 놀랐지 뭐야.\" ",
+        "\"지난 사이클 동안 핵심 시스템들을 전부 조사해보고 다녔어. 허브에서 테두리까지.\" 그가 씨익 웃습니다. \"내가 이렇게 성실한 줄은 나도 몰랐는데, 일하면서도 계속 놀랍더라니까.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "명백한 오탈자 '놀랍더지 뭐야'를 자연스러운 구어체('놀랍지 뭐야')로 교정."
+    },
+    {
+      "uid": "story:root/2/FengFlux/0/14",
+      "en": "\"...it disappears.\" Peake finishes.",
+      "ko_orig": "\"…사라졌겠지.\" 피크가 또 끼어듭니다.",
+      "proposed": "\"...사라졌겠지.\" 피크가 또 끼어듭니다.",
+      "alternatives": [
+        "\"...사라지지.\" 피크가 말을 잇습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "비표준 유니코드 말줄임표('…')를 원문 및 폰트 호환성을 위해 ASCII 마침표 3개('...')로 통일."
+    },
+    {
+      "uid": "story:root/2/FengFlux/0/19",
+      "en": "Peake ignores him. \"It's a shadow protocol, it masks itself somehow, bedding into the gaps between the systems, in the negative space.\"",
+      "ko_orig": "피크는 그 말을 무시하고 말합니다. \"그건 그림자 프로토콜이야. 시스템 사이 공백에 파고들어서 스스로를 숨기는 경향이 있어.\"",
+      "proposed": "피크는 그 말을 무시하고 말합니다. \"그건 그림자 프로토콜이야. 시스템 사이 공백에 파고들어서 스스로를 숨겨.\"",
+      "alternatives": [
+        "피크는 그 말을 무시하고 말합니다. \"그건 그림자 프로토콜이야. 시스템 사이 공백에 파고들어 어떻게든 스스로를 숨겨.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "원문 'it masks itself somehow'를 '숨기는 경향이 있어'로 옮겨 뉘앙스가 약화되고 어색해진 부분을 직관적으로 다듬음."
+    },
+    {
+      "uid": "story:root/2/FengFlux/0/23",
+      "en": "Feng holds up a hand. \"Woah, woah woah. Slow down there, I don't even know your name.\" Feng shakes his head. \"And you are asking for the keys to the castle? Can't be done.\" ",
+      "ko_orig": "펭이 손을 들어 말을 막습니다. \"잠깐, 잠깐. 진정해. 난 아직 자네 이름도 모르잖아.\" 펭이 고개를 젓습니다. \"그런데 정거장 시설에 대한 전면 접근권을 달라고? 그건 안 돼.\" ",
+      "proposed": "펭이 손을 들어 말을 막습니다. \"잠깐, 잠깐. 진정해. 난 아직 네 이름도 모르잖아.\" 펭이 고개를 젓습니다. \"그런데 정거장 시설에 대한 전면 접근권을 달라고? 그건 안 돼.\" ",
+      "alternatives": [
+        "펭이 손을 들어 말을 막습니다. \"잠깐, 잠깐. 진정해. 난 아직 당신 이름도 모르잖아.\" 펭이 고개를 젓습니다. \"그런데 정거장 시설에 대한 전면 접근권을 달라고? 그건 안 돼.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 씬에서 펭이 피크에게 줄곧 반말('네 친구', '찾았는데', '보여봐', '어쩌려고')을 쓰므로 '자네' 대신 '네'로 호칭을 통일."
+    },
+    {
+      "uid": "story:root/2/FengUnsure/0/5",
+      "en": "\"I have helped to stabilize the refugee flotilla, to investigate the flux, to identify and make a plan to purge the shadow protocol from the station's systems. Meanwhile, Havenage has done everything to stop and slow these actions.\"",
+      "ko_orig": "\"난민선단을 안정시키려 노력했고, 흐름을 조사했고, 그림자 프로토콜이 뭔지, 또 정거장의 시스템에서 그걸 정화해낼 방법도 구상해냈어. 솔직히, 반면에 해븐에이지는 내가 하고 있는 이것들을 늦추거나 멈추게 하기 위해 모든 힘을 다 해왔고.\"",
+      "proposed": "\"난민선단을 안정시키려 노력했고, 흐름을 조사했고, 그림자 프로토콜이 뭔지 파악하고 정거장 시스템에서 그걸 정화할 방법도 구상해냈어. 반면에 해븐에이지는 내가 하는 이 일들을 늦추거나 멈추기 위해 온갖 힘을 다 써왔고.\"",
+      "alternatives": [
+        "\"난민선단을 안정시키려 노력했고, 흐름을 조사했고, 그림자 프로토콜을 찾아내 정거장 시스템에서 정화할 계획을 세웠어. 반면 해븐에이지는 이 모든 일을 늦추거나 멈추게 하려고 온갖 힘을 다 쏟았고.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "원문에 없는 '솔직히'와 '반면에'가 겹치는 어색한 표현('솔직히, 반면에')과 번역투('내가 하고 있는 이것들을')를 자연스럽게 윤문."
+    },
+    {
+      "uid": "story:root/2/FengUnsure/0/9",
+      "en": "Feng looks down at his Havenage jacket and shrugs. \"This is all I have in my wardrobe.\" ",
+      "ko_orig": "펭이 자기가 입고 있는 해븐에이지 로고가 그려진 자켓을 보고 어깨를 으쓱입니다. \"내 겉옷은 이거 하나뿐인데.\" ",
+      "proposed": "펭이 자기가 입고 있는 해븐에이지 로고가 그려진 재킷을 보고 어깨를 으쓱입니다. \"내 겉옷은 이거 하나뿐인데.\" ",
+      "alternatives": [
+        "펭이 자기가 입고 있는 해븐에이지 로고가 그려진 재킷을 보고 어깨를 으쓱입니다. \"내 겉옷은 이거 하나뿐인데.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "외래어 표기법 교정('자켓' -> '재킷')."
+    },
+    {
+      "uid": "story:root/2/FengUnsure/0/12",
+      "en": "\"Look. I have no love for the council either, friend, but someone has to run this place. And that someone is me.\" Feng walks over to the workbench where you are both standing, and digs a slate out of the pile of tools. \"You want to prove yourself? Show me.\" ",
+      "ko_orig": "\"이봐, 친구. 나도 의회는 별로 마음에 들지 않아. 그치만 이 정거장을 아직도 굴리고 있는 건 나라고.\" 펭이 당신들이 서 있는 작업대로 다가와서, 쌓여 있는 공구들을 밀치고 깔려 있던 태블릿을 꺼내듭니다. \"스스로를 증명하고 싶다면 직접 보여봐.\" ",
+      "proposed": "\"이봐, 친구. 나도 의회는 별로 마음에 들지 않아. 하지만 누군가는 여기를 굴려야 하고, 그게 바로 나야.\" 펭이 당신들이 서 있는 작업대로 다가와서, 쌓여 있는 공구들을 밀치고 깔려 있던 태블릿을 꺼내듭니다. \"스스로를 증명하고 싶다면 직접 보여봐.\" ",
+      "alternatives": [
+        "\"이봐, 친구. 나도 의회는 별로 마음에 들지 않아. 그렇지만 누군가는 여기를 굴려야 하잖아. 그게 바로 나라고.\" 펭이 당신들이 서 있는 작업대로 다가와서, 쌓여 있는 공구들을 밀치고 깔려 있던 태블릿을 꺼내듭니다. \"스스로를 증명하고 싶다면 직접 보여봐.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "구어체 오표기('그치만')와 원문('someone has to run this place. And that someone is me.')과 다소 어긋난 '아직도 굴리고 있는 건'을 자연스럽게 교정."
+    },
+    {
+      "uid": "story:root/2/FengUnsure/0/15",
+      "en": "Peake grabs the slate, and you recognise the tangled form of a fluxed node on the screen. Peake immediately starts tapping away at it, its tendrils unwinding, and the shadow, just slightly delayed, slipping out of sight.",
+      "ko_orig": "피크가 태블릿을 받아들자 화면에 얽혀 있는 흐름에 뒤틀린 노드의 형상이 보입니다. 피크가 곧바로 화면을 조작하자 노드의 가지들이 풀려나고, 그림자 프로토콜은 약간의 시차를 두고 시야에서 빠져나갑니다.",
+      "proposed": "피크가 태블릿을 받아들자 화면에 흐름에 뒤틀려 얽힌 노드의 형상이 보입니다. 피크가 곧바로 화면을 조작하자 노드의 가지들이 풀려나고, 그림자 프로토콜은 약간의 시차를 두고 시야에서 빠져나갑니다.",
+      "alternatives": [
+        "피크가 태블릿을 받아들자 화면에 흐름으로 뒤틀려 얽혀 있는 노드의 형상이 보입니다. 피크가 곧바로 화면을 조작하자 노드의 가지들이 풀려나고, 그림자 프로토콜은 약간의 시차를 두고 시야에서 빠져나갑니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'얽혀 있는 흐름에 뒤틀린 노드'의 수식 구조가 모호하여 흐름에 뒤틀려 얽힌 것이 노드임이 분명하도록 어순을 교정."
+    },
+    {
+      "uid": "story:root/2/FengUnsure/0/39",
+      "en": "Let Peake answer.",
+      "ko_orig": "피크가 대답하게 기다립니다.",
+      "proposed": "피크가 대답하도록 둡니다.",
+      "alternatives": [
+        "피크의 대답을 기다립니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "원문 'Let Peake answer.'의 어색한 직역('대답하게 기다립니다')을 자연스러운 선택지 문체로 윤문."
+    },
+    {
+      "uid": "story:root/2/FengUnsure/0/43/c-0/0",
+      "en": "Feng grimaces. \"Well... shit.\" ",
+      "ko_orig": "펭의 얼굴이 찌푸려집니다. \"이런… 젠장.\" ",
+      "proposed": "펭의 얼굴이 찌푸려집니다. \"이런... 젠장.\" ",
+      "alternatives": [
+        "펭의 얼굴이 찌푸려집니다. \"이런... 젠장.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "비표준 유니코드 말줄임표('…')를 원문 및 폰트 호환성을 위해 ASCII 마침표 3개('...')로 통일."
+    },
+    {
+      "uid": "story:root/2/ExplainTheGardener/0",
+      "en": "You explain the Gardener to Feng, the feeling of descending into the flowing river of consciousnesses. You explain the networked chorus, the nonhuman collective of voices. You tell him of the farming AI's offer to you, to be networked into the chorus, dissolved in its flow.  ",
+      "ko_orig": "당신은 펭에게 가드너에 대해서 설명합니다. 존재들이 넘실거리는 검은 물질들의 강에 잠겨들던 때, 인간이 아닌 객체들이 한데 모여 만들던 네트워크적인 합창, 그리고 농장 프로토콜이 당신에게 제안했던 것, 강물에 녹아들어 합창에 함께하자는 것까지도요.  ",
+      "proposed": "당신은 펭에게 가드너에 대해 설명합니다. 흘러가는 의식들의 강에 잠겨들던 감각, 인간이 아닌 목소리들이 모여 만든 네트워크의 합창, 그리고 강물의 흐름에 녹아들어 그 합창에 함께하자는 농업용 AI의 제안까지도요.  ",
+      "alternatives": [
+        "당신은 펭에게 가드너에 대해 설명합니다. 흘러가는 의식들의 강으로 내려가던 감각, 인간이 아닌 목소리들의 집합체인 네트워크 합창, 그리고 그 합창에 연결되어 흐름 속에 녹아들라는 농업용 AI의 제안까지도요.  "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'the flowing river of consciousnesses'를 '검은 물질들의 강'으로 오역한 부분과 'the farming AI'를 '농장 프로토콜'로 옮긴 불일치(후속 대사에서는 '농업용 AI' 사용), '네트워크적인' 번역투를 교정. 후행 공백 2칸 보존."
+    },
+    {
+      "uid": "story:root/2/ExplainTheGardener/3",
+      "en": "Then you explain that by granting it access to the Eye's major networks you hope to reinforce them. Feng is silent for a moment.  ",
+      "ko_orig": "그리고 눈의 주요 시스템들에 들어간다면 그걸 어떻게 보호할 생각인지도 설명합니다. 당신의 설명이 끝나자 펭은 잠시 아무 말도 하지 않습니다.  ",
+      "proposed": "그리고 엘린의 눈의 주요 네트워크에 가드너의 접근을 허용해 네트워크를 강화하려 한다는 점도 설명합니다. 당신의 설명이 끝나자 펭은 잠시 아무 말도 하지 않습니다.  ",
+      "alternatives": [
+        "그리고 엘린의 눈의 주요 네트워크에 접근 권한을 부여해 그것을 강화하려 한다는 점도 설명합니다. 당신의 설명이 끝나자 펭은 잠시 아무 말도 하지 않습니다.  "
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "mistranslation"
+      ],
+      "reason": "확정 용어집 위반('눈' -> '엘린의 눈') 및 원문 'by granting it access to the Eye's major networks you hope to reinforce them'의 의미가 틀어진 오역('들어간다면 그걸 어떻게 보호할 생각인지도')을 교정. 후행 공백 2칸 보존."
+    }
+  ]
+}

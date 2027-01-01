@@ -1,0 +1,282 @@
+{
+  "batch_id": "story-009",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:14:28Z",
+  "items": [
+    {
+      "uid": "story:root/2/TakePoint/0/0",
+      "en": "She pauses, \"But... maybe you could help me out.\"",
+      "ko_orig": "그녀가 말을 멈춥니다. \"하지만... 네가 날 좀 도와주면 좋겠지.\"",
+      "proposed": "그녀가 말을 멈춥니다. \"하지만... 네가 좀 도와줄 수 있겠어.\"",
+      "alternatives": [
+        "그녀가 말을 멈춥니다. \"하지만... 네가 날 좀 도와줄 수도 있겠어.\"",
+        "그녀가 말을 멈춥니다. \"하지만... 네가 좀 도와줬으면 좋겠어.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "원문 'maybe you could help me out.'은 부탁을 운 띄우는 뉘앙스인데 기존 '좋겠지.'는 부자연스러운 어조입니다."
+    },
+    {
+      "uid": "story:root/2/TheAshtonPlan/0/4",
+      "en": "\"Seeing as this is merc work, I'll be happy to give you merc pay.\" She shifts in her seat. \"The thing is, I haven't got much left. So how about I tell the boys who run the Ferry to give you a discount? I know it's not much, but once I grab this coward I'll pay up. 200 cryo. Nothing less.\"",
+      "ko_orig": "\"용병에게 시키는 일이니 용병답게 보수도 줄게.\" 안키타가 자세를 고쳐 앉습니다. \"다만 지금 돈이 별로 없어. 페리를 운행하는 친구들에게 말해서 요금을 깎아 주는 건 어때? 그 사람을 잡고 나면 나머지도 주겠어. 적어도 200크리오는 줄게.\"",
+      "proposed": "\"용병에게 시키는 일이니 용병답게 보수도 줄게.\" 안키타가 자세를 고쳐 앉습니다. \"다만 지금 돈이 별로 없어. 페리를 운행하는 친구들에게 말해서 요금을 깎아 주는 건 어때? 큰 보상은 아니지만, 저 겁쟁이를 잡고 나면 확실히 줄게. 최소 200 크리오야.\"",
+      "alternatives": [
+        "\"용병에게 시키는 일이니 용병답게 보수도 줄게.\" 안키타가 자세를 고쳐 앉습니다. \"다만 지금 돈이 별로 없어. 페리를 운행하는 친구들에게 말해서 요금을 깎아 주는 건 어때? 큰돈은 아니지만, 저 겁쟁이를 잡고 나면 제대로 줄게. 적어도 200 크리오.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "안키타의 대사 어투('주겠어' -> '줄게'), 'this coward'를 '그 사람'으로 완곡하게 옮긴 어조 불일치, 누락된 'I know it's not much', 그리고 '200크리오' 띄어쓰기를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/TheAshtonPlan/0/20/c-1/0",
+      "en": "She stands up quickly. \"I'm not asking for charity. This is a contract, take it or leave it.\" ",
+      "ko_orig": "그녀가 휙 일어납니다. \"난 자선 봉사를 좀 베풀어주십사 하고 있는 게 아냐. 계약하자는 거지. 받아들이든지 말든지, 고르라고.\" ",
+      "proposed": "그녀가 휙 일어납니다. \"자선을 베풀어 달라는 게 아냐. 이건 계약이야. 받아들이든지 말든지 골라.\" ",
+      "alternatives": [
+        "그녀가 휙 일어납니다. \"난 자선을 구걸하는 게 아냐. 이건 계약이야. 할지 말지 골라.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'자선 봉사를 좀 베풀어주십사 하고 있는 게 아냐'가 과도하게 길고 어색해 원문의 건조하고 단호한 톤에 맞게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/ByeAnkhita/2",
+      "en": "Ankhita stomps off into the guts of Amber with the shipmind, leaving you in the galley. You glance around, a sudden nervous energy descending at what is to come. You never thought you'd get work as a mercenary. But then again, it seems the Eye is full of surprises.",
+      "ko_orig": "안키타가 쉽마인드를 들고 앰버의 통로 속으로 쿵쿵 소리를 내며 사라집니다. 당신은 다가올 일에 갑작스레 불안을 느끼며 주변을 두리번거립니다. 용병 일을 하게 될 거라고는 전혀 생각하지 않았으니까요. 또 생각하는 거지만, 눈은 정말로 놀라움으로 가득 찬 곳이로군요.",
+      "proposed": "안키타가 쉽마인드를 들고 앰버의 통로 속으로 쿵쿵 소리를 내며 사라집니다. 당신은 다가올 일에 갑작스레 불안을 느끼며 주변을 두리번거립니다. 용병 일을 하게 될 거라고는 전혀 생각하지 않았습니다. 역시 엘린의 눈은 놀라움으로 가득한 곳입니다.",
+      "alternatives": [
+        "안키타가 쉽마인드를 들고 앰버의 통로 속으로 쿵쿵 소리를 내며 사라집니다. 당신은 다가올 일에 갑작스레 불안을 느끼며 주변을 두리번거립니다. 용병 일을 하게 될 거라고는 전혀 생각하지 않았으니까요. 하지만 역시 엘린의 눈은 놀라움으로 가득한 곳입니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "style",
+        "awkward"
+      ],
+      "reason": "확정 용어 위반('the Eye' -> '눈은'을 '엘린의 눈은'으로 통일) 및 문체가 튀는 어미('곳이로군요.')를 나레이션 톤에 맞게 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/AnkhitaScene4/0/7",
+      "en": "Ahead stands a vast farm stack, broken from its axis by rust or force, and lying amongst the overgrown landscape like an ancient temple. It is stained with moss and algae, flows of green running out from its broken tanks like a frozen, brackish tide. ",
+      "ko_orig": "앞에는 거대한 농장 탑이 있습니다. 녹슬거나 외부의 충격을 받아 중심축에서 떨어져 나와, 무성하게 자란 식물 사이에 고대 사원처럼 누워 있습니다. 부서진 수조에서는 이끼와 조류가 흘러나와 탁한 물결이 얼어붙은 듯한 녹색 흔적을 남겼습니다. ",
+      "proposed": "앞에는 거대한 농장 탑이 있습니다. 녹슬거나 외부의 충격을 받아 중심축에서 떨어져 나와, 무성하게 자란 식물 사이에 고대 사원처럼 누워 있습니다. 부서진 수조에서는 이끼와 해조류가 흘러나와 탁한 물결이 얼어붙은 듯한 녹색 흔적을 남겼습니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어 기준에 따라 'algae'를 '조류'에서 '해조류'로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/DecideAnkhita/0/2",
+      "en": "\"Target is here.\"",
+      "ko_orig": "\"그 놈이 여기 있어.\"",
+      "proposed": "\"그놈이 여기 있어.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'그놈'은 한 단어로 붙여 씁니다."
+    },
+    {
+      "uid": "story:root/2/DecideAnkhita/0/12/c-1/0",
+      "en": "You put the headset back in your pocket. Not yet. You need confirmation.",
+      "ko_orig": "당신은 헤드셋을 주머니에 집어 넣습니다. 아직은  아닙니다. 확신이 필요합니다.",
+      "proposed": "당신은 헤드셋을 주머니에 집어넣습니다. 아직은 아닙니다. 확신이 필요합니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'집어 넣습니다' 띄어쓰기 오류와 '아직은  아닙니다'의 이중 공백을 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/AnkhitaAffirmative/0/2",
+      "en": "You hold your position and watch the trail. Ahead the stars wheel with the motion of the Eye, and your mind wanders. You try to imagine what this place looked like before the collapse. All ordered rows of crops, corporate pleasure gardens, glowing farm stacks. Now it is a wilderness, a strange overgrown biosphere bordered by the void of space. You smile, despite everything, it seems like an improvement. ",
+      "ko_orig": "당신은 제자리에서 흔적을 관찰합니다. 눈이 회전하면서, 눈 앞의 별들이 하늘 위를 구르고 당신의 사고는 방황합니다. 여긴 이 모양이 되기 전에 어떤 장소였으려나요. 일렬로 잘 정렬된 곡식들, 휴식용 정원, 빛나는 농장 스택들. 하지만 지금은, 우주의 경계까지 무성하게 자라나고 만 생태계, 야생일 뿐입니다. 갑자기 웃음이 납니다. 당신이 지금 본 모든 것에도 불구하고, 이게 꼭 진보의 일환이 아닐까 생각이 듭니다. ",
+      "proposed": "당신은 제자리에서 흔적을 관찰합니다. 엘린의 눈이 회전하면서 눈앞의 별들이 돌고, 당신의 생각도 방황합니다. 붕괴 전 이곳은 어떤 모습이었을까요. 일렬로 정렬된 곡식들, 기업의 휴양 정원, 빛나는 농장 스택들. 하지만 지금은 우주의 공허와 맞닿은 채 무성하게 자라난 야생의 생태계일 뿐입니다. 이 모든 일에도 불구하고, 이게 더 나아진 것 같아 문득 미소가 지어집니다. ",
+      "alternatives": [
+        "당신은 제자리에서 흔적을 관찰합니다. 엘린의 눈이 회전하면서 눈앞의 별들이 하늘을 가로질러 돌고, 생각도 흩어집니다. 붕괴 전 이곳은 어떤 모습이었을까요. 일렬로 정렬된 곡식들, 기업 휴양 정원, 빛나는 농장 스택들. 하지만 지금은 우주의 공허와 맞닿은 채 무성하게 자란 야생의 생태계일 뿐입니다. 모든 상황에도 불구하고, 이게 오히려 더 나아진 것 같아 문득 미소가 지어집니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "typo",
+        "awkward",
+        "style"
+      ],
+      "reason": "확정 용어 위반('the Eye' -> '눈이'를 '엘린의 눈이'로 통일), '눈 앞의' 띄어쓰기 오류, 튀는 어미('~였으려나요'), 누락된 'corporate' 및 'improvement' 오역('진보의 일환')을 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/AnkhitaAffirmative/0/5",
+      "en": "\"Sleeper.\" Ankhita's hiss brings you out of your reverie. \"He in the collapsed stack?\"",
+      "ko_orig": "\"슬리퍼.\" 안키타의 속삭임이 당신의 공상을 깨뜨려줍니다. \"저 스택 안에 있나?\"",
+      "proposed": "\"슬리퍼.\" 안키타의 속삭임이 당신의 공상을 깨뜨립니다. \"저 스택 안에 있나?\"",
+      "alternatives": [
+        "\"슬리퍼.\" 안키타의 속삭임이 당신을 공상에서 깨웁니다. \"저 스택 안에 있나?\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'깨뜨려줍니다'는 불필요한 보조용언 번역투이므로 '깨뜨립니다'로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/AnkhitaSetsApproach/2",
+      "en": "She heads off towards the central spine of the Greenway with you following close behind. It is slow going there, where the overgrowth meets the metal wall, but it is so concealed that you can barely see the glass roof high above. Ankhita somehow seems to know where to go.",
+      "ko_orig": "당신은 그린웨이의 중앙로 아래로 전진하는 그녀의 뒤를 따라 숨어듭니다. 무성하게 자란 풀들을 헤치면서 강철 벽 앞까지 가는 데에는 꽤 오래 걸립니다. 하지만 숨기에는 안성맞춤인 듯합니다. 걷고 있는 당신에게 저 위의 유리 지붕이 보이지도 않거든요. 어쩐지 안키타는 어디로 가야 할지를 이미 다 꿰고 있는 것 같습니다.",
+      "proposed": "당신은 그린웨이의 중앙로 아래로 전진하는 그녀의 뒤를 따라 숨어듭니다. 무성하게 자란 풀들을 헤치면서 강철 벽 앞까지 가는 데에는 꽤 오래 걸립니다. 하지만 숨기에는 안성맞춤인 듯합니다. 저 위의 유리 지붕이 거의 보이지 않을 정도입니다. 어쩐지 안키타는 어디로 가야 할지를 이미 다 꿰고 있는 것 같습니다.",
+      "alternatives": [
+        "당신은 그린웨이의 중앙로 아래로 전진하는 그녀의 뒤를 따라 숨어듭니다. 무성하게 자란 풀들을 헤치며 강철 벽까지 가는 데는 꽤 시간이 걸립니다. 하지만 숨기에는 안성맞춤입니다. 저 위의 유리 지붕이 거의 보이지 않을 정도입니다. 어쩐지 안키타는 어디로 가야 할지를 이미 다 알고 있는 것 같습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style"
+      ],
+      "reason": "나레이션의 일관된 건조한 어조('~습니다/ㅂ니다')에서 튀는 구어체 어미('~않거든요')를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/AnkhitaSetsApproach/4",
+      "en": "Ankhita works her way through dense undergrowth, pushing aside branches and fronds. It is exhausting and you desperately want to rest, but Ankhita shows no signs of letting up.",
+      "ko_orig": "안키타가 가지와 잎들을 옆으로 치워내고 덤불 아래로 길을 냅니다. 이거, 상당히 지치는 일이라 당신은 얼마 안 가 간절히 쉬고 싶은 마음을 먹게 되지만 안키타는 전혀 그럴 생각이 없어 보이네요.",
+      "proposed": "안키타가 가지와 잎들을 옆으로 치워 내며 덤불 사이로 길을 냅니다. 상당히 지치는 일이라 간절히 쉬고 싶지만, 안키타는 전혀 멈출 기색이 없습니다.",
+      "alternatives": [
+        "안키타가 가지와 잎들을 옆으로 치우며 덤불 사이로 길을 냅니다. 상당히 지치는 일이라 간절히 쉬고 싶어지지만, 안키타는 전혀 멈출 기색이 없습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "style",
+        "awkward"
+      ],
+      "reason": "'이거, ... 보이네요.'는 나레이션 어조를 깨는 심한 구어체 번역투이므로 2인칭 건조한 문체로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/GoAlone/0/0",
+      "en": "You survey the route ahead. There is a direct route, a line of broken pillars that take you into the center of the structure. Or you could skirt around the pillars, keeping to the cover of the raised spine of the Greenway, and work your way around. It'll take longer, but is better concealed. ",
+      "ko_orig": "당신은 눈앞의 경로를 탐색해봅니다. 건물의 중앙부로 바로 직진할 수 있는 길이 있습니다. 부서진 기둥들이 그 길을 따라 늘어서 있네요. 아니면 당신은 그린웨이의 척추라고 부를 만한 무성한 덤불더미 밑으로, 기둥들 쪽을 피해 우회할 수도 있습니다. 시간은 더 걸리겠지만, 잠입에는 더 적합하겠지요. ",
+      "proposed": "당신은 눈앞의 경로를 살펴봅니다. 부서진 기둥을 따라 건물 중앙으로 바로 이어지는 길이 있습니다. 아니면 기둥을 피해 그린웨이의 솟아오른 중앙로를 따라 우회할 수도 있습니다. 시간은 더 걸리겠지만 잠입에는 더 적합합니다. ",
+      "alternatives": [
+        "당신은 눈앞의 경로를 탐색합니다. 부서진 기둥을 따라 건물 중앙으로 곧장 이어지는 길이 있습니다. 아니면 기둥을 피해, 그린웨이의 솟아오른 중앙 구조물에 몸을 숨기며 우회할 수도 있습니다. 시간은 더 걸리겠지만 더 잘 숨을 수 있을 겁니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "awkward"
+      ],
+      "reason": "'있네요', '적합하겠지요' 등 나레이션 어미가 들쭉날쭉하고 '당신은'이 중복되어 간결하고 일관된 문체로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/SkirtAround/0",
+      "en": "You decide on the long route, and head off towards the central spine. It is slow going there, where the overgrowth meets the metal wall, but it is so concealed that you can barely see the glass roof high above. You follow the wall, knowing it will lead you to the edge of the collapsed stack. ",
+      "ko_orig": "당신은 더 긴 길을 선택하고, 당신은 그린웨이의 중앙로 아래로 숨어듭니다. 무성하게 자란 풀들을 헤치면서 강철 벽 앞까지 가는 데에는 꽤 오래 걸립니다. 하지만 숨기에는 안성맞춤인 듯합니다. 걷고 있는 당신에게 저 위의 유리 지붕이 보이지도 않거든요. 당신은 벽을 따라 걷습니다. 이렇게 걸으면 무너진 스택의 가장자리에 도달하게 될 겁니다. ",
+      "proposed": "당신은 더 긴 길을 선택해 그린웨이의 중앙로 아래로 숨어듭니다. 무성하게 자란 풀들을 헤치면서 강철 벽 앞까지 가는 데에는 꽤 오래 걸립니다. 하지만 숨기에는 안성맞춤인 듯합니다. 저 위의 유리 지붕이 거의 보이지 않을 정도입니다. 당신은 벽을 따라 걷습니다. 이렇게 걸으면 무너진 스택의 가장자리에 도달하게 될 겁니다. ",
+      "alternatives": [
+        "당신은 더 긴 길을 선택해 그린웨이의 중앙로 아래로 숨어듭니다. 무성하게 자란 풀들을 헤치며 강철 벽까지 가는 데는 꽤 오래 걸립니다. 하지만 숨기에는 안성맞춤입니다. 저 위의 유리 지붕이 거의 보이지 않을 정도입니다. 벽을 따라가면 무너진 스택의 가장자리에 닿을 겁니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "style",
+        "awkward"
+      ],
+      "reason": "문장 내 '당신은' 중복('당신은 더 긴 길을 선택하고, 당신은 ...') 및 튀는 구어체 어미('~않거든요')를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/DirectRoute/0/7",
+      "en": "The first shot rings out when you reach the pillar. It ricochets off the hard metal and rattles the undergrowth beside you, spraying up a burst of dirt. ",
+      "ko_orig": "첫 번째 총성은 당신이 기둥에 도달했을 때 울립니다. 도탄이 당신 발 아래로 튀면서 먼지를 우르르 피워 올립니다. ",
+      "proposed": "첫 번째 총성은 당신이 기둥에 도달했을 때 울립니다. 단단한 금속을 맞고 튕긴 총알이 옆의 덤불을 뒤흔들며 발아래로 흙먼지를 피워 올립니다. ",
+      "alternatives": [
+        "첫 번째 총성은 당신이 기둥에 도달했을 때 울립니다. 단단한 금속을 맞고 튕긴 총알이 옆 덤불을 뒤흔들며 흙먼지를 튀깁니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'발 아래로' -> '발아래로' 띄어쓰기 오류와 원문의 'beside you'(옆의 덤불을 뒤흔드는) 묘사를 보완했습니다."
+    },
+    {
+      "uid": "story:root/2/DirectRoute/0/22/c-0/0",
+      "en": "You make a break for it, and the second shot thuds into the ground in front of you, toppling you in a shower of dirt. You roll into the undergrowth and stay low. ",
+      "ko_orig": "당신은 도망치기 시작하고, 두 번째 총알은 당신 발치의 지면에 명중합니다. 먼지세례에 뒤덮인 당신은 풀숲 아래로 넘어지고 말고, 그대로 자세를 낮춥니다. ",
+      "proposed": "당신은 도망치기 시작하고, 두 번째 총알이 당신 발치의 지면에 박힙니다. 흙먼지 세례를 뒤집어쓴 당신은 풀숲 아래로 넘어지며 그대로 자세를 낮춥니다. ",
+      "alternatives": [
+        "당신은 도망치기 시작하고, 두 번째 총알이 바로 앞 땅에 박힙니다. 튀어 오른 흙먼지 속에 덤불로 굴러 들어가 몸을 낮춥니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'먼지세례' 띄어쓰기 오류와 어색한 표현('넘어지고 말고')을 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/DirectRoute/0/22/c-1/0",
+      "en": "You tuck yourself behind the pillar as a second shot zings off it, the sound echoing through the leaves. ",
+      "ko_orig": "당신은 기둥 뒤에 숨고, 두 번째 총알이 기둥에 명중하면서 윙, 하고 쇠소리가 울려퍼집니다. ",
+      "proposed": "당신은 기둥 뒤에 숨고, 두 번째 총알이 기둥에 명중하면서 윙, 하고 쇠소리가 울려 퍼집니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'울려퍼집니다'는 '울려 퍼집니다'로 띄어 써야 합니다."
+    },
+    {
+      "uid": "story:root/2/PinnedDown/0/0",
+      "en": "You don't dare check to see the shooter, or for another hiding place. You just curl up, and tremble in fear. What the hell are you doing out here, under fire? How did things end up like this? It's time to call a professional. ",
+      "ko_orig": "누가 쏘고 있는지를 확인하거나, 다른 적절한 장소를 찾을 엄두도 나질 않습니다. 당신은 그저 몸을 둥글게 만 채로 공포 속에서 덜덜 떨고 있습니다. 당신은 대체 이 빌어먹을 곳에서 총알 세례나 받으면서 뭘 하고 있는 거죠? 어떻게 상황이 이 따위로 굴러간 겁니까? 전문가를 부를 차례가 아닌가 싶습니다. ",
+      "proposed": "누가 쏘고 있는지를 확인하거나, 다른 적절한 장소를 찾을 엄두도 나질 않습니다. 당신은 그저 몸을 둥글게 만 채로 공포 속에서 덜덜 떨고 있습니다. 대체 여기서 총알 세례나 받으며 뭘 하고 있는 걸까요? 어떻게 상황이 이따위로 굴러간 겁니까? 전문가를 부를 차례가 아닌가 싶습니다. ",
+      "alternatives": [
+        "누가 쏘고 있는지 확인하거나 다른 은신처를 찾을 엄두도 나지 않습니다. 당신은 그저 몸을 둥글게 만 채 공포에 떨고 있습니다. 대체 왜 여기서 총알 세례를 받고 있는 걸까요? 상황이 어떻게 이따위로 흘러간 걸까요? 전문가를 부를 때입니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'이 따위로' -> '이따위로' 띄어쓰기 오류, '당신은' 반복, 'What the hell'의 어색한 직역('이 빌어먹을 곳에서')을 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/PinnedDown/0/17/c-1/0",
+      "en": "\"Hold there. Don't engage.\" Another shot pings off the pillar. \"Is that gunfire? Shit. Hold on.\" The line goes dead.",
+      "ko_orig": "\"대기. 접근하지 말도록.\" 또 다른 총알이 기둥을 맞춥니다. \"이거 총소리야? 씨발. 조금만 기다려.\" 통신이 끊어집니다.",
+      "proposed": "\"대기해. 교전하지 마.\" 또 다른 총알이 기둥을 맞힙니다. \"이거 총소리야? 씨발. 조금만 기다려.\" 통신이 끊어집니다.",
+      "alternatives": [
+        "\"대기해. 접근하지 마.\" 또 다른 총알이 기둥을 맞힙니다. \"이거 총소리야? 씨발. 조금만 기다려.\" 통신이 끊어집니다.",
+        "\"거기 있어. 교전하지 마.\" 또 다른 총알이 기둥을 맞힙니다. \"이거 총소리야? 씨발. 조금만 기다려.\" 통신이 끊어집니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "consistency"
+      ],
+      "reason": "명백한 맞춤법 오류('맞춥니다' -> '맞힙니다')와 안키타 말투 불일치('접근하지 말도록' -> '교전하지 마')를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/WaitForCavalry/0/0",
+      "en": "You drop the headset and tuck yourself further in, hoping Ashton isn't moving to get a better shot. A couple more shots sound out before the Greenway goes silent. The wait is painful, you dare not move. ",
+      "ko_orig": "당신은 헤드셋을 빼고 몸을 더더욱 웅크립니다. 애쉬턴이 당신을 쏘기 더 좋은 장소를 찾으려고 하지 않기를 빌면서요. 총알이 두 번 더 근처를 맞추고 난 다음에 그린웨이는 정적에 휩싸입니다. 기다림은 고통스럽습니다. 당신은 겁에 질려 꼼짝도 하지 않습니다. ",
+      "proposed": "당신은 헤드셋을 빼고 몸을 더더욱 웅크립니다. 애쉬턴이 당신을 쏘기 더 좋은 장소를 찾으려고 하지 않기를 빌면서요. 총알이 두 번 더 근처를 맞히고 난 다음에 그린웨이는 정적에 휩싸입니다. 기다림은 고통스럽습니다. 당신은 겁에 질려 꼼짝도 하지 않습니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "명백한 맞춤법 오류('맞추고' -> '맞히고')를 교정했습니다."
+    }
+  ]
+}

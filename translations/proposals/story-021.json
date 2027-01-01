@@ -1,0 +1,194 @@
+{
+  "batch_id": "story-021",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:15:04Z",
+  "items": [
+    {
+      "uid": "story:root/2/EthanGoesBad/0/4",
+      "en": "Then he meets your eye, and slowly raises the gun until it is pointing directly at your head.",
+      "ko_orig": "그가 당신을 바라보더니, 당신의 머리를 조준할 때까지 천천히 총을 들어올립니다.",
+      "proposed": "그러고는 당신과 눈을 마주치더니, 머리를 똑바로 겨눌 때까지 천천히 총을 들어 올립니다.",
+      "alternatives": [
+        "그가 당신과 눈을 마주치더니, 당신의 머리를 똑바로 겨눌 때까지 천천히 총을 들어 올립니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "typo",
+        "style"
+      ],
+      "reason": "'Then'과 'meets your eye(눈을 마주치다)'의 뉘앙스를 살리고 'pointing directly at'을 '똑바로 겨누다'로 자연스럽게 다듬었습니다. '들어올립니다'는 '들어 올립니다'로 띄어 써야 합니다."
+    },
+    {
+      "uid": "story:root/2/GunpointSleeper/0/0",
+      "en": "\"You still don't get it, do you Sleeper?\" Ethan spits. \"When they canceled that contract, I lost everything. My reputation, my payout, any way of getting off this shitty station. EVERYTHING.\"",
+      "ko_orig": "\"아직 감을 못 잡았구나, 슬리퍼?\" 에단이 침을 퉤 뱉습니다. \"그 놈들이 계약을 파기했을 때, 난 모든 걸 다 잃었어. 내 명성, 내 보수, 이 좆같은 정거장에서 나갈 방법까지. 전부 다.\"",
+      "proposed": "\"아직 감을 못 잡았구나, 슬리퍼?\" 에단이 침을 퉤 뱉습니다. \"그놈들이 계약을 파기했을 때, 난 모든 걸 다 잃었어. 내 명성, 내 보수, 이 좆같은 정거장에서 나갈 방법까지. 전부 다.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류 교정('그 놈들이' -> '그놈들이')."
+    },
+    {
+      "uid": "story:root/2/GunpointSleeper/0/6",
+      "en": "\"But the contract is canceled.\"",
+      "ko_orig": "\"계약은 파기되었잖아.\"",
+      "proposed": "\"하지만 계약은 파기되었잖아.\"",
+      "alternatives": [
+        "\"하지만 계약은 파기됐잖아.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "앞 대사(\"이제 우리 사이는 끝이야\")에 대한 반박 뉘앙스를 살려 원문의 'But'을 반영했습니다."
+    },
+    {
+      "uid": "story:root/2/EthanCallsMaywick/0/10",
+      "en": "\"No!\"",
+      "ko_orig": "\"그만 둬!\"",
+      "proposed": "\"안 돼!\"",
+      "alternatives": [
+        "\"그만둬!\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "기존 '그만 둬!'는 띄어쓰기 오류이며, 원문 \"No!\"의 직관적인 번역은 \"안 돼!\"입니다."
+    },
+    {
+      "uid": "story:root/2/KeepHimTaking/0/33/c-0/0",
+      "en": "You can't. ",
+      "ko_orig": "아뇨, 불가능합니다. ",
+      "proposed": "움직일 수 없습니다. ",
+      "alternatives": [
+        "몸이 움직이지 않습니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "2인칭 나레이션(\"움직입니다.\" 선택지 직후)에서 '아뇨, 불가능합니다.'는 문맥상 어색한 번역투입니다. 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/Move2/0/6/c-0/0",
+      "en": "You go for it. ",
+      "ko_orig": "마침내 해냅니다. ",
+      "proposed": "당신은 권총을 향해 몸을 던집니다. ",
+      "alternatives": [
+        "당신은 몸을 던집니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'You go for it.'은 '과감히 시도하다/몸을 던지다'의 뜻으로, '마침내 해냅니다.'는 성공했다는 의미의 오역입니다. 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/Move2/0/6/c-0/7",
+      "en": "You run forward and a shot sounds out. You feel it ripple over your back. Then your hands are on the gun, and you scramble to your knees behind Ethan's body and fire. ",
+      "ko_orig": "당신은 앞으로 뛰쳐나가고, 총성이 울리더니 총알이 당신의 옆을 스쳐 지나갑니다. 당신은 죽어버린 에단의 몸 뒤에 무릎을 꿇고 엄폐한 채, 총을 쥐어서 들어올려, 발사합니다. ",
+      "proposed": "당신은 앞으로 뛰쳐나가고, 총성이 울리더니 총알이 당신의 등을 스치고 지나갑니다. 총을 손에 쥔 당신은 에단의 시신 뒤에 무릎을 꿇고 엎드려 발사합니다. ",
+      "alternatives": [
+        "당신은 앞으로 뛰쳐나가고, 총성이 울리더니 총알이 등 뒤를 스쳐 지나갑니다. 총을 움켜쥔 당신은 죽어 버린 에단의 몸 뒤에 무릎을 꿇고 발사합니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "typo",
+        "style"
+      ],
+      "reason": "'over your back'이 '옆'으로 오역되었고, '죽어버린'·'들어올려'의 띄어쓰기 및 동작 순서(총을 잡은 뒤 엄폐)를 원문에 맞게 교정했습니다. 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/DoneShooting/6",
+      "en": "You don't hear anyone running. You don't hear anything. You just hear the sound of your own breath. ",
+      "ko_orig": "그 누구의 소리도, 아무것도 들을 수가 없습니다. 그냥 당신의 숨소리만이 들립니다. ",
+      "proposed": "누군가 달려오는 소리도, 아무 소리도 들리지 않습니다. 오직 당신의 숨소리만 들립니다. ",
+      "alternatives": [
+        "누군가 뛰는 소리도, 그 무엇도 들리지 않습니다. 오직 당신의 숨소리만 들립니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 'running'이 누락되었으며 번역투를 간결하게 다듬었습니다. 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/DoneShooting/9",
+      "en": "You start walking, stepping over Ethan's static body, walking along the walkway, and then past Maywick, his eyes now dark, some mechanical fluid leaking from his chest. Perhaps the same fluid that is inside you. ",
+      "ko_orig": "당신은 걸어갑니다. 에단의 시체를 지나서요. 계속 걷습니다. 메이윅의 눈은 새까맣고, 가슴에서는 구동액일 것인 유체가 새어나오고 있습니다. 당신의 몸에 흐르는 것과 비슷한 것이겠죠. 당신은 메이윅의 시체도 지나칩니다. ",
+      "proposed": "당신은 걸어갑니다. 에단의 움직이지 않는 시신을 넘어 보행로를 따라, 그리고 메이윅의 곁을 지나칩니다. 그의 눈은 이제 어둡게 꺼져 있고, 가슴에서는 어떤 기계 유체가 새어 나오고 있습니다. 어쩌면 당신 안에 흐르는 것과 같은 액체일지도 모릅니다. ",
+      "alternatives": [
+        "당신은 걸어갑니다. 에단의 움직이지 않는 몸을 넘어 보행로를 따라, 그리고 메이윅을 지나칩니다. 그의 눈은 이제 어둡고, 가슴에서는 어떤 기계 유체가 새어 나오고 있습니다. 어쩌면 당신 안에 있는 것과 같은 유체겠죠. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "awkward",
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "'구동액일 것인 유체가 새어나오고'는 비문에 가깝고 띄어쓰기('새어 나오고')도 어긋나며, 원문의 'same fluid'가 '비슷한 것'으로 약화되어 교정했습니다. 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/DoneShooting/12",
+      "en": "You try not to think about it. You keep going, and the sound comes back, the Eye comes back. ",
+      "ko_orig": "아무 생각도 하지 않으려, 노력하면서, 당신은 걷고 또 겁습니다. 점차 다시 소리가 들리기 시작합니다. 당신은 다시 여기, 눈 위로 돌아옵니다. ",
+      "proposed": "아무 생각도 하지 않으려 노력하면서 당신은 걷고 또 걷습니다. 점차 다시 소리가 들리기 시작합니다. 당신은 다시 엘린의 눈으로 돌아옵니다. ",
+      "alternatives": [
+        "아무 생각도 하지 않으려 애쓰며 당신은 걷고 또 걷습니다. 점차 소리가 돌아오고, 엘린의 눈도 다시 돌아옵니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "terminology"
+      ],
+      "reason": "오탈자 교정('겁습니다' -> '걷습니다') 및 확정 용어집 준수('The Eye' -> '엘린의 눈', 기존 '눈 위로' 수정). 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/DoneShooting/21",
+      "en": "They are spinning and you are suddenly dizzy, though the Eye has always spun like this, hasn't it?  ",
+      "ko_orig": "눈은 언제나 이렇게 회전하고 있고, 별들은 평소와 같이 돌 뿐이지만 그것이 어쩐지 당신을 어지럽게 합니다.  ",
+      "proposed": "엘린의 눈은 언제나 이렇게 회전하고 있었지만, 평소처럼 도는 별들을 보며 어쩐지 어지러워집니다.  ",
+      "alternatives": [
+        "별들이 돌고 있어 갑자기 어지럽습니다. 엘린의 눈은 언제나 이렇게 회전하고 있었지 않나요?  "
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "awkward"
+      ],
+      "reason": "확정 용어집 준수('the Eye' -> '엘린의 눈', 기존 '눈은' 수정). 후행 공백 2칸을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/DoneShooting/33",
+      "en": "Is it over? You aren't sure it ever can be. But you are still here, and you can't stop now. ",
+      "ko_orig": "이제 정말로 끝난 걸까요? 아니, 끝날 수는 있는 걸까요? 알 수 없지만, 당신은 여기에 있고, 멈춰설 수는 없습니다. ",
+      "proposed": "이제 정말로 끝난 걸까요? 아니, 끝날 수는 있는 걸까요? 알 수 없지만, 당신은 여기에 있고, 멈춰 설 수는 없습니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류 교정('멈춰설' -> '멈춰 설'). 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/EthanSceneMaywick/0/36/c-0/0",
+      "en": "He grins, still pleased to bait you with his games. ",
+      "ko_orig": "당신을 괴롭히는 게 그렇게나 즐거운지 그가 참을 수 없다는 듯이 웃습니다 ",
+      "proposed": "당신을 괴롭히는 게 그렇게나 즐거운지 그가 참을 수 없다는 듯이 웃습니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "문장 끝 마침표 누락 교정. 후행 공백을 보존했습니다."
+    }
+  ]
+}

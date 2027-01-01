@@ -1,0 +1,77 @@
+{
+  "batch_id": "story-018",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:14:59Z",
+  "items": [
+    {
+      "uid": "story:root/2/EthanExplains22/0/4",
+      "en": "\"I was just glad to be done with you.\"",
+      "ko_orig": "\"그냥 널 더 안 봐도 되어서 좋은데.\"",
+      "proposed": "\"그냥 널 더 안 봐도 돼서 좋았을 뿐이야.\"",
+      "alternatives": [
+        "\"그냥 널 더 안 봐도 돼서 다행이었어.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "원문 \"I was just glad to be done with you.\"의 과거 시제와 \"just\"의 뉘앙스를 반영했습니다. 기존 \"좋은데.\"는 현재 시제로 어색합니다."
+    },
+    {
+      "uid": "story:root/2/EthanGotYou/6",
+      "en": "\"It was smuggling sleepers out from under Essen-Arp's big corporate nose. He killed the crew and blew the ship.\" Ethan whistles.",
+      "ko_orig": "\"그 우주선은 에센 아르프에서 슬리퍼를 빼내서 도망치는 중이었는데, 선원들을 싹 죽이고 우주선 째로 날려 버렸대.\" 에단이 휘파람을 붑니다.",
+      "proposed": "\"그 우주선은 에센 아르프에서 슬리퍼를 빼내서 도망치는 중이었는데, 선원들을 싹 죽이고 우주선째로 날려 버렸대.\" 에단이 휘파람을 붑니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "접미사 '-째'는 앞말에 붙여 써야 하므로 '우주선 째로'를 '우주선째로'로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/EthansDeal/0/0",
+      "en": "Ethan runs his hands through his greasy hair. \"Given this new information I've brought to light, it seems like you are in need of protection.\"",
+      "ko_orig": "에단이 기름진 머리를 손으로 쓸어 올립니다. \"이 정보들에 의하면, 네가 뭔가 보호를 받아야 할 거란 사실은 명백해 보이는군.\"",
+      "proposed": "에단이 기름진 머리를 손으로 쓸어 올립니다. \"내가 밝혀낸 이 새로운 정보로 보면, 넌 보호가 필요해 보이는군.\"",
+      "alternatives": [
+        "에단이 기름진 머리를 손으로 쓸어 올립니다. \"방금 내가 들려준 정보로 보면, 넌 보호가 필요해 보이는군.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "기존 번역의 \"이 정보들에 의하면 ... 사실은 명백해 보이는군\"은 번역투가 강하고 원문에 없는 \"명백해\"를 덧붙였습니다. 간결하고 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/EthansDeal2/0/2",
+      "en": "\"Seems they are THAT kind of businessmen.\" He grimaces. \"I would pay them but…\" He shrugs and turns his jacket pockets inside out in a mime of poverty. He looks pitiful, even more so for his clownish acting.",
+      "ko_orig": "\"흠, 진심인 것처럼 보이더라. 사람 치우는 일엔 익숙해 보이고.\" 그가 얼굴을 찌푸립니다. \"물론 갚을 거야, 하지만…\" 그가 몸을 웅크리고는 외투의 주머니를 뒤집어 칫 한 개조차 가지고 있지 않다는 것을 보여줍니다. 불쌍하기보단 익살맞을 지경입니다.",
+      "proposed": "\"흠, 진심인 것처럼 보이더라. 사람 치우는 일엔 익숙해 보이고.\" 그가 얼굴을 찌푸립니다. \"갚고 싶긴 하지만...\" 그가 어깨를 으쓱하고는 외투 주머니를 뒤집어 빈털터리라는 시늉을 합니다. 우스꽝스러운 연기 때문에 더욱 불쌍해 보입니다.",
+      "alternatives": [
+        "\"흠, 그런 종류의 사업가들인 것 같더군.\" 그가 얼굴을 찌푸립니다. \"갚고 싶긴 하지만...\" 그가 어깨를 으쓱하고는 외투 주머니를 뒤집어 칫 한 개조차 없다는 시늉을 합니다. 우스꽝스러운 연기 때문에 더욱 불쌍해 보입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "\"I would pay them but...\"(가정법)가 \"물론 갚을 거야\"로, \"shrugs\"가 \"몸을 웅크리고는\"으로 오역되었습니다. 또한 \"looks pitiful, even more so for his clownish acting\"의 뉘앙스가 \"불쌍하기보단 익살맞을 지경\"으로 반대로 옮겨져 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/AngryEthan/0/20/c-1/0",
+      "en": "Ethan nods. \"I'm at the Kompressor. Every cycle. Working.\"",
+      "ko_orig": "에단이 끄덕입니다. \"난 매 사이클마다, 캄프레서에 있을 거야. 일해야지.\"",
+      "proposed": "에단이 끄덕입니다. \"난 매 사이클 컴프레서에 있을 거야. 일해야지.\"",
+      "alternatives": [
+        "에단이 끄덕입니다. \"난 사이클마다 컴프레서에 있을 거야. 일해야지.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "typo"
+      ],
+      "reason": "같은 배치의 EthansDeal2/0/0에서 '컴프레서'로 표기한 것과 달리 여기만 '캄프레서'로 불일치하여 '컴프레서'로 통일했습니다. 또한 '매 사이클마다'의 의미 중복을 '매 사이클'로 정리했습니다."
+    }
+  ]
+}

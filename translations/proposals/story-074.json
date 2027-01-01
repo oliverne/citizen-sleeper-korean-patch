@@ -1,0 +1,197 @@
+{
+  "batch_id": "story-074",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:18:25Z",
+  "items": [
+    {
+      "uid": "story:root/2/HyphaExplained/0/2",
+      "en": "Riko walks away from the bench and waves for you to follow, she opens a small door and leads you down a glass corridor surrounded by vivid green. \"All this,\" she says, gesturing at the overgrowth, \"it's a kind of miracle.\" She looks at you with bright eyes. \"What do you think usually happens to plants on stations like this, when they are abandoned?\"",
+      "ko_orig": "리코가 걸음을 내딛더니 당신에게 따라오라고 손짓합니다. 그녀는 작은 문을 열고 강렬한 녹음 사이로 난 유리 통로로 당신을 이끕니다. \"이걸 보세요.\" 그녀가 주변을 가리킵니다. \"일종의 기적이나 다름 없죠.\" 그녀의 맑은 눈이 당신을 향합니다. \"이 정거장 같은 곳에 버려진 식물들이, 보통 어떻게 될 것 같나요?\"",
+      "proposed": "리코가 걸음을 내딛더니 당신에게 따라오라고 손짓합니다. 그녀는 작은 문을 열고 강렬한 녹음 사이로 난 유리 통로로 당신을 이끕니다. \"이걸 보세요.\" 그녀가 주변을 가리킵니다. \"일종의 기적이나 다름없죠.\" 그녀의 맑은 눈이 당신을 향합니다. \"이곳 같은 정거장이 버려졌을 때, 식물들이 보통 어떻게 될 것 같나요?\"",
+      "alternatives": [
+        "리코가 걸음을 내딛더니 당신에게 따라오라고 손짓합니다. 그녀는 작은 문을 열고 강렬한 녹음 사이로 난 유리 통로로 당신을 이끕니다. \"이걸 보세요.\" 그녀가 주변을 가리킵니다. \"일종의 기적이나 다름없죠.\" 그녀의 맑은 눈이 당신을 향합니다. \"이런 정거장이 버려졌을 때, 식물들이 보통 어떻게 될 것 같나요?\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "`다름 없죠`는 한 단어인 형용사 `다름없죠`로 붙여 써야 합니다. 또한 `on stations like this, when they are abandoned`는 버려진 대상이 식물들이 아니라 정거장입니다."
+    },
+    {
+      "uid": "story:root/2/HyphaExplained/0/22/c-2/0",
+      "en": "\"If only that was true. No, they do not. They dry up, and then they die.\" ",
+      "ko_orig": "\"보통은 아니에요. 물을 공급받지 못해서, 결국은 죽고 말겠죠.\" ",
+      "proposed": "\"그랬으면 얼마나 좋을까요. 아니요, 그렇지 않아요. 말라 버리더니 결국 죽고 말죠.\" ",
+      "alternatives": [
+        "\"그럴 수만 있다면 좋겠지만, 아니에요. 말라 버리고, 결국 죽고 말죠.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 `If only that was true.`(그랬으면 얼마나 좋을까요)와 `They dry up`(말라 버린다) 뉘앙스가 생략되어 의미가 다소 평평해졌습니다."
+    },
+    {
+      "uid": "story:root/2/EyeDidntDie/0/0",
+      "en": "She leads you left at a crossroads. \"But here, they endured.\" She smiles to herself, \"Actually no, they thrived.\" You look at the bright tendrils wrapped around the metal frames of the corridor. They look dominant, strong. Like they are taking control of this place.",
+      "ko_orig": "그녀가 교차로를 건넙니다. \"하지만 여기에서, 이것들은 견뎌냈어요.\" 그녀가 가만히 웃어 보입니다. \"더 정확히는, 번성했죠.\" 당신은 통로의 강철 프레임을 감싸고 있는 밝은색의 덩굴을 바라봅니다. 나무와 풀들은 이곳의 주도권을 완전히 휘어잡은 것처럼 보입니다.",
+      "proposed": "그녀가 교차로에서 당신을 왼쪽으로 이끕니다. \"하지만 여기에서, 이것들은 견뎌냈어요.\" 그녀가 가만히 웃어 보입니다. \"더 정확히는, 번성했죠.\" 당신은 통로의 강철 프레임을 감싸고 있는 밝은색의 덩굴을 바라봅니다. 나무와 풀들은 이곳의 주도권을 완전히 휘어잡은 것처럼 보입니다.",
+      "alternatives": [
+        "그녀가 교차로에서 왼쪽으로 당신을 안내합니다. \"하지만 여기에서, 이것들은 견뎌냈어요.\" 그녀가 가만히 웃어 보입니다. \"더 정확히는, 번성했죠.\" 당신은 통로의 강철 프레임을 감싸고 있는 밝은색의 덩굴을 바라봅니다. 나무와 풀들은 이곳의 주도권을 완전히 휘어잡은 것처럼 보입니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 `She leads you left at a crossroads.`를 `교차로를 건넙니다`로 오역했습니다."
+    },
+    {
+      "uid": "story:root/2/EyeDidntDie/0/2",
+      "en": "Riko continues, \"Of course Solheim tried to create a stable biosphere here, patchworking the surface with gardens and algae tanks that feed into a network of microbial reclamation systems. But the Greenway was always envisioned as extractive, a place from which the harvest is removed and sold to those living on the station, not a closed loop.\"",
+      "ko_orig": "리코가 설명을 잇습니다. \"솔하임도 물론 이곳에 안정적인 생물권을 만들려고 했어요. 곳곳에 정원과 조류 배양 수조를 짜 맞추고, 그것들을 미생물 자원 회수 시스템망에 연결했죠. 하지만 그린웨이는 처음부터 수확물을 밖으로 빼내 정거장 주민에게 파는 생산 시설로 설계되었어요. 스스로 순환하는 폐쇄 생태계가 아니었던 거죠.\"",
+      "proposed": "리코가 설명을 잇습니다. \"솔하임도 물론 이곳에 안정적인 생물권을 만들려고 했어요. 곳곳에 정원과 해조류 배양 수조를 짜 맞추고, 그것들을 미생물 자원 회수 시스템망에 연결했죠. 하지만 그린웨이는 처음부터 수확물을 밖으로 빼내 정거장 주민에게 파는 생산 시설로 설계되었어요. 스스로 순환하는 폐쇄 생태계가 아니었던 거죠.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집 기준 `Algae`는 `해조류`로 통일합니다 (`조류 배양 수조` -> `해조류 배양 수조`)."
+    },
+    {
+      "uid": "story:root/2/EyeDidntDie/0/8",
+      "en": "It is every kind of green. From the pale algae tanks to the dark vines that surround them. It is wet too, a rarity on the Eye. Condensation clouds the light from the high glass roof, and gathers on the shiny, broad leaves of shrubs.",
+      "ko_orig": "엷은 색의 조류가 담긴 수조에서 그 수조를 뒤감은 덩굴까지, 온갖 종류의 식물들이 사방에 퍼져 있습니다. 눈에선 정말 드물게도, 습기로 가득 차 있습니다. 응결된 수증기들이 높은 유리 천장으로부터 쏟아지는 빛을 뿌옇게 가리고, 관목과 넓은 잎사귀의 표면에는 물방울이 맑게 반짝입니다.",
+      "proposed": "엷은 색의 해조류가 담긴 수조에서 그 수조를 뒤감은 덩굴까지, 온갖 종류의 식물들이 사방에 퍼져 있습니다. 엘린의 눈에선 정말 드물게도, 습기로 가득 차 있습니다. 응결된 수증기들이 높은 유리 천장으로부터 쏟아지는 빛을 뿌옇게 가리고, 관목의 반짝이는 넓은 잎사귀 표면에는 물방울이 맑게 반짝입니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집 기준 `Algae` -> `해조류`, `The Eye` -> `엘린의 눈`으로 통일하고, `관목과 넓은 잎사귀`를 원문(`broad leaves of shrubs`)에 맞게 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/EyeDidntDie/0/22/c-1/0",
+      "en": "She smiles, \"Oh no, not me.\" ",
+      "ko_orig": "그녀가 미소를 짓습니다, \"이런, 아니에요.\" ",
+      "proposed": "그녀가 미소를 짓습니다. \"이런, 아니에요.\" ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "awkward"
+      ],
+      "reason": "대사 앞 서술문 뒤에 쉼표(`,`) 대신 마침표(`.`)를 쓰는 것이 주변 씬의 문장부호 규칙과 자연스럽게 맞습니다."
+    },
+    {
+      "uid": "story:root/2/HowToKnow/0/16/c-1/0",
+      "en": "\"Astutely noticed. But I don't need a botanist.\" ",
+      "ko_orig": "\"두 말하면 잔소리죠. 하지만 난 생물학자가 필요한 게 아니에요.\" ",
+      "proposed": "\"예리하네요. 하지만 내게 필요한 건 식물학자가 아니에요.\" ",
+      "alternatives": [
+        "\"정확히 보셨어요. 하지만 내게 필요한 건 식물학자가 아니에요.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "앞 질문(`식물학자시잖아요?`)과 동일하게 `botanist`는 `식물학자`로 통일해야 합니다(`생물학자` 오역). `Astutely noticed.`도 `두 말하면 잔소리죠`보다 `예리하네요`가 원문에 정확합니다."
+    },
+    {
+      "uid": "story:root/2/RikoCommitment/0/2",
+      "en": "\"You sleepers are hardy beings, I know that much, and you can speak to the Eye, uncover its secrets, in ways I never can.\" She holds out an arm so you can help her stand. \"Bring me samples, spores, seeds, and blooms. I can grow them in the lab and study them. The deeper they are found the better.\"",
+      "ko_orig": "\"당신, 슬리퍼들은 강인한 존재죠. 그리고 당신은 눈과 대화할 수 있는 것도 알고 있어요. 나는 절대 할 수 없는 방식으로, 이 비밀들을 밝혀내줘요.\" 잡고 일으킬 수 있도록 그녀가 당신에게 팔을 내밉니다. \"샘플, 포자, 씨, 꽃. 더 깊은 곳에서 가져온 거라면 뭐든 좋으니 내게 주세요. 나는 내 실험실에서 당신이 가져다준 걸 길러내고 연구하죠.\"",
+      "proposed": "\"당신, 슬리퍼들은 강인한 존재죠. 그리고 당신이 엘린의 눈과 대화할 수 있다는 것도 알고 있어요. 나는 절대 할 수 없는 방식으로, 그 비밀들을 밝혀내 줘요.\" 잡고 일으킬 수 있도록 그녀가 당신에게 팔을 내밉니다. \"샘플, 포자, 씨, 꽃. 더 깊은 곳에서 가져온 거라면 뭐든 좋으니 내게 주세요. 나는 내 실험실에서 당신이 가져다준 걸 길러내고 연구하죠.\"",
+      "alternatives": [
+        "\"당신, 슬리퍼들은 강인한 존재죠. 그리고 당신이 엘린의 눈과 대화할 수 있다는 것도 알고 있어요. 나는 절대 할 수 없는 방식으로, 그 비밀들을 밝혀내 줘요.\" 잡고 일으킬 수 있도록 그녀가 당신에게 팔을 내밉니다. \"샘플, 포자, 씨, 꽃. 더 깊은 곳에서 가져온 거라면 뭐든 좋으니 내게 주세요. 나는 내 실험실에서 당신이 가져다준 걸 길러내고 연구하죠.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "awkward"
+      ],
+      "reason": "확정 용어집 기준 `the Eye` -> `엘린의 눈`으로 통일하고, 어색한 조사(`당신은 ... 알고 있어요` -> `당신이 ... 알고 있어요`) 및 띄어쓰기(`밝혀내줘요` -> `밝혀내 줘요`)를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/RikoScene2/0/18/c-0/2",
+      "en": "You look at the machine, patched with hull offcuts, the gaps between which reveal a tangled nest of wiring. If you are honest, it looks like it has received a lot of care.",
+      "ko_orig": "당신은 기계를 다시 바라봅니다. 여기저기 철판으로 때운 흔적이 보이는데요. 틈새로 와이어 뭉치도 보이고요. 엄밀히 말하자면, 아주 많이 손본 것 같군요.",
+      "proposed": "당신은 기계를 다시 바라봅니다. 여기저기 선체 조각으로 때운 흔적이 보이고, 틈새로 뒤엉킨 전선 뭉치가 드러나 있습니다. 솔직히 말해서, 아주 많이 손본 것 같아 보입니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "style"
+      ],
+      "reason": "주변 나레이션의 건조한 서술체(`~합니다`, `~입니다`)와 달리 구어체 종결어미(`~보이는데요`, `~보이고요`, `~같군요`)가 섞여 어투 일관성이 깨졌습니다."
+    },
+    {
+      "uid": "story:root/2/RikoSays/0/0",
+      "en": "\"The spores you have here are a real cocktail, a selection of types from within the groves. But I've been able to isolate a few.\" She taps one of the specimen jars.",
+      "ko_orig": "\"당신이 가져온 포자는 배양실에 있는 것들이 완전히 섞인 칵테일이나 다름없어요. 하지만 내가 그중 몇을 따로 분리해 봤지요.\" 그녀가 표본 병 중 하나를 톡 칩니다.",
+      "proposed": "\"당신이 가져온 포자는 숲에 있는 것들이 완전히 섞인 칵테일이나 다름없어요. 하지만 내가 그중 몇을 따로 분리해 봤지요.\" 그녀가 표본 병 중 하나를 톡 칩니다.",
+      "alternatives": [
+        "\"당신이 가져온 포자는 숲에서 자라는 것들이 완전히 섞인 칵테일이나 다름없어요. 하지만 내가 그중 몇을 따로 분리해 봤어요.\" 그녀가 표본 병 중 하나를 톡 칩니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집 기준 `grove`는 `숲`으로 통일합니다 (`배양실` -> `숲`)."
+    },
+    {
+      "uid": "story:root/2/RikoSays/0/16/c-1/0",
+      "en": "\"Yes, every species on the Eye is a tweaked variant of Solheim's of course, but that's not the point.\" ",
+      "ko_orig": "\"맞아요. 물론 이 정거장의 모든 종은 솔하임이 개량한 품종에서 유래했죠. 하지만 중요한 건 그게 아니에요.\" ",
+      "proposed": "\"맞아요. 물론 엘린의 눈의 모든 종은 솔하임이 개량한 품종에서 유래했죠. 하지만 중요한 건 그게 아니에요.\" ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "원문 `on the Eye`가 `이 정거장의`로 의역되어 있어 확정 용어(`엘린의 눈`) 통일을 제안합니다."
+    },
+    {
+      "uid": "story:root/2/RikoConcerned/0/14/c-1/0",
+      "en": "\"Exactly,\" she smiles, \"what I wondered.\"  ",
+      "ko_orig": "\"정확히,\" 그녀가 미소를 짓습니다. \"제가 궁금해했던 거예요.\"  ",
+      "proposed": "\"정확히,\" 그녀가 미소를 짓습니다. \"내가 궁금해했던 거예요.\"  ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "씬 전체에서 리코는 자신을 `나/내`로 지칭하며 `~요`체를 쓰는데, 이 문장만 갑자기 `제가`로 낮추어 화자 일관성이 어긋났습니다."
+    },
+    {
+      "uid": "story:root/2/NoGrowRiko/0/2",
+      "en": "\"The Matsutake here are grown from Solheim stocks, pulled from a spore vault in this complex,\" she winks, \"they are delicious by the way.\" She sets them aside. \"The empty tray is germinated with the spores you collected. No activity. No germination. Nothing.\"",
+      "ko_orig": "\"이 쪽 송이버섯은 솔하임 때부터 있던, 이 복합 안에 있는 포자 창고에서 가져온 걸 심은 거예요.\" 그녀가 눈을 찡긋해보입니다. \"여담이지만, 꽤 맛있답니다.\" 그녀가 그 트레이를 치웁니다. \"여기 빈 건, 당신이 가져온 포자를 심은 거예요. 자라나기는 커녕, 뭔가 변화조차 보이질 않아요. 아무것도요.\"",
+      "proposed": "\"이쪽 송이버섯은 솔하임 때부터 있던, 이 복합 시설의 포자 창고에서 가져온 걸 심은 거예요.\" 그녀가 눈을 찡긋해 보입니다. \"여담이지만, 꽤 맛있답니다.\" 그녀가 그 쟁반을 치웁니다. \"여기 빈 쟁반에는 당신이 가져온 포자를 심었어요. 자라나기는커녕, 아무런 변화조차 보이질 않아요. 아무것도요.\"",
+      "alternatives": [
+        "\"이쪽 송이버섯은 솔하임 때부터 있던, 이 복합 시설 안의 포자 창고에서 가져온 걸 심은 거예요.\" 그녀가 눈을 찡긋해 보입니다. \"여담이지만, 꽤 맛있답니다.\" 그녀가 그 쟁반을 치웁니다. \"여기 빈 건 당신이 가져온 포자를 심은 거예요. 자라나기는커녕, 아무런 변화조차 보이질 않아요. 아무것도요.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward",
+        "consistency"
+      ],
+      "reason": "띄어쓰기 오류(`이 쪽`, `찡긋해보입니다`, `자라나기는 커녕`), 어색한 직역(`이 복합 안에`), 그리고 직전 문장의 `쟁반`과 대비되는 `트레이` 혼용을 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/NoGrowRiko/0/6",
+      "en": "\"But the groves are full...\"",
+      "ko_orig": "\"하지만 배양실은 버섯 천지였는데요...\"",
+      "proposed": "\"하지만 숲은 버섯 천지였는데요...\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집 기준 `grove`는 `숲`으로 통일합니다 (`배양실` -> `숲`)."
+    }
+  ]
+}

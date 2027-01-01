@@ -1,0 +1,208 @@
+{
+  "batch_id": "story-031",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:15:42Z",
+  "items": [
+    {
+      "uid": "story:root/2/RabiahFighting/0/0",
+      "en": "Rabiah is desperately wrestling with Yannick, but she manages to throw him to the floor, where he lies still. \"Nothing?\" She shouts back. \"No relay?\"",
+      "ko_orig": "라비아가 온 힘을 다해 야닉과 몸싸움을 벌이고 있습니다. 그녀는 야닉을 바닥에 내동댕이칩니다. \"아무것도 없어?\" 그녀가 소리칩니다. \"중계기는?\"",
+      "proposed": "라비아가 필사적으로 야닉과 몸싸움을 벌인 끝에 그를 바닥에 내동댕이칩니다. 야닉은 그 자리에 꼼짝 않고 누워 있습니다. \"아무것도 없어?\" 그녀가 소리칩니다. \"중계기는?\"",
+      "alternatives": [
+        "라비아가 필사적으로 야닉과 몸싸움을 벌인 끝에 그를 바닥에 내동댕이칩니다. 야닉은 꼼짝도 하지 않습니다. \"아무것도 없어?\" 그녀가 소리칩니다. \"중계기는?\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문의 'desperately'(필사적으로)와 'where he lies still'(움직이지 않고 누워 있는)의 묘사가 누락되어 보강했습니다."
+    },
+    {
+      "uid": "story:root/2/PuttingYannickDown/0/10",
+      "en": "\"What. The. Hell.\"",
+      "ko_orig": "\"뭔, 빌어먹을...\"",
+      "proposed": "\"대체. 뭐야. 이게.\"",
+      "alternatives": [
+        "\"이게. 무슨. 빌어먹을.\"",
+        "\"대체. 뭐. 야.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "\"뭔, 빌어먹을...\"은 한국어 어순상 어색합니다. 원문처럼 마침표로 끊어 말하는 놀람의 어조를 살려 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/PuttingYannickDown/0/16",
+      "en": "\"What was with him?\"",
+      "ko_orig": "\"왜… 저렇게 됐지?\"",
+      "proposed": "\"왜... 저렇게 됐지?\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "typo"
+      ],
+      "reason": "비표준 유니코드 말줄임표(…) 대신 배치 내 다른 대사와 동일하게 ASCII 마침표 3개(...)로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/RabiahSpeaksHeavy/0/14/c-0/0",
+      "en": "She gives you a grave look. \"I have... no idea.\" ",
+      "ko_orig": "그녀가 침통한 시선으로 당신을 봅니다. \"나도… 모르겠어.\" ",
+      "proposed": "그녀가 침통한 시선으로 당신을 봅니다. \"나도... 모르겠어.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "typo"
+      ],
+      "reason": "비표준 유니코드 말줄임표(…) 대신 같은 씬의 다른 대사와 동일하게 ASCII 마침표 3개(...)로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/YannickEnd2/0/7",
+      "en": "Once you find the anchor points it comes away easily enough. You prise it from the drawer quickly and quietly, then listen for footsteps in the corridor outside.  ",
+      "ko_orig": "연결 지점이 보입니다. 이제 꽤 쉬운 문제가 되었네요. 당신은 그 트랩을 서랍에서 재빨리, 조용히 분리하기 시작합니다. 그때 복도 밖에서 발소리가 들립니다.  ",
+      "proposed": "연결 지점이 보이자 꽤 쉽게 떨어져 나옵니다. 당신은 그 트랩을 서랍에서 재빨리, 조용히 분리한 뒤 바깥 복도에서 발소리가 들리는지 귀를 기울입니다.  ",
+      "alternatives": [
+        "연결 지점이 보입니다. 이제 꽤 쉽게 떨어질 것 같습니다. 당신은 그 트랩을 서랍에서 재빨리, 조용히 떼어낸 뒤 바깥 복도에 발소리가 들리는지 귀를 기울입니다.  "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "원문 'listen for footsteps in the corridor outside'는 발소리가 들리는지 귀를 기울이는 행동인데 '발소리가 들립니다'로 오역되어 바로 다음 문장('아무것도 아닙니다')과 모순됩니다. 또한 나레이션 톤에 맞지 않는 '~네요'를 정리했습니다."
+    },
+    {
+      "uid": "story:root/2/YannickEnd2/0/16",
+      "en": "Is this some kind of mistake? You freeze for a moment, unsure what to do next. Why keep an implant cradle so carefully guarded? You remember Yannick having an implant, a small plate on the side of his head, just above his ear. You assumed it was for hearing or vision. ",
+      "ko_orig": "지금 실수를 저지른 건가요? 당신은 잠시 얼어붙습니다. 이제 뭘 해야 하는 거죠? 왜 임플란트 보관대에다 보안 장치를 해 놓은 거죠? 당신은 야닉도 귀 윗부분에 작고 납작한 금속같은, 임플란트를 지니고 있었단 걸 기억해냅니다. 아마도 시야나 음향을 공유하는 무언가일 거라고 생각했었죠 ",
+      "proposed": "지금 실수를 저지른 건가요? 당신은 잠시 얼어붙습니다. 이제 뭘 해야 하는 거죠? 왜 임플란트 보관대에다 보안 장치를 해 놓은 거죠? 당신은 야닉도 귀 윗부분에 작고 납작한 금속판 같은 임플란트를 지니고 있었다는 걸 기억해냅니다. 아마도 청각이나 시각용일 거라고 생각했었죠. ",
+      "alternatives": [
+        "무슨 실수라도 있었던 걸까요? 당신은 잠시 얼어붙습니다. 이제 뭘 해야 하는 거죠? 왜 임플란트 보관대에다 보안 장치를 해 놓은 걸까요? 당신은 야닉도 귀 바로 위, 머리 옆쪽에 작고 납작한 임플란트를 지니고 있었다는 걸 기억해냅니다. 아마 청각이나 시각 보조용일 거라고 생각했었죠. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo",
+        "awkward"
+      ],
+      "reason": "'hearing or vision'을 '시야나 음향을 공유하는'으로 과잉 의역한 부분을 교정하고, 어색한 쉼표·띄어쓰기('금속같은, 임플란트')와 누락된 끝 마침표를 바로잡았습니다."
+    },
+    {
+      "uid": "story:root/2/YannickEnd2/0/19",
+      "en": "Those shimmering glasses of his come back to you in your memory, his strange movements, his speech. You look again at the cradle and there it is, printed on the frame. \"Proprietary technology. Property of Essen-Arp.\" ",
+      "ko_orig": "야닉의 반짝이는 안경, 어색한 동작, 말투가 다시 떠오릅니다. 당신은 받침대를 다시 바라봅니다. 프레임에 문구가 인쇄되어 있습니다. \"독점 기술. 에센 아르프 소유.\" ",
+      "proposed": "야닉의 반짝이는 안경, 어색한 동작, 말투가 다시 떠오릅니다. 당신은 보관대를 다시 바라봅니다. 프레임에 문구가 인쇄되어 있습니다. \"독점 기술. 에센 아르프 소유.\" ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 씬에서 'cradle'을 앞선 문장들과 동일하게 '보관대'로 통일했습니다('받침대' 혼용 교정)."
+    },
+    {
+      "uid": "story:root/2/YannickEnd2/0/22",
+      "en": "Rabiah said the Relay moved, that they couldn't get a fix on it. What if... Yannick was the relay.  ",
+      "ko_orig": "라비아는 중계기가 계속 움직여서, 위치를 잡을 수 없다고 말했습니다. 그렇다면… 야닉이 중계기라면요.  ",
+      "proposed": "라비아는 중계기가 계속 움직여서, 위치를 잡을 수 없다고 말했습니다. 그렇다면... 야닉이 중계기라면요.  ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "typo"
+      ],
+      "reason": "비표준 유니코드 말줄임표(…) 대신 ASCII 마침표 3개(...)로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/YannickEnd2/0/28",
+      "en": "Is he even in control? Or has Essen-Arp wormed its way into the man. Could he even be considered separate from the corporation itself? You think of your own legal status as proprietary technology. A puppet with cut strings. ",
+      "ko_orig": "그조차 조종당하고 있는 걸까요? 아니면 에센 아르프가 교묘하게 그 안에 숨어있는 걸까요? 그도 이미 기업의 일부분인 것인가요? 당신은 특허 기술 자체인, 당신의 법적 신분을 떠올립니다. 인형실이 끊긴 꼭두각시. ",
+      "proposed": "그가 스스로를 통제하고 있긴 한 걸까요? 아니면 에센 아르프가 교묘하게 그 안에 파고든 걸까요? 그도 이미 기업의 일부분인 것인가요? 당신은 독점 기술 자체인, 당신의 법적 신분을 떠올립니다. 인형실이 끊긴 꼭두각시. ",
+      "alternatives": [
+        "그에게 자기 통제권이 있긴 한 걸까요? 아니면 에센 아르프가 교묘하게 그 안에 파고든 걸까요? 그도 이미 기업의 일부분인 것인가요? 당신은 독점 기술인 당신 자신의 법적 신분을 떠올립니다. 인형실이 끊긴 꼭두각시. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "'Is he even in control?'은 자기 통제권이 있는지 묻는 문장인데 '조종당하고 있는 걸까요?'로 의미가 반전된 오역을 바로잡았습니다. 아울러 0/19와 일치하도록 '특허 기술'을 '독점 기술'로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/YannickEnd2/0/34",
+      "en": "You reach around inside the cradle and find it, a remote connection, a tiny bead of a transmitter, likely controlling the link to Essen-Arp. There it is.",
+      "ko_orig": "당신은 장착대 안쪽으로 손을 넣어 만져 봅니다. 그러자 에센 아르프와 연결된 회선을 제어하는 것으로 보이는 구슬만 한 송신기가 손끝에 걸립니다. 찾았습니다.",
+      "proposed": "당신은 보관대 안쪽으로 손을 넣어 만져 봅니다. 그러자 에센 아르프와 연결된 회선을 제어하는 것으로 보이는 구슬만 한 송신기가 손끝에 걸립니다. 찾았습니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 씬에서 'cradle'을 '보관대'로 통일했습니다('장착대' 혼용 교정)."
+    },
+    {
+      "uid": "story:root/2/YannickEnd2/0/36",
+      "en": "You pause for a moment. Then you squeeze it, snap it from the frame and it crumples, sparks and dies. ",
+      "ko_orig": "당신은 잠시 멈췄다가 송신기를 꽉 쥐어 장착대에서 부러뜨립니다. 송신기가 찌그러지며 불꽃이 튀더니 작동을 멈춥니다. ",
+      "proposed": "당신은 잠시 멈췄다가 송신기를 꽉 쥐어 보관대에서 부러뜨립니다. 송신기가 찌그러지며 불꽃이 튀더니 작동을 멈춥니다. ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 씬에서 'cradle'을 '보관대'로 통일했습니다('장착대' 혼용 교정)."
+    },
+    {
+      "uid": "story:root/2/YannickEnd2/0/46",
+      "en": "Then out onto the walkway where Yannick lies still, enforcers gathered around him bemused.",
+      "ko_orig": "밖으로 나가려고 보니, 집행자들이 아무 말도 하지 못한 채 야닉의 주위에 모여 서 있습니다.",
+      "proposed": "그리고 보행로로 나서니 야닉이 꼼짝없이 쓰러져 있고, 집행자들이 어리둥절한 채 그 주위에 모여 서 있습니다.",
+      "alternatives": [
+        "그리고 보행로로 나서자, 야닉이 꼼짝 않고 쓰러져 있고 집행자들이 어리둥절한 표정으로 그 주위에 모여 서 있습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'Then out onto the walkway'는 이미 보행로로 나간 상황을 묘사하며, 'bemused'는 '어리둥절한'이라는 뜻이므로 '밖으로 나가려고 보니', '아무 말도 하지 못한 채'를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/FengCatchesUp/0",
+      "en": "\"Hold up,\" he catches you and walks alongside, \"I just want to chat, that's all.\"",
+      "ko_orig": "\"잠깐만.\" 그가 당신을 따라잡아 옆에서 나란히 걷습니다. \"그냥 얘기나 좀 하려는 것뿐이야, 그게 다라고.\" 그가 씨익 웃습니다.",
+      "proposed": "\"잠깐만.\" 그가 당신을 따라잡아 옆에서 나란히 걷습니다. \"그냥 얘기나 좀 하려는 것뿐이야, 그게 다라고.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문에 없는 '그가 씨익 웃습니다.' 문장이 임의로 추가되어 제거했습니다."
+    },
+    {
+      "uid": "story:root/2/FengChatsNow/0/0",
+      "en": "\"You staying in that thing?\" He nods back to the container, shaking his head. \"Rough. It can be hard to get a start on the Eye.\"",
+      "ko_orig": "\"너 저기서 사는 거야?\" 그가 당신의 컨테이너를 향해 고개를 까닥이더니, 절레절레 젓습니다. \"빡세구만. 눈에서 첫 발을 내딛는 게 만만치 않긴 하지.\"",
+      "proposed": "\"너 저기서 사는 거야?\" 그가 당신의 컨테이너를 향해 고개를 까딱이더니, 절레절레 젓습니다. \"빡세구만. 엘린의 눈에서 첫 발을 내딛는 게 만만치 않긴 하지.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "typo"
+      ],
+      "reason": "확정 용어집에 따라 단독 'the Eye'를 '엘린의 눈'으로 통일하고, 비표준어 '까닥이더니'를 '까딱이더니'로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/FengChatsNow/0/2",
+      "en": "He looks away down the passage, \"What was it old Erlin said? 'The Eye opens for us all?' Nice idea, but well, not always very practical.\" He glances back at you. \"We do our best, but it isn't easy.\"",
+      "ko_orig": "그가 통로 쪽으로 시선을 돌립니다. \"옛날 엘린이 뭐라고 했더라? '눈은 우리 모두에게 열려 있다'였나? 멋진 말이지. 하지만 현실에선 늘 실현되는 게 아니더라고.\" 펭이 당신을 다시 바라봅니다. \"우린 최선을 다하고 있지만 쉽지 않아.\"",
+      "proposed": "그가 통로 쪽으로 시선을 돌립니다. \"옛날 엘린이 뭐라고 했더라? '엘린의 눈은 우리 모두에게 열려 있다'였나? 멋진 말이지. 하지만 현실에선 늘 실현되는 게 아니더라고.\" 펭이 당신을 다시 바라봅니다. \"우린 최선을 다하고 있지만 쉽지 않아.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 단독 'The Eye'를 '엘린의 눈'으로 통일했습니다."
+    }
+  ]
+}

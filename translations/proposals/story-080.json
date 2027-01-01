@@ -1,0 +1,288 @@
+{
+  "batch_id": "story-080",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:18:32Z",
+  "items": [
+    {
+      "uid": "story:root/2/StrayEating/0/0",
+      "en": "The stray settles a little and starts eating, picking at the broken crackers.",
+      "ko_orig": "고양이는 앉아서 크래커 하나를 물고 먹기 시작합니다.",
+      "proposed": "고양이는 조금 자리를 잡고 부서진 크래커를 조금씩 먹기 시작합니다.",
+      "alternatives": [
+        "고양이는 조금 자리를 잡고 부서진 크래커를 쪼아 먹기 시작합니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'settles a little'과 'picking at the broken crackers'가 누락되고 '크래커 하나를 물고'로 오역되었습니다."
+    },
+    {
+      "uid": "story:root/2/StrayEating/0/2",
+      "en": "You don't remember ever having been this close to an animal. It triggers something in you; a recognition of a life, totally unlike your own, but still somehow connected, parallel, even interwoven.",
+      "ko_orig": "동물이랑 이렇게 가까이 있었던 적이 마지막으로 언제였는지도 기억이 안 납니다. 당신 안에서 무언가가 꿈틀거리는 기분입니다. 당신의 것과는 전혀 다른, 하지만 관련된 것처럼, 서로 엮여있는 것처럼 느껴지는, 생명이란 것에 대한 느낌이요.",
+      "proposed": "동물과 이렇게 가까이 있어 본 기억이 없습니다. 그 사실이 당신 안의 무언가를 깨웁니다. 자신과는 전혀 다르지만 어쩐지 연결되어 있고, 나란하며, 심지어 서로 엮여 있는 생명에 대한 자각입니다.",
+      "alternatives": [
+        "동물이랑 이렇게 가까이 있어 본 기억이 없습니다. 당신 안의 무언가가 깨어납니다. 자신과는 전혀 다르지만 어쩐지 연결되어 있고, 나란하며, 심지어 서로 엮여 있는 생명에 대한 자각입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'ever having been'이 '마지막으로 언제였는지도'로 바뀌었고, 'parallel'이 누락되었으며 어미('느낌이요')가 2인칭 건조한 서술 톤에서 벗어납니다."
+    },
+    {
+      "uid": "story:root/2/EshePeakIntroScene1/0/31/c-0/0",
+      "en": "She adjusts a strap on her shoulder, holding up a hand in recognition before setting off down the corridor.",
+      "ko_orig": "그녀는 어깨에 맨 끈을 조정하더니, 알았다는 뜻으로 당신에게 손을 들어 보이고는 다시 걸어갑니다.",
+      "proposed": "그녀는 어깨에 멘 끈을 조정하더니, 알았다는 뜻으로 당신에게 손을 들어 보이고는 다시 걸어갑니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "어깨에 걸친다는 뜻의 '메다' 활용형은 '맨'이 아니라 '멘'입니다."
+    },
+    {
+      "uid": "story:root/2/EshePeakIntroScene1/0/31/c-2/0",
+      "en": "She adjusts a strap on her shoulder, barely giving you a second look before setting off down the corridor.",
+      "ko_orig": "그녀는 어깨에 맨 끈을 조정하더니, 언제 당신을 봤냐는 듯이 다시 걸어갑니다.",
+      "proposed": "그녀는 어깨에 멘 끈을 조정하더니, 언제 당신을 봤냐는 듯이 다시 걸어갑니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "어깨에 걸친다는 뜻의 '메다' 활용형은 '맨'이 아니라 '멘'입니다."
+    },
+    {
+      "uid": "story:root/2/PeakeisNice/0/0",
+      "en": "\"I'm sorry for her.\" A second spacer smiles at you apologetically. \"She's on a mission, and when she's on a mission...\" They shrug. ",
+      "ko_orig": "\"대신 사과할게.\" 두 번째 스페이서가 미소 지으며 사과하면서 나타납니다. \"에쉬는 임무 중이거든, 그리고 임무 중일 때면...\" 피크가 어깨를 으쓱입니다. ",
+      "proposed": "\"대신 사과할게.\" 두 번째 스페이서가 미안하다는 듯 미소 짓습니다. \"에쉬는 임무 중이거든, 그리고 임무 중일 때면...\" 피크가 어깨를 으쓱입니다. ",
+      "alternatives": [
+        "\"대신 사과할게.\" 두 번째 스페이서가 미안하다는 듯 미소 짓습니다. \"저 애는 임무 중이거든, 그리고 임무 중일 때면...\" 그들은 어깨를 으쓱입니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "awkward"
+      ],
+      "reason": "원문에 없는 '나타납니다'가 추가되었고 'apologetically' 표현이 어색해 다듬었습니다. (인물 이름은 뒤쪽 대사보다 먼저 드러나는 점 참고)"
+    },
+    {
+      "uid": "story:root/2/EsheBusy/0/2",
+      "en": "Peake raises their eyebrows at you. \"Eshe. Please. Do you want everyone on this station to hate us?\" ",
+      "ko_orig": "피크가 눈썹을 꿈틀거립니다 \"에쉬, 제발 좀. 여기 정거장에 있는 사람들이 몽땅 우리를 싫어하게 만들고 싶어서 그래?\" ",
+      "proposed": "피크가 눈썹을 꿈틀거립니다. \"에쉬, 제발 좀. 여기 정거장에 있는 사람들이 몽땅 우리를 싫어하게 만들고 싶어서 그래?\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'꿈틀거립니다' 뒤에 마침표가 누락되었습니다."
+    },
+    {
+      "uid": "story:root/2/EsheBusy/0/5",
+      "en": "Eshe hardens. \"They want to hate us, they can hate us.\" She drops her hip. \"I'm not exactly seeing much love as it is. We're lucky we got through before they set up that damn cordon.\"",
+      "ko_orig": "에쉬의 얼굴이 딱딱하게 굳습니다. \"그들은 다 우릴 싫어하고 싶어해. 마음대로 하라지.\" 그녀가 허리춤에 손을 얹습니다. \"환대도 그딴 환대는 어디서도 못 받을걸. 경계선이 설치되기 전에 서둘러 통과한 걸 감사히 여겨야 한다고.\"",
+      "proposed": "에쉬의 얼굴이 딱딱하게 굳습니다. \"싫어하고 싶으면 싫어하라지.\" 그녀가 허리춤에 손을 얹습니다. \"지금이라고 딱히 환영받는 것도 아니잖아. 그 빌어먹을 봉쇄선이 설치되기 전에 통과한 걸 다행으로 여겨야 해.\"",
+      "alternatives": [
+        "에쉬의 얼굴이 딱딱하게 굳습니다. \"싫어하고 싶다면 마음대로 하라지.\" 그녀가 허리춤에 손을 얹습니다. \"지금도 딱히 환영받는 것 같진 않으니까. 그 빌어먹을 봉쇄선이 설치되기 전에 통과한 게 다행이라고.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward",
+        "consistency"
+      ],
+      "reason": "조건절 'They want to hate us, they can hate us'와 'not exactly seeing much love'가 어색하게 오역되었고, 'cordon'이 이후 씬(PeakeExplains, FinalOfferPeake)의 '봉쇄선'과 불일치합니다."
+    },
+    {
+      "uid": "story:root/2/EsheBusy/0/9",
+      "en": "\"Cordon?\"",
+      "ko_orig": "\"경계선?\"",
+      "proposed": "\"봉쇄선?\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 에피소드 내 PeakeExplains/FinalOfferPeake에서 'cordon'을 '봉쇄(선)'으로 번역하고 있어 표기를 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/EsheBusy/0/19/c-0/0",
+      "en": "Peake gestures in your direction. \"See, they don't even know what you are talking about. This station isn't Hawthorn. Not everyone has to follow some corporate protocol.\" ",
+      "ko_orig": "피크가 당신 쪽을 가리킵니다. \"봐, 무슨 소린지도 모르고 있잖아. 여긴 '산사나무'가 아니야. 모두가 기업들의 꽁무니나 쫓아다니는 건 아니라고.\" ",
+      "proposed": "피크가 당신 쪽을 가리킵니다. \"봐, 무슨 소린지도 모르고 있잖아. 여긴 호손이 아니야. 모두가 기업 규정을 따라야 하는 건 아니라고.\" ",
+      "alternatives": [
+        "피크가 당신 쪽을 가리킵니다. \"봐, 무슨 소린지도 모르고 있잖아. 여긴 '호손'이 아니야. 모두가 기업들의 꽁무니나 쫓아다니는 건 아니라고.\" ",
+        "피크가 당신 쪽을 가리킵니다. \"봐, 무슨 소린지도 모르고 있잖아. 여긴 '산사나무'가 아니야. 모두가 기업들의 규정을 따라야 하는 건 아니라고.\" "
+      ],
+      "confidence": "low",
+      "categories": [
+        "terminology",
+        "awkward"
+      ],
+      "reason": "고유명사 'Hawthorn'이 '산사나무'로 직역되었습니다. 다른 씬과의 표기 통일 여부 확인이 필요합니다."
+    },
+    {
+      "uid": "story:root/2/EsheBusy/0/19/c-1/0",
+      "en": "Peake sighs. \"This station isn't Hawthorn. Everyone isn't yoked to the same corporate protocols.\" ",
+      "ko_orig": "피크가 한숨을 쉽니다. \"여긴 '산사나무'가 아니야. 모두가 기업들한테 멍에나 씌인 채로 행동하는 건 아니라고.\" ",
+      "proposed": "피크가 한숨을 쉽니다. \"여긴 호손이 아니야. 모두가 똑같은 기업 규정에 묶여 있는 건 아니라고.\" ",
+      "alternatives": [
+        "피크가 한숨을 쉽니다. \"여긴 '호손'이 아니야. 모두가 똑같은 기업 규정에 묶여 있는 건 아니라고.\" ",
+        "피크가 한숨을 쉽니다. \"여긴 '산사나무'가 아니야. 모두가 기업들한테 멍에가 씌워진 채로 행동하는 건 아니라고.\" "
+      ],
+      "confidence": "low",
+      "categories": [
+        "terminology",
+        "awkward"
+      ],
+      "reason": "고유명사 'Hawthorn'의 '산사나무' 직역 확인이 필요하며, 비표준 피동 표현 '씌인'을 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeisNicer/0/0",
+      "en": "Eshe sighs. \"I'm not saying they are part of the administration,\" she jerks her head in your direction, \"but I am saying we need to get these supplies to the Briar before someone starts asking questions.\"",
+      "ko_orig": "에쉬가 한숨을 쉽니다. \"너희가 관리단 소속이라는 뜻은 아니야.\" 당신 쪽으로 고개를 까딱합니다. \"하지만 누가 캐묻기 전에 브라이어에 보급품부터 가져다줘야 해.\"",
+      "proposed": "에쉬가 한숨을 쉽니다. \"이 사람이 관리단 소속이라는 뜻은 아니야.\" 당신 쪽으로 고개를 까딱합니다. \"하지만 누가 캐묻기 전에 브라이어에 보급품부터 가져다줘야 해.\"",
+      "alternatives": [
+        "에쉬가 한숨을 쉽니다. \"저 사람이 관리단 소속이라는 뜻은 아니야.\" 당신 쪽으로 고개를 까딱합니다. \"하지만 누가 캐묻기 전에 브라이어에 보급품부터 가져다줘야 해.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문의 단수 대명사 'they'는 주인공 한 사람을 가리키는데 '너희가'(복수)로 오역되었습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeisNicer/0/20/c-0/3",
+      "en": "\"Peake.\" Eshe rolls her eyes. \"What are you doing?\"",
+      "ko_orig": "\"피크.\" 에쉬가 눈알을 부라립니다. \"뭐하는 거야?\"",
+      "proposed": "\"피크.\" 에쉬가 눈을 굴립니다. \"뭐 하는 거야?\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'rolls her eyes'는 어이없어하며 눈을 굴리는 동작이지 '눈알을 부라린다'가 아닙니다. '뭐하는' 띄어쓰기도 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeisNicer/0/20/c-1/3",
+      "en": "\"Peake.\" Eshe rolls her eyes.",
+      "ko_orig": "\"피크.\" 에쉬가 눈알을 부라립니다.",
+      "proposed": "\"피크.\" 에쉬가 눈을 굴립니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'rolls her eyes'는 어이없어하며 눈을 굴리는 동작입니다."
+    },
+    {
+      "uid": "story:root/2/PeakeisNicer/0/20/c-2/0",
+      "en": "Eshe points at you. \"See, Peake? Questions!\"",
+      "ko_orig": "에쉬가 당신을 가리킵니다. \"보여, 피크? 이런 식으로 곤란해진다고!\"",
+      "proposed": "에쉬가 당신을 가리킵니다. \"거 봐, 피크? 캐묻잖아!\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "원문 'Questions!'는 앞선 질문('Who are the supplies for?' 등)을 지적하는 대사로 직역/문맥이 더 선명해집니다."
+    },
+    {
+      "uid": "story:root/2/PeakeExplains/0/0",
+      "en": "Peake ignores her. \"We are with the refugees, the ones Havenage have cordoned off from entering the station...\" ",
+      "ko_orig": "피크는 그녀를 무시하고 말합니다. \"우린 난민들을 돕고 있어요. 해븐에이지가 정거장에 들어오지 못하도록 봉쇄한 그 사람들 말이에요...\" ",
+      "proposed": "피크는 그녀를 무시하고 말합니다. \"우린 난민들을 돕고 있어. 해븐에이지가 정거장에 들어오지 못하도록 봉쇄한 그 사람들 말이야...\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "피크는 앞뒤 씬(PeakeisNice, PeakeisNicer, PeakeExplains/0/5, FinalOfferPeake) 전체에서 반말을 쓰는데 이 줄만 존댓말로 흔들렸습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeExplains/0/3",
+      "en": "Eshe interrupts. \"The ones that are being quarantined in makeshift vessels that barely made it to the Eye to begin with. The ones that your station administrators have called an existential risk, and are running out of supplies while their right to safety is being debated by people with no stake in their future.\" She quickly looks away, annoyed at her own outburst.",
+      "ko_orig": "에쉬가 끼어듭니다. \"애초에 엘린의 눈까지 간신히 도착한 허름한 배 안에 갇힌 채 격리당한 사람들이에요. 정거장 관리자는 그들을 정거장 존립 자체를 위협하는 존재라고 부르고 있어요. 자신들의 미래에는 아무런 책임도 지지 않을 사람들이 안전할 권리를 놓고 말씨름하는 사이, 그 사람들은 보급품마저 바닥나고 있다고요.\" 에쉬는 감정이 격해진 게 못마땅한 듯 재빨리 시선을 돌립니다.",
+      "proposed": "에쉬가 끼어듭니다. \"애초에 엘린의 눈까지 간신히 도착한 허름한 배 안에 갇힌 채 격리당한 사람들이야. 너희 정거장 관리자들은 그들을 존립 자체를 위협하는 존재라고 부르고 있어. 그들의 미래에 아무런 이해관계도 없는 사람들이 안전할 권리를 놓고 말씨름하는 사이, 보급품마저 바닥나고 있다고.\" 에쉬는 감정이 격해진 게 못마땅한 듯 재빨리 시선을 돌립니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "에쉬는 앞뒤 씬 전체에서 반말을 쓰는데 이 줄만 존댓말로 흔들렸습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeExplains/0/5",
+      "en": "Peake sighs. \"She's right. People are trapped out there and...\" they turn to Eshe, \"...we understand that this is a big problem for the Eye. Hundreds of refugees and more ships turning up each cycle...\" They hold up a hand to stop Eshe interrupting. \"But...\"  ",
+      "ko_orig": "피크가 한숨을 쉽니다. \"그녀 말이 맞아. 사람들은 거기 갇혀 있고...\" 피크가 에쉬 쪽을 돌아봅니다. \"눈에서는 이게 쉽지 않은 문제란 것도 당연히 알아. 수백 명의 난민을 태운 무수한 우주선들이 매 사이클마다 밀려들어오지...\" 피크가 에쉬의 말을 막기 위해 손을 듭니다. \"하지만...\"  ",
+      "proposed": "피크가 한숨을 쉽니다. \"그녀 말이 맞아. 사람들은 거기 갇혀 있고...\" 피크가 에쉬 쪽을 돌아봅니다. \"...엘린의 눈에서는 이게 쉽지 않은 문제란 것도 당연히 알아. 수백 명의 난민을 태운 무수한 우주선들이 사이클마다 밀려들어오지...\" 피크가 에쉬의 말을 막기 위해 손을 듭니다. \"하지만...\"  ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "awkward"
+      ],
+      "reason": "확정 용어집 기준에 따라 단독 'the Eye'를 '눈'에서 '엘린의 눈'으로 통일하고, 중복 표현 '매 사이클마다'를 '사이클마다'로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeExplains/0/10",
+      "en": "\"...they need supplies, and after everything they've been through, the quarantine isn't helping.\" Peake finishes. ",
+      "ko_orig": "\"…그들한텐 보급품이 필요해. 지금 이 상황에서, 격리는 하나도 도움이 될 게 없어.\" 피크가 말을 마칩니다. ",
+      "proposed": "\"...그들한텐 보급품이 필요해. 지금 이 상황에서, 격리는 하나도 도움이 될 게 없어.\" 피크가 말을 마칩니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "비표준 유니코드 말줄임표 '…'를 ASCII '...'로 교체했습니다."
+    },
+    {
+      "uid": "story:root/2/FinalOfferPeake/0",
+      "en": "\"Peake. Please.\" Eshe gathers herself and the supplies.",
+      "ko_orig": "\"피크, 좀.\" 에쉬가 감정을 추스리고 짐을 고쳐 듭니다.",
+      "proposed": "\"피크, 좀.\" 에쉬가 감정을 추스르고 짐을 고쳐 듭니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "표준어는 '추스르고'(기본형 '추스르다')입니다."
+    },
+    {
+      "uid": "story:root/2/FinalOfferPeake/8",
+      "en": "Eshe turns to leave and Peake follows, waving goodbye. ",
+      "ko_orig": "에쉬가 돌아서서 가버리고, 피크는 손을 흔들어 인사를 한 뒤 그 뒤를 쫓습니다 ",
+      "proposed": "에쉬가 돌아서서 가버리고, 피크는 손을 흔들어 인사를 한 뒤 그 뒤를 쫓습니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'쫓습니다' 뒤에 마침표가 누락되었습니다."
+    },
+    {
+      "uid": "story:root/2/FinalOfferPeake/11",
+      "en": "A moment later, Eshe shouts back down the corridor, \"Don't bother coming empty handed. You want to help? Show us. Bring supplies or don't come at all.\"",
+      "ko_orig": "잠시 뒤에, 멀리서 에쉬가 당신에게 소리치는 게 들립니다. \"빈 손으로 찾아와서 귀찮게 굴 생각은 마. 도와주고 싶어? 증거를 보여. 보급품을 가져오든, 아니면 아예 오지도 마.\"",
+      "proposed": "잠시 뒤에, 멀리서 에쉬가 당신에게 소리치는 게 들립니다. \"빈손으로 찾아와서 귀찮게 굴 생각은 마. 도와주고 싶어? 보여 줘. 보급품을 가져오든, 아니면 아예 오지도 마.\"",
+      "alternatives": [
+        "잠시 뒤에, 멀리서 에쉬가 당신에게 소리치는 게 들립니다. \"빈손으로 찾아와서 귀찮게 굴 생각은 마. 도와주고 싶어? 증명해. 보급품을 가져오든, 아니면 아예 오지도 마.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "'빈 손'은 한 단어 '빈손'으로 붙여 써야 하며, 'Show us'는 '증거를 보여'보다 '보여 줘' 또는 '증명해'가 자연스럽습니다."
+    }
+  ]
+}

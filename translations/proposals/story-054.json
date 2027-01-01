@@ -1,0 +1,144 @@
+{
+  "batch_id": "story-054",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:16:58Z",
+  "items": [
+    {
+      "uid": "story:root/2/NoChildcareLem/0/3",
+      "en": "He stretches, \"I don't know wh...\" A noise sounds from the entrance, a claxon, followed by a list of numbers growing brightly on a display screen. The crowd responds instantly, pushing and pulling as people try to wade to the entry checkpoint. ",
+      "ko_orig": "그가 기지개를 폅니다. \"잘 모르겠...\" 갑자기 입구 쪽에서 소리가 삐 울립니다. 높이 있는 스크린에는 숫자들이 쭉 나타나 있습니다. 기다리던 사람들이 즉각, 입구로 가려고 서로를 밀고 당기기 시작합니다. ",
+      "proposed": "그가 기지개를 폅니다. \"잘 모르겠...\" 입구 쪽에서 경적 소리가 울리고, 화면에 숫자들이 밝게 떠오릅니다. 기다리던 사람들이 즉시 입구 검문소로 가려고 서로 밀고 당기기 시작합니다. ",
+      "alternatives": [
+        "그가 기지개를 폅니다. \"잘 모르겠...\" 그때 입구 쪽에서 경적 소리가 울리고, 높은 전광판에 숫자들이 밝게 떠오릅니다. 기다리던 사람들이 즉시 입구 검문소로 들어가려고 서로 밀고 당기기 시작합니다. ",
+        "그가 기지개를 폅니다. \"잘 모르겠...\" 입구 쪽에서 삐 하고 경적 소리가 울립니다. 높은 스크린에 숫자들이 밝게 떠오르자, 사람들이 즉각 입구로 가려고 서로 밀고 당기기 시작합니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'claxon'(경적)을 '소리가 삐 울립니다'로 뭉뚱그렸고 'entry checkpoint'(입구 검문소)가 누락되었으며, '즉각,' 뒤의 쉼표가 어색합니다."
+    },
+    {
+      "uid": "story:root/2/NoChildcareLem/0/21/c-1/0",
+      "en": "\"Friend... look I wouldn't ask.\" He glances behind him at the chaotic crowd. \"I've gotta run, I need this, you get it right?\" He glances back and forth between you and Mina. \"You'll have fun together,\" he offers nervously. ",
+      "ko_orig": "\"슬리퍼… 염치 없는 건 알지만.\" 입구를 뚫고 들어가려고 난장판을 벌이는 군중들을 렘이 흘긋 봅니다. \"난 지금 가야 해. 지금 안 갈 순 없어. 알고 있잖아...\" 그가 당신과 미나를 번갈아 바라봅니다. \"한번만 부탁할게.\" 그가 불안해하며 말합니다. ",
+      "proposed": "\"슬리퍼... 염치 없는 건 알지만.\" 입구를 뚫고 들어가려고 난장판을 벌이는 군중을 렘이 흘긋 봅니다. \"난 지금 가야 해. 이 일이 꼭 필요해, 알고 있잖아?\" 그가 당신과 미나를 번갈아 바라봅니다. \"둘이 재미있게 보낼 거야.\" 그가 불안해하며 말합니다. ",
+      "alternatives": [
+        "\"친구... 염치 없는 건 알지만.\" 입구를 뚫고 들어가려고 난장판을 벌이는 군중을 렘이 흘긋 봅니다. \"난 지금 가야 해. 이 일이 꼭 필요해, 알고 있잖아?\" 그가 당신과 미나를 번갈아 바라봅니다. \"둘이 재미있게 보낼 거야.\" 그가 불안해하며 말합니다. ",
+        "\"슬리퍼... 염치 없는 건 알지만.\" 입구를 뚫고 들어가려고 난장판을 벌이는 군중을 렘이 흘긋 봅니다. \"난 지금 가야 해. 지금 안 갈 순 없어, 알고 있잖아?\" 그가 당신과 미나를 번갈아 바라봅니다. \"둘이 잘 지낼 거야.\" 그가 불안해하며 말합니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "원문 \"You'll have fun together,\"(둘이 재미있게 보낼 거야)를 \"한번만 부탁할게.\"로 오역했고, 비표준 줄임표(…)를 ASCII(...)로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/LemLeaves/0/3",
+      "en": "He backs away into the crowd. \"Mina, I'll be back real soon, OK? Be good.\" Then Lem disappears into the roiling crowd, who are now trying to get into the shipyard before it locks down. ",
+      "ko_orig": "그가 서둘러 달려나갑니다. \"미나, 빨리 올게. 알겠지? 얌전히 있어야 해.\" 조선소의 입구가 닫히기 전에 어떻게든 들어가려고 난리가 난 사람들 사이로 렘이 사라집니다. ",
+      "proposed": "그가 군중 속으로 뒷걸음질 칩니다. \"미나, 금방 올게. 알겠지? 얌전히 있어야 해.\" 조선소 입구가 닫히기 전에 들어가려고 몰려드는 사람들 사이로 렘이 사라집니다. ",
+      "alternatives": [
+        "그가 군중 속으로 뒷걸음질 칩니다. \"미나, 빨리 올게. 알겠지? 얌전히 있어야 해.\" 조선소 입구가 닫히기 전에 어떻게든 들어가려고 난리가 난 사람들 사이로 렘이 사라집니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "원문 'backs away into the crowd'를 '서둘러 달려나갑니다'(달려 나갑니다 띄어쓰기 오류 포함)로 의역하여 미나를 보며 물러나는 동작이 사라졌습니다."
+    },
+    {
+      "uid": "story:root/2/MinaMinaMina/0",
+      "en": "She holds the stare, unmoving. The two parallel tear tracks still glint on her cheeks. ",
+      "ko_orig": "미나는 아무 말도 하지 않고 가만히 서 있습니다. 뺨에 난 눈물 자국이 선명한 채로요. ",
+      "proposed": "미나는 꼼짝도 하지 않고 당신을 빤히 바라봅니다. 뺨에는 나란히 흐른 눈물 자국이 선명하게 남아 있습니다. ",
+      "alternatives": [
+        "미나는 꼼짝도 하지 않고 시선을 고정합니다. 뺨에 난 두 줄기 눈물 자국이 아직 반짝입니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "consistency",
+        "style"
+      ],
+      "reason": "나레이션 기본 어조(~ㅂ니다/습니다)와 달리 문장 끝이 구어체 '~채로요.'로 끝나 어투가 어긋나며, 'holds the stare, unmoving'의 의미를 살려 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/MinasRabbit2/0/18/c-0/0",
+      "en": "Mina turns away, and looks at the entrance to the shipyard. This isn't going well.",
+      "ko_orig": "미나가 뒤돌아 렘이 사라진 입구를 빤히 바라봅니다. 잘 안 되는걸요.",
+      "proposed": "미나가 뒤돌아 렘이 사라진 입구를 바라봅니다. 잘 안 되는 모양입니다.",
+      "alternatives": [
+        "미나가 뒤돌아 조선소 입구를 바라봅니다. 상황이 잘 풀리지 않는 것 같습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "style"
+      ],
+      "reason": "나레이션 기본 어조(~ㅂ니다/습니다)와 달리 '~걸요.'라는 구어체 종결어미를 사용해 일관성이 깨집니다."
+    },
+    {
+      "uid": "story:root/2/MinaBunBun2/0",
+      "en": "She looks at you suspiciously, but her face softens a little. She waggles Bun-bun in front of you and then walks him up your arm and onto your shoulder where he sits.",
+      "ko_orig": "여전히 당신을 수상쩍게 바라보고 있지만, 그래도 경계심은 조금 풀린 모양입니다. 미나가 번번를 가지고 걷는 시늉을 해서 당신의 팔을 타고 오르더니 어깨에 척 앉힙니다.",
+      "proposed": "여전히 당신을 수상쩍게 바라보고 있지만, 그래도 경계심은 조금 풀린 모양입니다. 미나가 번번을 가지고 걷는 시늉을 해서 당신의 팔을 타고 오르더니 어깨에 척 앉힙니다.",
+      "alternatives": [
+        "여전히 당신을 수상쩍게 바라보고 있지만, 그래도 경계심은 조금 풀린 모양입니다. 미나가 번번으로 걷는 시늉을 하며 당신의 팔을 타고 오르더니 어깨에 척 앉힙니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "받침이 있는 명사 '번번' 뒤의 목적격 조사 '를'은 명백한 조사 오류이므로 '을'로 수정해야 합니다."
+    },
+    {
+      "uid": "story:root/2/MinasSlate2/0/18/c-0/0",
+      "en": "You press a symbol like a musical note, but no sound comes out. You turn the slate over in your hands. No speakers. Mina looks like she's judging you. ",
+      "ko_orig": "악보처럼 생긴 아이콘을 눌러보지만 아무 소리도 나질 않습니다. 당신은 태블릿을 앞뒤로 뒤집어봅니다. 스피커가 없는 거였군요. 미나가 당신을 판단하는 중인 기분입니다. ",
+      "proposed": "음표처럼 생긴 아이콘을 눌러보지만 아무 소리도 나지 않습니다. 당신은 태블릿을 앞뒤로 뒤집어봅니다. 스피커가 없었습니다. 미나가 당신을 평가하듯 쳐다봅니다. ",
+      "alternatives": [
+        "음표처럼 생긴 아이콘을 눌러보지만 아무 소리도 나지 않습니다. 당신은 태블릿을 앞뒤로 뒤집어봅니다. 스피커가 없습니다. 미나가 당신을 한심하게 쳐다보는 것 같습니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'musical note'는 '악보'가 아니라 '음표'이며, '판단하는 중인 기분입니다'는 어색한 번역투입니다."
+    },
+    {
+      "uid": "story:root/2/MinaDraws/0/0",
+      "en": "\"Daddy's friend made this,\" she runs a finger along the slate, leaving a blue streak behind. \"Look.\" She sits beside you and starts to draw. You sit too, looking over her shoulder as she doodles.",
+      "ko_orig": "\"아빠 친구가 만들어줬어.\" 그녀가 태블릿 위로 손가락을 휙 놀리자, 화면에 파란 선 하나가 그려집니다. \"봐.\" 미나가 당신 옆에 앉으며 말합니다. 당신도 앉아서, 미나가 뭘 그린 건지 한번 봅니다.",
+      "proposed": "\"아빠 친구가 만들어줬어.\" 미나가 태블릿 위로 손가락을 휙 놀리자 화면에 파란 선이 그려집니다. \"봐.\" 미나가 당신 옆에 앉아 그림을 그리기 시작합니다. 당신도 옆에 앉아 어깨너머로 낙서하는 모습을 지켜봅니다.",
+      "alternatives": [
+        "\"아빠 친구가 만들어줬어.\" 미나가 태블릿 위로 손가락을 휙 놀리자 화면에 파란 선이 남습니다. \"봐.\" 미나가 당신 옆에 앉아 그림을 그리기 시작합니다. 당신도 옆에 앉아 어깨너머로 낙서하는 모습을 지켜봅니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "어린아이(미나)를 '그녀가'로 지칭하는 번역투를 덜어내고, 원문의 'looking over her shoulder as she doodles' 뉘앙스를 살렸습니다."
+    },
+    {
+      "uid": "story:root/2/WhatToDraw/0/18/c-1/0",
+      "en": "Mina watches intently. \"So biiiig.\" She looks thoughtfully at the drawing. \"I like blue.\" ",
+      "ko_orig": "미나가 당신의 그림을 빤히 바라봅니다. \"커어어어어어어다래.\" 그녀가 생각에 잠긴 채로 말합니다. \"난 파란색이 좋아.\" ",
+      "proposed": "미나가 당신의 그림을 빤히 바라봅니다. \"커어어어어어어다래.\" 생각에 잠긴 채 그림을 보더니 말합니다. \"난 파란색이 좋아.\" ",
+      "alternatives": [
+        "미나가 당신의 그림을 빤히 바라봅니다. \"커어어어어어어다래.\" 미나가 생각에 잠긴 채 말합니다. \"난 파란색이 좋아.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "어린아이(미나)를 '그녀가'로 지칭하는 불필요한 대명사 번역투를 자연스럽게 덜어냈습니다."
+    }
+  ]
+}

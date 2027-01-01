@@ -1,0 +1,198 @@
+{
+  "batch_id": "story-032",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:15:46Z",
+  "items": [
+    {
+      "uid": "story:root/2/HavenageExplb/2",
+      "en": "He stops you in the quiet passage. \"Look, that's not what I'm here to discuss. I've been seeing some unusual network activity and, well, I know a little about you sleepers. I have a small proposition for you.\" He glances around. \"But, this is not the place for it.\"",
+      "ko_orig": "그가 당신을 조용한 통로 위에 멈춰 세웁니다. \"음, 이런 이야기나 하려고 온 건 아닌데. 요새 네트워크에서 좀 수상한 게 보이거든. 난 너희 슬리퍼들에 대해서 좀 아는 편인데, 작은 제안 하나 할까 해.\" 그가 주변을 둘러봅니다. \"그치만 여기서는 말고.\"",
+      "proposed": "그가 당신을 조용한 통로에서 멈춰 세웁니다. \"음, 이런 이야기나 하려고 온 건 아닌데. 요새 네트워크에서 좀 수상한 게 보이거든. 난 너희 슬리퍼들에 대해서 좀 아는 편인데, 작은 제안 하나 할까 해.\" 그가 주변을 둘러봅니다. \"그치만 여기서는 말고.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'in the quiet passage'의 번역으로 '통로 위에'는 부자연스럽습니다. '통로에서'로 수정합니다."
+    },
+    {
+      "uid": "story:root/2/SystemsExplb/0",
+      "en": "\"Everything the Eye runs on.\" He runs a hand along the passage wall. \"This place is a ruin, but Systems keeps it spinning somehow. At least we try to.\"",
+      "ko_orig": "\"눈에 있는 모든 걸 운영하는 시스템이지.\" 그가 복도의 벽을 향해 손을 휙휙 가리킵니다. \"여긴 사실 상 폐허야. 그래도 우리 시스템 부서는 어떻게든 이걸 돌아가게 만들고 있어. 그게, 그러니까 최소한 시도는 하고 있단 말이지.\"",
+      "proposed": "\"엘린의 눈이 돌아가는 모든 것 말이야.\" 그가 통로 벽을 손으로 훑습니다. \"여긴 사실상 폐허야. 그래도 우리 시스템 부서는 어떻게든 이걸 돌아가게 만들고 있어. 최소한 시도는 하고 있단 말이지.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "확정 용어('The Eye' -> '엘린의 눈') 미준수('눈에 있는'), 띄어쓰기 오류('사실 상' -> '사실상'), 오역('runs a hand along the passage wall'을 '벽을 향해 손을 휙휙 가리킵니다'로 번역)을 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/SystemsExplb/2",
+      "en": "He stops you in the quiet passage. \"Look, that's not what I'm here to discuss. I saw you around, and well, I know a little about you sleepers. I have a little proposition for you.\" He glances around, \"But, this is not the place for it.\"",
+      "ko_orig": "그가 당신을 조용한 통로 위에 멈춰 세웁니다. \"음, 이런 이야기나 하려고 온 건 아닌데. 음, 나도 너희 슬리퍼들에 대해서 좀 아는 편인데, 작은 제안 하나 할까 해.\" 그가 주변을 둘러봅니다. \"그치만 여기서는 말고.\"",
+      "proposed": "그가 당신을 조용한 통로에서 멈춰 세웁니다. \"음, 이런 이야기나 하려고 온 건 아닌데. 네가 돌아다니는 걸 좀 봤거든. 나도 너희 슬리퍼들에 대해 좀 아는 편이고, 작은 제안 하나 할까 해.\" 그가 주변을 둘러봅니다. \"그치만 여기서는 말고.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 'I saw you around'가 누락되어 있고 '음,'이 중복되며, '통로 위에'가 부자연스러워 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/GuardFollows/0/0",
+      "en": "You keep your head down and cut though a group of Spacers on your way towards the exit. ",
+      "ko_orig": "당신은 계속 걸음을 옮겨서, 출구 쪽으로 향하는 스페이서 무리들에 섞입니다. ",
+      "proposed": "당신은 고개를 숙인 채 출구 쪽으로 향하는 스페이서 무리 사이를 헤치고 나아갑니다. ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'keep your head down and cut through'의 의미(고개를 숙이고 무리를 헤치고 지나감)를 더 정확히 살렸습니다. 후행 공백 보존."
+    },
+    {
+      "uid": "story:root/2/GuardChase/0",
+      "en": "You break into a run, bursting through the crowd into an open tunnel. As you do, you see a flash reflected in the metal. ",
+      "ko_orig": "당신은 통로를 메운 관중들을 헤치고 냅다 달리기 시작합니다. 그러자마자, 뒤쪽에서 뭔가 반짝이는 게 벽면에 반사되어 보입니다. ",
+      "proposed": "당신은 군중을 헤치고 탁 트인 터널로 냅다 달리기 시작합니다. 그러자마자, 금속 벽면에 반짝이는 섬광이 비쳐 보입니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "원문의 'crowd'를 '관중들'로 오역한 부분을 앞선 씬(FengScene0/0/0)과 일관되게 '군중'으로 바로잡았습니다. 후행 공백 보존."
+    },
+    {
+      "uid": "story:root/2/GuardStrike/0/11",
+      "en": " Havenage guard stands over you, a compact black weapon in his hand.",
+      "ko_orig": " 해븐에이지 경비원이 소형 검은색 무기를 든 채 당신을 내려다보고 있습니다.",
+      "proposed": " 해븐에이지 보안요원이 작은 검은 무기를 든 채 당신을 내려다보고 있습니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "인접 씬(FaceGuard, ShitheadGuard, FengIntervenes)과 동일하게 '경비원'을 '보안요원'으로 통일했습니다. 선행 공백 보존."
+    },
+    {
+      "uid": "story:root/2/GuardStrike/0/25",
+      "en": "Act dumb.",
+      "ko_orig": "멍청한 척 합니다.",
+      "proposed": "멍청한 척합니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류('척 합니다' -> '척합니다') 교정."
+    },
+    {
+      "uid": "story:root/2/ShitheadGuard/0/0",
+      "en": "You start to reply but he holds up a hand. \"I don't want to hear it. You newcomers are all the same.\" He reaches back into a pocket of his tactical vest. \"I suppose you thought you were free, huh? No law, no corps, no rules.\" He laughs. \"The thing is, you took something that doesn't belong to you,\" he hooks together a pair of restraints, \"it belongs to us.\"",
+      "ko_orig": "당신이 뭐라 해보기도 전에 보안요원이 손을 올립니다. \"변명은 들을 생각 없어. 너처럼 내가 처음 보는 놈들은 맨날 하는 소리가 똑같으니까.\" 그가 자기 전술 조끼에 달린 주머니로 손을 뻗습니다. \"마음대로 하고 다녀도 되는 줄 알았지, 그치? 여기에 법이, 규칙이, 기업이 어디 있냐고 그러면서 말이야.\" 그가 웃으며 말합니다. \"네 것도 아닌 걸 마음대로 가져가면 안 되지.\" 그가 수갑을 꺼내 듭니다. \"그건 우리 거거든.\"",
+      "proposed": "당신이 뭐라 해보기도 전에 보안요원이 손을 올립니다. \"변명은 들을 생각 없어. 너희 새로 온 놈들은 맨날 똑같으니까.\" 그가 전술 조끼 주머니로 손을 뻗습니다. \"자유로운 줄 알았지, 그치? 법도, 기업도, 규칙도 없다면서 말이야.\" 그가 웃으며 말합니다. \"문제는, 네 것도 아닌 걸 가져갔다는 거야.\" 그가 수갑을 꺼내 듭니다. \"그건 우리 거거든.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'You newcomers are all the same'을 '너처럼 내가 처음 보는 놈들은'으로 오역한 부분을 교정하고 전체 대사 흐름을 원문에 가깝게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/ShitheadGuard/0/3",
+      "en": "\"I'd think one of you... things would have more respect for property. After all, isn't that all you are? A piece of corporate property that has got itself lost.\"",
+      "ko_orig": "\"너 같은 사람들… 아니지, 쇳덩이들은 사유 재산을 좀 더 존중할 줄 알아야 돼. 따지고 보면 너부터 일단 갈 곳을 잃은 기업 사유 재산의 일부니까 더더욱.\"",
+      "proposed": "\"너 같은... 그래, 너희 같은 물건들은 재산을 좀 더 존중할 줄 알아야지. 따지고 보면 너야말로 길 잃은 기업 재산 한 덩이 아니야?\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "'a piece of corporate property'를 '기업 사유 재산의 일부'로 어색하게 옮긴 부분을 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/ShitheadGuard/0/21/c-1/0",
+      "en": "He flips you face down and wrenches your arm behind you. ",
+      "ko_orig": "그는 당신을 뒤집고는 당신의 양팔을 등뒤로 돌립니다. ",
+      "proposed": "그는 당신을 엎드리게 뒤집고는 팔을 등 뒤로 비틀어 돌립니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "띄어쓰기 오류('등뒤로' -> '등 뒤로') 교정 및 'flips you face down and wrenches your arm' 표현 구체화. 후행 공백 보존."
+    },
+    {
+      "uid": "story:root/2/FengIntervenes/0/5",
+      "en": "The officer smiles and shakes his head. \"You piece of shit Feng,\" he spits, \"one cycle I swear...\" he trails off into incoherent muttering, and stalks back into the crowd.",
+      "ko_orig": "보안요원은 미소를 짓더니 고개를 절레절레 젓습니다. \"펭, 개같은 새끼.\" 그가 으르렁거립니다. \"언젠가는 두고보자고...\" 보안요원은 알아들을 수 없는 몇 마디를 더 중얼거리면서 뒤돌아 사라집니다.",
+      "proposed": "보안요원은 미소를 짓더니 고개를 절레절레 젓습니다. \"펭, 개 같은 새끼.\" 그가 으르렁거립니다. \"언젠가는 두고 보자고...\" 보안요원은 알아들을 수 없는 몇 마디를 더 중얼거리면서 뒤돌아 사라집니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류('개같은' -> '개 같은', '두고보자고' -> '두고 보자고') 교정."
+    },
+    {
+      "uid": "story:root/2/HavenageExpl/2",
+      "en": "He stops you in a quiet passage. \"Look, that's not what I'm here to discuss. I saw you lift those plans, and, well, I know a little about you sleepers. I have a small proposition for you.\" He glances around \"But, this is not the place for it.\"",
+      "ko_orig": "그가 당신을 조용한 통로 위에 멈춰 세웁니다. \"음, 이런 이야기나 하려고 온 건 아닌데. 음, 네가 도면 가지고 가는 걸 봤고, 너희 슬리퍼들에 대해서 나도 좀 아는 편인데, 작은 제안 하나 할까 해.\" 그가 주변을 둘러봅니다. \"그치만 여기서는 말고.\"",
+      "proposed": "그가 당신을 조용한 통로에서 멈춰 세웁니다. \"음, 이런 이야기나 하려고 온 건 아닌데. 네가 도면 가지고 가는 걸 봤고, 너희 슬리퍼들에 대해서 나도 좀 아는 편인데, 작은 제안 하나 할까 해.\" 그가 주변을 둘러봅니다. \"그치만 여기서는 말고.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'통로 위에'를 '통로에서'로 다듬고 대사 내 '음,' 중복을 제거했습니다."
+    },
+    {
+      "uid": "story:root/2/SystemsExpl/0",
+      "en": "\"Everything the Eye runs on.\" He runs a hand along the passage wall, \"this place is a ruin, but Systems keeps it spinning somehow. At least we try to.\"",
+      "ko_orig": "\"눈에 있는 모든 걸 운영하는 시스템이지.\" 그가 복도의 벽을 향해 손을 휙휙 가리킵니다. \"여긴 사실 상 폐허나 마찬가지야. 그래도 우리 시스템 부서는 어떻게든 이걸 돌아가게 만들고 있어. 그게, 그러니까 최소한 시도는 하고 있단 말이지.\"",
+      "proposed": "\"엘린의 눈이 돌아가는 모든 것 말이야.\" 그가 통로 벽을 손으로 훑습니다. \"여긴 사실상 폐허나 마찬가지야. 그래도 우리 시스템 부서는 어떻게든 이걸 돌아가게 만들고 있어. 최소한 시도는 하고 있단 말이지.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "확정 용어('The Eye' -> '엘린의 눈') 미준수, 띄어쓰기 오류('사실 상' -> '사실상'), 오역('runs a hand along the passage wall')을 SystemsExplb/0과 일관되게 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/SystemsExpl/2",
+      "en": "He stops you in a quiet passage. \"Look, that's not what I'm here to discuss. I saw you lift those plans, and, well, I know a little about you sleepers. I have a little proposition for you.\" He glances around \"But, this is not the place for it.\"",
+      "ko_orig": "그가 당신을 조용한 통로 위에 멈춰 세웁니다. \"음, 이런 이야기나 하려고 온 건 아닌데. 음, 네가 도면 가지고 가는 걸 봤고, 너희 슬리퍼들에 대해서 나도 좀 아는 편인데, 작은 제안 하나 할까 해.\" 그가 주변을 둘러봅니다. \"그치만 여기서는 말고.\"",
+      "proposed": "그가 당신을 조용한 통로에서 멈춰 세웁니다. \"음, 이런 이야기나 하려고 온 건 아닌데. 네가 도면 가지고 가는 걸 봤고, 너희 슬리퍼들에 대해서 나도 좀 아는 편인데, 작은 제안 하나 할까 해.\" 그가 주변을 둘러봅니다. \"그치만 여기서는 말고.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'통로 위에'를 '통로에서'로 다듬고 대사 내 '음,' 중복을 제거했습니다."
+    },
+    {
+      "uid": "story:root/2/FengGetstothePoint/0",
+      "en": "\"I have an office just across the way. Give me a cycle or two to prepare, then, when you are settled, stop by.\" He lowers his voice and gives you a dark look. \"In truth I need you. If what they say is true about you sleepers well... there's work to be done.\"",
+      "ko_orig": "\"저쪽 건너편에 내 사무실이 있어. 한두 사이클만 준비할 시간을 줘. 자네도 자리를 잡으면 들러 줘.\" 펭이 목소리를 낮추고 어두운 눈빛으로 주위를 살핍니다. \"솔직히 말하면 네가 필요해. 슬리퍼들에 관한 소문이 사실이라면... 해야 할 일이 있거든.\"",
+      "proposed": "\"저쪽 건너편에 내 사무실이 있어. 한두 사이클만 준비할 시간을 줘. 너도 자리를 잡으면 들러 줘.\" 펭이 목소리를 낮추고 어두운 눈빛으로 당신을 바라봅니다. \"솔직히 말하면 네가 필요해. 슬리퍼들에 관한 소문이 사실이라면... 해야 할 일이 있거든.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "mistranslation"
+      ],
+      "reason": "같은 문장과 씬 내에서 '네가'/'너희'와 섞여 쓰인 '자네도'를 '너도'로 통일하고, 'gives you a dark look'의 오역('주위를 살핍니다')을 '당신을 바라봅니다'로 교정했습니다."
+    }
+  ]
+}

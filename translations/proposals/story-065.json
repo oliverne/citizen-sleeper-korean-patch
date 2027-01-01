@@ -1,0 +1,193 @@
+{
+  "batch_id": "story-065",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:17:47Z",
+  "items": [
+    {
+      "uid": "story:root/2/HangingwithLem/0/15/c-1/0",
+      "en": "\"Maybe because I'm stubborn.\" He smiles. \"Or maybe there's a lesson in there for little Mina. Not sure.\" ",
+      "ko_orig": "\"내 고집일지도 모르지.\" 그가 미소를 짓습니다. \"아니면 우리 미나한테 좋은 구경이 될지도 모른다고 생각해서나. 잘 모르겠어.\" ",
+      "proposed": "\"내 고집일지도 모르지.\" 그가 미소를 짓습니다. \"아니면 우리 미나한테 좋은 배움이 될지도 몰라서. 잘 모르겠어.\" ",
+      "alternatives": [
+        "\"내 고집일지도 모르지.\" 그가 미소를 짓습니다. \"아니면 어린 미나한테 좋은 교훈이 될지도 몰라서. 잘 모르겠어.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'a lesson in there for little Mina'는 '배움/교훈'의 의미이므로 '좋은 구경'보다 '좋은 배움'이 정확하며, '생각해서나.'의 어색한 연결을 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/LemChatting2/0/18/c-0/0",
+      "en": "Mina suddenly grabs her slate, now half obscured by shiny black tape and brings it over. ",
+      "ko_orig": "미나가 재빨리 자기 태블릿을 찾아 쪼르르 가져옵니다. 거의 절반쯤은 검은 테이프로 칭칭 감아놨네요. ",
+      "proposed": "미나가 재빨리 자기 태블릿을 찾아 쪼르르 가져옵니다. 거의 절반쯤은 반짝이는 검은 테이프로 가려져 있습니다. ",
+      "alternatives": [
+        "미나가 재빨리 자기 태블릿을 찾아 쪼르르 가져옵니다. 거의 절반쯤은 검은 테이프로 칭칭 감겨 있습니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "style"
+      ],
+      "reason": "동일 씬 나레이션의 '-습니다' 어투와 달리 '감아놨네요.'로 해요체 종결이 섞여 있어 어투를 통일하고 원문 'half obscured by shiny black tape'의 의미를 살렸습니다."
+    },
+    {
+      "uid": "story:root/2/Drawingatree/0",
+      "en": "\"I never even saw a tree,\" says Mina, \"but Esther showed me.\" She starts with a line. Then she draws a V, splitting it in two directions. Then she splits those lines again. She keeps doing this, keeps splitting and splitting the lines until before long the whole slate is filled with branches. She sets it down proudly and hands you the pen. \"Your turn,\" she says. ",
+      "ko_orig": "\"난 나무 본 적 없어.\" 미나가 말합니다, \"그치만 에스더가 가르쳐줬어.\" 그녀가 선을 하나 쭉 그리고는, 거기서 뻗어지는 V자 모양의 갈래를 그립니다. 거기서 V자를 그리고, 그렇게 나누고 나누길 계속 반복합니다. 어느덧 태블릿은 가지가 무성한 나무로 꽉 찹니다. 미나가 자랑스럽게 당신에게 태블릿과 펜을 내밉니다. \"로봇 차례!\" 미나가 말합니다. ",
+      "proposed": "\"난 나무 본 적 없어.\" 미나가 말합니다. \"그치만 에스더가 가르쳐 줬어.\" 미나가 선을 하나 쭉 그리고는, 거기서 두 갈래로 뻗어 나가는 V자를 그립니다. 거기서 또 선을 나누고, 그렇게 나누고 나누길 계속 반복합니다. 어느덧 태블릿은 가지가 무성한 나무로 꽉 찹니다. 미나가 자랑스럽게 태블릿을 내려놓고 당신에게 펜을 건넵니다. \"로봇 차례!\" 미나가 말합니다. ",
+      "alternatives": [
+        "\"난 나무 본 적 없어.\" 미나가 말합니다. \"그치만 에스더가 가르쳐 줬어.\" 미나가 선을 하나 쭉 그리고는, 두 갈래로 갈라지는 V자를 그립니다. 거기서 또 선을 나누고, 그렇게 나누고 나누길 계속 반복합니다. 어느덧 태블릿은 가지가 무성한 나무로 꽉 찹니다. 미나가 자랑스럽게 태블릿을 내려놓고 당신에게 펜을 건넵니다. \"이제 네 차례야.\" 미나가 말합니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "'말합니다,'의 쉼표를 마침표로 고치고, 비표준 피동 표현 '뻗어지는'을 '뻗어 나가는'으로 교정했으며, 원문 'sets it down proudly and hands you the pen'을 반영했습니다."
+    },
+    {
+      "uid": "story:root/2/LeavingLem3/3",
+      "en": "You stop and take out the two films, the faces, yours and Lem's staring out from them like figures encased in ice. How did Castor even get these images?",
+      "ko_orig": "당신은 멈춰 서서 필름 두 개, 사진 두 개를 꺼냅니다. 얼음 속에서 너머를 내다보듯 당신과 렘이 정면을 바라보고 있습니다. 이 사진들은 캐스터가 도대체 어디서 가져온 거죠?",
+      "proposed": "당신은 멈춰 서서 필름 두 장을 꺼냅니다. 얼음에 갇힌 것처럼 당신과 렘의 얼굴이 그 너머를 바라보고 있습니다. 캐스터는 이 사진들을 도대체 어디서 구한 걸까요?",
+      "alternatives": [
+        "당신은 멈춰 서서 필름 두 개를 꺼냅니다. 얼음에 갇힌 인물들처럼 당신과 렘의 얼굴이 정면을 바라보고 있습니다. 캐스터는 이 사진들을 도대체 어디서 구한 걸까요?"
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "awkward"
+      ],
+      "reason": "'필름 두 개, 사진 두 개'의 중복·어색한 표현을 다듬고, 나레이션 '-습니다' 어투와 어긋나는 '가져온 거죠?'를 '구한 걸까요?'로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/LeavingLem2/0",
+      "en": "\"Of course. Well if you need anything, give me a shout.\" He smiles warmly, a little confused at your visit. \"Get some rest, Sleeper.\" ",
+      "ko_orig": "\"그래. 어쨌든 뭐 필요한 거 있으면 언제든 말해.\" 그가 따스하게 웃어보입니다. 당신의 갑작스러운 방문에 다소 혼란스러워 보이지만요. \"좀 쉬어, 슬리퍼.\" ",
+      "proposed": "\"그래. 어쨌든 뭐 필요한 거 있으면 언제든 말해.\" 당신의 갑작스러운 방문에 다소 혼란스러워하면서도 그는 따스하게 웃어 보입니다. \"좀 쉬어, 슬리퍼.\" ",
+      "alternatives": [
+        "\"그래. 어쨌든 뭐 필요한 거 있으면 언제든 말해.\" 그가 따스하게 웃어 보입니다. 당신의 갑작스러운 방문에 다소 혼란스러워 보입니다. \"좀 쉬어, 슬리퍼.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "style"
+      ],
+      "reason": "나레이션 '-습니다' 어투와 어긋나는 '혼란스러워 보이지만요.'의 해요체 종결을 통일하고 문장 흐름을 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/LeavingLem2/6",
+      "en": "You stop and take out the two films, the two faces, yours and Lem's staring out from them like figures encased in ice. How did Castor even get these images?",
+      "ko_orig": "당신은 멈춰 서서 필름 두 개, 사진 두 개를 꺼냅니다. 얼음 속에서 너머를 내다보듯 당신과 렘이 정면을 바라보고 있습니다. 이 사진들은 캐스터가 도대체 어디서 가져온 거죠?",
+      "proposed": "당신은 멈춰 서서 필름 두 장을 꺼냅니다. 얼음에 갇힌 것처럼 당신과 렘의 얼굴이 그 너머를 바라보고 있습니다. 캐스터는 이 사진들을 도대체 어디서 구한 걸까요?",
+      "alternatives": [
+        "당신은 멈춰 서서 필름 두 개를 꺼냅니다. 얼음에 갇힌 인물들처럼 당신과 렘의 얼굴이 정면을 바라보고 있습니다. 캐스터는 이 사진들을 도대체 어디서 구한 걸까요?"
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "awkward"
+      ],
+      "reason": "LeavingLem3/3과 동일한 문장으로, '필름 두 개, 사진 두 개'의 중복 표현과 해요체 종결('가져온 거죠?')을 나레이션 어투에 맞게 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/BlissScene1/0/20/c-1/0",
+      "en": "\"Everyone on this station is looking for work. Get in here.\" ",
+      "ko_orig": "\"정거장에 있는 사람들 누구든 일 필요하지 않은 사람이 있대? 들었으면 이리 들어와.\" ",
+      "proposed": "\"이 정거장에서 일거리 안 찾는 사람이 어디 있어? 들었으면 이리 들어와.\" ",
+      "alternatives": [
+        "\"이 정거장에서 일 안 찾는 사람이 어디 있어? 들었으면 이리 들어와.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'정거장에 있는 사람들 누구든 일 필요하지 않은 사람이 있대?'는 문장이 길고 어색하여 원문 의미에 맞게 간결하게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/HelpingBliss/0/0",
+      "en": "She deftly moves around the unit, making space for you beside the central seam in the dented case. \"Just take a grip here and lift out and up, then I can get in and unbolt it.\" She whacks the unit with the wrench. \"Whole thing is twisted to shit.\"",
+      "ko_orig": "블리스가 재빨리 장치 옆으로 움직여 찌그러진 외장 중앙의 이음매 옆에 당신이 설 자리를 만듭니다. \"여기를 잡고 바깥쪽 위로 들어 올려. 그러면 내가 안에 손을 넣어 볼트를 풀 수 있어.\" 블리스가 렌치로 장치를 쾅 두드립니다. \"젠장, 통째로 뒤틀렸네.\"",
+      "proposed": "그녀가 재빨리 장치 옆으로 움직여 찌그러진 외장 중앙의 이음매 옆에 당신이 설 자리를 만듭니다. \"여기를 잡고 바깥쪽 위로 들어 올려. 그러면 내가 안에 손을 넣어 볼트를 풀 수 있어.\" 그녀가 렌치로 장치를 쾅 두드립니다. \"젠장, 통째로 뒤틀렸네.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "블리스는 HelpingBliss/0/4에서 처음 자기 이름을 밝히므로, 그 이전 지문에서 '블리스가'로 지칭하면 서사 순서가 어긋납니다. 원문대로 '그녀가'로 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/HelpingBliss/0/2",
+      "en": "You dig your fingers under the casing and lift it away, the metal squealing from the force. She puts her hands under, spinning the wrench to slip out the bolts, catching them in her other hand when they spiral free. \"All good.\"",
+      "ko_orig": "당신이 외장 덮개 아래에 손가락을 넣어 들어 올리자 금속이 끼익 소리를 냅니다. 블리스가 그 밑으로 손을 뻗어 렌치로 볼트를 풀고, 풀려 나온 볼트가 둥둥 떠오를 때마다 다른 손으로 낚아챕니다. \"좋아.\"",
+      "proposed": "당신이 외장 덮개 아래에 손가락을 넣어 들어 올리자 금속이 끼익 소리를 냅니다. 그녀가 그 밑으로 손을 뻗어 렌치로 볼트를 풀고, 풀려 나온 볼트가 둥둥 떠오를 때마다 다른 손으로 낚아챕니다. \"좋아.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "HelpingBliss/0/0과 마찬가지로 자기소개(0/4) 이전이므로 원문 'She'에 맞춰 '그녀가'로 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/HelpingBliss/0/4",
+      "en": "The casing lifts off, revealing the ornate piping of the unit's interior. She whistles at the mess of ducts and filters. \"By the way, everyone calls me Bliss.\" She pats you on the shoulder, offering little in the way of an explanation.",
+      "ko_orig": "외장을 들어 올리자 내부의 복잡한 배관이 드러납니다. 블리스가 어지럽게 뒤엉킨 덕트와 필터들을 보며 휘파람을 붑니다. \"그런데 다들 날 블리스라고 불러.\" 그녀가 별다른 설명도 없이 당신의 어깨를 두드립니다.",
+      "proposed": "외장을 들어 올리자 내부의 복잡한 배관이 드러납니다. 그녀가 어지럽게 뒤엉킨 덕트와 필터들을 보며 휘파람을 붑니다. \"그런데 다들 날 블리스라고 불러.\" 블리스가 별다른 설명도 없이 당신의 어깨를 두드립니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "이름을 밝히는 대사 직전 지문에서 먼저 '블리스가'라고 쓰고 직후에 '그녀가'라고 써서 순서가 뒤바뀌어 있습니다. 소개 전후에 맞춰 대명사와 이름을 재배치했습니다."
+    },
+    {
+      "uid": "story:root/2/HelpingBliss/0/18/c-1/0",
+      "en": "\"It is for now, yeah. Whether I like it or not.\" She looks at you like that should mean something.",
+      "ko_orig": "\"지금은 뭐, 그렇지. 내가 좋든, 싫든.\" 뭔가 다른 의미라도 있는 표현이군요.",
+      "proposed": "\"지금은 뭐, 그렇지. 내가 좋든 싫든.\" 그녀는 그게 무슨 뜻인지 알아듣길 바라는 듯 당신을 바라봅니다.",
+      "alternatives": [
+        "\"지금은 뭐, 그렇지. 내가 좋든 싫든.\" 그녀는 그게 무슨 의미인지 알아야 한다는 듯 당신을 바라봅니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "mistranslation"
+      ],
+      "reason": "나레이션 '-습니다' 어투와 어긋나는 '-군요.' 종결을 통일하고, 원문 'She looks at you like that should mean something.'의 시선 묘사를 정확히 살렸습니다."
+    },
+    {
+      "uid": "story:root/2/BlissCurrentStatus/0/22/c-0/0",
+      "en": "\"Long story. Some people just can't keep promises.\"",
+      "ko_orig": "\"말하자면 길지. 약속을 지키지 않는 사람들에 대한 이야기.\"",
+      "proposed": "\"말하자면 길지. 약속을 안 지키는 사람들이 좀 있어.\"",
+      "alternatives": [
+        "\"말하자면 길어. 약속도 못 지키는 사람들 얘기지.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'약속을 지키지 않는 사람들에 대한 이야기.'는 번역투 명사형 종결로 다소 어색해 자연스러운 구어체 대사로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/BlissCurrentStatus/0/22/c-1/0",
+      "en": "\"I appreciate it. Let me finish before you jump though.\"",
+      "ko_orig": "\"고맙네. 하지만 나서기 전에 내 얘기부터 끝까지 들어 줘.\"",
+      "proposed": "\"고마워. 그래도 나서기 전에 내 얘기부터 끝까지 들어 줘.\"",
+      "alternatives": [
+        "\"고마워. 하지만 나서기 전에 내 얘기부터 끝까지 들어 줘.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "style"
+      ],
+      "reason": "같은 씬의 블리스 대사는 전반적으로 친근한 반말인데 '고맙네.'만 다소 노령층/하오체 어감이라 일관되게 '고마워.'로 맞췄습니다."
+    }
+  ]
+}

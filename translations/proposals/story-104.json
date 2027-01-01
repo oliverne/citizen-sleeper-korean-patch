@@ -1,0 +1,264 @@
+{
+  "batch_id": "story-104",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:19:56Z",
+  "items": [
+    {
+      "uid": "story:root/2/AkiFlux/6",
+      "en": "\"The flux event here was much like the first ones we felt on Ember's Step; localized, destructive but bearable. But in time its strength grew. I don't know if it will be the same here, but...\" She pauses.",
+      "ko_orig": "\"저번에 찾아왔던 흐름은 우리가 걸음에서 처음 느꼈던 거랑 비슷했어. 파괴적이었지만, 국소적이었고 버틸 만도 했지. 하지만 점점 흐름은 거세졌어. 여기서도 그런 일이 반복될지는 모르겠지만...\" 그녀가 말을 멈추고 생각합니다.",
+      "proposed": "\"저번에 찾아왔던 흐름은 우리가 엠버의 걸음에서 처음 느꼈던 거랑 비슷했어. 파괴적이었지만, 국소적이었고 버틸 만도 했지. 하지만 점점 흐름은 거세졌어. 여기서도 그런 일이 반복될지는 모르겠지만...\" 그녀가 말을 멈추고 생각합니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 단독 지칭 '걸음'(Ember's Step)을 '엠버의 걸음'으로 통일합니다."
+    },
+    {
+      "uid": "story:root/2/AkiNegScene3/0/4",
+      "en": "You and Aki stand side by side at the viewing window in silence. The dusthouse is dark, the dust no longer cycling in the simulated wind, the stepsilk gray and frayed into fibers that dot the dull sand.",
+      "ko_orig": "당신과 아키는 나란히 서서, 조용히 전망창 안을 바라봅니다. 어두컴컴한 사막실 안에는 더 이상 바람도, 흩날리는 모래도 보이지 않습니다. 휑하게 드러난 회색빛으로 시든 걸음비단 뿌리에 모래가 점점이 내려앉아 있습니다.",
+      "proposed": "당신과 아키는 나란히 서서, 조용히 전망창 안을 바라봅니다. 어두컴컴한 사막실 안에는 더 이상 바람도, 흩날리는 모래도 보이지 않습니다. 걸음비단은 회색빛으로 시들어 풀어진 섬유들이 칙칙한 모래 위에 점점이 흩어져 있습니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문에 없는 '뿌리'가 추가되었고 '섬유들이 모래 위에 점점이 흩어져 있다'는 주객 관계가 뒤바뀐 오역을 교정합니다."
+    },
+    {
+      "uid": "story:root/2/AkiNegScene3/0/28/c-1/0",
+      "en": "Aki is silent for a moment. \"Our practices, our lives require the materials, the patterns that Step provides. If this ecosystem is dead then our heritage is dead...\" She pauses. \"And yet we still go on living.\"",
+      "ko_orig": "아키는 잠시 침묵하다가 말합니다. \"우리 삶의 양식, 우리의 삶 자체는 걸음에서 기를 수 있는 것들, 걸음의 기후, 걸음 그 자체를 기반으로 한 것이었어. 이 생태계, 우리의 전통이 이제 죽은 거라면...\" 그녀가 멈췄다 덧붙입니다. \"그래도 우리는 여전히 살아가야 해.\"",
+      "proposed": "아키는 잠시 침묵하다가 말합니다. \"우리 삶의 양식, 우리의 삶 자체는 엠버의 걸음에서 기를 수 있는 것들, 그곳의 기후, 엠버의 걸음 그 자체를 기반으로 한 것이었어. 이 생태계, 우리의 전통이 이제 죽은 거라면...\" 그녀가 멈췄다 덧붙입니다. \"그래도 우리는 여전히 살아가야 해.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 위성 단독 표기 '걸음'(Step)을 '엠버의 걸음'으로 통일하고 반복을 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/AkiNegScene3/0/28/c-2/0",
+      "en": "Aki is silent for a moment. \"Yes. We were conserving the life of our world. And now that it is gone... What then? What meaning do we have?\"",
+      "ko_orig": "아키는 잠시 침묵하다가 말합니다. \"그래, 우린 우리 세상의 생명들을 지켜왔어. 근데 이제… 아무것도 남지 않았는걸. 저 사막실 안에는.\"",
+      "proposed": "아키는 잠시 침묵하다가 말합니다. \"그래, 우린 우리 세상의 생명들을 지켜왔어. 근데 이제... 아무것도 남지 않았어. 그럼 이젠 어떻게 하지? 우리에게 무슨 의미가 있는 걸까?\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "원문의 마지막 두 문장('What then? What meaning do we have?') 누락을 보완하고, 비표준 유니코드 말줄임표('…')를 ASCII '...'로 교체합니다."
+    },
+    {
+      "uid": "story:root/2/AkiConsiders2/2",
+      "en": "You look away from the dusthouse; looking at it is painful. Whatever comes now for the people of the Wind's Long Shadow, for Aki and her crew, it will have to be something new.",
+      "ko_orig": "당신은 더스트하우스에서 시선을 돌립니다. 바라보는 것만으로도 괴롭습니다. 앞으로 윈즈 롱 섀도의 사람들과 아키, 그녀의 선원들에게 무슨 일이 닥치든 이전과는 다른 무언가여야만 합니다.",
+      "proposed": "당신은 사막실에서 시선을 돌립니다. 바라보는 것만으로도 괴롭습니다. 앞으로 윈즈 롱 섀도의 사람들과 아키, 그녀의 선원들에게 무슨 일이 닥치든 이전과는 다른 무언가여야만 합니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "동일 인물의 앞선 씬들(AkiFlux, AkiNegScene3)에서 dusthouse를 '사막실'로 일관되게 번역하고 있으므로 '더스트하우스'를 '사막실'로 통일합니다."
+    },
+    {
+      "uid": "story:root/2/AkiConsiders2/4",
+      "en": "Their burden is gone. They do not carry their world forward any more. But can they survive its loss?",
+      "ko_orig": "걸음에서 가져온 것을 짊어지고 있다는 무거운 짐은 이제 사라져버렸습니다. 하지만 그걸 잃고도 이들은 살아남을 수 있을까요?",
+      "proposed": "엠버의 걸음에서 가져온 것을 짊어지고 있다는 무거운 짐은 이제 사라져버렸습니다. 하지만 그걸 잃고도 이들은 살아남을 수 있을까요?",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 위성 단독 표기 '걸음'을 '엠버의 걸음'으로 통일합니다."
+    },
+    {
+      "uid": "story:root/2/PetrArgumentScene/0/4",
+      "en": "There is a loose crowd around the supplies you have unloaded, and a tense mood brewing among them. You sit nearby, on the edge of the shuttle's docking tunnel, resting. ",
+      "ko_orig": "보급품을 다 내린 후 셔틀의 도킹 터널 끄트머리에 앉아서쉬고 있는데, 주변이 웅성거리는 게 느껴집니다. 당신 주위에 모여든 사람들에게서 묘한 긴장감이 느껴집니다. ",
+      "proposed": "보급품을 다 내린 후 셔틀의 도킹 터널 끄트머리에 앉아서 쉬고 있는데, 주변이 웅성거리는 게 느껴집니다. 당신 주위에 모여든 사람들에게서 묘한 긴장감이 느껴집니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오타('앉아서쉬고' -> '앉아서 쉬고')를 교정합니다. (후행 공백 보존)"
+    },
+    {
+      "uid": "story:root/2/PetrArgumentScene/0/7",
+      "en": "Further away crews from Ember's Song continue their lives as usual, coming and going, trading, discussing. There is a quiet efficiency to the hub, set up as a common space for the swarm of small ships from Ember's Song that are part of flotilla. Unlike Hearth or Step, there is no one capital ship for this moon's refugees, just a mass of individuals traveling in concert.  ",
+      "ko_orig": "조금 떨어진 곳에서는 엠버의 노래 출신 선원들이 평소처럼 오가고 거래하며 이야기를 나눕니다. 이곳 허브에는 조용하고 효율적인 분위기가 감돕니다. 난민선단에 합류한 노래 출신 소형 선박들이 공용 공간으로 마련한 장소입니다. 불꽃이나 걸음과 달리 이 위성 출신 난민들에게는 중심이 되는 대형 선박이 없습니다. 수많은 사람들이 각자의 배로 함께 항해하고 있을 뿐입니다.  ",
+      "proposed": "조금 떨어진 곳에서는 엠버의 노래 출신 선원들이 평소처럼 오가고 거래하며 이야기를 나눕니다. 이곳 허브에는 조용하고 효율적인 분위기가 감돕니다. 난민선단에 합류한 엠버의 노래 출신 소형 선박들이 공용 공간으로 마련한 장소입니다. 엠버의 불꽃이나 엠버의 걸음과 달리 이 위성 출신 난민들에게는 중심이 되는 대형 선박이 없습니다. 수많은 사람들이 각자의 배로 함께 항해하고 있을 뿐입니다.  ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 위성 단독 표기 '노래'/'불꽃'/'걸음'을 각각 '엠버의 노래'/'엠버의 불꽃'/'엠버의 걸음'으로 통일합니다. (후행 공백 2칸 보존)"
+    },
+    {
+      "uid": "story:root/2/PetrArgumentScene/0/10",
+      "en": "\"We told Hearth we didn't want their scraps.\" The jeering voice comes out of the small crowd nearby. ",
+      "ko_orig": "\"불꽃에서 주는 고철은 필요 없다고 했을 텐데.\" 근처 군중 속에서 비웃는 목소리가 들립니다. ",
+      "proposed": "\"엠버의 불꽃에서 주는 고철은 필요 없다고 했을 텐데.\" 근처 군중 속에서 비웃는 목소리가 들립니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 '불꽃'(Hearth)을 '엠버의 불꽃'으로 통일합니다. (후행 공백 보존)"
+    },
+    {
+      "uid": "story:root/2/PetrArgumentScene/0/13",
+      "en": "You turn to see a gaunt, pale man, wearing the industrial work-gear you have seen many of the Song refugees wearing. \"You hear me?\"",
+      "ko_orig": "고개를 돌리자 뺨이 핼쑥하고 창백한 남자가 보입니다. 그는 노래에서 온 난민들이 즐겨 입는 산업용 작업복을 걸치고 있습니다. \"내 말 듣고 있어?\"",
+      "proposed": "고개를 돌리자 뺨이 핼쑥하고 창백한 남자가 보입니다. 그는 엠버의 노래에서 온 난민들이 즐겨 입는 산업용 작업복을 걸치고 있습니다. \"내 말 듣고 있어?\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 '노래'(Song)를 '엠버의 노래'로 통일합니다."
+    },
+    {
+      "uid": "story:root/2/PetrsArgument/0/0",
+      "en": "\"We agreed to join the flotilla for joint protection, we did not agree to Ember's Hearth using the flotilla to secure their control of the moons.\" You realize Petr is addressing the crowd as much as he is addressing you.",
+      "ko_orig": "\"우린 난민선단에 합류하겠다고 했지, 불꽃이 위성 통제권을 굳히겠다고 난민선단을 이용하는 데에 동의한 적은 절대 없어.\" 페터는 당신뿐만 아니라, 주변에 서 있는 군중들도 들으라는 듯 말합니다.",
+      "proposed": "\"우린 난민선단에 합류하겠다고 했지, 엠버의 불꽃이 위성 통제권을 굳히겠다고 난민선단을 이용하는 데에 동의한 적은 절대 없어.\" 페터는 당신뿐만 아니라, 주변에 서 있는 군중들도 들으라는 듯 말합니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 'Ember's Hearth'를 '엠버의 불꽃'으로 통일합니다."
+    },
+    {
+      "uid": "story:root/2/PetrsArgument/0/16/c-0/0",
+      "en": "\"Sol is a farmer, even the people of Song know that he was simply the sole survivor of Hearth's leadership. His authority means nothing.\"",
+      "ko_orig": "\"솔은 그저 농부야. 불꽃의 지도자들이 모두 죽고 솔 혼자 살아남았다는 건 노래 사람들도 알아. 그 자의 권위 따위는 아무 의미 없어.\"",
+      "proposed": "\"솔은 그저 농부야. 엠버의 불꽃 지도자들이 모두 죽고 솔 혼자 살아남았다는 건 엠버의 노래 사람들도 알아. 그자의 권위 따위는 아무 의미 없어.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "typo"
+      ],
+      "reason": "확정 용어집에 따라 '불꽃'/'노래'를 '엠버의 불꽃'/'엠버의 노래'로 통일하고 띄어쓰기('그 자의' -> '그자의')를 교정합니다."
+    },
+    {
+      "uid": "story:root/2/PetrsArgument/0/16/c-1/0",
+      "en": "\"Then why are you delivering supplies for Hearth?\" Petr laughs. \"You need to check your alliances, Sleeper.\"",
+      "ko_orig": "\"그럼 왜 네가 불꽃이 보낸 보급품을 나른 건데?\" 페터가 웃음을 터뜨립니다. \"어느 편에 설지 잘 정해야겠는데, 슬리퍼.\"",
+      "proposed": "\"그럼 왜 네가 엠버의 불꽃에서 보낸 보급품을 나른 건데?\" 페터가 웃음을 터뜨립니다. \"어느 편에 설지 잘 정해야겠는데, 슬리퍼.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 '불꽃'(Hearth)을 '엠버의 불꽃'으로 통일하고 조사를 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/PetrPushes/0/0",
+      "en": "Petr looks around at the crowd. \"Hearth think they can buy us. But we remember the past.\" A rumble of agreement runs through the crowd. He smiles at them. \"Take the supplies if you wish of course. We are not wasteful\"",
+      "ko_orig": "페터가 군중들을 둘러봅니다. \"불꽃은 우릴 회유할 수 있다고 믿는 모양인데, 우린 과거를 기억한다고.\" 동의하는 웅성거림이 울립니다. 그가 사람들을 향해 미소를 보입니다. \"그래도 원한다면 보급품은 챙겨가자고. 버리는 것도 문제이니.\"",
+      "proposed": "페터가 군중들을 둘러봅니다. \"엠버의 불꽃은 우릴 회유할 수 있다고 믿는 모양인데, 우린 과거를 기억한다고.\" 동의하는 웅성거림이 울립니다. 그가 사람들을 향해 미소를 보입니다. \"그래도 원한다면 보급품은 챙겨가자고. 버리는 것도 문제이니.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 '불꽃'(Hearth)을 '엠버의 불꽃'으로 통일합니다."
+    },
+    {
+      "uid": "story:root/2/PetrPushes/0/4",
+      "en": "\"I'm not one for shooting the messenger, Sleeper.\" Says Petr as he approaches. \"But we cannot concede to Hearth here, not for a moment.\"",
+      "ko_orig": "\"전령을 쏴 죽이는 짓은 안 하겠지만, 슬리퍼.\" 페터가 말합니다. \"우린 여기에 잠시라도, 불꽃이 스며오는 걸 용납할 수 없어.\"",
+      "proposed": "\"전령을 쏴 죽이는 짓은 안 하겠지만, 슬리퍼.\" 페터가 말합니다. \"우린 여기에 잠시라도, 엠버의 불꽃이 스며오는 걸 용납할 수 없어.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 '불꽃'(Hearth)을 '엠버의 불꽃'으로 통일합니다."
+    },
+    {
+      "uid": "story:root/2/PetrPushes/0/18/c-0/0",
+      "en": "\"I can see that.\" ",
+      "ko_orig": "\"그래보이네.\" ",
+      "proposed": "\"그래 보이네.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오타('그래보이네.' -> '그래 보이네.')를 교정합니다. (후행 공백 보존)"
+    },
+    {
+      "uid": "story:root/2/PetrPushes/0/18/c-1/0",
+      "en": "\"You already put yourself in the middle of it, Sleeper. Don't you see that?\"",
+      "ko_orig": "\"넌 이미 깊숙히 끼어들어버렸어. 아직도 모르겠어?\"",
+      "proposed": "\"넌 이미 깊숙이 끼어들어버렸어, 슬리퍼. 아직도 모르겠어?\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "맞춤법 오류('깊숙히' -> '깊숙이')를 교정하고 누락된 호칭('슬리퍼')을 복원합니다."
+    },
+    {
+      "uid": "story:root/2/PetrSits/0/0",
+      "en": "Petr sits beside you on the docking tunnel's lip. \"What was your plan, Sleeper? Unload the supplies and wait for someone to start throwing them back at you?\" He nods at the crowd rifling through the crates. \"Because that's what was about to happen.\"",
+      "ko_orig": "페터가 당신 옆에 앉습니다. \"그래서 무슨 반응을 기대하고 온 건데, 슬리퍼? 보급품을 내리다보면 누가 상자를 다시 너한테 던질 거란 생각은 안 해봤어?\" 그가 상자를 샅샅이 뒤지는 군중들을 가리킵니다. \"그러니까 그런 일이 일어날 뻔했으니까.\"",
+      "proposed": "페터가 당신 옆에 앉습니다. \"그래서 무슨 반응을 기대하고 온 건데, 슬리퍼? 보급품을 내리다 보면 누가 상자를 다시 너한테 던질 거란 생각은 안 해봤어?\" 그가 상자를 샅샅이 뒤지는 군중들을 가리킵니다. \"진짜 그런 일이 벌어질 뻔했으니까.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "띄어쓰기('내리다보면' -> '내리다 보면')를 교정하고, 어색한 번역투('\"그러니까 그런 일이 일어날 뻔했으니까.\"')를 자연스럽게 윤문합니다."
+    },
+    {
+      "uid": "story:root/2/PetrWhatHappened/0/10",
+      "en": "\"Why do they hate Hearth?\"",
+      "ko_orig": "\"왜 그렇게 다들 불꽃을 싫어하지?\"",
+      "proposed": "\"왜 그렇게 다들 엠버의 불꽃을 싫어하지?\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 '불꽃'(Hearth)을 '엠버의 불꽃'으로 통일합니다."
+    },
+    {
+      "uid": "story:root/2/PetrWhatHappened/0/14/c-1/0",
+      "en": "\"We\" Petr says with emphasis, \"do not hate Hearth, we simply do not trust them.\"",
+      "ko_orig": "\"우린.\" 페터가 힘주어 말합니다. \"불꽃을 미워하는 게 아니야. 다만 믿지 않을 뿐이지.\"",
+      "proposed": "\"우린.\" 페터가 힘주어 말합니다. \"엠버의 불꽃을 미워하는 게 아니야. 다만 믿지 않을 뿐이지.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 '불꽃'(Hearth)을 '엠버의 불꽃'으로 통일합니다."
+    },
+    {
+      "uid": "story:root/2/HearthHistory/0/0",
+      "en": "\"Do you know anything about Ember's moons, Sleeper? Or were you planning to wander into this flotilla totally blind. An objective outsider offering help.\" He rolls his eyes.",
+      "ko_orig": "\"우리 위성들에 대해서 뭐라도 알고 있긴 해, 슬리퍼? 아니면 솔직히 넌 그냥 눈을 감은 채로 돌아다니는 거나 마찬가지야. 도움을 주려고 온 거든 뭐든.\" 그가 눈동자를 굴립니다.",
+      "proposed": "\"우리 위성들에 대해서 뭐라도 알고 있긴 해, 슬리퍼? 아니면 그냥 눈을 감은 채로 이 난민선단에 뛰어든 거야? 도움을 주려는 객관적인 외부인 행세하면서.\" 그가 눈동자를 굴립니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'flotilla' 및 비꼬는 뉘앙스('An objective outsider offering help')가 뭉개지고 어색하게 이어진 문장을 원문에 맞게 자연스럽게 다듬었습니다."
+    }
+  ]
+}

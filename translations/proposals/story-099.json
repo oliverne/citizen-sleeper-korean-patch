@@ -1,0 +1,134 @@
+{
+  "batch_id": "story-099",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:19:46Z",
+  "items": [
+    {
+      "uid": "story:root/2/PeakeFluxedScene1/0/4",
+      "en": "\"Sleeper, come look at this!\" Peake is poring over one of the displays of the makeshift decoding suite they have set up in the Climbing Briar's cargo bay. On the screen a clump of data pathways, like an ingrown rootball, has started to untangle.",
+      "ko_orig": "\"슬리퍼, 와서 이것 좀 봐!\" 클라이밍 브라이어의 화물창에 설치해놓은 해독기의, 무수한 스크린 중 하나 앞에서 고민하던 피크가 당신을 부릅니다. 안으로 말려들어간 뿌리처럼 얽히고 얽힌 데이터 다발들이 서서히 풀어지는 게 스크린에 보입니다.",
+      "proposed": "\"슬리퍼, 와서 이것 좀 봐!\" 클라이밍 브라이어의 화물창에 임시로 설치한 해독 장치의 스크린 중 하나에 몰두하던 피크가 당신을 부릅니다. 안으로 말려들어간 뿌리처럼 얽히고 얽힌 데이터 다발들이 서서히 풀어지는 게 스크린에 보입니다.",
+      "alternatives": [
+        "\"슬리퍼, 와서 이것 좀 봐!\" 클라이밍 브라이어의 화물창에 임시로 차린 해독 장치의 화면 앞에서 몰두하던 피크가 당신을 부릅니다. 안으로 말려들어간 뿌리처럼 얽히고설킨 데이터 다발이 서서히 풀리는 모습이 화면에 보입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "원문 'makeshift decoding suite'와 'is poring over'의 의미를 반영하고, 불필요한 '무수한' 추가 및 '해독기의,' 어색한 쉼표를 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeInside/0/2",
+      "en": "\"The flux event itself really did a number on unprotected nodes like this one. Most of the Eye's systems are screened against radiation and interference, but these exposed nodes?\" Peake makes a ripping motion with their hands. \"Torn apart.\"",
+      "ko_orig": "\"흐름이, 무방비한 노드들은 전부 이렇게 만들었어. 대부분 눈의 시스템들은 외부 간섭과 파장에 방어 조치가 되어 있지만, 이런 노드들은?\" 피크가 두 손을 모아 산산이 찢어지는 모습을 흉내냅니다. \"산산조각나는 거지.\"",
+      "proposed": "\"흐름이 무방비한 노드들은 전부 이렇게 만들었어. 엘린의 눈의 시스템들은 대부분 방사선과 간섭에 방어 조치가 되어 있지만, 이렇게 노출된 노드들은?\" 피크가 두 손을 모아 산산이 찢어지는 모습을 흉내 냅니다. \"산산조각나는 거지.\"",
+      "alternatives": [
+        "\"흐름이 무방비한 노드들은 전부 이렇게 만들었어. 대부분 엘린의 눈 시스템들은 방사선과 간섭에 방어 조치가 되어 있지만, 이렇게 노출된 노드들은?\" 피크가 두 손을 모아 산산이 찢어지는 모습을 흉내 냅니다. \"산산조각나는 거지.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "mistranslation"
+      ],
+      "reason": "확정 용어집에 따라 단독 'the Eye'를 '눈' 대신 '엘린의 눈'으로 통일하고, 'radiation and interference'를 '파장'이 아닌 '방사선과 간섭'으로 교정했으며, '흉내냅니다' 띄어쓰기를 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeInside/0/8",
+      "en": "\"Although...\" Peake muses, \"it was less like shaking a bag of ball-bearings and more like making them all simultaneously occupy a superposition of every possible position in the bag before locking them back into a new configuration.\" They smile sheepishly. \"But that's a technicality.\"",
+      "ko_orig": "\"정확히 말하면...\" 피크가 생각에 잠깁니다. \"가방에 담긴 쇠구슬들을 흔든 것보다는, 구슬 하나하나가 가방 안에서 가능한 모든 위치에 동시에 중첩되어 있다가 새로운 배치로 고정되는 것에 가까워.\" 멋쩍게 웃습니다. \"뭐, 기술적인 차이긴 하지만.\"",
+      "proposed": "\"정확히 말하면...\" 피크가 생각에 잠깁니다. \"주머니에 담긴 쇠구슬들을 흔든 것보다는, 구슬 하나하나가 주머니 안에서 가능한 모든 위치에 동시에 중첩되어 있다가 새로운 배치로 고정되는 것에 가까워.\" 멋쩍게 웃습니다. \"뭐, 기술적인 차이긴 하지만.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "직전 대사(PeakeInside/0/4)에서 같은 'bag'을 '주머니'로 옮겼으므로 '가방'을 '주머니'로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeInside/0/12",
+      "en": "\"Does any of that help us?\"",
+      "ko_orig": "\"도와줄 거 있어?\"",
+      "proposed": "\"그게 우리한테 도움이 되는 거야?\"",
+      "alternatives": [
+        "\"그게 도움이 돼?\"",
+        "\"그래서 그게 우리한테 도움이 된다는 거야?\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'Does any of that help us?'를 다른 선택지(RefugeesPeake/0/12 'Can I help?')의 번역 '도와줄 거 있어?'로 잘못 옮긴 명백한 오역입니다."
+    },
+    {
+      "uid": "story:root/2/RefugeesPeake/0/8",
+      "en": "\"I need to look into something. I have an idea what might be causing this wave, triggering the flux, but I need time to research it.\"",
+      "ko_orig": "\"난 좀 더 알아봐야겠어. 뭐가 그 파동을, 흐름을 발생시킨 건지 뭔가 생각나는 게 좀 있긴 해.\"",
+      "proposed": "\"난 좀 더 알아봐야겠어. 뭐가 그 파동을, 흐름을 발생시킨 건지 짐작 가는 게 좀 있지만, 조사할 시간이 필요해.\"",
+      "alternatives": [
+        "\"난 좀 더 알아봐야겠어. 뭐가 이 파동을, 흐름을 일으켰는지 짐작 가는 게 좀 있긴 하지만 조사할 시간이 필요해.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 마지막 절 'but I need time to research it'이 누락되어 보완했습니다."
+    },
+    {
+      "uid": "story:root/2/RefugeesPeake/0/22/c-0/0",
+      "en": "Peake shakes their head. \"I'm sorry Sleeper, but I want to keep this to myself for now.\"",
+      "ko_orig": "피크가 고개를 흔듭니다. \"괜찮아, 슬리퍼. 지금은 나 혼자서 해야 해.\"",
+      "proposed": "피크가 고개를 흔듭니다. \"미안해, 슬리퍼. 지금은 나 혼자만 알고 싶어.\"",
+      "alternatives": [
+        "피크가 고개를 흔듭니다. \"미안해, 슬리퍼. 지금은 나 혼자만 간직하고 싶어.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'I'm sorry Sleeper, but I want to keep this to myself for now.'에서 사과('I'm sorry')를 '괜찮아'로, 비밀 유지('keep this to myself')를 '혼자서 해야 해'로 오역한 부분을 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/HuntBeginsPeake/4",
+      "en": "You try to shake them from your mind. There are things to be done elsewhere.",
+      "ko_orig": "당신은 고개를 저어 그걸 떨쳐버립니다. 해야 할 일이 더 남아 있지 않습니까.",
+      "proposed": "당신은 고개를 저어 그 생각을 떨쳐 버립니다. 다른 곳에도 해야 할 일이 남아 있습니다.",
+      "alternatives": [
+        "당신은 고개를 저어 그 생각을 떨쳐 버립니다. 다른 곳에서 해야 할 일이 있습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style"
+      ],
+      "reason": "2인칭 건조한 서술체('~합니다') 흐름에서 갑작스럽게 반문형 구어('있지 않습니까.')가 튀어 어조를 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeRefugeScene3/0/6",
+      "en": "There are heavy circles under their eyes, and you aren't sure if they've moved since you last visited. The console they are working at seems to have grown too, shadowing their slight frame in a wealth of screens and wires.",
+      "ko_orig": "피크의 눈 밑에는 다크서클이 짙게 내려앉아 있습니다. 당신이 마지막에 여기 온 이후로 저 자리에서 움직이긴 한 걸까요? 해독기도 어쩐지 더 커진 것 같습니다. 프레임 주위로 온갖 스크린과 와이어가 널부러져 있네요.",
+      "proposed": "피크의 눈 밑에는 다크서클이 짙게 내려앉아 있습니다. 당신이 마지막으로 들른 이후로 저 자리에서 움직이긴 한 걸까요? 피크가 작업하는 콘솔도 어쩐지 더 커진 것 같습니다. 수많은 스크린과 와이어가 피크의 가녀린 체구 위로 그림자를 드리우고 있습니다.",
+      "alternatives": [
+        "피크의 눈 밑에는 다크서클이 짙게 내려앉아 있습니다. 당신이 마지막에 여기 온 이후로 저 자리에서 움직이긴 한 걸까요? 작업 중인 콘솔도 어쩐지 더 커진 것 같습니다. 수많은 스크린과 와이어가 피크의 가녀린 체구 위로 그림자를 드리우고 있습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo",
+        "style"
+      ],
+      "reason": "원문 'shadowing their slight frame'을 '프레임 주위로'로 오역했고, '널부러져'는 '널브러져'의 오탈자이며, '~네요' 어미를 나레이션 일관성에 맞게 '~습니다'로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeFluxExp/0/12",
+      "en": "\"No way.\"",
+      "ko_orig": "\"말도 안돼.\"",
+      "proposed": "\"말도 안 돼.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "부정 부사 '안'과 서술어 '돼' 사이의 띄어쓰기 오류('안돼' -> '안 돼')를 수정했습니다."
+    }
+  ]
+}

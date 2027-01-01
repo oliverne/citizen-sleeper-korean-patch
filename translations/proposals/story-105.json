@@ -1,0 +1,281 @@
+{
+  "batch_id": "story-105",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:20:08Z",
+  "items": [
+    {
+      "uid": "story:root/2/HistoryLesson/0/2",
+      "en": "\"Step was the first to be settled, a contract old Solheim gave to the terraformers Cybele Systèmes when they first claimed the Helion system. That's way back when.\"",
+      "ko_orig": "\"가장 먼저 식민지가 세워진 곳은 걸음이었어. 솔하임이 처음 헬리온 항성계의 소유권을 주장하던 때 테라포밍 기업 퀴벨레 시스템즈와 맺었던 오래된 계약의 결과지.\"",
+      "proposed": "\"가장 먼저 식민지가 세워진 곳은 엠버의 걸음이었어. 솔하임이 처음 헬리온 항성계의 소유권을 주장하던 때 테라포밍 기업 퀴벨레 시스템즈와 맺었던 오래된 계약의 결과지.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 위성 단독 표기 '걸음'을 '엠버의 걸음'으로 통일."
+    },
+    {
+      "uid": "story:root/2/HistoryLesson/0/4",
+      "en": "\"Step was a testing ground, and like most testing grounds it didn't turn out too well. A partial atmosphere slowly sloughing off each orbit, a dysfunctional ecosystem and a whole load of dust-clogged settlers. The place is a miserable desert long-past its best-before-date.\"",
+      "ko_orig": "\"걸음은 사실 상 시험지였어. 그리고 모든 시험지가 그렇듯 거기서도 일이 잘 안 풀렸지. 궤도를 돌 때마다 부분적으로 형성된 대기는 조금씩 새어나갔고, 생태계 시스템의 역기능 때문에 온 행성을 모래가 뒤덮었어. 그러다가 '유통 기한'이라고 할 게 지나기도 한참 전에 이미 가련한 사막 꼴로 변해버린 거야.\"",
+      "proposed": "\"엠버의 걸음은 사실상 시험장이었어. 그리고 대부분의 시험장이 그렇듯 일이 잘 안 풀렸지. 궤도를 돌 때마다 부분적으로 형성된 대기는 조금씩 새어 나갔고, 생태계는 제 기능을 못 했으며, 먼지에 파묻힌 정착민들만 가득했어. 그곳은 '유통 기한'이 한참 지난 비참한 사막 꼴이야.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "'걸음' -> '엠버의 걸음' 용어 통일, '사실 상' -> '사실상' 띄어쓰기, 'testing ground'의 오역('시험지' -> '시험장'), 'long-past its best-before-date'의 반대 오역('지나기도 한참 전에' -> '한참 지난') 수정 및 누락된 'dust-clogged settlers' 보완."
+    },
+    {
+      "uid": "story:root/2/HistoryLesson/0/6",
+      "en": "\"So Cybele moved to Hearth, where they redoubled their efforts. The subsurface ocean and some balmy tidal heating helped, allowing them to build a real atmosphere, a real habitable world. A fact that the typical Hearth colonist won't ever let you forget.\"",
+      "ko_orig": "\"그래서 퀴벨레는 불꽃으로 옮겨 더 많은 자원을 쏟아부었어. 지하의 바다와 적당한 조석열 덕분에 그곳에는 진짜 대기와 사람이 살 수 있는 세상을 만들 수 있었지. 불꽃의 주민이라면 그 사실을 자랑하지 않고는 못 배기고.\"",
+      "proposed": "\"그래서 퀴벨레는 엠버의 불꽃으로 옮겨 더 많은 자원을 쏟아부었어. 지하의 바다와 적당한 조석열 덕분에 그곳에는 진짜 대기와 사람이 살 수 있는 세상을 만들 수 있었지. 엠버의 불꽃 주민이라면 그 사실을 자랑하지 않고는 못 배기고.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 위성 단독 표기 '불꽃'을 '엠버의 불꽃'으로 통일."
+    },
+    {
+      "uid": "story:root/2/HistoryLesson/0/8",
+      "en": "\"How did Cybele achieve such a thing, you might wonder? Well that's where we come in. It's that same old rule of surrogacy, the one humanity built our universe around. \" Petr claps a hand to his chest in mock pride.",
+      "ko_orig": "\"퀴벨레가 그걸 어떻게 해낸 걸까, 궁금하지 않아? 여기서 대행 시스템의 아주 고전적인, 우리 우주를 지배하시는 법칙이 등장하실 차례야.\" 페터가 그 말을 하며 자부심을 보이는 척 조롱하며 가슴을 탁 칩니다.",
+      "proposed": "\"퀴벨레가 그걸 어떻게 해낸 걸까, 궁금하지 않아? 여기서 바로 우리가 등장해. 인류가 우리 우주의 근간으로 삼은 그 오래된 대행의 법칙이지.\" 페터가 짐짓 자부심 넘치는 척하며 가슴을 탁 칩니다.",
+      "alternatives": [
+        "\"퀴벨레가 그걸 어떻게 해낸 걸까, 궁금하지 않아? 바로 여기서 우리가 등장하는 거야. 인류가 우주의 근간으로 삼은 그 오래된 대행의 법칙이지.\" 페터가 짐짓 자부심 넘치는 척 가슴을 탁 칩니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "과도한 높임('지배하시는', '등장하실') 및 어색한 번역투('자부심을 보이는 척 조롱하며')를 자연스럽게 윤문하고 'rule of surrogacy' 원문 의미를 보완."
+    },
+    {
+      "uid": "story:root/2/HistoryLesson/0/12",
+      "en": "\"Energy, industry, fuel, Song provided the raw materials for Hearth.\" Petr grimaces. \"Willingly or not.\"",
+      "ko_orig": "\"에너지, 산업 자원, 연료까지. 노래는 불꽃에 필요한 원자재를 공급했어.\" 페터가 얼굴을 찌푸립니다. \"우리 의사와는 상관없이 말이지.\"",
+      "proposed": "\"에너지, 산업 자원, 연료까지. 엠버의 노래는 엠버의 불꽃에 필요한 원자재를 공급했어.\" 페터가 얼굴을 찌푸립니다. \"우리 의사와는 상관없이 말이지.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 '노래' -> '엠버의 노래', '불꽃' -> '엠버의 불꽃'으로 통일."
+    },
+    {
+      "uid": "story:root/2/HistoryLesson/0/14",
+      "en": "\"And a crucible requires people to run it, us Singers, born into a flaming pit and asked to stoke it so others might live in a paradise in the making. That's what we had to endure, until Solheim brought everything down.\" Petr rattles off this speech from memory, and you wonder how many times he has delivered it.",
+      "ko_orig": "\"그리고 그 도가니를 돌아가게 할 사람들이 필요했어. 바로 우리 노래 사람들이지. 불구덩이 같은 곳에서 태어나 낙원을 만드는 다른 사람들을 위해 그 불을 끊임없이 지피라고 요구받았어. 솔하임이 모든 걸 무너뜨릴 때까지 우린 그걸 견뎌야 했지.\" 페터가 외우듯 말을 쏟아냅니다. 얼마나 여러 번 했던 이야기일까 궁금해집니다.",
+      "proposed": "\"그리고 그 도가니를 돌아가게 할 사람들이 필요했어. 바로 우리 노래꾼들이지. 불구덩이 같은 곳에서 태어나 낙원을 만드는 다른 사람들을 위해 그 불을 끊임없이 지피라고 요구받았어. 솔하임이 모든 걸 무너뜨릴 때까지 우린 그걸 견뎌야 했지.\" 페터가 외우듯 말을 쏟아냅니다. 얼마나 여러 번 했던 이야기일까 궁금해집니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 'Singers'를 '노래 사람들' 대신 '노래꾼들'로 통일."
+    },
+    {
+      "uid": "story:root/2/HistoryLesson/0/18",
+      "en": "\"It was a war, Sleeper. Sometimes hot, sometimes cold, and unsurprisingly Hearth and Step came out of it better than us.\"",
+      "ko_orig": "\"전쟁이었어, 슬리퍼. 때로는 본격적인 열전인, 때로는 싸늘한 냉전인. 놀랄 것도 없이, 불꽃과 걸음은 우리보다 훨씬 나았지.\"",
+      "proposed": "\"전쟁이었어, 슬리퍼. 때로는 뜨거운 열전으로, 때로는 싸늘한 냉전으로. 놀랄 것도 없이 엠버의 불꽃과 엠버의 걸음은 우리보다 더 나은 결과를 얻었지.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "awkward"
+      ],
+      "reason": "'불꽃', '걸음' -> '엠버의 불꽃', '엠버의 걸음' 용어 통일 및 미완성 문장('열전인, ... 냉전인.') 교정."
+    },
+    {
+      "uid": "story:root/2/HistoryLesson/0/22",
+      "en": "\"Half the people on these ships think the flux was caused by Hearth, intentionally or otherwise, and I have to say, some cycles I agree. So before you come here to hand out supplies like a good soldier, maybe educate yourself.\"",
+      "ko_orig": "\"우리 중 절반 정도는 흐름을 일으킨 게 불꽃이라고 생각해. 고의적이든 그렇지 않든. 종종, 나도 그렇다고 생각할 때도 많아. 그러니까 더더욱, 여기 와서 충실한 하인처럼 보급품을 내밀기 전에 다시 우리 상황을 잘 생각해보는 게 좋을 거야.\"",
+      "proposed": "\"이 배에 탄 사람 중 절반은 플럭스를 일으킨 게 엠버의 불꽃이라고 생각해. 고의적이든 그렇지 않든. 어떤 사이클에는 나도 그렇게 생각하지. 그러니까 여기 와서 충실한 병사처럼 보급품을 내밀기 전에, 먼저 공부를 좀 해 두는 게 좋을 거야.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "mistranslation"
+      ],
+      "reason": "확정 용어('불꽃' -> '엠버의 불꽃', 'flux' -> '플럭스', 'cycles' -> '사이클') 통일 및 'good soldier', 'educate yourself'의 오역/의역 교정."
+    },
+    {
+      "uid": "story:root/2/HistoryLesson/0/32",
+      "en": "\"But you abandoned Song.\"",
+      "ko_orig": "\"하지만 너도 노래를 버렸잖아.\"",
+      "proposed": "\"하지만 너도 엠버의 노래를 버렸잖아.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 위성 단독 표기 '노래'를 '엠버의 노래'로 통일."
+    },
+    {
+      "uid": "story:root/2/HistoryLesson/0/36/c-0/0",
+      "en": "Petr shakes his head. \"Do you forgive crimes against yourself so easily, Sleeper? Would you return to the bosom of Essen-Arp if they sent someone to collect?\" Petr stares at the crowd. \"Don't presume to judge us.\"",
+      "ko_orig": "페터가 고개를 젓습니다. \"너 자신이 당했던 것도 그렇게 쉽게 잊을 수 있어, 슬리퍼? 누군가가 와서 널 다시 에센 아르프한테로 데려가려고 하면 순순히 널 내맡기겠냐고.\" 페터가 사람들을 바라봅니다. \"섣불리 우리가 잊어야 한다고 판단하지 마.\"",
+      "proposed": "페터가 고개를 젓습니다. \"너 자신이 당한 죄를 그렇게 쉽게 용서할 수 있어, 슬리퍼? 에센 아르프가 누군가를 보내 널 데려가려 하면 순순히 그 품으로 돌아가겠냐고.\" 페터가 사람들을 바라봅니다. \"섣불리 우리를 판단하지 마.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'forgive crimes'('잊을 수' -> '용서할 수') 및 'Don't presume to judge us.'('우리가 잊어야 한다고 판단하지 마' -> '우리를 판단하지 마')의 오역 수정."
+    },
+    {
+      "uid": "story:root/2/SongLeft/0/2",
+      "en": "He spits and wipes a sleeve across his mouth. \"We abandoned nothing. Some stayed, others left. But we will reclaim Ember as soon as the flux fades or ends. We've weathered worse.\"",
+      "ko_orig": "그가 뱉듯이 말하고는 소매로 입가를 닦습니다. \"우린 아무것도 버리지 않았어. 몇은 남았고, 몇은 떠났어. 하지만 흐름이 약해지든 아니면 끝나든, 우린 다시 돌아갈 거야. 더한 것도 우린 이겨냈어.\"",
+      "proposed": "그가 뱉듯이 말하고는 소매로 입가를 닦습니다. \"우린 아무것도 버리지 않았어. 몇은 남았고, 몇은 떠났어. 하지만 플럭스가 약해지든 끝나든, 우린 엠버를 되찾을 거야. 더한 것도 이겨냈으니까.\"",
+      "alternatives": [
+        "그가 뱉듯이 말하고는 소매로 입가를 닦습니다. \"우린 아무것도 버리지 않았어. 몇은 남았고, 몇은 떠났어. 하지만 플럭스가 약해지든 끝나든, 우린 다시 돌아갈 거야. 더한 것도 이겨냈으니까.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "mistranslation"
+      ],
+      "reason": "'flux' -> '플럭스' 용어 통일 및 'reclaim Ember'('다시 돌아갈 거야' -> '엠버를 되찾을 거야') 원문 의미 반영."
+    },
+    {
+      "uid": "story:root/2/SongLeft/0/22/c-1/0",
+      "en": "\"Have you been listening?\" Petr's voice raises immediately. \"We don't want to be united, Sleeper. Being united by Hearth means living under them!\"",
+      "ko_orig": "\"내 말 듣기는 한 거야?\" 페터의 목소리가 커집니다. \"우린 화합따위 바란 적도 없어, 슬리퍼. 그건 불꽃의 밑으로 또 기어들어가라는 소리일 뿐 아무것도 아니니까!\"",
+      "proposed": "\"내 말 듣기는 한 거야?\" 페터의 목소리가 커집니다. \"우린 화합 따위 바란 적도 없어, 슬리퍼. 그건 엠버의 불꽃 밑으로 또 기어들어 가라는 소리일 뿐이니까!\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "typo"
+      ],
+      "reason": "확정 용어('불꽃' -> '엠버의 불꽃') 통일 및 '화합따위' 띄어쓰기 교정."
+    },
+    {
+      "uid": "story:root/2/SongLeft/0/22/c-2/0",
+      "en": "\"Do you now?\" Petr meets your eye. \"Well perhaps you'll stop running errands for Hearth then.\"",
+      "ko_orig": "\"이제 알겠어?\" 페터가 당신을 바라봅니다. \"그럼 이제 불꽃에서 보내는 심부름이나 하는 건 그만둬.\"",
+      "proposed": "\"이제 알겠어?\" 페터가 당신을 바라봅니다. \"그럼 이제 엠버의 불꽃 심부름이나 하는 건 그만둬.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 '불꽃'을 '엠버의 불꽃'으로 통일."
+    },
+    {
+      "uid": "story:root/2/PetrOut/0/0",
+      "en": "\"I won't keep you from the docking axis, Sleeper, no one here has the authority for that. But watch yourself here. Try to remember that the Eye is just another in the long list of people who have tried to control us.\"",
+      "ko_orig": "\"자네가 접안축에 오는 걸 막을 순 없어, 슬리퍼. 여기 있는 누구에게도 그런 권한은 없으니까. 하지만 조심하게. 엘린의 눈도 우리를 지배하려 했던 자들의 긴 명단에 이름을 올린 또 다른 세력일 뿐이라는 걸 잊지 말라고.\"",
+      "proposed": "\"네가 접안축에 오는 걸 막을 순 없어, 슬리퍼. 여기 있는 누구에게도 그런 권한은 없으니까. 하지만 조심해. 엘린의 눈도 우리를 지배하려 했던 자들의 긴 명단에 이름을 올린 또 다른 세력일 뿐이라는 걸 잊지 마.\"",
+      "alternatives": [
+        "\"자네가 접안축에 오는 걸 막을 순 없어, 슬리퍼. 여기 있는 누구에게도 그런 권한은 없으니까. 하지만 조심하게. 엘린의 눈도 우리를 지배하려 했던 자들의 긴 명단에 이름을 올린 또 다른 세력일 뿐이라는 걸 잊지 말라고.\"",
+        "\"네가 접안축에 오는 걸 막을 순 없어, 슬리퍼. 여기 있는 누구에게도 그런 권한은 없으니까. 하지만 조심해. 엘린의 눈도 우리를 지배하려 했던 자들의 긴 명단에 이름을 올린 또 다른 세력일 뿐이라는 걸 잊지 마.\""
+      ],
+      "confidence": "low",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 씬 및 직전 씬들(HistoryLesson, SongLeft, PetrOut/0/20)에서 페터가 반말을 쓰는데 여기서만 '자네/조심하게' 하게체로 어투가 흔들림. 하게체 유지 vs 반말 통일 선택 필요."
+    },
+    {
+      "uid": "story:root/2/TaskPetr/0",
+      "en": "Petr sighs. \"Look, we are many, and we have many needs. Ships come to this docking axis for repairs, for requisitions, for friendship. You can provide these as well as any Singer.\"",
+      "ko_orig": "페터가 한숨을 쉽니다. \"우린 수가 많고 필요한 것도 많아. 우주선들이 수리도 받고 물품도 요청하고 사람들을 만나려고 이 도킹 연결축으로 오지. 자네도 노래 사람들 못지않게 그런 일을 해 줄 수 있어.\"",
+      "proposed": "페터가 한숨을 쉽니다. \"우린 수가 많고 필요한 것도 많아. 우주선들이 수리도 받고 물품도 요청하고 사람들을 만나려고 이 도킹 연결축으로 오지. 너도 노래꾼들 못지않게 그런 일을 해 줄 수 있어.\"",
+      "alternatives": [
+        "페터가 한숨을 쉽니다. \"우린 수가 많고 필요한 것도 많아. 우주선들이 수리도 받고 물품도 요청하고 사람들을 만나려고 이 도킹 연결축으로 오지. 자네도 노래꾼들 못지않게 그런 일을 해 줄 수 있어.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "확정 용어('노래 사람들' -> '노래꾼들') 통일 및 같은 씬 직후 대사(TaskPetr/2 '네 이름', '넌')와의 호칭 일관성을 위해 '자네도' -> '너도' 제안."
+    },
+    {
+      "uid": "story:root/2/TaskPetr/2",
+      "en": "\"If you want to help, help in your own name, Sleeper. Not in that of Hearth.\" Petr shakes his head. \"Carry that name here and you will lose all trust.\"",
+      "ko_orig": "\"하지만 그럴 거라면 네 이름 아래에서 행동해, 슬리퍼. 불꽃의 이름이 아니라.\" 페터가 고개를 젓습니다. \"불꽃이라는 이름을 대는 순간 넌 모든 신뢰를 잃고 말 테니까.\"",
+      "proposed": "\"돕고 싶다면 네 이름으로 도와줘, 슬리퍼. 엠버의 불꽃의 이름이 아니라.\" 페터가 고개를 젓습니다. \"엠버의 불꽃이라는 이름을 대는 순간 넌 모든 신뢰를 잃고 말 테니까.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 '불꽃'을 '엠버의 불꽃'으로 통일."
+    },
+    {
+      "uid": "story:root/2/TaskPetr/6",
+      "en": "\"I hope I didn't just waste my time here, Sleeper.\" And with that he walks away, back to the shrinking crowd that is distributing the last of the supplies amongst the crews present.",
+      "ko_orig": "\"여기서 보낸 시간이 헛되지 않았기를 바라네, 슬리퍼.\" 페터는 그 말을 끝으로 돌아서서, 마지막 보급품을 선원들에게 나눠 주고 있는 점점 줄어드는 군중 속으로 걸어갑니다.",
+      "proposed": "\"여기서 보낸 시간이 헛되지 않았기를 바라, 슬리퍼.\" 페터는 그 말을 끝으로 돌아서서, 마지막 보급품을 선원들에게 나눠 주고 있는 점점 줄어드는 군중 속으로 걸어갑니다.",
+      "alternatives": [
+        "\"여기서 보낸 시간이 헛되지 않았기를 바라네, 슬리퍼.\" 페터는 그 말을 끝으로 돌아서서, 마지막 보급품을 선원들에게 나눠 주고 있는 점점 줄어드는 군중 속으로 걸어갑니다."
+      ],
+      "confidence": "low",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 씬 직전 대사(TaskPetr/2, 4)의 반말 어투와 불일치하는 '바라네'(하게체). 반말/하게체 통일 여부 검토 필요."
+    },
+    {
+      "uid": "story:root/2/TaskPetr/11",
+      "en": "Petr chats with a few crews, each of them casting looks in your direction, ones that reveal little about the Singer's intentions.  ",
+      "ko_orig": "페터가 사람들이랑 대화하는 게 보입니다. 몇몇이 당신을 가리킵니다. 그 의도가 뭔지는 전혀 알 길이 없습니다.  ",
+      "proposed": "페터가 몇몇 선원들과 대화를 나눕니다. 그들은 저마다 당신 쪽을 바라보지만, 이 노래꾼의 의도가 무엇인지는 전혀 알 길이 없습니다.  ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "'casting looks in your direction'을 '당신을 가리킵니다'로 오역한 부분 교정 및 확정 용어('Singer' -> '노래꾼') 반영. 후행 공백 2칸 보존."
+    },
+    {
+      "uid": "story:root/2/PetrGrief/0/16/c-0/0",
+      "en": "Petr pauses. \"Not really. No.\"",
+      "ko_orig": "페터가 대답합니다. \"아니, 절대.\"",
+      "proposed": "페터가 잠시 멈칫합니다. \"아니, 별로.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "'\"Not really. No.\"'는 체념 섞인 담담한 부정인데, 기존 번역 '\"아니, 절대.\"'는 어감과 의미가 과하게 강함. 또한 'pauses' 동작 누락 보완."
+    },
+    {
+      "uid": "story:root/2/PetrProvoking/0",
+      "en": "Petr closes his eyes. You can feel his mind whirring, the thoughts refusing to be still.",
+      "ko_orig": "페터가 눈을 감습니다. 생각이 복잡해보입니다. 잠시라도 마음이 편안하지 않은 듯한 게 느껴집니다.",
+      "proposed": "페터가 눈을 감습니다. 생각이 복잡해 보입니다. 머릿속이 잠시도 가만히 있지 못한 채 맹렬하게 돌아가는 게 느껴집니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "'복잡해보입니다' 띄어쓰기 교정 및 어색한 표현('마음이 편안하지 않은 듯한 게 느껴집니다')을 원문('mind whirring, the thoughts refusing to be still')에 맞게 윤문."
+    },
+    {
+      "uid": "story:root/2/UsefulToPetr/0/2",
+      "en": "\"I guess so.\"",
+      "ko_orig": "\"그런가봐.\"",
+      "proposed": "\"그런가 봐.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'그런가봐' -> '그런가 봐' 띄어쓰기 교정."
+    }
+  ]
+}

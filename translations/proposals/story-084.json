@@ -1,0 +1,215 @@
+{
+  "batch_id": "story-084",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:18:26Z",
+  "items": [
+    {
+      "uid": "story:root/2/PeakeMakesAPlan/0/0",
+      "en": "\"The way I see it, there are three parts to making it through that cordon.\" They gesture out the window at the strange structure. \"Deception, distraction and speed. We'll need all of them for a clean passage through.\"",
+      "ko_orig": "\"내 생각엔 통제선을 통과하려면 세 가지가 필요해.\" 피크가 창밖의 기묘한 구조물을 가리킵니다. \"속임수, 주의 분산, 그리고 속도야. 아무 문제 없이 통과하려면 셋 다 필요하지.\"",
+      "proposed": "\"내 생각엔 경계선을 통과하려면 세 가지가 필요해.\" 피크가 창밖의 기묘한 구조물을 가리킵니다. \"속임수, 주의 분산, 그리고 속도야. 아무 문제 없이 통과하려면 셋 다 필요하지.\"",
+      "alternatives": [
+        "\"내 생각엔 봉쇄선을 통과하려면 세 가지가 필요해.\" 피크가 창밖의 기묘한 구조물을 가리킵니다. \"속임수, 주의 분산, 그리고 속도야. 아무 문제 없이 통과하려면 셋 다 필요하지.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "같은 대화(0/2, 0/4) 및 후속 씬에서 `cordon`이 주로 `경계선`으로 번역되어 있으나 여기만 `통제선`으로 혼용되어 일관성을 맞췄습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeMakesAPlan/0/2",
+      "en": "\"Deception means tricking the cordon security into thinking that we are meant to be there. Maybe a tug escort would work? Anything that makes the Briar look official.\"",
+      "ko_orig": "\"먼저 속임수. 경계선에서 검색받을 때, 우리가 당연히 안으로 들어가야 하는 사람들이라고 생각하도록 공작하는 거야. 예인선한테 호송당하는 것처럼 꾸미는 게 좋은 생각인 것 같아. 뭐든 당위성이 있어보이기만 하면 상관없겠지만.\"",
+      "proposed": "\"먼저 속임수. 경계선에서 검색받을 때, 우리가 당연히 안으로 들어가야 하는 사람들이라고 생각하도록 공작하는 거야. 예인선한테 호송당하는 것처럼 꾸미는 게 좋은 생각인 것 같아. 브라이어가 공식적인 것처럼 보이기만 하면 뭐든 상관없겠지만.\"",
+      "alternatives": [
+        "\"먼저 속임수. 경계선에서 검색받을 때, 우리가 당연히 안으로 들어가야 하는 사람들이라고 생각하도록 공작하는 거야. 예인선한테 호송당하는 것처럼 꾸미는 게 좋은 생각인 것 같아. 브라이어가 공식적으로 보이기만 하면 뭐든 상관없겠지만.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "`있어보이기만` 띄어쓰기 오류를 교정하고, 원문 `makes the Briar look official`의 `the Briar`가 누락되고 `당위성이 있어 보인다`로 의역된 부분을 원문에 맞게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeMakesAPlan/0/4",
+      "en": "\"Distraction, meanwhile, will be all about diverting attention so that no-one looks too hard at what the Briar is doing. If we can create a gap in the cordon's scanning and deterrent systems, that should keep them busy.\"",
+      "ko_orig": "\"그 다음은 관심을 다른 데로 돌려서, 교란시켜서 아무도 브라이어가 뭘 하는지 유심히 들여다보지 않게 하는 거고. 경계선의 검색 및 차단 시스템을 일시적으로 무력화시킨다면, 아마 그것 때문에 다들 정신이 없어지겠지.\"",
+      "proposed": "\"그다음은 관심을 다른 데로 돌려서 아무도 브라이어가 뭘 하는지 유심히 들여다보지 않게 하는 거고. 경계선의 검색 및 차단 시스템을 일시적으로 무력화시킨다면, 아마 그것 때문에 다들 정신이 없어지겠지.\"",
+      "alternatives": [
+        "\"그다음은 주의 분산이야. 관심을 다른 데로 돌려서 아무도 브라이어가 뭘 하는지 유심히 들여다보지 않게 하는 거고. 경계선의 검색 및 차단 시스템을 일시적으로 무력화시킨다면, 아마 그것 때문에 다들 정신이 없어지겠지.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "`그 다음은`의 붙여쓰기(`그다음은`)를 교정하고, 중복되는 `교란시켜서`를 정리해 흐름을 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeMakesAPlan/0/8",
+      "en": "They lean back from the window. \"How does that sound?\"",
+      "ko_orig": "피크가 창을 기대고 당신을 바라봅니다. \"어때?\"",
+      "proposed": "피크가 창가에서 몸을 뒤로 물리고 당신을 바라봅니다. \"어때?\"",
+      "alternatives": [
+        "피크가 창가에서 몸을 뒤로 젖힙니다. \"어때?\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "`창을 기대고`는 조사 오류(`창에`)일 뿐 아니라 원문 `lean back from the window`(창에서 몸을 뒤로 물림)와도 어긋나는 오역입니다."
+    },
+    {
+      "uid": "story:root/2/PeakeMakesAPlan/0/18",
+      "en": "\"Good.\"",
+      "ko_orig": "\"적절하군.\"",
+      "proposed": "\"괜찮네.\"",
+      "alternatives": [
+        "\"좋아.\"",
+        "\"괜찮은데.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "consistency"
+      ],
+      "reason": "배치 내 다른 주인공 선택지(`\"위험해.\"`, `\"알겠어.\"`, `\"그래.\"`, `\"얼마든지.\"`)에 비해 `\"적절하군.\"`은 다소 딱딱하고 권위적인 말투라 어투를 맞췄습니다."
+    },
+    {
+      "uid": "story:root/2/PrepForEshesRun/0/0",
+      "en": "Peake looks down at their slate. \"Ten cycles left.\" They glance out of the window at the cordon nervously. \"Ten cycles to gather the supplies and to prep this plan. It's tight.\"",
+      "ko_orig": "피크가 태블릿을 바라봅니다. \"열 사이클 남았어.\" 피크가 불안한 표정으로 경계선 쪽으로 시선을 돌립니다. \"이 돌파 계획을 준비하고, 보급품을 모으기까지. 촉박하네.\"",
+      "proposed": "피크가 태블릿을 바라봅니다. \"열 사이클 남았어.\" 피크가 불안한 표정으로 창밖의 경계선 쪽으로 시선을 돌립니다. \"열 사이클 안에 보급품을 모으고 이 계획을 준비해야 해. 촉박하네.\"",
+      "alternatives": [
+        "피크가 태블릿을 바라봅니다. \"열 사이클 남았어.\" 피크가 불안한 표정으로 창밖의 경계선 쪽으로 시선을 돌립니다. \"보급품을 모으고 이 계획을 준비하기까지 열 사이클. 촉박하네.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 `Ten cycles to gather...`가 누락되고 `모으기까지.`로 끊겨 부자연스럽습니다. `out of the window`의 `창밖의`도 함께 살렸습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeEndWorry/0/14/c-1/0",
+      "en": "Peake brightens up a little. \"Of course. But... just keep it in mind.\"",
+      "ko_orig": "피크의 얼굴이 한결 밝아집니다. \"물론이지. 다만… 그냥 기억해둬.\"",
+      "proposed": "피크의 얼굴이 한결 밝아집니다. \"물론이지. 다만... 그냥 기억해 둬.\"",
+      "alternatives": [
+        "피크의 얼굴이 한결 밝아집니다. \"물론이지. 다만... 그냥 기억해둬.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "consistency"
+      ],
+      "reason": "비표준 유니코드 말줄임표 `…`(U+2026)를 다른 대사들과 일관된 ASCII `...`로 교체하고, `기억해 둬` 띄어쓰기를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeOutOUt/0",
+      "en": "\"Let's get to it.\" Peake stretches. \"I'll tell Eshe about the improvements to the Briar, and the rest... let's explore the cordon as best we can and look for openings.\"",
+      "ko_orig": "\"그럼 시작하자.\" 피크가 몸을 폅니다. \"브라이어를 개조하는 문제는 에쉬한테 말할게. 나머지는... 봉쇄선을 최대한 샅샅이 살펴보고 빈틈을 찾아보자.\"",
+      "proposed": "\"그럼 시작하자.\" 피크가 몸을 폅니다. \"브라이어를 개조하는 문제는 에쉬한테 말할게. 나머지는... 경계선을 최대한 샅샅이 살펴보고 빈틈을 찾아보자.\"",
+      "alternatives": [
+        "\"그럼 시작하자.\" 피크가 몸을 폅니다. \"브라이어를 개조하는 문제는 에쉬한테 말할게. 나머지는... 통제선을 최대한 샅샅이 살펴보고 빈틈을 찾아보자.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "같은 피크 대사 흐름에서 `cordon`이 주로 `경계선`으로 쓰였으나 여기만 `봉쇄선`으로 혼용되어 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeTugCrewScene/0/6",
+      "en": "\"All good?\" They look up from their slate. \"That crew you were talking to...\" They nod to the group leaving the canteen. \"Will they join us?\"",
+      "ko_orig": "\"잘 됐어?\" 피크가 태블릿에서 시선을 올립니다. \"그 친구가...\" 피크가 식당에서 대화 중인 한 무리의 사람들 쪽으로 고갯짓합니다. \"우리랑 함께 하겠대?\"",
+      "proposed": "\"잘됐어?\" 피크가 태블릿에서 시선을 올립니다. \"아까 이야기하던 그 선원들...\" 피크가 식당을 나서는 한 무리의 사람들 쪽으로 고갯짓합니다. \"우리랑 함께하겠대?\"",
+      "alternatives": [
+        "\"잘됐어?\" 피크가 태블릿에서 시선을 올립니다. \"아까 이야기하던 그 사람들...\" 피크가 식당을 나서는 한 무리의 사람들 쪽으로 고갯짓합니다. \"우리랑 함께하겠대?\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "`That crew you were talking to...`(복수/집단)가 `그 친구가`로 단수 오역되었고, `leaving the canteen`(식당을 나서는)이 `식당에서 대화 중인`으로 오역되었습니다. `잘됐어`, `함께하겠대` 띄어쓰기도 함께 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeOut/0/0",
+      "en": "Peake beckons for you to follow as they peel off the wall and head out into the walkway overlooking the cordon.",
+      "ko_orig": "피크가 벽에서 몸을 일으키고는 당신에게 손짓합니다. 당신들은 경계선이 훤히 보이는 길거리로 나옵니다.",
+      "proposed": "피크가 벽에서 몸을 일으키고는 당신에게 손짓합니다. 당신들은 경계선이 훤히 보이는 통로로 나옵니다.",
+      "alternatives": [
+        "피크가 벽에서 몸을 일으키고는 당신에게 손짓합니다. 당신들은 경계선이 훤히 보이는 보도로 나옵니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "SF 우주 시설 내부의 `walkway`를 `길거리`로 번역한 것은 배경과 어색하므로 `통로` 또는 `보도`로 다듬는 것이 자연스럽습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeOut/0/16/c-1/0",
+      "en": "\"Well,\" Peake pauses, \"maybe it'd be more accurate to say people never had much of a way with me.\" They squint, irritated by their own odd turn of phrase.",
+      "ko_orig": "\"음.\" 피크가 말합니다. \"사람들이 나랑 이야기하는 데에 익숙하지 않아 한다는 게 더 정확하겠네.\" 피크는 자기 이야기가 이상하게 들릴까봐 초조해보입니다.",
+      "proposed": "\"음.\" 피크가 말합니다. \"사람들이 나랑 이야기하는 데 익숙하지 않아 한다는 게 더 정확하겠네.\" 피크는 자신의 어색한 말투가 못마땅한 듯 인상을 찌푸립니다.",
+      "alternatives": [
+        "\"음.\" 피크가 말합니다. \"사람들이 날 대하는 데 익숙하지 않다는 게 더 정확하겠네.\" 피크는 자신의 어색한 말투가 마음에 들지 않는지 눈을 가늘게 뜹니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "typo"
+      ],
+      "reason": "원문 `They squint, irritated by their own odd turn of phrase.`가 `자기 이야기가 이상하게 들릴까봐 초조해보입니다`로 오역되었고 `들릴까봐`, `초조해보입니다` 띄어쓰기 오류도 있습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeEndTug/0",
+      "en": "\"I better report the news to Eshe. We have ourselves a tug escort.\" Peake stops at an intersection. \"See you soon, Sleeper, and please, take care.\"",
+      "ko_orig": "\"에쉬한테 소식을 전해주러 가야겠어. 도와줄 예인선을 구했다고.\" 피크가 갈림길에서 멈춰섭니다. \"이따 봐, 슬리퍼. 몸조심하고.\"",
+      "proposed": "\"에쉬한테 소식을 전해주러 가야겠어. 도와줄 예인선을 구했다고.\" 피크가 갈림길에서 멈춰 섭니다. \"이따 봐, 슬리퍼. 몸조심하고.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "`멈춰섭니다` 띄어쓰기 오류를 `멈춰 섭니다`로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeLogHackScene/0/20/c-0/0",
+      "en": "Peake smiles. \"Well it seems pretty incredible to me. Almost worth being...\" They stop themselves. \"Sorry, I didn't mean...\"",
+      "ko_orig": "피크가 미소를 짓습니다. \"그게 나한텐 더 대단해 보이는데. 나도 그렇게 될 수...\" 피크가 흠칫 하고 멈춥니다. \"미안, 그런 뜻이 아니라...\"",
+      "proposed": "피크가 미소를 짓습니다. \"그게 나한텐 더 대단해 보이는데. 그 정도라면...\" 피크가 흠칫 하고 멈춥니다. \"미안, 그런 뜻이 아니라...\"",
+      "alternatives": [
+        "피크가 미소를 짓습니다. \"그게 나한텐 더 대단해 보이는데. 차라리 그렇게 돼도...\" 피크가 흠칫 하고 멈춥니다. \"미안, 그런 뜻이 아니라...\"",
+        "피크가 미소를 짓습니다. \"그게 나한텐 더 대단해 보이는데. 거의 그럴 가치가...\" 피크가 흠칫 하고 멈춥니다. \"미안, 그런 뜻이 아니라...\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 `Almost worth being...`은 슬리퍼가 되는(신체가 기업에 귀속되는) 처지일지라도 감수할 가치가 있다는 뉘앙스라 곧바로 사과가 이어집니다. `나도 그렇게 될 수...`는 원문 의미와 어긋나 사과가 부자연스러워집니다."
+    },
+    {
+      "uid": "story:root/2/PeakeLogHackScene/0/20/c-1/0",
+      "en": "Peake smiles. \"I can't tell if that's modesty or just the truth. Interfacing skills like that? It's almost worth being...\" They stop themselves. \"Sorry, I didn't mean...\"",
+      "ko_orig": "피크가 웃습니다. \"겸손한 건지 사실을 말하는 건지 모르겠네. 그 정도 접속 능력이라면... 나도 그렇게 될 수만 있다면...\" 피크가 말을 삼킵니다. \"미안, 그런 뜻으로 한 말은 아니었어...\"",
+      "proposed": "피크가 웃습니다. \"겸손한 건지 사실을 말하는 건지 모르겠네. 그 정도 접속 능력이라면... 슬리퍼가 돼도...\" 피크가 말을 삼킵니다. \"미안, 그런 뜻으로 한 말은 아니었어...\"",
+      "alternatives": [
+        "피크가 웃습니다. \"겸손한 건지 사실을 말하는 건지 모르겠네. 그 정도 접속 능력이라면... 차라리 그렇게 돼도...\" 피크가 말을 삼킵니다. \"미안, 그런 뜻으로 한 말은 아니었어...\"",
+        "피크가 웃습니다. \"겸손한 건지 사실을 말하는 건지 모르겠네. 그 정도 접속 능력이라면... 거의 그럴 가치가...\" 피크가 말을 삼킵니다. \"미안, 그런 뜻으로 한 말은 아니었어...\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 `It's almost worth being...`은 슬리퍼의 처지를 언급하려다 스스로 말을 삼키는 대사입니다. 기존 번역 `나도 그렇게 될 수만 있다면...`은 오역으로, 직후의 사과와 의미 연결이 어색합니다."
+    }
+  ]
+}

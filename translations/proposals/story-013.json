@@ -1,0 +1,178 @@
+{
+  "batch_id": "story-013",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:15:01Z",
+  "items": [
+    {
+      "uid": "story:root/2/EmphisStory/0/0",
+      "en": "The smell is almost unbearably strong as he cooks, the earthiness of the fungus laced with something so spicy the smoke makes your eyes water. The heat from the burner is like a bonfire, and your skin hardens in its glare.",
+      "ko_orig": "요리하는 냄새가 진짜 참을 수 없을 정도입니다. 엄청나게 매운 무언가로 양념한 버섯의 연기가 당신의 눈에서 눈물이 다 흐르게 합니다. 버너의 열기는 마치 모닥불이라도 피운 것 같습니다. 당신의 피부가 열기 때문에 경화됩니다.",
+      "proposed": "그가 요리하는 냄새가 거의 참기 힘들 정도로 강렬합니다. 흙내음 나는 버섯에 엄청나게 매운 무언가가 어우러져 연기만으로도 눈물이 핑 돕니다. 버너의 열기는 모닥불 같고, 강렬한 불빛에 피부가 단단하게 굳어 갑니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "나레이션에 어울리지 않는 구어체('진짜')와 번역투('눈에서 눈물이 다 흐르게 합니다', '열기 때문에 경화됩니다')를 다듬고 누락된 'earthiness'(흙내음)를 복원했습니다."
+    },
+    {
+      "uid": "story:root/2/EmphisStory/0/2",
+      "en": "\"I know you. You sleepers.\" Emphis says while he cooks, his voice deep but clear. \"A hard life, a lot of stories.\" He glances up from beneath his cap with piercing eyes, \"I know.\"",
+      "ko_orig": "\"너, 슬리퍼로군. 알지.\" 엠피스가 요리하면서 말합니다. 목소리는 깊지만 깨끗합니다. \"고된 삶, 수많은 이야깃거리.\" 그는 모자 아래에서 빛나는 눈으로 당신을 쳐다봅니다. \"잘 알지.\"",
+      "proposed": "\"너, 슬리퍼로군. 알지.\" 엠피스가 요리하면서 말합니다. 목소리는 깊고 또렷합니다. \"고된 삶, 수많은 이야깃거리.\" 그는 모자 아래에서 예리한 눈으로 당신을 쳐다봅니다. \"잘 알지.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "'clear'는 목소리의 '깨끗함'보다 '또렷함'이 자연스럽고, 'piercing eyes'는 '빛나는 눈'보다 '예리한 눈'이 원문 뉘앙스에 맞습니다."
+    },
+    {
+      "uid": "story:root/2/EmphisStory/0/10/c-0/1",
+      "en": "You begin to tell him about your journey to the Eye and he nods as he cooks, his eyes never leaving his work. You tell him of the confusion, the pain, but also the sense of possibility, and its sudden arrival.",
+      "ko_orig": "당신은 눈으로 오기까지의 여정에 대해 말해 주기 시작합니다. 그는 요리하며 고개를 끄덕이지만, 버너에서 눈을 떼지 않습니다. 당신은 그에게 고통스러웠고 혼란스러웠던 시간, 문득 느낀 삶의 가능성과, 갑작스러운 도착까지 설명합니다.",
+      "proposed": "당신은 엘린의 눈으로 오기까지의 여정에 대해 말해 주기 시작합니다. 그는 요리하며 고개를 끄덕이지만, 버너에서 눈을 떼지 않습니다. 당신은 그에게 고통스러웠고 혼란스러웠던 시간, 문득 느낀 삶의 가능성과, 갑작스러운 도착까지 설명합니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 단독 표기된 'the Eye'('눈')를 '엘린의 눈'으로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/EmphisStory/0/10/c-0/3",
+      "en": "You tell him of the cold and dark of the container, and the endless cycles spent within it. Now it seems, you tell him, like some dream that you once had but can never forget.",
+      "ko_orig": "당신은 그에게 춥고 어두웠던 컨테이너와, 그 안에서 보낸 영원 같았던 사이클을 말해줍니다. 당신은 그 이야기들을 마치 언젠가 꿨었던, 하지만 영원히 잊을 수 없는 하나의 꿈처럼 묘사합니다.",
+      "proposed": "당신은 그에게 춥고 어두웠던 컨테이너와, 그 안에서 보낸 끝없던 사이클을 말해 줍니다. 이제 그 기억이 마치 언젠가 꿨지만 영원히 잊을 수 없는 꿈처럼 느껴진다고 말합니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "중복 과거형('꿨었던')과 번역투('하나의 꿈처럼')를 자연스러운 한국어로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/EmphisScene2/0/20/c-1/0",
+      "en": "\"Any kind.\" He pauses to drizzle something from a plastic bottle into the wok. \"But one of yours,\" he looks up at you, \"nothing stolen.\" ",
+      "ko_orig": "\"무엇이든.\" 플라스틱 병에 든 것을 냄비에 뿌린다고 그가 말을 잠시 멈춥니다. \"하지만 네 이야기로.\" 그가 당신을 바라봅니다. \"남의 것 말고.\" ",
+      "proposed": "\"무엇이든.\" 그는 플라스틱 병의 액체를 웍에 뿌리느라 잠시 말을 멈춥니다. \"하지만 네 이야기로.\" 그가 당신을 바라봅니다. \"남의 것 말고.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "awkward",
+        "consistency"
+      ],
+      "reason": "'냄비에 뿌린다고 그가 말을 잠시 멈춥니다'는 어색한 표현이며, 같은 엠피스 씬 전반에서 '웍'으로 통일된 'wok'을 '냄비'로 혼용해 일관성이 떨어집니다."
+    },
+    {
+      "uid": "story:root/2/Dreams/4",
+      "en": "But your dreams, those gray, skeletal after-images of systems and structures, of threads and patterns weren't like the others.",
+      "ko_orig": "하지만 당신이 지금 말하는 꿈은 좀 특이합니다. 앙상한 고리를 채운 시스템 속에, 기묘한 패턴과 스레드들이 얽혀 있는 이 꿈은요.",
+      "proposed": "하지만 당신의 꿈은 달랐습니다. 시스템과 구조가 남긴 잿빛의 앙상한 잔상들, 실 가닥과 패턴이 얽힌 그 꿈은 다른 슬리퍼들의 것과 달랐습니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'those gray, skeletal after-images of systems and structures'가 '앙상한 고리를 채운 시스템 속에'로 오역되어 원문 의미를 복원했습니다."
+    },
+    {
+      "uid": "story:root/2/Dreams/8",
+      "en": "That was until now, until you arrived in this place.",
+      "ko_orig": "눈에 도착하기 전까지는 그랬습니다.",
+      "proposed": "엘린의 눈에 도착하기 전까지는 그랬습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 '눈' 단독 표기를 '엘린의 눈'으로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/Dreams/12",
+      "en": "You tell him that you do not know if there is a reason for your dreams. Perhaps, you reason, it is just some side-effect, or particular quality of the frame you inhabit.",
+      "ko_orig": "이 현상이 발생한 이유는 정확히 모른다고 당신은 설명합니다. 아무래도 이식 과정에서 있었던 일종의 부작용, 아니면 당신이 이식한 이 프레임에서 유별나게 발현된 특질이 아닐까 생각한다고요.",
+      "proposed": "이 꿈에 이유가 있는지는 모르겠다고 당신은 설명합니다. 어쩌면 그저 일종의 부작용이거나, 당신이 깃든 이 프레임의 유별난 특질일지도 모른다고요.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "'the frame you inhabit'은 슬리퍼가 '이식한' 프레임이 아니라 '깃든/몸담은' 프레임이므로 오역을 바로잡고 과잉 번역을 덜어냈습니다."
+    },
+    {
+      "uid": "story:root/2/EmphisOutStrange/0",
+      "en": "Emphis finishes cooking, and squints a little at you. \"Sleeper,\" he smiles, \"you are quite the storyteller.\" He eyes you, and you realize that he is trying to gauge how honest you have been in your story.",
+      "ko_orig": "요리를 마친 엠피스가 눈을 가늘게 뜨고 당신을 바라봅니다. \"슬리퍼.\" 그가 미소 짓습니다. \"자넨 참 훌륭한 이야기꾼이군.\" 그가 당신을 살피는 눈빛에서, 당신이 들려준 이야기가 얼마나 사실인지 가늠하고 있음을 깨닫습니다.",
+      "proposed": "요리를 마친 엠피스가 눈을 가늘게 뜨고 당신을 바라봅니다. \"슬리퍼.\" 그가 미소 짓습니다. \"넌 참 훌륭한 이야기꾼이군.\" 그가 당신을 살피는 눈빛에서, 당신이 들려준 이야기가 얼마나 사실인지 가늠하고 있음을 깨닫습니다.",
+      "alternatives": [
+        "요리를 마친 엠피스가 눈을 가늘게 뜨고 당신을 바라봅니다. \"슬리퍼.\" 그가 미소 짓습니다. \"자넨 참 훌륭한 이야기꾼이군.\" 그가 당신을 살피는 눈빛에서, 당신이 들려준 이야기가 얼마나 사실인지 가늠하고 있음을 깨닫습니다. (하게체 통일 시)"
+      ],
+      "confidence": "low",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "엠피스 대사가 이 배치 안에서 반말('너', '해줘', '고마워', '기다리고 있을게')과 하게체('자네', '~겠네', '~보게', '~다녀오게')를 오갑니다. 우세한 반말 톤에 맞춰 '자넨'을 '넌'으로 제안합니다."
+    },
+    {
+      "uid": "story:root/2/EmphisAsks/0/2",
+      "en": "\"I will prepare them for you and, if you wish to tell it, be the audience for another story.\"",
+      "ko_orig": "\"버섯을 가져오면 자네를 위해 요리해 주겠네. 그리고 자네가 원한다면 또 다른 이야기를 기꺼이 들어 주지.\"",
+      "proposed": "\"버섯을 가져오면 널 위해 요리해 줄게. 그리고 네가 원한다면 또 다른 이야기를 기꺼이 들어 주지.\"",
+      "alternatives": [
+        "\"버섯을 가져오면 자네를 위해 요리해 주겠네. 그리고 자네가 원한다면 또 다른 이야기를 기꺼이 들어 주지.\" (하게체 통일 시)"
+      ],
+      "confidence": "low",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "바로 앞 대사(EmphisAsks/0/0)에서는 '너'를 썼다가 여기서 곧바로 하게체('자네', '주겠네')로 어투가 바뀝니다. 반말 통일안으로 제안합니다."
+    },
+    {
+      "uid": "story:root/2/EmphisAsks/0/16/c-1/0",
+      "en": "\"Consider it.\" ",
+      "ko_orig": "\"한번 생각해 보게.\" ",
+      "proposed": "\"한번 생각해 봐.\" ",
+      "alternatives": [
+        "\"한번 생각해 보게.\"  (하게체 통일 시)"
+      ],
+      "confidence": "low",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 분기의 EmphisAsks/0/16/c-0/0은 반말('기다리고 있을게')인데 이 선택지만 하게체('보게')로 어투가 흔들립니다."
+    },
+    {
+      "uid": "story:root/2/EmphisByeBye/0",
+      "en": "Emphis slides his wok away and straightens up. \"I will prepare a recipe then, Sleeper. Good luck with your foraging.\"",
+      "ko_orig": "엠피스가 웍을 옆으로 밀고 허리를 폅니다. \"그럼 요리법을 준비해 두겠네, 슬리퍼. 채집 잘 다녀오게.\"",
+      "proposed": "엠피스가 웍을 옆으로 밀고 허리를 폅니다. \"그럼 요리법을 준비해 둘게, 슬리퍼. 채집 잘 다녀와.\"",
+      "alternatives": [
+        "엠피스가 웍을 옆으로 밀고 허리를 폅니다. \"그럼 요리법을 준비해 두겠네, 슬리퍼. 채집 잘 다녀오게.\" (하게체 통일 시)"
+      ],
+      "confidence": "low",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "엠피스의 우세한 반말 어투와 맞추기 위해 하게체('~두겠네', '~다녀오게')를 반말로 통일 제안합니다."
+    },
+    {
+      "uid": "story:root/2/EmphisScene3/10",
+      "en": "Something in the scent of the food gives you a feeling of nostalgia, something distant and melancholic. It seems like the story should match that feeling somehow, and maybe you will feel better for telling it. ",
+      "ko_orig": "냄비 안에서 피어오르는 향기가 당신의 향수를 자극합니다. 어딘가 찾지 못 할 먼 곳에 대한 그리움, 슬픔이 찾아옵니다. 이야기를 할 거라면 이런 분위기에 맞는 것이 좋겠죠. 털어내고 나면 당신의 기분도 더 좋아질 것도 같습니다. ",
+      "proposed": "요리에서 피어오르는 향기가 당신의 향수를 자극합니다. 어딘가 멀고 아련한 그리움과 우울함이 찾아옵니다. 이야기를 할 거라면 이런 분위기에 맞는 편이 좋겠죠. 털어내고 나면 기분도 한결 나아질 것 같습니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "띄어쓰기 오류('찾지 못 할')와 중복 표현('기분도 더 좋아질 것도 같습니다')을 교정하고, 앞의 'wok' 흐름에 맞춰 '냄비'를 '요리'로 다듬었습니다."
+    }
+  ]
+}

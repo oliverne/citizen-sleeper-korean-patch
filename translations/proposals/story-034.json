@@ -1,0 +1,217 @@
+{
+  "batch_id": "story-034",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:15:51Z",
+  "items": [
+    {
+      "uid": "story:root/2/FengFingersEm/0/0",
+      "en": "he leans past you and scrolls the list down. \"This one. This is a snakey shithead.\" He stabs at the screen with a finger, the name reads 'Hardin Hurst'.",
+      "ko_orig": "그가 몸을 기울이더니 스크롤을 더 내립니다. \"이걸 봐. 이 개새끼.\" 그가 손가락으로 가리킨 스크린 위에는 '하딘 허스트'라는 이름이 쓰여 있습니다.",
+      "proposed": "그가 당신 옆으로 몸을 기울여 스크롤을 더 내립니다. \"이놈이야. 이 뱀 같은 개새끼.\" 그가 손가락으로 스크린을 콕 찌릅니다. 화면에는 '하딘 허스트'라는 이름이 적혀 있습니다.",
+      "alternatives": [
+        "그가 당신 옆으로 몸을 기울여 스크롤을 내립니다. \"이놈이야. 이 뱀 같은 개새끼.\" 그가 손가락으로 스크린을 콕 찌릅니다. '하딘 허스트'라는 이름이 적혀 있습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "원문 'This one. This is a snakey shithead.'의 'snakey'는 이후 펭이 반복하는 뱀 비유와 이어지므로 살려 주는 것이 좋습니다. 'stabs at the screen with a finger'의 동작감도 함께 보완했습니다."
+    },
+    {
+      "uid": "story:root/2/SitWithFeng/0/0",
+      "en": "He drags a stool out beside him and motions for you to sit. \"There just so happens to be a Hardin Hurst... in Havenage.\" He waits for your reaction.",
+      "ko_orig": "그는 의자 하나를 그의 옆에서 드르륵 끌어내더니 당신에게 앉으라는 시늉을 합니다. \"마침... 해븐에이지에도 하딘 허스트가 있어.\" 그가 당신의 반응을 기다립니다.",
+      "proposed": "그는 자기 옆으로 의자 하나를 드르륵 끌어내더니 당신에게 앉으라는 시늉을 합니다. \"마침... 해븐에이지에도 하딘 허스트가 있어.\" 그가 당신의 반응을 기다립니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'그는 의자 하나를 그의 옆에서'는 대명사 '그'가 중복된 번역투이므로 '자기 옆으로'로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/SitWithFeng/0/14/c-0/0",
+      "en": "\"That's it. He's right here on the station now.\" ",
+      "ko_orig": "\"맞아. 그 놈이 지금 이 정거장에 있어.\" ",
+      "proposed": "\"맞아. 그놈이 지금 이 정거장에 있어.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'그놈'은 한 단어이므로 붙여 써야 합니다. 후행 공백은 그대로 유지했습니다."
+    },
+    {
+      "uid": "story:root/2/FengExplainsHardin/0/2",
+      "en": "\"Our Hardin was keeping the money coming in for Solheim. He defined 'priority growth initiatives' by making sure the extractors they contracted out to were hooked into a system that outsourced all the risk, and kept the profit.\"",
+      "ko_orig": "\"하딘은 솔하임으로 돈이 계속 흘러들어오게 했어. 고용한 채굴 노동자들을 모든 위험은 떠안고 이익은 기업에 넘기는 체계에 묶어 놓고는, 그걸 '우선 성장 사업'이라고 불렀지.\"",
+      "proposed": "\"하딘은 솔하임으로 돈이 계속 흘러들어오게 했어. 고용한 채굴공들을 모든 위험은 떠안고 이익은 기업에 넘기는 체계에 묶어 놓고는, 그걸 '우선 성장 사업'이라고 불렀지.\"",
+      "alternatives": [
+        "\"하딘은 솔하임으로 돈이 계속 흘러들어오게 했어. 계약한 채굴공들을 모든 위험은 떠안고 이익은 기업에 넘기는 체계에 묶어 놓고는, 그걸 '우선 성장 사업'이라고 불렀지.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 'extractors'는 '채굴 노동자' 대신 '채굴공'으로 통일합니다."
+    },
+    {
+      "uid": "story:root/2/FengGrewup/0/0",
+      "en": "\"I grew up here Sleeper, this is my history. I am a child of the collapse.\" Feng turns back to his screen, staring hard at the strings of code flickering by. \"Before I was born, my parents were Solheim contractors. They ate in Solheim canteens, worked on Solheim ships. They breathed Solheim air, and slept in Solheim beds.\"",
+      "ko_orig": "\"난 여기서 자랐어, 슬리퍼. 이건 내 역사야. 난 붕괴의 자식이라고.\" 펭이 화면으로 돌아서 빠르게 흐르는 코드를 노려봅니다. \"내가 태어나기도 전에 부모님은 솔하임과 계약한 노동자였어. 솔하임 식당에서 먹고, 솔하임의 배에서 일하고, 솔하임의 공기를 마시고, 솔하임 침대에서 잠들었지.\"",
+      "proposed": "\"난 여기서 자랐어, 슬리퍼. 이건 내 역사야. 난 붕괴의 자식이라고.\" 펭이 다시 화면 쪽으로 몸을 돌려 빠르게 흐르는 코드를 노려봅니다. \"내가 태어나기도 전에 부모님은 솔하임과 계약한 노동자였어. 솔하임 식당에서 먹고, 솔하임의 배에서 일하고, 솔하임의 공기를 마시고, 솔하임 침대에서 잠들었지.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'화면으로 돌아서'는 한국어 표현으로 다소 어색하므로 '다시 화면 쪽으로 몸을 돌려'로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/FengGrewup/0/4",
+      "en": "\"This guy,\" stabbing at Hardin once again with his finger, \"strategized all that, did the sums... and then somehow, thousands and thousands of cycles later, is still going, still here, crawling in the walls like some shithead snake. He survived the revolution.\"",
+      "ko_orig": "\"이 인간이.\" 펭은 다시 한 번 스크린 속 하딘의 이름을 향해 손가락을 들어 올립니다. \"그 모든 전략을 짜고, 돈을 긁어모으고... 심지어 아직도 빨아먹을 고혈이 없나 혀를 날름거리며 뱀처럼 우리 주변을 어슬렁거리고 있어. 그는 혁명에서 살아남았던 거야.\"",
+      "proposed": "\"이 인간이.\" 펭이 다시 한번 스크린 속 하딘의 이름을 손가락으로 콕 찌릅니다. \"그 모든 전략을 짜고, 계산기를 두드려 대고... 그러고는 어찌 된 일인지 수천 사이클이 지난 지금도 아직 여기 남아서, 개새끼 같은 뱀처럼 벽 속을 기어 다니고 있어. 혁명에서 살아남았던 거야.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 'thousands and thousands of cycles later'가 누락되어 있고, 원문에 없는 '빨아먹을 고혈이 없나 혀를 날름거리며'가 과도하게 의역되었습니다. 'stabbing at Hardin once again'과 원문 비유를 충실히 복원하고 띄어쓰기('다시 한번')를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/Fengknows/0/2",
+      "en": "\"Hardin is now a big shot in the Shipyards, just a few degrees back around the Eye from here.\" Feng brings up a map of the lower Eye.",
+      "ko_orig": "\"하딘은 이제 조선소의 거물이야. 조선소는 여기서 몇 도만 더 가면 돼.\" 펭이 하부 눈의 지도를 들고 옵니다.",
+      "proposed": "\"하딘은 이제 조선소의 거물이야. 여기서 엘린의 눈을 따라 몇 도만 되돌아가면 돼.\" 펭이 엘린의 눈 하부 지도를 띄웁니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "mistranslation"
+      ],
+      "reason": "확정 용어집에 따라 'The Eye'는 단독 표기('하부 눈') 대신 '엘린의 눈'으로 통일했습니다. 또한 'brings up a map'은 화면에 '띄웁니다'가 자연스럽습니다."
+    },
+    {
+      "uid": "story:root/2/Fengknows/0/6",
+      "en": "Feng grimaces. \"The thing is, I don't have access to those systems. The Shipyard crew is pretty paranoid and they don't like anyone from Systems digging around in their stuff. Plus, we need more than just the name of a Solheim executive. We need proof.\"",
+      "ko_orig": "펭이 얼굴을 찡그립니다. \"문제는, 나한테 그 시스템에 대한 접근 권한은 없다는 거야. 조선소 사람들은 좀 편집적이라, 자기네들 근처에서 우리 시스템 쪽이 뭐라도 파내려 하는 걸 너무 싫어해서. 또, 우리가 필요한 건 그냥 솔하임 간부들의 이름이 아니야, 우리는 증명이 필요한 거야.\"",
+      "proposed": "펭이 얼굴을 찡그립니다. \"문제는, 나한테 그 시스템에 대한 접근 권한은 없다는 거야. 조선소 사람들은 의심이 많아서, 자기네들 근처에서 우리 시스템 쪽이 뭐라도 파내려 하는 걸 너무 싫어해. 또, 우리가 필요한 건 그냥 솔하임 간부 한 명의 이름이 아니야. 증거가 필요해.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "'편집적이라'('편집증적'의 오용/어색함), 복수형 오역('간부들의'), 어색한 '증명이 필요한 거야'('증거가 필요해')를 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/Fengknows/0/24",
+      "en": "\"What's in it for me?\"",
+      "ko_orig": "\"나한테도 뭐가 있는 거야?\"",
+      "proposed": "\"내가 얻는 건 뭐야?\"",
+      "alternatives": [
+        "\"나한테 무슨 이득이 있지?\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'What's in it for me?'의 직역투('나한테도 뭐가 있는 거야?')를 자연스러운 구어체로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/FengScene2End/4",
+      "en": "A vast Solheim-built machine into which thousands poured from the surrogate systems, looking for a new life.",
+      "ko_orig": "대행 시스템들에 종속된 채로 살다가 새로운 인생을 갈구하며 온 수천 명의 사람들은, 그대로 이 솔하임이 만들어 낸 이 거대한 기계에 들이부어졌습니다.",
+      "proposed": "대행 시스템들에 종속된 채로 살다가 새로운 인생을 갈구하며 온 수천 명의 사람들은, 그대로 솔하임이 만들어 낸 이 거대한 기계에 들이부어졌습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'이 솔하임이 만들어 낸 이 거대한 기계에'에서 지시관형사 '이'가 중복되어 불필요한 첫 '이'를 제거했습니다."
+    },
+    {
+      "uid": "story:root/2/FengScene3/0/4",
+      "en": "As you arrive Feng comes striding towards you, taking you by surprise. \"Let's go Sleeper,\" he puts a hand on your shoulder and turns you back the way you came.",
+      "ko_orig": "도착하자마자 펭이 당신을 휙 잡아끌어서 깜짝 놀랍니다. \"가자, 슬리퍼.\" 그가 당신의 어깨를 붙잡고는, 왔던 길로 돌려세웁니다.",
+      "proposed": "도착하자마자 펭이 당신에게 성큼성큼 걸어와 깜짝 놀랍니다. \"가자, 슬리퍼.\" 그가 당신의 어깨를 붙잡고는, 왔던 길로 돌려세웁니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'comes striding towards you'는 성큼성큼 걸어오는 동작이며, 뒤 문장의 '어깨를 붙잡고는'과 겹치지 않도록 바로잡았습니다."
+    },
+    {
+      "uid": "story:root/2/FengScene3/0/18/c-0/0",
+      "en": "\"To see Hardin Hurst,\" he gives you a sideways glance, \"isn't that what you are here for?\" ",
+      "ko_orig": "\"하딘 허스트를 만나러.\" 그가 당신을 흘겨봅니다. \"그러려고 여기 온 거 아냐?\" ",
+      "proposed": "\"하딘 허스트를 만나러.\" 그가 당신을 흘끗 봅니다. \"그러려고 여기 온 거 아냐?\" ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "awkward"
+      ],
+      "reason": "'sideways glance'를 앞서 같은 씬들(FengFingersEm)에서 '흘끗'으로 번역한 것과 맞추고, '흘겨봅니다'의 지나치게 적대적인 어감을 완화했습니다. 후행 공백은 유지했습니다."
+    },
+    {
+      "uid": "story:root/2/WalkNTalkFeng/5/1/b/5",
+      "en": "\"Confront him?\"",
+      "ko_orig": "\"대적한다고?\"",
+      "proposed": "\"맞선다고?\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "awkward"
+      ],
+      "reason": "바로 앞 대사(WalkNTalkFeng/5/1/b/1)에서 'confront'를 '직접 맞설'로 번역했으므로 선택지도 '대적한다고?' 대신 '맞선다고?'로 통일하는 것이 자연스럽습니다."
+    },
+    {
+      "uid": "story:root/2/WalkNTalkFeng/6/1/b/1",
+      "en": "\"That data you ripped... well done by the way...\" he grins, \"tells me Hardin is making a rare inspection of the Sidereal Horizon this cycle. It's the perfect chance to confront him outside of that compound he hides in.\" Feng takes a sharp turn onto a dimly lit side passage.",
+      "ko_orig": "\"네가 빼낸 데이터 말이야. 참 잘했어, 그건 그렇고...\" 펭이 씩 웃습니다. \"하딘이 이번 사이클에 조선소에서 사이디어리얼 호라이즌을 점검한대. 놈이 숨는 단지 밖에서 직접 맞설 절호의 기회야.\" 펭이 불빛이 희미한 옆 통로로 급히 꺾어 들어갑니다.",
+      "proposed": "\"네가 빼낸 데이터 말이야. 참 잘했어, 그건 그렇고...\" 펭이 씩 웃습니다. \"하딘이 이번 사이클에 조선소에서 사이디어리얼 호라이즌을 점검한대. 놈이 숨어 지내는 단지 밖에서 직접 맞설 절호의 기회야.\" 펭이 불빛이 희미한 옆 통로로 급히 꺾어 들어갑니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "consistency"
+      ],
+      "reason": "'놈이 숨는 단지 밖에서'를 같은 그룹의 직전 분기(WalkNTalkFeng/5/1/b/1)와 맞춰 '숨어 지내는 단지 밖에서'로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/WalkNTalkFeng/6/1/b/11",
+      "en": "\"Confront him?\"",
+      "ko_orig": "\"대적한다고?\"",
+      "proposed": "\"맞선다고?\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "awkward"
+      ],
+      "reason": "WalkNTalkFeng/5/1/b/5와 동일하게, 직전 대사의 '직접 맞설'과 어휘를 일치시켰습니다."
+    },
+    {
+      "uid": "story:root/2/WalkNTalkFeng/6/1/b/16/c-0/0",
+      "en": "\"Still catching up? That's the massive colony ship being built out in the Shipyard, biggest commission Havenage has ever had.\"",
+      "ko_orig": "\"모르고 있었어? 해븐에이지 역사 상 최고 규모의, 조선소에서 건조하고 있는 거대한 개척선.\"",
+      "proposed": "\"아직 모르고 있었어? 조선소에서 건조 중인 거대한 개척선이야. 해븐에이지 역사상 최대 규모지.\"",
+      "alternatives": [
+        "\"모르고 있었어? 해븐에이지 역사상 최대 규모의, 조선소에서 건조하고 있는 거대한 개척선.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "'역사 상'은 한 단어이므로 '역사상'으로 붙여 써야 합니다. 규모를 뜻하는 표현도 '최고'보다 '최대'가 적절하며, 긴 수식어구를 자연스러운 두 문장으로 정리했습니다."
+    }
+  ]
+}

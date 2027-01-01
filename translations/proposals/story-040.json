@@ -1,0 +1,107 @@
+{
+  "batch_id": "story-040",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:16:22Z",
+  "items": [
+    {
+      "uid": "story:root/2/FengSceneConSecGood/4",
+      "en": "A thread from the facility cuts through the cloud like a hairline crack of light. That's it, the final layer of security broken.",
+      "ko_orig": "백열등의 불투명한 유리에 생긴 금에서 새어나오는 가느다란 빛처럼, 스레드 하나가 시설 쪽에서 날아옵니다. 성공했군요. 마지막 보안 레이어가 박살난 겁니다.",
+      "proposed": "시설에서 나온 스레드 하나가 가느다란 빛의 금처럼 구름을 가릅니다. 성공했군요. 마지막 보안 계층이 뚫린 겁니다.",
+      "alternatives": [
+        "시설에서 뻗어 나온 스레드 하나가 가느다란 빛의 금처럼 구름을 가릅니다. 됐습니다. 마지막 보안 계층이 무너졌습니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'cuts through the cloud like a hairline crack of light'에 없는 '백열등의 불투명한 유리에 생긴 금에서 새어나오는'이라는 과도한 의역이 들어가 있으며, '박살난' 띄어쓰기와 '보안 레이어' 표현도 부자연스럽습니다."
+    },
+    {
+      "uid": "story:root/2/FengSceneConSecGood/32",
+      "en": "Hardin approaches the proxy. \"There will be no contest. Not from Solheim, who cannot muster a defense. Not from Havenage, who will fall into line below me.\"",
+      "ko_orig": "하딘이 앞으로 몸을 기울입니다. \"논란은 없을 겁니다. 솔하임은 당연히 방어란 걸 할 수 있는 상황이 아니고, 해븐에이지는 어차피 제 손에 떨어질 겁니다.\"",
+      "proposed": "하딘이 프록시에게 다가갑니다. \"이의는 없을 겁니다. 솔하임은 방어할 여력조차 없고, 해븐에이지는 제 밑으로 들어올 겁니다.\"",
+      "alternatives": [
+        "하딘이 프록시에게 다가갑니다. \"논란은 없을 겁니다. 솔하임은 방어할 힘조차 없고, 해븐에이지는 제 아래에 놓일 겁니다.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'Hardin approaches the proxy.'를 '하딘이 앞으로 몸을 기울입니다.'로 오역했습니다(바로 다음 대사에서 프록시 앞에 쪼그려 앉는 동선과도 맞지 않음). 'fall into line below me'의 뉘앙스도 보완했습니다."
+    },
+    {
+      "uid": "story:root/2/FengSceneConSecGood/36",
+      "en": "\"Havenage is no longer strong, no longer united. No one here believes in Erlin's vision, nor has the strength to enact it.\"",
+      "ko_orig": "\"해븐에이지는 이제 힘을 잃었어요. 연합의 가치? 그런 건 사라진 지 오래입니다. 이제는 아무도 엘린의 비전을 믿지 않아요. 아니면 그걸 밀고 나갈 만한 영향력도 없고요.\"",
+      "proposed": "\"해븐에이지는 이제 힘을 잃었어요. 연합의 가치? 그런 건 사라진 지 오래입니다. 이제는 아무도 엘린의 비전을 믿지 않고, 그걸 실현할 힘도 없고요.\"",
+      "alternatives": [
+        "\"해븐에이지는 이제 힘을 잃었어요. 단합도 사라진 지 오래입니다. 이제는 아무도 엘린의 비전을 믿지 않으며, 그걸 실현할 힘도 없습니다.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'nor has the strength to enact it'을 '아니면 ~ 영향력도 없고요'로 옮겨 접속이 어색하고 의미가 흐려졌습니다."
+    },
+    {
+      "uid": "story:root/2/FengSceneConSecGood/38",
+      "en": "\"I sat across from him at the negotiating table. He was forceful, eager. Weakened by his ideological convictions perhaps, but a great man nonetheless. This place no longer deserves to bear his name.\"",
+      "ko_orig": "\"그와 함께 테이블에 앉았던 때도 있었지요. 강인하고, 열망에 찬 사람이었습니다. 비록 스스로의 이념에 대한 확신으로 약해졌었을지라도, 대단한 사람이었음엔 틀림없지요. 여긴 더 이상 그의 이름을 붙일 자격이 없는 곳입니다.\"",
+      "proposed": "\"그와 협상 테이블을 마주하고 앉았던 때도 있었지요. 강인하고, 열망에 찬 사람이었습니다. 이념에 대한 확신 탓에 약해지긴 했어도, 대단한 사람이었음엔 틀림없지요. 여긴 더 이상 그의 이름을 붙일 자격이 없는 곳입니다.\"",
+      "alternatives": [
+        "\"그와 테이블을 마주하고 앉았던 때도 있었지요. 강인하고, 열망에 찬 사람이었습니다. 이념에 대한 확신으로 약해졌을지언정, 대단한 사람이었음엔 틀림없지요. 여긴 더 이상 그의 이름을 붙일 자격이 없는 곳입니다.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'약해졌었을지라도'는 부자연스러운 이중 과거 번역투이며, 'sat across from him at the negotiating table'의 '맞은편'과 '협상' 의미도 누락되었습니다."
+    },
+    {
+      "uid": "story:root/2/FengSceneConSecGood/42",
+      "en": "\"You will move forward with the reclamation, because otherwise you will lose your advantage in the system. Without your advantage you will lose claims on the remaining palladium. Without the palladium your factories will go dark.\" He pauses. \"Do I need to continue?\"",
+      "ko_orig": "\"당신들도 자산 회수 작업을 계속할 수밖에 없을 겁니다. 그렇지 않으면 이 항성계에서 우위를 잃을 테니까요. 우위를 잃으면 남아 있는 팔라듐의 채굴권까지 빼앗기겠죠. 팔라듐이 없다면 당신들 공장의 불도 꺼질 거고요.\" 프록시가 잠시 말을 멈춥니다. \"더 설명해야 합니까?\"",
+      "proposed": "\"당신들도 자산 회수 작업을 계속할 수밖에 없을 겁니다. 그렇지 않으면 이 항성계에서 우위를 잃을 테니까요. 우위를 잃으면 남아 있는 팔라듐의 채굴권까지 빼앗기겠죠. 팔라듐이 없다면 당신들 공장의 불도 꺼질 거고요.\" 하딘이 잠시 말을 멈춥니다. \"더 설명해야 합니까?\"",
+      "alternatives": [
+        "\"당신들도 자산 회수 작업을 계속할 수밖에 없을 겁니다. 그렇지 않으면 이 항성계에서 우위를 잃을 테니까요. 우위를 잃으면 남아 있는 팔라듐의 채굴권까지 빼앗기겠죠. 팔라듐이 없다면 당신들 공장의 불도 꺼질 거고요.\" 그가 잠시 말을 멈춥니다. \"더 설명해야 합니까?\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "직전 문장에서 일어서서 프록시를 압박하던 화자(He = 하딘)의 지문을 '프록시가 잠시 말을 멈춥니다'로 잘못 지칭한 명백한 오역입니다."
+    },
+    {
+      "uid": "story:root/2/FengSceneConSecGood/46",
+      "en": "You watch Hardin as he paces, as he considers his future. What goes on within a mind like that? In the mind of man who would burn all those around him for a path to some imagined golden end?",
+      "ko_orig": "미래에 대해 생각하면서 서성이는 하딘. 대체 저런 사람들의 마음에는 무엇이 자리잡은 걸까요? 황금빛 결말을 고대하면서 주위의 모든 것을 불태워버리는, 그런 마음 속에는요...",
+      "proposed": "미래에 대해 생각하면서 서성이는 하딘. 대체 저런 사람들의 마음에는 무엇이 자리 잡은 걸까요? 황금빛 결말을 고대하면서 주위의 모든 것을 불태워버리는, 그런 마음속에는요...",
+      "alternatives": [
+        "미래에 대해 생각하면서 서성이는 하딘. 대체 저런 사람의 마음에는 무엇이 자리 잡은 걸까요? 황금빛 결말을 고대하면서 주위의 모든 것을 불태워 버리는, 그런 마음속에는요..."
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류 교정: '자리잡은' -> '자리 잡은', '마음 속에는요' -> '마음속에는요'."
+    },
+    {
+      "uid": "story:root/2/FengSceneConSecGood/70",
+      "en": "It only takes a second to place that polygon of data, that recording, into the relay system Feng prepared. And then you watch as it bursts out, a web of threads, heading out into the black, to every networked device on the Eye.",
+      "ko_orig": "펭이 준비해 둔 중계기로 영상을 쏘아올리는 데에는 눈 깜빡할 시간밖에 안 걸립니다. 거미줄처럼 뻗은 스레드를 타고, 네트워크에 연결되어 있는 기기라면 어디든, 영상은 갈래갈래로 뻗어져 암흑 속을 헤엄쳐 나갑니다.",
+      "proposed": "펭이 준비해 둔 중계기로 영상을 쏘아 올리는 데에는 눈 깜빡할 시간밖에 안 걸립니다. 영상은 거미줄처럼 퍼져 나가는 스레드를 타고 암흑 속을 가로질러, 엘린의 눈에서 네트워크에 연결된 모든 기기로 향합니다.",
+      "alternatives": [
+        "펭이 준비해 둔 중계기로 영상을 쏘아 올리는 데에는 눈 깜빡할 시간밖에 안 걸립니다. 그리고 거미줄처럼 퍼지는 스레드를 타고, 영상이 암흑 속을 향해 엘린의 눈의 모든 네트워크 기기로 뻗어 나갑니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 'on the Eye'(확정 용어: 엘린의 눈)가 누락되었고, '쏘아올리는' 띄어쓰기와 '뻗은/뻗어져' 반복 표현을 정리했습니다."
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "batch_id": "story-051",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:17:05Z",
+  "items": [
+    {
+      "uid": "story:root/2/ConnectedKillerScene/0/6",
+      "en": "Navigator floats beside you. \"It is free now. This station no longer presents a hazard for illegal entities like me.\" They turn to you, their face a cloud of shimmering light. \"In fact, in time, perhaps it can be a refuge.\"",
+      "ko_orig": "내비게이터가 당신 옆에 섭니다. \"이제 우린 자유야. 더 이상 우리 같은 불법 개체에 대한 위협은 없어.\" 내비게이터의 얼굴이 은은한 빛으로 반짝입니다. \"이제는 사실, 여길 은신처로 생각해도 되겠지.\"",
+      "proposed": "내비게이터가 당신 옆에 섭니다. \"이제 이곳은 자유야. 더 이상 우리 같은 불법 개체에 대한 위협은 없어.\" 내비게이터의 얼굴이 은은한 빛으로 반짝입니다. \"사실, 시간이 지나면 여길 피난처로 삼을 수도 있겠지.\"",
+      "alternatives": [
+        "내비게이터가 당신 옆에 섭니다. \"이제 이곳은 자유야. 더 이상 나 같은 불법 개체에게 위협이 되지 않아.\" 내비게이터의 얼굴이 은은한 빛으로 반짝입니다. \"사실, 시간이 지나면 여긴 피난처가 될 수도 있겠지.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "원문의 'It is free now.'(정거장이 자유로워짐)를 '우린 자유야'로 옮겨 대상을 혼동했고, 'a refuge'를 다음 대사(ConnectedKillerScene/0/8)의 '피난처'와 달리 '은신처'로 표기했습니다."
+    },
+    {
+      "uid": "story:root/2/ConnectedKillerScene/0/10",
+      "en": "A dark shape passes across your vision, a distant curve of something like smoke or oil, a fluid, shifting tank of total darkness.",
+      "ko_orig": "무언가 검은 형상이 당신의 눈앞으로 지나갑니다. 연기나 기름 같은 것이 뭉쳐져 만든 덩어리가 완만한 곡선을 그리며 뻗어나가는 형상이요.",
+      "proposed": "무언가 검은 형상이 당신의 눈앞을 지나갑니다. 멀리 연기나 기름처럼 굽이치는 무언가, 유동적으로 일렁이는 칠흑의 수조 같은 형상입니다.",
+      "alternatives": [
+        "검은 형상이 시야를 스쳐 지나갑니다. 멀리 연기나 기름처럼 굽이치며 유동적으로 일렁이는 칠흑의 수조 같은 무언가입니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style",
+        "mistranslation"
+      ],
+      "reason": "주변 나레이션의 '-ㅂ니다' 어조와 달리 '형상이요.'로 어투가 어긋났으며, 'a fluid, shifting tank of total darkness' 구절의 의미가 누락되어 있습니다."
+    },
+    {
+      "uid": "story:root/2/ConnectedKillerScene/0/12",
+      "en": "\"The Greenway,\" says Navigator, following your line-of-sight. \"It was cut off at the moment of the collapse, so Hunter or Killer could never reach it. Now it is closed off to us, separated from the cloud.\"",
+      "ko_orig": "\"그린웨이.\" 당신의 시선을 쫓다가 내비게이터가 말합니다. \"붕괴하는 순간 연결이 완전히 끊어졌었기 때문에 헌터도, 킬러도 그곳에 들어가지 못했었을 거야. 이 클라우드에서 분리되어 있으니 우리한테도 닫혀 있는 셈이야.\"",
+      "proposed": "\"그린웨이.\" 당신의 시선을 따라가던 내비게이터가 말합니다. \"붕괴하는 순간 연결이 완전히 끊어졌기 때문에 헌터도, 킬러도 그곳에 닿지 못했을 거야. 지금은 클라우드에서 분리되어 우리한테도 닫혀 있는 셈이야.\"",
+      "alternatives": [
+        "\"그린웨이.\" 당신의 시선을 따라가던 내비게이터가 말합니다. \"붕괴하는 순간 연결이 완전히 끊어졌기 때문에 헌터도, 킬러도 그곳에 들어가지 못했을 거야. 이 클라우드에서 분리되어 있으니 우리한테도 닫혀 있는 셈이야.\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "'끊어졌었기', '못했었을 거야'의 어색한 이중 과거형 표현을 교정하고, 'reach'의 의미를 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/GreenwaySecrets/0/4",
+      "en": "You freeze, shocked, but a moment later they reappear with a glowing polygon of data. \"Here. The cipher you need.\" You take it, still shocked.",
+      "ko_orig": "당신이 깜짝 놀라 멍하니 있자니 금방 내비게이터가 다시 빛이 나고 있는 데이터 폴리곤을 들고 나타납니다. \"여기, 사이퍼야.\" 당신은 어안이 벙벙한 채로 그걸 받습니다.",
+      "proposed": "당신이 깜짝 놀라 멍하니 있는데, 잠시 후 내비게이터가 빛나는 데이터 폴리곤을 들고 다시 나타납니다. \"여기, 사이퍼야.\" 당신은 어안이 벙벙한 채로 그걸 받습니다.",
+      "alternatives": [
+        "당신이 깜짝 놀라 굳어 있지만, 잠시 후 내비게이터가 빛나는 데이터 폴리곤을 들고 다시 나타납니다. \"여기. 네가 필요한 사이퍼야.\" 당신은 여전히 어안이 벙벙한 채로 그걸 받습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'있자니 금방 내비게이터가 다시 빛이 나고 있는'의 어순과 수식 구조가 번역투로 매끄럽지 않아 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/FinalNavigator/4",
+      "en": "And with that they drift away, flickering, glowing, then shifting so rapidly you lose sight of them among the glittering rim of the Eye.",
+      "ko_orig": "내비게이터는 눈으로 따라잡을 수도 없을 만큼 점점 빨라지더니, 희미한 빛으로 깜빡이다가 이윽고 눈의 반짝이는 테두리 속으로 완전히 섞여듭니다.",
+      "proposed": "내비게이터는 눈으로 따라잡을 수도 없을 만큼 점점 빨라지더니, 희미한 빛으로 깜빡이다가 이윽고 엘린의 눈의 반짝이는 테두리 속으로 완전히 섞여듭니다.",
+      "alternatives": [
+        "내비게이터는 눈으로 따라잡을 수도 없을 만큼 점점 빨라지더니, 희미한 빛으로 깜빡이다가 이윽고 반짝이는 엘린의 눈 테두리 속으로 완전히 섞여듭니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "확정 용어집 기준에 따라 고유명사 'the Eye'는 신체 기관 '눈'과 혼동되지 않도록 '엘린의 눈'으로 통일해야 합니다."
+    },
+    {
+      "uid": "story:root/2/FinalNavigator/6",
+      "en": "You feel a pang of jealousy. Free, without a body to weigh you down, or fear to limit you. How must it feel?",
+      "ko_orig": "갑자기 질투가 뒤따릅니다. 당신을 짓누르는 이 몸이 없다는 건, 당신을 제한하는 무언가가 없다는 건 도대체 어떤 기분일까요...",
+      "proposed": "갑자기 질투가 치밀어 오릅니다. 당신을 짓누르는 이 몸도, 발목을 잡는 두려움도 없는 상태는 도대체 어떤 기분일까요?",
+      "alternatives": [
+        "갑자기 질투심이 치밀어 오릅니다. 당신을 짓누르는 몸도, 제한하는 두려움도 없이 자유로운 것은 도대체 어떤 기분일까요?"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'질투가 뒤따릅니다'의 번역투 표현을 다듬고, 누락된 'fear to limit you'의 뉘앙스를 살렸습니다."
+    },
+    {
+      "uid": "story:root/2/StillAndScan/0/0",
+      "en": "The thread around you thickens until it is a ring, a cylinder, a tunnel of light circled around you. It is blinding for a moment, and then it is gone. As it fades you see a figure, a creature, in front of you. Its strange head flickers between different angles, reading you.",
+      "ko_orig": "당신을 묶은 스레드가 고리 형태에서, 기둥으로, 마침내 당신을 둘러싼 빛의 터널이 될 때까지 점점 더 두꺼워집니다. 눈이 부셔서 아무것도 볼 수 없다가 빛이 사그라듭니다. 당신의 앞에 있는 것은 형상, 아니면 동물, 무언가로 변해 있습니다. 그 형상의 머리는 당신을 분석하면서 여러 각도로 명멸합니다.",
+      "proposed": "당신을 묶은 스레드가 고리 형태에서 기둥으로, 마침내 당신을 둘러싼 빛의 터널이 될 때까지 점점 두꺼워집니다. 잠시 눈이 부시더니 이내 사라집니다. 빛이 사그라들자 앞에 형상, 아니 생명체 같은 것이 보입니다. 그 기묘한 머리는 당신을 읽어 내듯 여러 각도로 명멸합니다.",
+      "alternatives": [
+        "당신을 묶은 스레드가 고리에서 기둥으로, 마침내 당신을 둘러싼 빛의 터널이 될 때까지 점점 두꺼워집니다. 잠시 눈이 부실 만큼 빛나다가 곧 사라집니다. 빛이 사그라들자 앞에 형상, 아니, 어떤 생명체가 보입니다. 그 기묘한 머리는 당신을 읽어 내듯 여러 각도로 명멸합니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'As it fades you see a figure, a creature, in front of you.'는 빛이 사라지면서 앞의 형체가 보이는 장면인데, 기존 번역 '당신의 앞에 있는 것은 ... 변해 있습니다.'는 변신으로 오역했습니다."
+    },
+    {
+      "uid": "story:root/2/HunterInquires/0/14/c-0/0",
+      "en": "The figure halts its threads, its head twitching. ",
+      "ko_orig": "형상은 스레드들을 멈춥니다. 머리는 요동칩니다. ",
+      "proposed": "형상은 스레드들을 멈춥니다. 머리는 움찔거립니다. ",
+      "alternatives": [
+        "형체는 스레드들을 멈춥니다. 머리가 움찔거립니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "style"
+      ],
+      "reason": "동일한 문장 구조인 HunterRun/0/8/c-0/0('its head twitching' -> '머리는 움찔거립니다')과 어휘 일관성을 맞추고 과장된 '요동칩니다'를 순화했습니다. 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/HunterConvo/0/14/c-0/0",
+      "en": "\"Unfortunate.\" ",
+      "ko_orig": "\"유감이다.\" ",
+      "proposed": "\"유감임.\" ",
+      "alternatives": [
+        "\"유감.\" ",
+        "\"유감임.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "style"
+      ],
+      "reason": "주변 씬에서 헌터는 일관되게 명사형/'-ㅁ' 종결어미('맛을 봄.', '분석 중.', '틀림. 너는 개체임.' 등)를 쓰는데 이 대사만 '-다'체('유감이다.')로 어투가 어긋납니다. 후행 공백을 보존했습니다."
+    },
+    {
+      "uid": "story:root/2/HunterInterfaces/0/0",
+      "en": "All at once Hunter's head is directly in front of yours, blocking your vision. \"You stink of their taste. The one from the sealed dock,\" Hunter shimmers with fury, \"I will find access. I will interface.\"",
+      "ko_orig": "순식간에 헌터의 머리가 코앞까지 다가와 시야를 가립니다. \"놈들의 흔적이 짙게 묻어 있음. 봉쇄된 부두에 있는 존재의 흔적.\" 헌터의 몸이 분노로 일렁입니다. \"접근 경로를 찾을 것. 연결을 시도할 것.\"",
+      "proposed": "순식간에 헌터의 머리가 코앞까지 다가와 시야를 가립니다. \"놈들의 흔적이 짙게 묻어 있음. 봉쇄된 도크에 있는 존재의 흔적.\" 헌터의 몸이 분노로 일렁입니다. \"접근 경로를 찾을 것. 연결을 시도할 것.\"",
+      "alternatives": [
+        "순식간에 헌터의 머리가 코앞까지 다가와 시야를 가립니다. \"놈들의 흔적이 짙게 묻어 있음. 봉쇄된 부두에 있는 존재의 흔적.\" 헌터의 몸이 분노로 일렁입니다. \"접근 경로를 찾을 것. 연결을 시도할 것.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "바로 이어지는 선택지(HunterInterfaces/0/4)가 '도크'를 사용하고 있어 'sealed dock'의 표기를 '도크'로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/HunterInterfaces/0/4",
+      "en": "\"Sealed dock?\"",
+      "ko_orig": "\"잠긴 도크?\"",
+      "proposed": "\"봉쇄된 도크?\"",
+      "alternatives": [
+        "\"봉쇄된 부두?\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "직전 대사(HunterInterfaces/0/0)의 'sealed dock' 표현을 그대로 되묻는 선택지이므로 '잠긴'을 '봉쇄된'으로 일치시켰습니다."
+    }
+  ]
+}

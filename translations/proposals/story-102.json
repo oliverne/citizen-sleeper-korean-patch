@@ -1,0 +1,272 @@
+{
+  "batch_id": "story-102",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:19:51Z",
+  "items": [
+    {
+      "uid": "story:root/2/AkiTiring/0/2",
+      "en": "\"Step?\"",
+      "ko_orig": "\"걸음?\"",
+      "proposed": "\"엠버의 걸음?\"",
+      "alternatives": [
+        "\"엠버의 걸음이라고?\""
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 위성 고유명사 단독 `Step`을 `엠버의 걸음`으로 통일."
+    },
+    {
+      "uid": "story:root/2/AkiSad/0",
+      "en": "You hear a creak as a set of shutters slowly begin to close across the glass ceiling of the greenhouse. As you watch you feel the dissonance this place has with that word—there is nothing green here. A dusthouse perhaps.",
+      "ko_orig": "뭔가 삐걱거리는 소리와 함께, 셔터 여러 개가 천천히 온실의 안에서 닫힙니다. 하지만 사실 온실... 이라고 하기엔, 그 어떤 것도 푸르르지 않습니다. 어쩌면, 사막실이라고 부를 법한 모습이군요.",
+      "proposed": "삐걱거리는 소리와 함께 셔터 여러 개가 온실의 유리 천장을 가로질러 천천히 닫힙니다. 바라보고 있자니 온실이라는 말과 이곳의 괴리가 느껴집니다. 푸른 것이 하나도 없으니까요. 어쩌면 사막실이라 부르는 편이 어울릴지도 모릅니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "`across the glass ceiling of the greenhouse`를 `온실의 안에서`로 오역한 부분을 `온실의 유리 천장을 가로질러`로 수정하고, 누락된 괴리감 묘사를 보완."
+    },
+    {
+      "uid": "story:root/2/AkiSad/2",
+      "en": "\"It takes many systems to preserve this landscape.\" Aki begins. \"To simulate the wind, cycle the dust, layer the sand and dirt beneath.\" You watch the dust swirling. \"Systems that are failing.\"",
+      "ko_orig": "\"유지시키려면 수많은 시스템이 필요하지.\" 아키가 말을 꺼냅니다. \"모래바람을 일으키고, 또 퇴적된 모래들을 순환시키려면.\" 당신은 모래바람이 휘몰아치는 걸 바라봅니다. \"시스템들이 무너지고 있어.\"",
+      "proposed": "\"이 풍경을 유지하려면 수많은 시스템이 필요하지.\" 아키가 말을 꺼냅니다. \"바람을 모사하고, 먼지를 순환시키고, 아래에 모래와 흙을 쌓아 올리려면.\" 당신은 소용돌이치는 먼지를 바라봅니다. \"지금 그 시스템들이 무너지고 있어.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "`유지시키려면`의 불필요한 사동 표현을 다듬고 누락된 목적어(`this landscape`)와 동사 의미(`simulate`, `layer`)를 반영해 윤문."
+    },
+    {
+      "uid": "story:root/2/AkiSad/4",
+      "en": "\"The flux event,\" Aki glances at you for a sign of recognition at this term, \"is eroding our ability to keep this place alive. To keep these traces of Step alive.\" She smiles to herself.",
+      "ko_orig": "\"흐름.\" 당신이 이 단어를 듣고 반응하는 걸, 아키도 눈치챈 듯합니다. \"그게 우리 힘을 갉아먹고 있어. 이곳을 유지하는, 걸음의 흔적을 유지하는...\" 그녀가 가만히 미소를 짓습니다.",
+      "proposed": "\"흐름 현상이.\" 아키가 이 말을 알아듣는지 살피듯 당신을 힐끗 봅니다. \"이곳을 유지할 힘을 갉아먹고 있어. 엠버의 걸음의 흔적을 지켜 나갈 힘을...\" 그녀가 가만히 미소를 짓습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "mistranslation"
+      ],
+      "reason": "확정 용어집에 따라 `Step`을 `엠버의 걸음`으로 통일하고, `glances at you for a sign of recognition`을 `알아듣는지 살피듯 힐끗 본다`로 바로잡음."
+    },
+    {
+      "uid": "story:root/2/AkiSad/6",
+      "en": "\"Which is ironic, because when we left Step the flux had eroded OUR ability to survive on the moon. Now the situation is reversed. Away from the moon its ecosystems are as fragile as we were, living upon it.\"",
+      "ko_orig": "\"아이러니한 건, 우리가 걸음을 떠나온 이유는 흐름이 걸음에서 우리가 살아남을 힘을 갉아먹었기 때문이었다는 거지. 이제 상황은 반대가 된 거야. 위성에서 흐름을 맞은 우리가 그랬던 것처럼, 이번엔 생태계 시스템이 위태로운 상태야.\"",
+      "proposed": "\"아이러니한 건, 우리가 엠버의 걸음을 떠나온 이유가 흐름이 그곳에서 우리가 살아남을 힘을 갉아먹었기 때문이라는 거지. 이제 상황이 반대가 됐어. 위성을 떠나온 생태계도 그곳에 살던 우리만큼이나 위태로운 상태야.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "mistranslation"
+      ],
+      "reason": "확정 용어집에 따라 `Step`을 `엠버의 걸음`으로 통일하고, 마지막 문장의 오역(`위성에서 흐름을 맞은`)을 원문(`Away from the moon its ecosystems are as fragile as we were, living upon it.`)에 맞게 교정."
+    },
+    {
+      "uid": "story:root/2/AkiSad/8",
+      "en": "Something catches your eye as the shutters darken the dusthouse. The winds, picking away at the dunes, begin to reveal something, a web, a network of thick branching forms, and then they close completely, and you see nothing in the dark.",
+      "ko_orig": "사막실 안의 셔터가 계속 내려오는 중에, 당신은 뭔가를 발견합니다. 바람이 휩쓴 모래 언덕에서, 네트워크 시스템이, 그리고 거기서 뻗어나온 굵은 가지들이... 셔터가 마침내 닫히고, 아무것도 볼 수 없게 됩니다.",
+      "proposed": "셔터가 닫히며 사막실이 어두워지는 가운데 무언가가 눈길을 끕니다. 바람이 모래 언덕을 깎아 내면서 굵은 가지처럼 뻗은 그물망 같은 형체가 드러나기 시작합니다. 하지만 곧 셔터가 완전히 닫히고, 어둠 속에서는 아무것도 보이지 않습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "이후 나오는 식물 뿌리의 그물망(`network of roots`)을 암시하는 `a web, a network of thick branching forms`를 `네트워크 시스템`으로 오역한 부분을 수정."
+    },
+    {
+      "uid": "story:root/2/AkiSad/10",
+      "en": "Soft blue lights flicker on in the corridor, uplighting Aki in cold cyan.",
+      "ko_orig": "옅은 청록색의 등이 깜빡이면서 켜집니다. 그 아래에서 아키가 담담히 말합니다.",
+      "proposed": "복도에 은은한 푸른 등이 깜빡이며 켜집니다. 차가운 청록빛이 아래에서 아키를 비춥니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문(`uplighting Aki in cold cyan`)은 아래에서 비추는 조명 묘사인데 `아키가 담담히 말합니다`로 오역한 부분을 교정."
+    },
+    {
+      "uid": "story:root/2/AkiSad/12",
+      "en": "\"You have piqued my curiosity... but I'm so tired.\" Aki shivers. \"If you do not have a purpose here on the ship, I recommend finding one. Otherwise I'm afraid you'll need to leave.\"",
+      "ko_orig": "\"내 호기심을 자극하지만… 지금은 너무 피곤하네.\" 아키가 몸을 부르르 떱니다. \"별 목적 없이 왔다면 하나 찾는 편이 좋을 거야. 그게 아니면 넌 떠나야 할 거니까.\"",
+      "proposed": "\"내 호기심을 자극하지만... 지금은 너무 피곤하네.\" 아키가 몸을 부르르 떱니다. \"이 배에서 별 목적이 없다면 하나 찾는 편이 좋을 거야. 그게 아니면 떠나야 할 테니까.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "typo",
+        "style"
+      ],
+      "reason": "비표준 말줄임표 `…`를 ASCII `...`로 통일하고, 원문의 `here on the ship` 의미를 살려 자연스럽게 다듬음."
+    },
+    {
+      "uid": "story:root/2/AkiSad/16",
+      "en": "With that Aki pads away along the corridor. You stand for a moment in front of the dark dusthouse, trying to imagine the network of roots under the sand and dust. And then trying to imagine the moon that once housed them.",
+      "ko_orig": "그 말을 끝으로 아키는 복도를 따라 조용히 걸어갑니다. 당신은 어두운 더스트하우스 앞에 잠시 서서 모래와 먼지 아래 이어진 뿌리의 그물망을 상상합니다. 그리고 그 뿌리들이 한때 살았던 위성의 모습을 그려 봅니다.",
+      "proposed": "그 말을 끝으로 아키는 복도를 따라 조용히 걸어갑니다. 당신은 어두운 사막실 앞에 잠시 서서 모래와 먼지 아래 이어진 뿌리의 그물망을 상상합니다. 그리고 그 뿌리들이 한때 살았던 위성의 모습을 그려 봅니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "같은 씬 및 배치 내 다른 모든 줄에서 `dusthouse`를 `사막실`로 번역했는데 이 줄만 `더스트하우스`로 혼용되어 `사막실`로 통일."
+    },
+    {
+      "uid": "story:root/2/AkiScene2/0/30/c-1/0",
+      "en": "Aki rolls her eyes. \"Come see.\" ",
+      "ko_orig": "아키가 고갯짓합니다. \"와서 봐.\" ",
+      "proposed": "아키가 눈을 흘깁니다. \"와서 봐.\" ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "원문 `Aki rolls her eyes.`를 `고갯짓합니다`보다 원문 동작에 가깝게 수정. 후행 공백 보존."
+    },
+    {
+      "uid": "story:root/2/EnteringWithAki/0/4",
+      "en": "She looks at the swirling dust inside. \"Inside it's just like Ember's Step. Thin atmosphere. Constant dust storms. Nothing that will bother you.\"",
+      "ko_orig": "그녀가 안쪽 휘몰아치는 먼지를 바라봅니다. \"저 안의 환경은 걸음과 비슷해. 모래폭풍이 몰아치는 옅은 대기. 너한테 해로운 건 없을 거야.\"",
+      "proposed": "그녀가 안쪽 휘몰아치는 먼지를 바라봅니다. \"저 안의 환경은 엠버의 걸음과 비슷해. 옅은 대기에 끊임없는 모래폭풍. 너한테 해로운 건 없을 거야.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 `Ember's Step`을 `엠버의 걸음`으로 통일."
+    },
+    {
+      "uid": "story:root/2/EnteringWithAki/0/12",
+      "en": "\"Welcome to Step, or an emulation of it at least.\" Aki's voice sounds distant, echoey. \"The terraforming process only managed to provide a limited atmosphere around the moon, one which is slowly escaping.\"",
+      "ko_orig": "\"걸음에 온 걸 환영해. 아니면 그 복사본에 온 걸.\" 아키의 목소리는 멀리서 울려오는 메아리처럼 들립니다. \"테라포밍은 표면에 미약한 대기만을 형성시켰을 뿐이었지. 그마저도 점점 빠져나가는.\"",
+      "proposed": "\"엠버의 걸음에 온 걸 환영해. 적어도 그 모방품에 온 걸.\" 아키의 목소리는 멀리서 울려오는 메아리처럼 들립니다. \"테라포밍은 표면에 미약한 대기만을 형성시켰을 뿐이었지. 그마저도 점점 빠져나가고 있어.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "style"
+      ],
+      "reason": "확정 용어집에 따라 `Step`을 `엠버의 걸음`으로 통일하고, 어색하게 끊긴 문장(`빠져나가는.`)을 자연스럽게 마무리."
+    },
+    {
+      "uid": "story:root/2/EnteringWithAki/0/16",
+      "en": "You feel something hard beneath your feet, beneath the sand, like a coil of rope.",
+      "ko_orig": "문득 모래 아래에서 무언가 밟힙니다. 꼭 밧줄이 둘둘 말려 있는 감촉인데요.",
+      "proposed": "문득 모래 아래에서 무언가 단단한 것이 밟힙니다. 꼭 밧줄이 둘둘 말려 있는 감촉입니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "style"
+      ],
+      "reason": "나레이션 전체 어투(`~습니다/ㅂ니다`)와 달리 갑자기 구어체 어미(`감촉인데요.`)로 튀는 부분을 통일."
+    },
+    {
+      "uid": "story:root/2/Stepsilk/0/0",
+      "en": "\"This is stepsilk, it's one of the plants we established on Step.\" She kicks away some red sand. \"Like any bast fiber it can be retted and woven into clothes. I'm wearing some made from it myself.\"",
+      "ko_orig": "\"이건 걸음비단이야. 걸음에 정착시킨 식물 중 하나지.\" 아키가 붉은 모래를 발로 밀어냅니다. \"다른 줄기 섬유처럼 물에 담가 섬유를 분리한 다음 실을 짜서 옷으로 만들 수 있어. 내가 입은 옷에도 이걸 썼지.\"",
+      "proposed": "\"이건 걸음비단이야. 엠버의 걸음에 정착시킨 식물 중 하나지.\" 아키가 붉은 모래를 발로 밀어냅니다. \"다른 줄기 섬유처럼 물에 담가 섬유를 분리한 다음 실을 짜서 옷으로 만들 수 있어. 내가 입은 옷에도 이걸 썼지.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 위성 고유명사 단독 `Step`을 `엠버의 걸음`으로 통일(`걸음비단`은 식물명으로 유지)."
+    },
+    {
+      "uid": "story:root/2/Stepsilk/0/2",
+      "en": "\"It's one of many species adapted to Step since the Solheim collapse. Which is why it must be preserved.\" She stares out into the swirling dust. \"It is as much a refugee as we are. And the dusthouses hold hundreds of other species.\"",
+      "ko_orig": "\"솔하임이 붕괴한 후의 걸음에 잘 적응시킨 많은 종 중 하나야. 그래서 더 보존되어야 하고.\" 그녀가 휘몰아치는 모래 너머를 가만히 바라봅니다. \"살던 곳을 떠나왔다는 점에선 우리나 마찬가지야. 이 사막실엔 그런 게 수백 종이 더 있어.\"",
+      "proposed": "\"솔하임이 붕괴한 뒤 엠버의 걸음에 적응한 수많은 종 중 하나야. 그래서 더 보존되어야 하고.\" 그녀가 휘몰아치는 모래 너머를 가만히 바라봅니다. \"살던 곳을 떠나왔다는 점에선 우리나 마찬가지야. 이 사막실엔 그런 게 수백 종이 더 있어.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 위성 고유명사 단독 `Step`을 `엠버의 걸음`으로 통일."
+    },
+    {
+      "uid": "story:root/2/Stepsilk/0/18",
+      "en": "\"What happened on Ember's Step?\"",
+      "ko_orig": "\"걸음에선 무슨 일이 있었지?\"",
+      "proposed": "\"엠버의 걸음에선 무슨 일이 있었지?\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 `Ember's Step`을 `엠버의 걸음`으로 통일."
+    },
+    {
+      "uid": "story:root/2/Stepsilk/0/22/c-0/0",
+      "en": "\"These are more than just plants. This is our way of life.\" Aki looks exhausted. \"The stepsilk cannot survive in any other conditions, neither can the others. And Step itself...\"",
+      "ko_orig": "\"단순히 식물이 아냐. 그 모든 게 우리의 삶이었으니까.\" 기운 없이 아키가 말합니다. \"걸음비단도, 그리고 다른 식물들도 걸음의 환경이 아니면 살 수 없어. 그리고 걸음은...\"",
+      "proposed": "\"단순히 식물이 아냐. 그 모든 게 우리의 삶이었으니까.\" 기운 없이 아키가 말합니다. \"걸음비단도, 그리고 다른 식물들도 엠버의 걸음의 환경이 아니면 살 수 없어. 그리고 엠버의 걸음은...\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집에 따라 위성 고유명사 단독 `Step`을 모두 `엠버의 걸음`으로 통일."
+    },
+    {
+      "uid": "story:root/2/StepStory/0/0",
+      "en": "Aki pauses, pulling her shawl around her. She looks small and pale inside its layers.",
+      "ko_orig": "아키가 말을 멈추고 망토를 끌어올립니다. 겹겹이 입은 망토 안 그녀의 모습이 문득 더 왜소해보입니다.",
+      "proposed": "아키가 말을 멈추고 망토를 끌어올립니다. 겹겹이 입은 망토 안 그녀의 모습이 문득 더 왜소해 보입니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "`왜소해보입니다` -> `왜소해 보입니다` 띄어쓰기 오류 교정."
+    },
+    {
+      "uid": "story:root/2/StepStory/0/2",
+      "en": "\"Step was already a doomed world.\" She sniffs. \"When Solheim gave the terraforming contract to Cybele they believed they could build an atmosphere. But the moon's erratic orbit made it impossible to maintain.\"",
+      "ko_orig": "\"걸음은 이미 운이 다한 곳이었어.\" 그녀가 가만히 말합니다. \"솔하임이 테라포밍 계약권을 퀴벨레한테 줬을 때, 퀴벨레는 진심으로 대기를 형성시킬 수 있다고 믿었었어. 하지만 걸음이 불균일한 궤도 때문에, 대기는 유지될 수 없었고.\"",
+      "proposed": "\"엠버의 걸음은 이미 운이 다한 곳이었어.\" 그녀가 훌쩍입니다. \"솔하임이 테라포밍 계약권을 퀴벨레한테 줬을 때, 퀴벨레는 진심으로 대기를 형성할 수 있다고 믿었어. 하지만 위성의 불규칙한 궤도 때문에 대기를 유지할 수 없었지.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "typo"
+      ],
+      "reason": "확정 용어집에 따라 `Step`을 `엠버의 걸음`으로 통일하고, 조사 오류(`걸음이 불균일한 궤도 때문에`)와 `sniffs` 동작 누락을 교정."
+    },
+    {
+      "uid": "story:root/2/StepStory/0/6",
+      "en": "\"Since then, my parents' generation worked tirelessly to survive. To adapt what we had to the failing moon. The stepsilk, the other adapted species, are the life's work of the Step's colonies.\"",
+      "ko_orig": "\"그때 이후로, 우리 부모님 세대들은 살아남기 위해 쉬지 않고 움직였어. 무너진 세상에 적응하기 위해. 걸음비단, 다른 적응시킨 종들도, 모든 게 걸음에서 살아남기 위한 노력의 결과물이야.\"",
+      "proposed": "\"그때 이후로, 우리 부모님 세대는 살아남기 위해 쉬지 않고 움직였어. 무너진 세상에 적응하기 위해. 걸음비단도, 다른 적응시킨 종들도, 모두 엠버의 걸음 정착지가 평생 바친 결과물이야.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "style"
+      ],
+      "reason": "확정 용어집에 따라 `Step`을 `엠버의 걸음`으로 통일하고 원문의 `the life's work of the Step's colonies` 의미를 자연스럽게 반영."
+    },
+    {
+      "uid": "story:root/2/StepStory/0/8",
+      "en": "\"So when the flux started to collapse our computer systems, corrode and destroy our life support, our water supply, our agriculture, we had to leave.\" Aki sits heavily on a nearby bench. \"Soon the only traces of Step will be on this ship.\"",
+      "ko_orig": "\"흐름가 컴퓨터 시스템을 무너뜨리고 생명 유지 장치와 물 공급 시설, 농업 시설까지 부식시키고 파괴하기 시작하자 떠날 수밖에 없었어.\" 아키가 근처 벤치에 털썩 앉습니다. \"곧 엠버의 걸음이 남긴 흔적은 이 배에만 남게 되겠지.\"",
+      "proposed": "\"흐름이 컴퓨터 시스템을 무너뜨리고 생명 유지 장치와 물 공급 시설, 농업 시설까지 부식시키고 파괴하기 시작하자 떠날 수밖에 없었어.\" 아키가 근처 벤치에 털썩 앉습니다. \"곧 엠버의 걸음이 남긴 흔적은 이 배에만 남게 되겠지.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "명백한 조사 오류(`흐름가` -> `흐름이`) 교정."
+    }
+  ]
+}

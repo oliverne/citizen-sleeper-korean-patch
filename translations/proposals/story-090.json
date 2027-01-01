@@ -1,0 +1,238 @@
+{
+  "batch_id": "story-090",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:19:18Z",
+  "items": [
+    {
+      "uid": "story:root/2/HeleneBackup/3",
+      "en": "You try to explain this to Peake, that it isn't about Eshe being right or wrong, it's about the bigger systems that could shift because of her actions. Peake listens, but looks exhausted.",
+      "ko_orig": "당신은 이러한 것을 피크에게 설명하기 시작합니다. 에쉬의 행동이 맞다거나 틀리다는 이야기를 하려는 게 아니라고요. 다만 그녀의 행동이 야기할 변화가 문제가 되는 것이라고요. 피크는 귀를 기울이지만, 완전히 지쳐버린 듯합니다.",
+      "proposed": "당신은 피크에게 설명하려 합니다. 에쉬의 행동이 옳고 그르다는 얘기가 아니라, 그 일로 인해 흔들릴 수 있는 더 큰 체제가 문제라고요. 피크는 귀를 기울이지만, 완전히 지쳐 보입니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "번역투('이러한 것을')를 다듬고 원문의 'the bigger systems that could shift' 누락을 보완했습니다."
+    },
+    {
+      "uid": "story:root/2/HeleneBackup/5",
+      "en": "They turn to Helene. \"There's nothing I can do.\" They look defeated. \"Maybe you are right... I don't know any more and I don't care. I will never be like you, I never wish to hold power in my hand, for any purpose.\"",
+      "ko_orig": "피크가 헬렌을 향해 돌아섭니다. \"그래요, 하지만 내가 할 수 있는 건 더 이상 없어요.\" 피크의 표정에는 패색이 짙게 드러납니다. \"당신 말이 맞을지도 몰라요. 더 이상 모르겠고, 신경 쓰지도 않을게요. 다만 당신처럼 되지는 않을 거예요. 어떤 이유에서라도, 힘을 거머쥐고 싶어하진 않겠어요.\"",
+      "proposed": "피크가 헬렌을 향해 돌아섭니다. \"내가 할 수 있는 건 없어요.\" 피크가 패배감에 젖은 표정을 짓습니다. \"당신 말이 맞을지도 몰라요... 이젠 모르겠고, 신경도 안 쓸래요. 난 절대 당신처럼 되지 않을 거예요. 어떤 목적에서든 손에 권력을 쥐고 싶지는 않아요.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문에 없는 '그래요, 하지만'을 삭제하고 어색한 종결 표현('싶어하진 않겠어요')을 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/HeleneBackup/7",
+      "en": "\"Perhaps that makes me a coward. But I know that already. I ran. I ran from my family and the people that needed me. I stole from them, and I would do it again. I will not look back. And I will not be made to feel guilty for my choices.\" They face Helene defiantly.",
+      "ko_orig": "\"어쩌면 그게 날 겁쟁이로 만드는 거겠죠. 하지만 나도 이미 알고 있어요. 난 도망쳤으니까. 내 가족과 나를 필요로 하던 사람들을 버리고 떠났어요. 그들의 것을 훔쳤고, 다시 돌아가도 똑같이 할 거예요. 난 뒤돌아보지 않을 거고 내 선택을 부끄러워하지도 않을 겁니다.\" 피크가 정면으로 헬렌을 바라봅니다.",
+      "proposed": "\"어쩌면 그래서 내가 겁쟁이인 거겠죠. 하지만 나도 이미 알고 있어요. 난 도망쳤어요. 내 가족과 나를 필요로 하던 사람들에게서요. 그들의 것을 훔쳤고, 다시 돌아가도 똑같이 할 거예요. 뒤돌아보지 않을 거고, 내 선택에 죄책감 따윈 느끼지 않을 거예요.\" 피크가 헬렌을 당당히 마주 봅니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "consistency"
+      ],
+      "reason": "번역투('날 겁쟁이로 만드는 거겠죠')를 다듬고, 같은 대사 내 합쇼체('않을 겁니다')와 해요체 혼용을 통일하며 'defiantly'의 뉘앙스를 살렸습니다."
+    },
+    {
+      "uid": "story:root/2/HeleneBackup/9",
+      "en": "Helene looks between the two of you. \"So be it.\" She opens her mouth to speak and then closes it again. ",
+      "ko_orig": "헬렌이 당신 둘을 바라봅니다. \"그러세요.\" 뭐라고 맗려던 헬렌은, 결국 포기하고 다만 그 말만을 뱉습니다. ",
+      "proposed": "헬렌이 당신 둘을 번갈아 바라봅니다. \"그러세요.\" 헬렌은 무언가 더 말하려 입을 열었다가 다시 닫습니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "mistranslation"
+      ],
+      "reason": "명백한 오탈자('맗려던')를 수정하고, 원문의 동작 순서('opens her mouth to speak and then closes it again')를 정확히 반영했습니다."
+    },
+    {
+      "uid": "story:root/2/HeleneBackup/12",
+      "en": "She turns to you. \"Sleeper, you better hope your friends were well prepared.\" Then she leaves, already flicking through data sets on her slate as she does. ",
+      "ko_orig": "그녀가 당신 쪽으로 돌아섭니다. \"슬리퍼, 당신 친구가 정말 잘 준비했기를 바라야 할 거예요.\" 그리고 태블릿을 확인하며, 그녀는 그곳을 떠납니다. ",
+      "proposed": "헬렌이 당신 쪽으로 돌아섭니다. \"슬리퍼, 당신 친구들이 단단히 준비했기를 바라야 할 거예요.\" 그녀는 이미 태블릿의 데이터를 넘겨보며 자리를 떠납니다. ",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "복수형 'friends'를 반영하고 'already flicking through data sets'의 뉘앙스를 살려 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/HeleneBackup/15",
+      "en": "You and Peake exchange a glance. \"I know you think you are being balanced, Sleeper, but I can't be like you. I follow my heart.\"",
+      "ko_orig": "당신과 피크는 시선을 교환합니다. \"네가 정답을 찾으려고 노력 중이란 거 알아, 슬리퍼. 하지만 난 너처럼 될 수는 없어. 난 내 마음이 가는 대로 행동할 거야.\"",
+      "proposed": "당신과 피크는 시선을 주고받습니다. \"네가 균형을 잡으려고 한다는 건 알아, 슬리퍼. 하지만 난 너처럼 될 수 없어. 난 내 마음이 가는 대로 할 거야.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'being balanced'를 '정답을 찾으려고'로 의역한 부분을 원의에 맞게 '균형을 잡으려고'로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/HeleneBackup/19",
+      "en": "As you search, you realize it doesn't matter now whether you approve of this or not. Eshe is out there, risking everything she has. Peake is next to you, heart in their mouth. These are people you care about.",
+      "ko_orig": "브라이어의 모습을 찾다가, 문득 당신은 생각합니다. 당신이 이 일에 대해서 어떻게 생각하는지는 아무 상관도 없다고요. 에쉬는 모든 위험을 짊어진 채 저 바깥에 있습니다. 잔뜩 긴장한 피크가 당신 옆에 서 있고요. 당신이 챙기려고 했던, 챙겨야 할 사람들이 누구냐는 결국 변함이 없는걸요.",
+      "proposed": "브라이어의 모습을 찾다가, 문득 당신은 깨닫습니다. 이 일을 찬성하든 말든 이제는 중요하지 않다는 걸요. 에쉬는 모든 것을 걸고 저 바깥에 있습니다. 잔뜩 긴장한 피크가 당신 옆에 서 있고요. 이들은 당신이 아끼는 사람들입니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'These are people you care about.'를 과도하게 풀어쓴 마지막 문장을 원의에 맞게 간결하고 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/HeleneBackup/21",
+      "en": "It is too late to stop this now. But it isn't too late for your friends.",
+      "ko_orig": "이 일을 멈추기엔 너무 늦었습니다. 하지만 당신의 친구들에 대해서라면 조금도 늦지 않았습니다.",
+      "proposed": "이 일을 멈추기엔 너무 늦었습니다. 하지만 친구들을 위해서는 아직 늦지 않았습니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "번역투('친구들에 대해서라면')를 자연스러운 한국어 표현으로 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/HeistByPeake/0/21",
+      "en": "\"Sleeper...\" Peake emerges from the light. \"She just... I know she is trying to protect me but...\"",
+      "ko_orig": "\"슬리퍼...\" 빛 사이에서 피크가 모습을 드러냅니다. \"그녀가… 에쉬는 날 보호하려고 했을 뿐이겠지만 난...\"",
+      "proposed": "\"슬리퍼...\" 빛 사이에서 피크가 모습을 드러냅니다. \"그녀가... 에쉬는 날 보호하려고 했을 뿐이겠지만 난...\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "비표준 유니코드 말줄임표('…')를 ASCII 마침표 세 개('...')로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/HeistByPeake/0/41/c-1/0",
+      "en": "\"She was always planning this. I know it.\" They turn away. \"How could I have not seen it coming?\"",
+      "ko_orig": "\"이제 알겠어. 에쉬는 처음부터 이럴 생각이었던 거야.\" 피크가 당신을 바라봅니다. \"내가 왜 미처 몰랐던 걸까...\"",
+      "proposed": "\"이제 알겠어. 에쉬는 처음부터 이럴 생각이었던 거야.\" 피크가 등을 돌립니다. \"내가 왜 미처 몰랐던 걸까...\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'They turn away.'를 '당신을 바라봅니다'로 정반대로 오역한 부분을 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/TugWithEshe/0/0",
+      "en": "You spot the Climbing Briar, a glint of blue and white, and beside it the red glare of a tug's lights. \"The tug crew went with her!\" Peake smiles. \"I knew they'd keep their word.\"",
+      "ko_orig": "예인선의 깜빡이는 불빛 뒤를 따라가고 있는, 푸른색과 흰색이 뒤섞인 클라이밍 브라이어의 선체가 보입니다. \"예인선이야!\" 피크가 미소를 짓습니다. \"약속을 지킬 줄 알았다고.\"",
+      "proposed": "푸른빛과 흰빛이 반짝이는 클라이밍 브라이어와 그 옆을 밝히는 예인선의 붉은 불빛이 보입니다. \"예인선 선원들이 함께 갔어!\" 피크가 미소를 짓습니다. \"약속을 지킬 줄 알았다고.\"",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 'The tug crew went with her!' 및 지문의 위치 묘사를 원의에 더 정확하게 맞췄습니다."
+    },
+    {
+      "uid": "story:root/2/NoTugWithEshe/10",
+      "en": "Peake sees it too. \"Those two tugs are heading to cut her off.\" They grip the rail. \"Go Eshe!\"",
+      "ko_orig": "피크도 그걸 발견합니다. \"저기 터그 두 대, 에쉬를 붙잡으려는 거야...\" 피크가 난간을 꽉 붙잡습니다. \"도망쳐, 에쉬!\"",
+      "proposed": "피크도 그걸 발견합니다. \"저기 예인선 두 대, 에쉬의 앞을 막으려는 거야...\" 피크가 난간을 꽉 붙잡습니다. \"도망쳐, 에쉬!\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "배치 내 다른 문장들에서 통일해 사용하는 '예인선' 표기에 맞춰 '터그'를 수정하고 'cut her off'의 의미를 정확히 반영했습니다."
+    },
+    {
+      "uid": "story:root/2/TugMoment/0",
+      "en": "You watch as the Briar and its tug escort arc down towards the edge of the cordon, demarcated by the red lights of the perimeter system. So far so good, the Briar will just look like another refugee ship being escorted into the cordon, at least... at a glance.",
+      "ko_orig": "브라이어는 터그를 따라 붉은 빛이 죽 늘어선 경계선을 향해 천천히 나아갑니다. 아직까진 다 괜찮아보입니다. 언뜻 보기에는 브라이어는 그냥 예인선에 호송되어가는 또 다른 난민선처럼 보입니다. 그러니까 어디까지나 언뜻이긴 합니다만...",
+      "proposed": "브라이어는 예인선을 따라 붉은 빛이 죽 늘어선 경계선을 향해 천천히 나아갑니다. 아직까진 다 괜찮아 보입니다. 언뜻 보기에는 브라이어도 예인선에 호송되어 가는 또 다른 난민선처럼 보입니다. 그러니까 어디까지나 언뜻이긴 합니다만...",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "typo"
+      ],
+      "reason": "한 문장 안에 혼용된 '터그'를 '예인선'으로 통일하고 띄어쓰기 오류('괜찮아보입니다', '호송되어가는')를 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/BlindSpotThere/0",
+      "en": "Peake grips the rail as Eshe reaches the edge of the cordon, that invisible net of sensors splayed between ships and drones. \"Now let's hope the blind spot triggered.\"",
+      "ko_orig": "에쉬가 경계선에 다다르자 피크가 난간을 잡은 손에 힘을 줍니다. 보이지는 않지만, 저기에는 무수한 센서들로 이루어진 그물망이 펼쳐져 있습니다. \"맹점이 부디 적절하게 먹혀들기를 바랄 때야...\"",
+      "proposed": "에쉬가 경계선에 다다르자 피크가 난간을 잡은 손에 힘을 줍니다. 보이지는 않지만, 저기에는 무수한 센서들로 이루어진 그물망이 펼쳐져 있습니다. \"이제 사각지대가 제대로 작동하길 바라는 수밖에...\"",
+      "alternatives": [
+        "에쉬가 경계선에 다다르자 피크가 난간을 잡은 손에 힘을 줍니다. 보이지는 않지만, 저기에는 무수한 센서들로 이루어진 그물망이 펼쳐져 있습니다. \"이제 맹점이 제대로 작동하길 바라는 수밖에...\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "어색한 직역('맹점이 부디 적절하게 먹혀들기를 바랄 때야')을 자연스럽게 다듬고 'blind spot'을 '사각지대'로 제안했습니다."
+    },
+    {
+      "uid": "story:root/2/BlindSpotThere2/0",
+      "en": "Peake grips the rail as the Briar races towards the edge of the cordon, that invisible net of sensors splayed between ships and drones. \"Now let's hope the blind spot triggered.\"",
+      "ko_orig": "에쉬가 경계선에 다다르자 피크가 난간을 잡은 손에 힘을 줍니다. 보이지는 않지만, 저기에는 무수한 센서들로 이루어진 그물망이 펼쳐져 있습니다. \"맹점이 부디 적절하게 먹혀들기를 바랄 때야...\"",
+      "proposed": "브라이어가 경계선을 향해 질주하자 피크가 난간을 잡은 손에 힘을 줍니다. 보이지는 않지만, 저기에는 무수한 센서들로 이루어진 그물망이 펼쳐져 있습니다. \"이제 사각지대가 제대로 작동하길 바라는 수밖에...\"",
+      "alternatives": [
+        "브라이어가 경계선을 향해 질주하자 피크가 난간을 잡은 손에 힘을 줍니다. 보이지는 않지만, 저기에는 무수한 센서들로 이루어진 그물망이 펼쳐져 있습니다. \"이제 맹점이 제대로 작동하길 바라는 수밖에...\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "consistency"
+      ],
+      "reason": "원문 'the Briar races towards the edge of the cordon'의 뉘앙스를 살리고, BlindSpotThere/0과 일관되게 대사를 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/RestandDock/0/14/c-0/0",
+      "en": "Peake smiles wider. \"Yes we did.\" They laugh.",
+      "ko_orig": "피크가 활짝 웃습니다. \"그래, 우리지.\"",
+      "proposed": "피크가 활짝 웃습니다. \"그래, 우리지.\" 피크가 웃음을 터뜨립니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 마지막 문장 'They laugh.' 누락을 보완했습니다."
+    },
+    {
+      "uid": "story:root/2/StealthDock/0/4",
+      "en": "\"What now?\"",
+      "ko_orig": "\"이 다음은?\"",
+      "proposed": "\"다음은?\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "띄어쓰기 오류('이 다음은?' -> '이다음은?' 또는 '다음은?')를 간결하게 수정했습니다."
+    },
+    {
+      "uid": "story:root/2/QuietDockingBegins/0",
+      "en": "You and Peake turn back to the window, looking for the Briar again amongst all those hulls. The calm fading, as new worries settle in.",
+      "ko_orig": "당신과 피크는 다시 창가로 돌아서서, 수많은 우주선들 사이 브라이어를 찾아보려 합니다. 조금 진정되고 나자 여전히 걱정이 가시질 않아서 말입니다.",
+      "proposed": "당신과 피크는 다시 창가로 돌아서서, 수많은 선체 사이로 브라이어를 다시 찾습니다. 잠시 찾아온 안도감이 가시고, 새로운 걱정이 자리 잡습니다.",
+      "alternatives": [],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "mistranslation"
+      ],
+      "reason": "원문 'The calm fading, as new worries settle in.'을 어색하게 옮긴 문장을 원의에 맞게 자연스럽게 다듬었습니다."
+    }
+  ]
+}

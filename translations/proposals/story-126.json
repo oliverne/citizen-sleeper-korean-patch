@@ -1,0 +1,154 @@
+{
+  "batch_id": "story-126",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:21:14Z",
+  "items": [
+    {
+      "uid": "story:root/2/PeakeRefugeScene5/0/4",
+      "en": "You arrive into chaos at the Cordon. ",
+      "ko_orig": "경계선은 혼돈에 가득 차 있습니다. ",
+      "proposed": "경계선은 혼돈으로 가득 차 있습니다. ",
+      "alternatives": [
+        "경계선은 혼란에 빠져 있습니다. ",
+        "경계선은 아수라장이 되어 있습니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "awkward",
+        "typo"
+      ],
+      "reason": "'혼돈에 가득 차'는 조사 오류('~으로 가득 차'가 맞음)."
+    },
+    {
+      "uid": "story:root/2/PeakeRefugeScene5/0/10",
+      "en": "The fear created by the flux event became a series of rumors, and those rumors have driven many out of their homes. Others have staunchly doubled-down on their position on the Eye, refusing to accept any gossip of a second collapse. ",
+      "ko_orig": "흐름이 만들어낸 공포는 점점 온갖 소문들로 발전하고, 그 소문들은 이 사람들이 집을 떠나게 하는 원동력이 되고 말았습니다. 꼼짝도 하지 않고 두 번째 붕괴가 찾아올 거란 그 어떤 이야기도 듣기를 거부한 채 자리를 지키는 사람들도 있긴 하지만요. ",
+      "proposed": "플럭스 사건이 만들어낸 공포는 온갖 소문으로 번졌고, 그 소문은 많은 이들을 집 밖으로 내몰았습니다. 물론 두 번째 붕괴가 올 거라는 이야기는 들은 척도 하지 않은 채 엘린의 눈에 완강히 남은 사람들도 있지만요. ",
+      "alternatives": [
+        "플럭스 사태가 만들어낸 공포는 온갖 소문으로 번졌고, 그 소문에 많은 이들이 집을 떠났습니다. 물론 두 번째 붕괴가 올 거라는 이야기는 들은 척도 하지 않은 채 엘린의 눈에 버티고 남은 사람들도 있지만요. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'원동력이 되고 말았습니다'는 번역투이고 원문에 없는 지시어('이 사람들이')가 들어감. 또한 'flux event'와 'on the Eye'의 뉘앙스를 자연스럽게 살림."
+    },
+    {
+      "uid": "story:root/2/PeakeRefugeScene5/0/13",
+      "en": "You are unsure what you think? Is the collapse a certainty? Will Peake's actions this cycle have changed anything at all? You are tired of these questions, and instead set out to look for your friends. ",
+      "ko_orig": "당신도 당신이 무슨 생각을 하는지 솔직히 모르겠습니다. 붕괴를 확실시하는지, 아니면 피크와 당신이 한 게 뭔가 변화를 불러일으킬 거라고 생각하는지요. 수많은 질문들에 당신은 이제 너무 지치고 말았습니다. 당신은 그냥, 지금 당신의 친구들을 찾아내고 싶을 뿐입니다. ",
+      "proposed": "당신도 무슨 생각을 해야 할지 모르겠습니다. 붕괴는 확실한 걸까요? 이번 사이클에 피크가 한 일이 조금이라도 변화를 만들었을까요? 수많은 질문에 이제 너무 지쳐 버린 당신은 그저 친구들을 찾아 나섭니다. ",
+      "alternatives": [
+        "솔직히 당신도 무슨 생각을 해야 할지 모르겠습니다. 붕괴가 확실한 걸까요? 이번 사이클에 피크가 한 일이 조금이라도 변화를 만들었을까요? 이런 질문들에 지친 당신은 그저 친구들을 찾기로 합니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문은 'Will Peake's actions this cycle have changed anything at all?'인데 '피크와 당신이 한 게'로 주체가 변형되고 'this cycle(이번 사이클)'이 누락됨. '당신도 당신이' 같은 번역투도 함께 정리."
+    },
+    {
+      "uid": "story:root/2/PeakeRefugeScene5/0/25",
+      "en": "Eshe is standing with one foot on the boarding ramp, while Peake argues with her. The evacuees are eyeing them, eager to intervene but intimidated by Eshe's evident strength and attitude. ",
+      "ko_orig": "에쉬는 승선 경사로에 한쪽 발을 올린 채 피크와 다투고 있습니다. 주변의 대피자들도 끼어들고 싶어 하는 듯 두 사람을 바라보지만 에쉬의 힘과 위압적인 태도에 눌려 주저합니다. ",
+      "proposed": "에쉬는 승선 경사로에 한쪽 발을 올린 채 피크와 다투고 있습니다. 주변의 피난민들도 끼어들고 싶어 하는 듯 두 사람을 바라보지만 에쉬의 힘과 위압적인 태도에 눌려 주저합니다. ",
+      "alternatives": [
+        "에쉬는 승선 경사로에 한쪽 발을 올린 채 피크와 다투고 있습니다. 주변의 피난민들도 끼어들고 싶은 듯 두 사람을 눈치 보며 바라보지만 에쉬의 힘과 위압적인 태도에 눌려 주저합니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 씬(7, 16번)에서 'evacuees'를 '피난민'으로 통일해 사용하므로 '대피자들'을 '피난민들'로 맞춤."
+    },
+    {
+      "uid": "story:root/2/PeakeRefugeScene5/0/46",
+      "en": "\"To work to maintain something that no one wanted, no one needed, so that our corporation could maintain a foothold in this system.\" ",
+      "ko_orig": "\"그저 이 시스템에 우리 회사가 발붙일 자리를 지키기 위한다는 이유 하나만으로, 그 누구도 원하지 않는 걸, 쓰지 않는 것들을 유지하느라 죽도록 일하고.\" ",
+      "proposed": "\"그저 이 시스템에 우리 회사가 발붙일 자리를 지킨다는 이유 하나만으로, 그 누구도 원하지 않는 걸, 쓰지 않는 것들을 유지하느라 죽도록 일하고.\" ",
+      "alternatives": [
+        "\"그저 이 항성계에 우리 회사가 발붙일 자리를 지키겠다는 이유 하나로, 아무도 원하지 않고 아무도 필요로 하지 않는 걸 유지하느라 일하고.\" "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "'지키기 위한다는'은 이중 표현으로 어색함."
+    },
+    {
+      "uid": "story:root/2/PeakeRefugeScene5/0/49",
+      "en": "\"You talk as if this place, in the very same system, is any different. What is there here but the same grind, for other masters, for employers, administrators, for those who gain from our struggles?\" ",
+      "ko_orig": "\"여긴 다른 것처럼 말하지만, 대체 뭐가 다를까? 여기도 또 다른 시스템일 뿐이야. 우린 또 소모품으로 닳아나갈 뿐이야. 우리의 뼛가루를 팔아먹을 사람들을 위해. 관리단이든, 기업이든, 그게 또 다른 누구든.\" ",
+      "proposed": "\"바로 같은 항성계 안에 있는 여긴 다른 것처럼 말하지만, 대체 뭐가 다를까? 우린 또 소모품으로 닳아나갈 뿐이야. 우리의 뼛가루를 팔아먹을 사람들을 위해. 고용주든, 관리단이든, 그게 또 다른 누구든.\" ",
+      "alternatives": [
+        "\"바로 같은 항성계 안에 있는 여긴 뭐가 다를 것처럼 말하지만, 대체 뭐가 달라? 여기도 똑같은 고역일 뿐이야. 다른 주인들, 고용주들, 관리단, 우리의 고생으로 이득을 보는 자들을 위한 똑같은 착취라고.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문은 'in the very same system(바로 같은 항성계 안)'으로 에쉬의 핵심 논점인데 기존 번역은 '또 다른 시스템'으로 의미가 뒤바뀜."
+    },
+    {
+      "uid": "story:root/2/PeakeRefugeScene5/0/52",
+      "en": "\"There may not be a corporation controlling the Eye, but there is control, there is power in action here.\" ",
+      "ko_orig": "\"눈에는 이제 기업이 없다고 말하겠지. 하지만 여전히 여길 통제하고 수중에 두려는 세력이 남아 있는 건 조금도 다르지 않아.\" ",
+      "proposed": "\"엘린의 눈에는 이제 기업이 없다고 말하겠지. 하지만 여전히 여길 통제하고 수중에 두려는 세력이 남아 있는 건 조금도 다르지 않아.\" ",
+      "alternatives": [
+        "\"엘린의 눈을 통제하는 기업은 없을지 몰라도, 여전히 여기에도 통제가 있고 권력이 작동하고 있어.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집 위반: 단독 'the Eye'는 '눈'이 아니라 '엘린의 눈'으로 통일."
+    },
+    {
+      "uid": "story:root/2/PeakeSettles/6",
+      "en": "\"Sleeper!\" The shout takes you by surprise, and as you turn you see Sol coming across the bay towards you, the last two shuttles loading up behind him. ",
+      "ko_orig": "\"슬리퍼!\" 어디선가 고함 소리가 들려서 당신은 깜짝 놀랍니다. 돌아보자 마지막 셔틀 두 개가 다른 도크에서 사람들을 열심히 싣고 있습니다. 그 앞으로 솔이 당신을 향해 걸어오고 있습니다. ",
+      "proposed": "\"슬리퍼!\" 어디선가 고함 소리가 들려서 당신은 깜짝 놀랍니다. 돌아보자 마지막 셔틀 두 대가 다른 도크에서 사람들을 열심히 싣고 있습니다. 그 앞으로 솔이 당신을 향해 걸어오고 있습니다. ",
+      "alternatives": [
+        "\"슬리퍼!\" 어디선가 고함 소리가 들려 당신은 깜짝 놀랍니다. 돌아보자 마지막 셔틀 두 대가 뒤쪽에서 사람들을 싣고 있고, 그 사이로 솔이 당신을 향해 걸어오고 있습니다. "
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "셔틀(탈것)의 수량 단위는 '개'가 아니라 '대'가 맞음."
+    },
+    {
+      "uid": "story:root/2/PeakeSettles/9",
+      "en": "He reaches you, his suit hissing as he does. \"Can't believe you'd make an old man run across this bay to get you!\" he pauses to take a breath. \"The Singers have gone, they left at the start of the cycle. They broke away from the flotilla.\" ",
+      "ko_orig": "솔이 다가오자 슈트에서 바람 빠지는 소리가 납니다. \"이 늙은이를 찾으러 여기까지 뛰게 만들 줄이야!\" 그가 숨을 고릅니다. \"노래 출신 선원들이 떠났어. 이번 사이클이 시작하자마자 난민선단에서 떨어져 나갔네.\" ",
+      "proposed": "솔이 다가오자 슈트에서 바람 빠지는 소리가 납니다. \"자네를 데리러 이 늙은이가 여기까지 뛰게 만들 줄이야!\" 그가 숨을 고릅니다. \"노래꾼들이 떠났어. 이번 사이클이 시작하자마자 난민선단에서 떨어져 나갔네.\" ",
+      "alternatives": [
+        "솔이 다가오자 슈트에서 바람 빠지는 소리가 납니다. \"자네를 데리러 이 늙은이가 여기까지 뛰게 만들 줄이야!\" 그가 숨을 고릅니다. \"노래꾼들이 떠났네. 이번 사이클이 시작하자마자 난민선단에서 떨어져 나갔어.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "terminology",
+        "consistency"
+      ],
+      "reason": "1) 'make an old man run across this bay to get you'를 '이 늙은이를 찾으러'로 오역함(주객 전도). 2) 확정 용어집 기준 'Singers'는 '노래꾼들'로 유지해야 함."
+    },
+    {
+      "uid": "story:root/2/SolOffer33/0/3",
+      "en": "\"Pilgrim Seed will need a little time to make our way out of the Cordon, but I'm heading back now to get her started. Thankfully the Step ships are sticking with us, so we'll be plenty well-supplied for the journey to the belt.\" He pauses. \"Anyway, I didn't plod all the way over here to tell you that.\" ",
+      "ko_orig": "\"필그림 시드가 경계선을 빠져나가려면 시간이 조금 필요하네. 난 출발 준비를 하러 돌아가는 길이야. 다행히 걸음 출신 배들은 우리와 함께하기로 해서 스타워드 벨트까지 갈 물자는 넉넉할 걸세.\" 솔이 잠시 말을 멈춥니다. \"하지만 이런 소식을 전하려고 여기까지 걸어온 건 아니지.\" ",
+      "proposed": "\"필그림 시드가 경계선을 빠져나가려면 시간이 조금 필요하네. 난 출발 준비를 하러 돌아가는 길이야. 다행히 엠버의 걸음 출신 배들은 우리와 함께하기로 해서 스타워드 벨트까지 갈 물자는 넉넉할 걸세.\" 솔이 잠시 말을 멈춥니다. \"하지만 이런 소식을 전하려고 여기까지 걸어온 건 아니지.\" ",
+      "alternatives": [
+        "\"필그림 시드가 경계선을 빠져나가려면 시간이 조금 필요하네. 난 출발 준비를 하러 돌아가는 길이야. 다행히 엠버의 걸음 배들은 우리와 함께하기로 해서 스타워드 벨트까지 갈 물자는 넉넉할 걸세.\" 솔이 잠시 말을 멈춥니다. \"하지만 이런 소식을 전하려고 여기까지 걸어온 건 아니지.\" "
+      ],
+      "confidence": "high",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "확정 용어집 위반: 단독 'Step'도 '걸음'이 아닌 '엠버의 걸음'으로 통일."
+    }
+  ]
+}

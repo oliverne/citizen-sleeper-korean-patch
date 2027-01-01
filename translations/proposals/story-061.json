@@ -1,0 +1,220 @@
+{
+  "batch_id": "story-061",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T15:17:59Z",
+  "items": [
+    {
+      "uid": "story:root/2/WalkingOutOfItAll/8",
+      "en": "The you that survived the Eye, that made friends here, that found a way out, that escaped against all odds. The other you might never wake up, they might never live again. But so be it, they consigned you to a doomed life for their own gain. Their life is yours now. You will live it better than they ever could. ",
+      "ko_orig": "눈에서 살아남고, 친구를 만들고, 도망칠 길을 찾은 당신이요. 아마 이 사진 속에 있는 또 다른 당신은 영영 일어나지 않겠죠. 아무렴 어떻습니까. 그 또 다른 당신은 뭔지 모를 자신의 이익을 위해 당신의 인생을 파멸로 몰아넣고 잠든 사람인데요. 이제 또 다른 당신은 없습니다. 당신은 그저 당신인 겁니다. 당신은 다른 누군가가 그러했을 것보다 훨씬 더 나은 인생을 살아갈 용기가 있습니다. ",
+      "proposed": "엘린의 눈에서 살아남고, 친구를 만들고, 모든 역경을 뚫고 도망칠 길을 찾은 당신이요. 아마 이 사진 속에 있는 또 다른 당신은 영영 일어나지 않겠죠. 아무렴 어떻습니까. 그 또 다른 당신은 자신의 이익을 위해 당신의 인생을 파멸로 몰아넣은 사람인데요. 이제 그들의 삶은 당신의 것입니다. 당신은 그들이 결코 해내지 못했을 만큼 더 나은 인생을 살아갈 것입니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "mistranslation"
+      ],
+      "reason": "단독 지명 'the Eye'를 확정 용어 '엘린의 눈'으로 통일하고, 누락된 'against all odds'를 보완했습니다. 또한 마지막 두 문장('Their life is yours now. You will live it better than they ever could.')의 오역을 원문 의미에 맞게 바로잡았습니다."
+    },
+    {
+      "uid": "story:root/2/WalkingOutOfItAll/14",
+      "en": "It will stay with you when your body starts to fail, despite the best attempts of Lem and Mina, as the years stack up, and it exceeds its safe operating period by a decade. ",
+      "ko_orig": "언젠가 세월의 흐름에 따라 당신의 몸이 서서히 고장을 일으키는 순간이 찾아오는 날이 있겠죠. 미나와 렘이 아무리 노력하더라도 말이에요. 그럼에도 선체는 새로운 세상을 향해 나아가며 떨릴 겁니다. ",
+      "proposed": "세월이 쌓여 안전 가동 기간을 10년이나 넘기고, 렘과 미나가 아무리 애써도 당신의 몸이 서서히 고장 나기 시작할 때도 그 떨림은 함께할 겁니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문의 핵심 정보인 'exceeds its safe operating period by a decade' 누락을 보완하고, '순간이 찾아오는 날'의 중복 표현을 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/WalkingOutOfItAll/20",
+      "en": "It will still be there when Mina wakes you, tears in her eyes, to tell you of Lem's inevitable death. And it will not relent, despite your desire for a moment of silence. ",
+      "ko_orig": "눈물이 맺힌 눈으로, 당신을 깨운 미나가, 렘의 죽음을 알릴 때조차, 이 떨림은 잦아들지 않을 겁니다. 당신이 아주 잠시만이라도, 슬픔을 위한 침묵을 간절히 바라더라도요. ",
+      "proposed": "미나가 눈물이 맺힌 채 당신을 깨워 렘의 피할 수 없는 죽음을 알릴 때조차 이 떨림은 잦아들지 않을 겁니다. 당신이 잠시나마 침묵의 시간을 간절히 바라더라도요. ",
+      "alternatives": [
+        "눈물이 맺힌 채 당신을 깨운 미나가 렘의 피할 수 없는 죽음을 알릴 때조차, 이 떨림은 잦아들지 않을 겁니다. 당신이 아주 잠시만이라도 침묵의 시간을 간절히 바라더라도요. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "과도한 쉼표를 정리해 읽기 흐름을 개선하고, 누락된 'inevitable'을 보완했습니다."
+    },
+    {
+      "uid": "story:root/2/WalkingOutOfItAll/26",
+      "en": "But for now, in this moment of departure. It is still a new sound, a new feeling. And because of this, it is filled with the promise of the future. ",
+      "ko_orig": "당신은 상상을 그만 둡니다. 뭐, 이제 겨우 시작 아니겠습니까? 모든 것이 새롭고, 활기찬 기분이 듭니다. 백지의 미래가 당신을 향해 손을 흔들고 있습니다. ",
+      "proposed": "하지만 지금은, 이 출발의 순간만큼은. 여전히 새로운 소리이자 새로운 감각입니다. 그렇기에 미래에 대한 기대로 가득 차 있습니다. ",
+      "alternatives": [
+        "하지만 지금은, 이 출발의 순간만큼은 여전히 새로운 소리이고 새로운 감각입니다. 그렇기에 미래의 약속으로 가득 차 있습니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "기존 번역은 원문에 없는 가벼운 구어체('당신은 상상을 그만 둡니다. 뭐, 이제 겨우 시작 아니겠습니까?')로 과도하게 의역되어 서정적인 톤이 손실되었고 '그만 둡니다' 띄어쓰기 오류도 있습니다. 원문의 담담하고 시적인 어조를 살렸습니다."
+    },
+    {
+      "uid": "story:root/2/WatchingTheSiderealLeave/0/14/c-1/0",
+      "en": "Something stops you calling out to Lem. Maybe it's guilt, or fear? Or just the need to take a little longer in this moment before your world changes once more. ",
+      "ko_orig": "당신은 렘을 부르려다 망설입니다. 왜죠? 두려운 거라도 있나요? 아니면 죄책감인가요? 아니면 앞으로 당신의 인생이 어떻게 될지 결정되는 이 중요한순간에 앞서 심호흡이라도 하고 싶은 건가요. ",
+      "proposed": "당신은 렘을 부르려다 망설입니다. 왜죠? 두려운 거라도 있나요? 아니면 죄책감인가요? 아니면 앞으로 당신의 인생이 어떻게 될지 결정되는 이 중요한 순간에 앞서 심호흡이라도 하고 싶은 건가요. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'중요한순간'의 띄어쓰기 오류를 '중요한 순간'으로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/LemAndMinaWatch/0/14/c-0/0",
+      "en": "Lem laughs weakly. \"What have you got to be sorry for Sleeper? As far as I know, Cendre Celis doesn't answer to you.\" ",
+      "ko_orig": "렘이 힘없이 웃습니다. \"자네가 미안할 게 뭐 있나, 슬리퍼? 내가 알기로 센드르 셀리스는 자네 말을 듣고 움직이는 사람이 아니잖아.\" ",
+      "proposed": "렘이 힘없이 웃습니다. \"네가 미안할 게 뭐 있나, 슬리퍼? 내가 알기로 센드르 셀리스는 네 말을 듣고 움직이는 사람이 아니잖아.\" ",
+      "alternatives": [
+        "렘이 힘없이 웃습니다. \"자네가 미안할 게 뭐 있나, 슬리퍼? 내가 알기로 센드르 셀리스는 자네 말을 듣고 움직이는 사람이 아니잖아.\" ",
+        "렘이 힘없이 웃습니다. \"네가 미안할 게 뭐 있어, 슬리퍼? 내가 알기로 센드르 셀리스는 네 말을 듣고 움직이는 사람이 아니잖아.\" "
+      ],
+      "confidence": "low",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "같은 씬(LemAndMinaWatch) 내 c-1/0에서는 렘이 주인공에게 '너'를 사용하지만 c-0/0과 TheThreeBodyProblem/0/4에서는 '자네'를 혼용하고 있습니다. 캐릭터 호칭 일관성 검토가 필요합니다."
+    },
+    {
+      "uid": "story:root/2/LemFriendly/0/0",
+      "en": "You three watch the ship for a while, in the same hushed state as most of the crowd. All the anger seems to have faded out of those who didn't make the crew. Perhaps down in the Lowend the Tambour is full of angry workers, drunkenly denouncing Celis, but up here the atmosphere is reflective. Somewhere between a funeral and a ritual.",
+      "ko_orig": "어느새 군중들은 모두 조용해졌습니다. 승무원으로 추첨되지 못한 데에 터뜨리던 분노들은 모두 수면 아래로 가라앉은 것처럼 보이네요. 아마 바로 아래 로우엔드, 탬버라든가에서는 술에 잔뜩 취한 작업자들이 셀리스를 향해 입에도 담지 못 할 욕설을 터뜨리고 있을 것 같지만요. 이곳의 분위기는 무언가의 의식, 아니면 꼭 장례식 같은 느낌입니다. 당신 셋은 그 고요에 합류해서 가만히 사이디어리얼을 바라봅니다.",
+      "proposed": "어느새 군중들은 모두 조용해졌습니다. 승무원으로 추첨되지 못한 데에 터뜨리던 분노들은 모두 수면 아래로 가라앉은 것처럼 보입니다. 아마 바로 아래 로우엔드, 탬버라든가에서는 술에 잔뜩 취한 작업자들이 셀리스를 향해 입에도 담지 못할 욕설을 터뜨리고 있을 것 같습니다. 이곳의 분위기는 무언가의 의식, 아니면 꼭 장례식 같은 느낌입니다. 당신 셋은 그 고요에 합류해서 가만히 사이디어리얼을 바라봅니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "style"
+      ],
+      "reason": "'못 할'의 띄어쓰기를 '못할'로 교정하고, 나레이션 어조에 어긋나는 구어체 종결어미('보이네요.', '같지만요.')를 다른 문장과 일관된 '-습니다'체로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/LemFriendly/0/2",
+      "en": "\"You seem to have a lot on your mind, friend.\" Lem puts a hand on your shoulder. \"Want to tell me what's been bothering you?\"",
+      "ko_orig": "\"친구, 생각이 많아보이는걸.\" 렘이 당신의 어깨에 손을 얹습니다. \"뭐가 그렇게 신경이 쓰여서 그래?\"",
+      "proposed": "\"친구, 생각이 많아 보이는걸.\" 렘이 당신의 어깨에 손을 얹습니다. \"뭐가 그렇게 신경이 쓰여서 그래?\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'많아보이는걸'의 띄어쓰기 오류를 '많아 보이는걸'로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/LemFriendly/0/12",
+      "en": "\"I made a mistake.\"",
+      "ko_orig": "\"실수를 저질렀어서.\"",
+      "proposed": "\"실수를 저질러서.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "비문인 '저질렀어서'를 올바른 활용형인 '저질러서'로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/LemFriendly/0/22/c-0/0",
+      "en": "\"Us?\" He reflexively strokes Mina's head. \"Don't worry about us.\" He turns away from the ship to face you. \"If you think this is the worst we've been through then you are wrong.\"",
+      "ko_orig": "\"우리?\" 반사적으로, 그가 미나의 머리를 쓰다듬습니다. \"우리 걱정은 안 해도 돼.\" 그가 당신 쪽으로 고개를 돌립니다. \"이게 우리가 여태껏 겪은 일 중 최악이라고 생각한다면, 당연하게도 아니니까 말이야.\"",
+      "proposed": "\"우리?\" 그가 반사적으로 미나의 머리를 쓰다듬습니다. \"우리 걱정은 안 해도 돼.\" 그가 당신 쪽으로 고개를 돌립니다. \"이게 우리가 여태껏 겪은 일 중 최악이라고 생각한다면 오산이야.\"",
+      "alternatives": [
+        "\"우리?\" 그가 반사적으로 미나의 머리를 쓰다듬습니다. \"우리 걱정은 안 해도 돼.\" 그가 배에서 눈을 돌려 당신을 봅니다. \"이게 우리가 여태껏 겪은 일 중 최악이라고 생각한다면 틀렸어.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward"
+      ],
+      "reason": "번역투 쉼표('반사적으로, 그가')와 어색한 표현('당연하게도 아니니까 말이야.')을 자연스러운 대사로 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/LemTellsAMinaStory/0/0",
+      "en": "Lem puts Mina down beside him. She kicks off, glides to the viewing window, and presses her nose against it. \"You know, there's been plenty of cycles where I thought Mina would be better off without me. Who am I to decide her life for her? To drag her through,\" he gestures around at the Eye, \"all this.\"",
+      "ko_orig": "렘이 미나를 자신의 옆에 내려놓습니다. 미나는 땅을 박차고 폴짝 날아 전망창에 얼굴을 바짝 가져다댑니다. 코가 눌릴 만큼요. \"있잖아, 수없는 사이클마다 생각하고 또 생각했어. 나 같은 거 없이도, 미나가 훨씬 더 행복하게 살 수 있는 방법을. 내가 대체 뭐라고 이 아이의 인생을 결정하고 있는 건지, 그리고 이 아이를 여기...\" 그가 아래쪽을 가리킵니다. \"눈에다 붙잡고 있는 건지.\"",
+      "proposed": "렘이 미나를 자신의 옆에 내려놓습니다. 미나는 땅을 박차고 폴짝 날아 전망창에 얼굴을 바짝 가져다댑니다. 코가 눌릴 만큼요. \"있잖아, 나 없이 사는 게 미나한테 더 나았을 거라고 생각한 사이클이 한두 번이 아니었어. 내가 대체 뭐라고 이 아이의 인생을 결정하고 있는 건지, 그리고 이 아이를...\" 그가 주위의 엘린의 눈을 가리킵니다. \"이 모든 것 속에 붙잡아 두고 있는 건지.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "mistranslation"
+      ],
+      "reason": "단독 지명 'the Eye'를 확정 용어 '엘린의 눈'으로 통일하고, 'Mina would be better off without me'의 오역('훨씬 더 행복하게 살 수 있는 방법을')을 바로잡았습니다."
+    },
+    {
+      "uid": "story:root/2/LemTellsAMinaStory/0/2",
+      "en": "\"But when I see her smiling, I see her dealing with things, making fun out of nothing, it reminds me that she's the one dragging me through. This is her world now, and who am I to decide it isn't good enough for her.\"",
+      "ko_orig": "\"하지만 미나가 웃고, 그림을 그리고, 아무것도 아닌 것처럼 보이는 걸 가지고 행복해할 때를 보면 문득 다른 생각이 나. 여기가 미나의 세상이라고. 내가 미나를 붙잡는 게 아니라, 미나가 날 지탱해주는 거라고. 그리고... 내가 이 아이의 인생을 결정할 자격이 안 된다고 누가 그랬는지도.\"",
+      "proposed": "\"하지만 미나가 웃고, 제 몫을 해내고, 아무것도 아닌 걸로 재미를 찾는 걸 보면 오히려 미나가 나를 끌고 가 주고 있다는 걸 깨달아. 이제 여기가 미나의 세상이야. 이곳이 미나에게 충분하지 않다고 내가 무슨 자격으로 단정하겠어.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'dealing with things'를 원문에 없는 '그림을 그리고'로 의역했고, 마지막 문장('who am I to decide it isn't good enough for her')의 의미가 반대로 번역되어 있어 원문 뜻에 맞게 바로잡았습니다."
+    },
+    {
+      "uid": "story:root/2/TheThreeBodyProblem/0/4",
+      "en": "Lem starts trying to demonstrate with his hands, wheeling them around each other as he speaks. \"That's how I see us. Me, Mina and well... you, now.\"",
+      "ko_orig": "렘이 손을 빙글빙글 돌리며 서로의 주위를 도는 천체들의 움직임을 흉내 냅니다. \"우리 셋도 꼭 이런 것 같아. 나, 미나, 그리고 이제는... 자네까지.\"",
+      "proposed": "렘이 손을 빙글빙글 돌리며 서로의 주위를 도는 천체들의 움직임을 흉내 냅니다. \"우리 셋도 꼭 이런 것 같아. 나, 미나, 그리고 이제는... 너까지.\"",
+      "alternatives": [
+        "렘이 손을 빙글빙글 돌리며 서로의 주위를 도는 천체들의 움직임을 흉내 냅니다. \"우리 셋도 꼭 이런 것 같아. 나, 미나, 그리고 이제는... 자네까지.\""
+      ],
+      "confidence": "low",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "LemAndMinaWatch/0/14/c-0/0과 마찬가지로 렘의 2인칭 호칭('자네' vs '너')이 혼용됩니다. 인간 검토를 통해 통일 방향을 확정할 필요가 있습니다."
+    },
+    {
+      "uid": "story:root/2/TheThreeBodyProblem/0/10",
+      "en": "\"So the whole thing keeps spinning, and going, and in the middle of it is us three, and everything we do has an effect. A real effect in the system, on each other. And if we move together, push together, hell maybe the effect can grow. Maybe chaos can help us.\" He stops suddenly, noticing how rapid his speech has become. He drops his hands to his sides. \"Well. That's it.\" He laughs.",
+      "ko_orig": "\"그러는 동안 모든 게 계속 돌고 움직이겠지. 그 한가운데 우리 셋이 있어. 우리가 하는 일은 서로에게, 그리고 이 체계에 분명한 영향을 미쳐. 함께 움직이고 함께 밀어 준다면 그 영향이 커질 수도 있어. 어쩌면 혼돈도 우리 편이 될 수 있는 거지.\" 렘이 갑자기 말을 멈춥니다. 자신이 말이 빨라졌다는 걸 알아챈 모양입니다. 두 손을 내립니다. \"음. 내 말은 이거야.\" 렘이 웃습니다.",
+      "proposed": "\"그러는 동안 모든 게 계속 돌고 움직이겠지. 그 한가운데 우리 셋이 있어. 우리가 하는 일은 서로에게, 그리고 이 체계에 분명한 영향을 미쳐. 함께 움직이고 함께 밀어 준다면 그 영향이 커질 수도 있어. 어쩌면 혼돈도 우리 편이 될 수 있는 거지.\" 렘이 갑자기 말을 멈춥니다. 자신의 말이 빨라졌다는 걸 알아챈 모양입니다. 두 손을 내립니다. \"음. 내 말은 이거야.\" 렘이 웃습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "조사 오타인 '자신이 말이'를 '자신의 말이'로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/ShipLeaves/6",
+      "en": "Yet here, in this small, nested system of Lem, of Mina, of you; of the Eye with its orbits and transits, and the people that are linked to it, those vast forces can be countered. They shift you, yes, and the people around you. But they do not negate the pull of friendship, the orbits of community.",
+      "ko_orig": "하지만 여기에 렘과 미나, 그리고 당신이 있습니다. 당신들과 영향을 주고받는 많은 사람들이 여기 눈에 모여 함께 공전하고 또 움직이고 있습니다. 당신들은 결코 약하지 않습니다. 여기 있는 모두는 서로를 외면하지 않습니다. 함께 한다면 당신들은 저 거대한 힘에도 맞설 수 있을지도 모릅니다.",
+      "proposed": "하지만 여기에 렘과 미나, 그리고 당신이 있습니다. 당신들과 영향을 주고받는 많은 사람들이 여기 엘린의 눈에 모여 함께 공전하고 또 움직이고 있습니다. 당신들은 결코 약하지 않습니다. 여기 있는 모두는 서로를 외면하지 않습니다. 함께한다면 당신들은 저 거대한 힘에도 맞설 수 있을지도 모릅니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "typo"
+      ],
+      "reason": "단독 지명 'the Eye'를 확정 용어 '엘린의 눈'으로 통일하고, '함께 한다면'의 띄어쓰기를 '함께한다면'으로 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/CastorSecondMeet/0/21/c-1/0",
+      "en": "\"Please.\" A group of children pushes past, shouting as they do. He gestures at them, \"You are ruining their game.\" He laughs a broad and easy laugh. ",
+      "ko_orig": "\"부탁하지.\" 아이들 한 무리가 꺅꺅거리며 당신을 밀치고 지나갑니다. 그가 그 아이들을 가리킵니다. \"방해하고 있기도 하니.\" 그가 여유롭게 너털웃음을 터뜨립니다. ",
+      "proposed": "\"부탁하지.\" 아이들 한 무리가 꺅꺅거리며 당신을 밀치고 지나갑니다. 그가 그 아이들을 가리킵니다. \"아이들 놀이를 방해하고 있기도 하니.\" 그가 여유롭게 너털웃음을 터뜨립니다. ",
+      "alternatives": [
+        "\"부탁하지.\" 아이들 한 무리가 꺅꺅거리며 당신을 밀치고 지나갑니다. 그가 그 아이들을 가리킵니다. \"녀석들 놀이를 방해하고 있기도 하니.\" 그가 여유롭게 너털웃음을 터뜨립니다. "
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문의 목적어 'their game'이 누락되어 대상이 불명확하므로 '아이들 놀이를'을 보완했습니다."
+    }
+  ]
+}
