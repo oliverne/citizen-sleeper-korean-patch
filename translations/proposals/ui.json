@@ -332,6 +332,123 @@
         "style"
       ],
       "reason": "'without player input'은 '아무 행동을 하지 않아도'도 자연스럽지만, '개입하지 않아도'로 더 정확하게 다듬었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_MACHINIST_NAME",
+      "en": "MACHINIST",
+      "ko_orig": "기계공",
+      "proposed": "정비공",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (정비공 / 오퍼레이터 / 채굴공)"
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_MACHINIST_DESC",
+      "en": "A MACHINIST repairs and modifies automated systems used in industrial resource extraction. Sleepers assigned to MACHINIST work are usually diligent, careful, and structured people.",
+      "ko_orig": "기계공은 산업 자원 채굴에 쓰이는 자동화 설비를 수리하고 개조합니다. 기계공으로 배정된 슬리퍼는 대개 성실하고 신중하며 체계적으로 일합니다.",
+      "proposed": "정비공은 산업 자원 채굴에 쓰이는 자동화 설비를 수리하고 개조합니다. 정비공으로 배정된 슬리퍼는 대개 성실하고 신중하며 체계적으로 일합니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (정비공 / 오퍼레이터 / 채굴공)"
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_MACHINIST_PERK_NAME",
+      "en": "PERK // EFFICIENT EXTRACTOR",
+      "ko_orig": "특전 // 효율적인 채굴자",
+      "proposed": "특전 // 효율적인 채굴공",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (정비공 / 오퍼레이터 / 채굴공)"
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_OPERATOR_NAME",
+      "en": "OPERATOR",
+      "ko_orig": "조작사",
+      "proposed": "오퍼레이터",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (정비공 / 오퍼레이터 / 채굴공)"
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_OPERATOR_DESC",
+      "en": "An OPERATOR works with drones and high-precision remote machines to perform complex tasks from a distance. Sleepers assigned to OPERATOR work are usually cerebral and precise people.",
+      "ko_orig": "조작사는 드론과 정밀 원격 기계를 다뤄 먼 곳에서 복잡한 작업을 수행합니다. 조작사로 배정된 슬리퍼는 대체로 사고력이 뛰어나고 정밀한 작업에 능숙합니다.",
+      "proposed": "오퍼레이터는 드론과 정밀 원격 기계를 다뤄 먼 곳에서 복잡한 작업을 수행합니다. 오퍼레이터로 배정된 슬리퍼는 대체로 사고력이 뛰어나고 정밀한 작업에 능숙합니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (정비공 / 오퍼레이터 / 채굴공)"
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_EXTRACTOR_NAME",
+      "en": "EXTRACTOR",
+      "ko_orig": "채굴자",
+      "proposed": "채굴공",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (정비공 / 오퍼레이터 / 채굴공)"
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_EXTRACTOR_DESC",
+      "en": "EXTRACTORS work on resource extraction, often in hard vacuum environments. Sleepers assigned to Extractor work are often confident, self-sufficient and have a high level of endurance.",
+      "ko_orig": "채굴자는 주로 진공 상태와 같은 가혹한 환경에서 자원을 채취합니다. 이 작업에 배정된 슬리퍼는 자신감과 자립심이 강하며 지구력이 뛰어난 경우가 많습니다.",
+      "proposed": "채굴공은 주로 진공 상태와 같은 가혹한 환경에서 자원을 채취합니다. 이 작업에 배정된 슬리퍼는 자신감과 자립심이 강하며 지구력이 뛰어난 경우가 많습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (정비공 / 오퍼레이터 / 채굴공)"
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_SKILL_LIST_ENGINEER_PERK_1_NAME",
+      "en": "EFFICIENT EXTRACTOR",
+      "ko_orig": "효율적인 채굴자",
+      "proposed": "효율적인 채굴공",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (정비공 / 오퍼레이터 / 채굴공)"
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_NOTIFICATIONS_PERK_OUTCOMETYPE_ENGINEER",
+      "en": "PERK \"EFFICIENT EXTRACTOR\"",
+      "ko_orig": "특전 '효율적인 채굴자'",
+      "proposed": "특전 '효율적인 채굴공'",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (정비공 / 오퍼레이터 / 채굴공)"
     }
   ]
 }
