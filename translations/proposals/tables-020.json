@@ -201,9 +201,10 @@
       "uid": "table:CS-TextTable:HARVESTALGAE_POS_OUTCOME2",
       "en": "- ALGAE GROWTH",
       "ko_orig": "- 조류 성장도",
-      "proposed": "- 알개 성장도",
+      "proposed": "- 해조류 성장도",
       "alternatives": [
-        "- 조류 성장도"
+        "- 조류 성장도",
+        "- 해조류 성장도"
       ],
       "confidence": "low",
       "categories": [
@@ -215,9 +216,10 @@
       "uid": "table:CS-TextTable:HARVESTALGAE_NEU_OUTCOME2",
       "en": "- ALGAE GROWTH",
       "ko_orig": "- 조류 성장도",
-      "proposed": "- 알개 성장도",
+      "proposed": "- 해조류 성장도",
       "alternatives": [
-        "- 조류 성장도"
+        "- 조류 성장도",
+        "- 해조류 성장도"
       ],
       "confidence": "low",
       "categories": [
@@ -229,9 +231,10 @@
       "uid": "table:CS-TextTable:HARVESTALGAE_NEG_OUTCOME1",
       "en": "- ALGAE GROWTH",
       "ko_orig": "- 조류 성장도",
-      "proposed": "- 알개 성장도",
+      "proposed": "- 해조류 성장도",
       "alternatives": [
-        "- 조류 성장도"
+        "- 조류 성장도",
+        "- 해조류 성장도"
       ],
       "confidence": "low",
       "categories": [
