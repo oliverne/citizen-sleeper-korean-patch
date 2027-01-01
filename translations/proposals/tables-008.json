@@ -71,7 +71,7 @@
       "alternatives": [
         "셀리스가 보안에 만전을 기하고 있습니다. 앞으로 네 사이클 동안은 아무도 드나들 수 없을 겁니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -85,7 +85,7 @@
       "alternatives": [
         "시카모어 시드의 내부 생물군계가 위기에 처했습니다. 행동 하나하나가 붕괴를 앞당길 겁니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],

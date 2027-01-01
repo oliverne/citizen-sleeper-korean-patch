@@ -42,7 +42,7 @@
         "킬러의 운명이 정해졌습니다.",
         "킬러의 운명은 결정되었습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "consistency"
@@ -87,7 +87,7 @@
         "킬러의 운명이 정해졌습니다.",
         "킬러의 운명은 결정되었습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "consistency"
@@ -227,7 +227,7 @@
       "alternatives": [
         "공장, 식당, 진료소, 학교까지, 빌딩의 각 층은 수많은 이야기와 해결해야 할 문제로 가득합니다. 당신은 그것들을 하나씩 익혀가고 있습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -317,7 +317,7 @@
         "기회는 끝났습니다...",
         "당신의 기회는 지나갔습니다..."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -331,7 +331,7 @@
       "alternatives": [
         "당신이 온 지 몇 분 만에 술 배송이 들어와, 커다란 상자들을 뒤로 옮기느라 시간을 다 씁니다. 지치네요."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -359,7 +359,7 @@
       "alternatives": [
         "에단이 방금 들어와 할 말이 있는 모양입니다. 그는 당신을 라커룸으로 데리고 갑니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "typo"
@@ -388,7 +388,7 @@
       "alternatives": [
         "에단이 방금 들어와 할 말이 있는 모양입니다. 그는 당신을 라커룸으로 데리고 갑니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "typo",
@@ -404,7 +404,7 @@
       "alternatives": [
         "창고에 도착하자 아무도 없습니다. 소동 작전이 통한 모양입니다. 당신은 총을 챙깁니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"

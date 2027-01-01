@@ -83,7 +83,7 @@
       "alternatives": [
         "로툰다를 알아간다는 건 새로 가볼 곳을 찾는 것뿐 아니라 새로 들어오는 사람들도 눈여겨본다는 뜻이죠."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -138,7 +138,7 @@
       "alternatives": [
         "사빈이 준비되기를 기다리는 게 얼마나 초조한지요. 야타간이 그 일을 알아채기라도 하는 날엔..."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],

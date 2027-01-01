@@ -11,7 +11,7 @@
       "alternatives": [
         "피크의 중계기가 확인 신호를 울립니다. 데이터는 송신됐습니다. 이제 응답을 기다리는 일만 남았습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -26,7 +26,7 @@
       "alternatives": [
         "피크의 중계기가 확인 신호를 울립니다. 데이터는 송신됐습니다. 이제 응답을 기다리는 일만 남았습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style",
@@ -71,7 +71,7 @@
         "생명 유지 장치 포자 심기",
         "생명 유지 포자 심기"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "consistency"
@@ -100,7 +100,7 @@
       "alternatives": [
         "제어 센터에 포자 심기"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "consistency"
@@ -127,7 +127,7 @@
       "alternatives": [
         "당신은 기계와 제어 콘솔에 포자를 뿌려, 새 생명으로 덮습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -156,7 +156,7 @@
         "전력 배선에 포자 심기",
         "전력 라우팅 포자 심기"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "consistency"
@@ -215,7 +215,7 @@
       "alternatives": [
         "이 노드 주위에는 오래전 해커들에게 해제된 기업 보안 장치의 잔해가 떠돌고 있습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "typo"

@@ -41,7 +41,7 @@
       "alternatives": [
         "베틀 위의 실처럼 시스템과 시스템을 연결하며 몰입한 채 교대 근무를 보냅니다. 당신의 머릿속은 원인과 결과로 이루어진 도표가 됩니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -129,7 +129,7 @@
       "alternatives": [
         "미나는 오늘 옆집 해리엇과 함께 있을 예정입니다. 다시 돌봐줄 수 있을 만큼 건강해진 모양이네요."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],

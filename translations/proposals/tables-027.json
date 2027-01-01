@@ -9,7 +9,7 @@
       "ko_orig": "이게 인간이 할 수 있는 일인가요? 여섯 사이클 안에 도대체 얼마나 퍼마신 겁니까? 진짜 쉬지도 않았나봅니다...",
       "proposed": "여섯 사이클 안에 어떻게 이렇게 퍼마실 수 있는 거죠? 에단은 컴프레서에 있는 동안 조금도 자제하지 않았나 봅니다...",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "typo"
@@ -60,7 +60,7 @@
       "alternatives": [
         "온몸에 문신을 두른 스페이서가 당신의 칫을 받고 준비하라고 합니다. 가장자리에서 당신이 오기를 기다리고 있을 겁니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "typo"
@@ -75,7 +75,7 @@
       "alternatives": [
         "온몸에 문신을 두른 스페이서가 당신의 칫을 받고 준비하라고 합니다. 가장자리에서 당신이 오기를 기다리고 있을 겁니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "typo"

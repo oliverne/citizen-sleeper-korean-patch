@@ -71,7 +71,7 @@
         "탱크 외벽 보수",
         "클래딩 보수"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "terminology"
@@ -221,7 +221,7 @@
       "alternatives": [
         "스택에서 농부 하나에게 들킨 당신은 몰매를 맞고 쫓겨나 상처를 치료하러 터널로 기어 들어갑니다. 다시 돌아올 여지도 없겠네요."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],

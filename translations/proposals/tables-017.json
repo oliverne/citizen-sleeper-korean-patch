@@ -12,7 +12,7 @@
         "화물 관리자",
         "화물 운송 오퍼레이터"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "terminology"
@@ -27,7 +27,7 @@
       "alternatives": [
         "미드라인은 자유의 첨탑에서 내려오는 자동화된 화물 운송 시스템을 운영합니다. 숙련된 오퍼레이터가 필요하다는데, 상자 하나 직접 들어 올릴 필요가 없는 일이군요."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward",
@@ -173,7 +173,7 @@
       "alternatives": [
         "당신이 상인들에게 따지자 그들은 화를 냅니다. 이번 방문 동안은 아무것도 팔지 않겠다고 합니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "typo",
@@ -216,7 +216,7 @@
       "alternatives": [
         "축축하고 뜨거운 곳에서 일하는 건 쉽지 않습니다. 진전은 있었지만 격벽 근처의 작물들은 시들시들해 보입니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"

@@ -105,7 +105,7 @@
       "alternatives": [
         "207-F 잠금 해제"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "consistency"
@@ -162,7 +162,7 @@
       "alternatives": [
         "터미널이 삑 소리를 내고, 데이터가 사빈의 암호화된 시스템 속에 재빨리 저장됩니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -174,7 +174,7 @@
       "ko_orig": "이 게이트는 해븐에이지 조선소의 내부 네트워크로 통합니다. 맞는 사이퍼가 있어야 접속이 허가될 겁니다.",
       "proposed": "이 게이트는 해븐에이지 조선소의 내부 네트워크로 들어오는 접근을 차단합니다. 올바른 사이퍼가 있어야 접속이 허가될 겁니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],

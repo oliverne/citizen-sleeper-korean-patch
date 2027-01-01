@@ -68,7 +68,7 @@
       "alternatives": [
         "+ 펑의 진행도"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "consistency"
@@ -174,7 +174,7 @@
       "alternatives": [
         "사무관이 자신의 터미널에 데이터를 내려받는 당신을 의심스러운 눈으로 쳐다봅니다. 그녀의 예상을 뛰어넘는 정보입니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"

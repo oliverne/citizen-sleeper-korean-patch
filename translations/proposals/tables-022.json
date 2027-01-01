@@ -11,7 +11,7 @@
       "alternatives": [
         "사막실은 넓고 작업은 정밀해야 합니다. 외부 차폐막 작업이 진척되고 있긴 하지만, 꽤 고된 일입니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -183,7 +183,7 @@
       "alternatives": [
         "복잡한 엔진 수리를 떠맡았지만 도무지 엄두가 나지 않고 지치기만 합니다. 결국 포기하자 선원들은 별로 달가워하지 않습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -269,7 +269,7 @@
       "alternatives": [
         "격벽 차폐재 때문에 절단 토치에서 갑자기 불꽃이 튀어 오릅니다. 열기에 살짝 그을리며 급히 몸을 뺍니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -283,7 +283,7 @@
       "alternatives": [
         "숨겨진 지지대를 잘라내자 격벽이 덜컹거립니다. 몇 개만 더 자르면 곧 통과할 수 있겠네요."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "typo"

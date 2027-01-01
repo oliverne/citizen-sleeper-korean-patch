@@ -130,7 +130,7 @@
       "alternatives": [
         "온몸에 문신을 두른 스페이서가 당신의 칫을 챙긴 뒤 준비하라고 합니다. 가장자리에서 당신을 기다리고 있을 겁니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -145,7 +145,7 @@
       "alternatives": [
         "온몸에 문신을 두른 스페이서가 당신의 칫을 챙긴 뒤 준비하라고 합니다. 가장자리에서 당신을 기다리고 있을 겁니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -320,7 +320,7 @@
         "+ 고철 할당",
         "+ 고철 구매 한도"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "terminology"

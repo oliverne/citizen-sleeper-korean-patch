@@ -9,7 +9,7 @@
       "ko_orig": "메인 환기구 깊은 곳에서 당신은 호박색의 꾀꼬리버섯을 찾아냅니다. 외부로부터 보호된 이 작은 생태계라.",
       "proposed": "메인 환기구 깊은 곳에서 당신은 호박색 꾀꼬리버섯 갓을 찾아냅니다. 이 작은 생태계 덕분에 다른 기이한 버섯들로부터 보호받고 있군요.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -47,7 +47,7 @@
       "ko_orig": "하늘 높은 줄 모르고 자란 식물들, 뿌리가 풍기는 악취에 너무나도 괴롭습니다. 하다 보면 끝나긴 하는 거겠죠...",
       "proposed": "무성하게 자란 식물들이 압도적이고, 썩어가는 악취에 괴롭습니다. 당장은 할 수 있는 만큼만 해 둡니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -95,7 +95,7 @@
       "ko_orig": "하이파는 작업을 배정하는 시간을 가지려 합니다. 모두의 희망 사항은 공정하고 균등하게 대우될 것입니다.",
       "proposed": "공동체 구성원들은 작업 배정에 참여해야 하며, 그 대가로 필요한 것들을 제공받습니다. 모두 공정하고 균등하게 대우받습니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -196,7 +196,7 @@
       "ko_orig": "뭔가 바뀌었습니다, 통로는 닫히고, 불빛은 꺼졌습니다. 이번 사이클은 안되겠군요.",
       "proposed": "뭔가 바뀌었습니다. 통로는 닫히고 불빛은 꺼졌습니다. 이런 사이클에는 배양실이 두렵습니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "typo"

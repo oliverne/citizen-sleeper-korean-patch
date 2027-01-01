@@ -175,7 +175,7 @@
       "alternatives": [
         "당신은 터미널에 연결해 방대한 데이터를 내려받습니다. 하지만 연결을 끊고 나니, 피크가 몇 시간이나 의식을 잃고 있었다고 말해주는군요."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"

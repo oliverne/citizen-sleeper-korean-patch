@@ -26,7 +26,7 @@
       "alternatives": [
         "개방 작업이 참사로 이어집니다. 격벽 하나가 날아가 두 개 구역이 한꺼번에 개방되고, 그 과정에서 당신은 칸막이 벽에 내동댕이쳐집니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -158,7 +158,7 @@
       "alternatives": [
         "상인 하나가 '기생충'이라고 소리치며 당신을 거리로 내팽개칩니다. 다른 집행자들을 돌아보지만, 그 상인이 보복을 당할지는 불분명합니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -234,7 +234,7 @@
       "alternatives": [
         "당신은 흩어지고 미약하며 계속 움직이는 신호들을 추적합니다. 마치 누군가 외곽을 통해 장비를 옮기고 있는 듯합니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],

@@ -164,7 +164,7 @@
         "물을 저장하고 처리하는 곳",
         "식수 저장 및 정수 시설"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -196,7 +196,7 @@
         "스페이서 집결지",
         "스페이서들의 임시 거점"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],

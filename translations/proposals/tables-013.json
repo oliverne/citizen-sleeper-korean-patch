@@ -83,7 +83,7 @@
       "alternatives": [
         "뚜껑을 보드 위로 움직이자 웃음소리가 들립니다. 꼬맹이 하나가 방향을 잘못 잡았다고 열심히 설명합니다. 당신은 이 판과 크리오를 모두 잃고 맙니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -195,7 +195,7 @@
         "당신은 국수 한 묶음을 망치고 맙니다. 보수는 물 건너갔고요. 결과물도 직접 먹으랍니다. 음, 기분 나쁠 정도로 끈적하군요.",
         "당신은 국수 한 묶음을 망치고 맙니다. 민기는 보수를 깎고 결과물도 직접 먹으랍니다. 음, 기분 나쁠 정도로 끈적하군요."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "mistranslation"

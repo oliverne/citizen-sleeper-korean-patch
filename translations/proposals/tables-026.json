@@ -26,7 +26,7 @@
       "alternatives": [
         "버섯을 건네자 리코가 기뻐합니다. \"나의 아마추어 균학자님, 고마워요.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -196,7 +196,7 @@
       "alternatives": [
         "\"야타간을 둘러싼 일이 복잡해진 모양이군. 여기 약속한 약일세, 슬리퍼.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],

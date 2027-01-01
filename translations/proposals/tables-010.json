@@ -121,7 +121,7 @@
       "ko_orig": "펭이 당신한테 목표를 포착할 때까지 국수를 배달하고 다니라네요. 그래도 뭐, 하는 김에 작지만 팁이라도 받아야죠.",
       "proposed": "펭이 목표를 찾아 해킹할 수 있도록 배달 일을 맡으라네요. 팁은 적지만 그래도 쏠쏠한 보너스죠.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -311,7 +311,7 @@
       "ko_orig": "보안실에 들어간 당신은 떡하니 있는 경비와 마주치고 맙니다. 도망치기 위해 당신은 험난한 싸움을 벌여야 했습니다.",
       "proposed": "보안실로 몸을 숨겨 들어갔다가 바로 보안요원과 정면으로 마주칩니다. 빠져나오기 위해 싸워야 했고, 꽤 큰 타격을 입었습니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],

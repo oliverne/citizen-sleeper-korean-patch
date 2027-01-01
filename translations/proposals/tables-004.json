@@ -28,7 +28,7 @@
         "유랑 상인들",
         "여기저기 떠도는 상인들"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -43,7 +43,7 @@
         "폐자재 조립기",
         "오르트 조립기"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "consistency"

@@ -228,7 +228,7 @@
       "ko_orig": "오버룩을 오가는 손님들의 물결은 끝이 없습니다. 정신이 하나도 없네요. 슬쩍 빠져서 농땡이나 치는 공상을 자꾸만 하게 됩니다.",
       "proposed": "오버룩을 오가는 손님들 덕분에 눈코 뜰 새 없습니다. 그저 이곳을 스쳐 지나가는 것뿐이라는 막연한 공상에 자꾸 빠져듭니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -265,7 +265,7 @@
       "ko_orig": "오버룩을 오가는 손님들의 물결은 끝이 없습니다. 정신이 하나도 없네요. 슬쩍 빠져서 농땡이나 치는 공상을 자꾸만 하게 됩니다.",
       "proposed": "바를 오가는 손님들 덕분에 눈코 뜰 새 없습니다. 그저 이곳을 스쳐 지나가는 것뿐이라는 막연한 공상에 자꾸 빠져듭니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
