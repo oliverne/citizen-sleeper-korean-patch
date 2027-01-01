@@ -24,3 +24,7 @@ _workspace/
 .vscode/
 
 .impeccable/
+
+# 번역 검수 임시 배치 및 병합 빌드 산출물 (재생성 가능)
+translations/batches/
+translations/build/

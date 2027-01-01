@@ -645,12 +645,17 @@ def patch_scene(orig_path: Path, out_path: Path, scene_name: str, manifest: dict
     return applied
 
 
-def build_all(orig_dir: Path, manifest_path: Path, out_dir: Path) -> None:
+def build_all(
+    orig_dir: Path,
+    manifest_path: Path,
+    out_dir: Path,
+    font_dir: Path | None = None,
+) -> None:
     if orig_dir.resolve() == out_dir.resolve():
         raise ValueError("Input and output directories must be distinct")
 
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-    data_dir = manifest_path.parent
+    data_dir = font_dir if font_dir is not None else manifest_path.parent
 
     env_main = UnityPy.load(str(orig_dir / "sharedassets0.assets"))
     patch_story(env_main, manifest)
@@ -668,9 +673,15 @@ def main() -> int:
     parser.add_argument("--orig", type=Path, default=DEFAULT_ORIG, help="Original macOS assets directory")
     parser.add_argument("--manifest", type=Path, default=DEFAULT_MANIFEST, help="Path to manifest.json")
     parser.add_argument("--out", type=Path, default=DEFAULT_OUT, help="Output patched assets directory")
+    parser.add_argument(
+        "--font-dir",
+        type=Path,
+        default=None,
+        help="Directory containing font/*.bin (defaults to manifest parent directory)",
+    )
     args = parser.parse_args()
 
-    build_all(args.orig, args.manifest, args.out)
+    build_all(args.orig, args.manifest, args.out, font_dir=args.font_dir)
     return 0
 
 

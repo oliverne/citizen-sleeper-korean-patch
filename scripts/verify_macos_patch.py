@@ -33,7 +33,12 @@ DEFAULT_PATCHED = Path("patched/macos")
 DEFAULT_MANIFEST = Path("sources/win-patch-v1.0/data/manifest.json")
 
 
-def verify_sharedassets0(orig_dir: Path, patched_dir: Path, manifest: dict) -> None:
+def verify_sharedassets0(
+    orig_dir: Path,
+    patched_dir: Path,
+    manifest: dict,
+    font_dir: Path | None = None,
+) -> None:
     orig_env = UnityPy.load(str(orig_dir / "sharedassets0.assets"))
     pat_env = UnityPy.load(str(patched_dir / "sharedassets0.assets"))
 
@@ -92,7 +97,7 @@ def verify_sharedassets0(orig_dir: Path, patched_dir: Path, manifest: dict) -> N
         print(f"[PASS] {tname} (path_id={pid}): {len(rows)}/{len(rows)} verified")
 
     # 3. Verify 27 Font objects
-    data_dir = DEFAULT_MANIFEST.parent
+    data_dir = font_dir if font_dir is not None else DEFAULT_MANIFEST.parent
     expected_charset = {ord(ch) for ch in manifest["charset"]}
     assert len(expected_charset) == manifest["expected"]["glyphs_per_font"]
 
@@ -178,10 +183,16 @@ def main() -> int:
     parser.add_argument("--orig", type=Path, default=DEFAULT_ORIG)
     parser.add_argument("--patched", type=Path, default=DEFAULT_PATCHED)
     parser.add_argument("--manifest", type=Path, default=DEFAULT_MANIFEST)
+    parser.add_argument(
+        "--font-dir",
+        type=Path,
+        default=None,
+        help="Directory containing font/*.bin (defaults to default manifest parent directory)",
+    )
     args = parser.parse_args()
 
     manifest = json.loads(args.manifest.read_text(encoding="utf-8"))
-    verify_sharedassets0(args.orig, args.patched, manifest)
+    verify_sharedassets0(args.orig, args.patched, manifest, font_dir=args.font_dir)
     for scene_name in ("level0", "level1"):
         verify_scene(args.orig, args.patched, scene_name, manifest)
     print("\nALL VERIFICATIONS PASSED")
