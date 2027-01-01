@@ -156,14 +156,14 @@
       "uid": "table:CS-TextTable:C_SYSTEMSSEEDED_DESC",
       "en": "To have any hope of controlling or limiting Gardener's spread, core systems of the Eye need to be seeded.",
       "ko_orig": "가드너가 퍼져나가는 걸 어떻게든 통제하고 제어하려면, 필요한 곳에만 포자를 심는 게 좋을 겁니다.",
-      "proposed": "가드너의 확산을 조금이라도 통제하거나 제한하려면, 아이의 핵심 시스템에 포자를 심어야 합니다.",
+      "proposed": "가드너의 확산을 조금이라도 통제하거나 제한하려면, 엘린의 눈의 핵심 시스템에 포자를 심어야 합니다.",
       "alternatives": [],
       "confidence": "medium",
       "categories": [
         "mistranslation",
         "terminology"
       ],
-      "reason": "'core systems of the Eye' 누락 보완 및 용어집 표기('아이') 적용"
+      "reason": "'core systems of the Eye' 누락 보완 및 용어집 표기('엘린의 눈') 적용"
     },
     {
       "uid": "table:CS-TextTable:HULLDISSECTION_DESC",

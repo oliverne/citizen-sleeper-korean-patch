@@ -142,7 +142,7 @@
       "uid": "table:CS-TextTable:HARVESTMUSHROOMS_NEU",
       "en": "You select a set of healthy, large caps. The smell is rich and complex, and it reminds you of some of the best meals you've consumed on the Eye.",
       "ko_orig": "당신은 크고 잘 자란 버섯들을 고릅니다. 풍부하고 다채로운 향이 여태껏 당신이 눈에서 먹었던 최고의 식사들을 떠오르게 합니다.",
-      "proposed": "당신은 크고 잘 자란 버섯들을 고릅니다. 풍부하고 다채로운 향이 여태껏 당신이 아이에서 먹었던 최고의 식사들을 떠오르게 합니다.",
+      "proposed": "당신은 크고 잘 자란 버섯들을 고릅니다. 풍부하고 다채로운 향이 여태껏 당신이 엘린의 눈에서 먹었던 최고의 식사들을 떠오르게 합니다.",
       "alternatives": [
         "당신은 크고 잘 자란 버섯들을 고릅니다. 풍부하고 다채로운 향이 여태껏 당신이 엘린의 눈에서 먹었던 최고의 식사들을 떠오르게 합니다."
       ],
@@ -151,7 +151,7 @@
         "terminology",
         "consistency"
       ],
-      "reason": "용어집 기준('Erlin's Eye / The Eye' → '엘린의 눈 / 아이')에 맞춰 '눈에서'를 '아이에서'로 통일함."
+      "reason": "용어집 기준('Erlin's Eye / The Eye' → '엘린의 눈 / 엘린의 눈')에 맞춰 '눈에서'를 '엘린의 눈에서'로 통일함."
     },
     {
       "uid": "table:CS-TextTable:HARVESTMUSHROOMS_NEG",
@@ -207,16 +207,16 @@
       "uid": "table:CS-TextTable:GATHERSCRAP_DESC",
       "en": "Out here, at the edge of the habitable parts of the Eye, everything is scrap. The trick is finding components that are still usable, and staying safe.",
       "ko_orig": "눈에서도 거주 구역에서 완전히 벗어난 이곳은 사방이 고철 천지입니다. 안전하게, 그러면서도 쓸만한 걸 찾는 게 관건입니다.",
-      "proposed": "아이의 거주 구역 끝자락인 이곳은 사방이 고철 천지입니다. 안전을 지키면서도 쓸 만한 부품을 찾는 게 관건입니다.",
+      "proposed": "엘린의 눈의 거주 구역 끝자락인 이곳은 사방이 고철 천지입니다. 안전을 지키면서도 쓸 만한 부품을 찾는 게 관건입니다.",
       "alternatives": [
-        "아이에서도 거주 구역에서 완전히 벗어난 이곳은 사방이 고철 천지입니다. 안전하게, 그러면서도 쓸 만한 걸 찾는 게 관건입니다."
+        "엘린의 눈에서도 거주 구역에서 완전히 벗어난 이곳은 사방이 고철 천지입니다. 안전하게, 그러면서도 쓸 만한 걸 찾는 게 관건입니다."
       ],
       "confidence": "medium",
       "categories": [
         "terminology",
         "typo"
       ],
-      "reason": "용어집 기준('The Eye' → '아이')에 맞춰 '눈에서도'를 수정하고, '쓸만한' → '쓸 만한' 띄어쓰기 및 원문의 'edge of the habitable parts', 'components' 의미를 반영함."
+      "reason": "용어집 기준('The Eye' → '엘린의 눈')에 맞춰 '눈에서도'를 수정하고, '쓸만한' → '쓸 만한' 띄어쓰기 및 원문의 'edge of the habitable parts', 'components' 의미를 반영함."
     },
     {
       "uid": "table:CS-TextTable:GATHERSCRAP_POS",
@@ -234,16 +234,16 @@
       "uid": "table:CS-TextTable:GATHERSCRAP_NEG",
       "en": "You crack open a door and are greeted by the expanse of stars and the cold of space. You just about manage to cling onto the Eye.",
       "ko_orig": "문을 부수자, 무수한 별과 싸늘한 우주가 당신을 반깁니다. 당신은 간신히 다시 안전한 곳으로 돌아옵니다.",
-      "proposed": "문을 부수자, 무수한 별과 싸늘한 우주가 당신을 반깁니다. 당신은 간신히 아이에 매달려 버팁니다.",
+      "proposed": "문을 부수자, 무수한 별과 싸늘한 우주가 당신을 반깁니다. 당신은 간신히 엘린의 눈에 매달려 버팁니다.",
       "alternatives": [
-        "문을 부수자, 무수한 별과 싸늘한 우주가 당신을 반깁니다. 당신은 간신히 아이를 붙잡고 버팁니다."
+        "문을 부수자, 무수한 별과 싸늘한 우주가 당신을 반깁니다. 당신은 간신히 엘린의 눈을 붙잡고 버팁니다."
       ],
       "confidence": "medium",
       "categories": [
         "mistranslation",
         "terminology"
       ],
-      "reason": "'cling onto the Eye'(아이에 간신히 매달리다)를 '안전한 곳으로 돌아옵니다'로 의역한 부분을 바로잡고, 용어집에 맞춰 '아이'로 표기함."
+      "reason": "'cling onto the Eye'(엘린의 눈에 간신히 매달리다)를 '안전한 곳으로 돌아옵니다'로 의역한 부분을 바로잡고, 용어집에 맞춰 '엘린의 눈'로 표기함."
     }
   ]
 }

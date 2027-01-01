@@ -67,33 +67,33 @@
       "uid": "table:CS-TextTable:THE CLOUD_DESC",
       "en": "In the data ghost of the Eye",
       "ko_orig": "눈의 데이터 영혼 내부",
-      "proposed": "아이의 데이터 잔영 내부",
+      "proposed": "엘린의 눈의 데이터 잔영 내부",
       "alternatives": [
-        "아이의 데이터 유령 내부",
-        "아이의 데이터 잔영 속"
+        "엘린의 눈의 데이터 유령 내부",
+        "엘린의 눈의 데이터 잔영 속"
       ],
       "confidence": "medium",
       "categories": [
         "terminology",
         "consistency"
       ],
-      "reason": "용어집 기준 \"The Eye\"는 '아이'로 표기해야 하며, \"data ghost\"도 '영혼'보다 '잔영' 또는 '유령'이 SF 맥락에 자연스럽습니다."
+      "reason": "용어집 기준 \"The Eye\"는 '엘린의 눈'로 표기해야 하며, \"data ghost\"도 '영혼'보다 '잔영' 또는 '유령'이 SF 맥락에 자연스럽습니다."
     },
     {
       "uid": "table:CS-TextTable:THE CLOUD_DESC_LONG",
       "en": "In the data ghost of the Eye.",
       "ko_orig": "눈의 데이터 영혼 내부.",
-      "proposed": "아이의 데이터 잔영 내부.",
+      "proposed": "엘린의 눈의 데이터 잔영 내부.",
       "alternatives": [
-        "아이의 데이터 유령 내부.",
-        "아이의 데이터 잔영 속."
+        "엘린의 눈의 데이터 유령 내부.",
+        "엘린의 눈의 데이터 잔영 속."
       ],
       "confidence": "medium",
       "categories": [
         "terminology",
         "consistency"
       ],
-      "reason": "THE CLOUD_DESC와 동일하게 용어집 기준(\"The Eye\" -> '아이')을 적용하고 \"data ghost\" 표현을 다듬었습니다."
+      "reason": "THE CLOUD_DESC와 동일하게 용어집 기준(\"The Eye\" -> '엘린의 눈')을 적용하고 \"data ghost\" 표현을 다듬었습니다."
     },
     {
       "uid": "table:CS-TextTable:HUNTER_DESC",

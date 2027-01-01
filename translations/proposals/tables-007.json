@@ -62,7 +62,7 @@
       "uid": "table:CS-TextTable:C_GOINGGREEN_DESC",
       "en": "Exploring the Greenway is unlike any other place on the Eye, its overgrown chambers defy mapping.",
       "ko_orig": "그린웨이는 눈의 다른 장소와는 달리 만만치 않습니다. 하늘 높이 솟아버린 식물들이 지도를 만드는 것조차 순순히 허락하지 않거든요.",
-      "proposed": "그린웨이는 아이의 다른 장소와는 달리 만만치 않습니다. 무성하게 뒤덮인 구획들은 지도를 만드는 것조차 순순히 허락하지 않거든요.",
+      "proposed": "그린웨이는 엘린의 눈의 다른 장소와는 달리 만만치 않습니다. 무성하게 뒤덮인 구획들은 지도를 만드는 것조차 순순히 허락하지 않거든요.",
       "alternatives": [
         "그린웨이는 엘린의 눈의 다른 장소와는 달리 만만치 않습니다. 무성하게 뒤덮인 구획들은 지도를 만드는 것조차 순순히 허락하지 않거든요."
       ],
@@ -71,7 +71,7 @@
         "terminology",
         "awkward"
       ],
-      "reason": "'the Eye'의 단독 표기('눈' -> '아이')를 용어집 기준에 맞추고, 원문 'overgrown chambers'의 의미를 자연스럽게 반영."
+      "reason": "'the Eye'의 단독 표기('눈' -> '엘린의 눈')를 용어집 기준에 맞추고, 원문 'overgrown chambers'의 의미를 자연스럽게 반영."
     },
     {
       "uid": "table:CS-TextTable:C_STACKWORKER_DESC",
@@ -185,7 +185,7 @@
       "uid": "table:CS-TextTable:C_WASTELANDER_DESC",
       "en": "Few residents of the Eye stray out this far, into the decompressed chambers of the Wastes. It's never comfortable, but it can be useful.",
       "ko_orig": "눈에서 여기, 폐허의 감압된 격실들까지 나와본 사람은 거의 없을 겁니다. 거니는 것만도 힘든 장소지만, 유용한 것들이 많을 겁니다.",
-      "proposed": "아이에서 여기, 폐허의 감압된 격실들까지 나와 본 사람은 거의 없을 겁니다. 거니는 것만도 힘든 장소지만, 유용한 것들이 많을 겁니다.",
+      "proposed": "엘린의 눈에서 여기, 폐허의 감압된 격실들까지 나와 본 사람은 거의 없을 겁니다. 거니는 것만도 힘든 장소지만, 유용한 것들이 많을 겁니다.",
       "alternatives": [
         "엘린의 눈에서 여기, 폐허의 감압된 격실들까지 나와 본 사람은 거의 없을 겁니다. 거니는 것만도 힘든 장소지만, 유용한 것들이 많을 겁니다."
       ],
@@ -194,7 +194,7 @@
         "terminology",
         "typo"
       ],
-      "reason": "'the Eye'의 단독 표기('눈' -> '아이')를 용어집 기준에 맞추고 '나와본' -> '나와 본' 띄어쓰기 교정."
+      "reason": "'the Eye'의 단독 표기('눈' -> '엘린의 눈')를 용어집 기준에 맞추고 '나와본' -> '나와 본' 띄어쓰기 교정."
     },
     {
       "uid": "table:CS-TextTable:C_HUNTERKILLER_DESC",

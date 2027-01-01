@@ -47,7 +47,7 @@
       "uid": "table:CS-TextTable:DELIVERDATA_DESC",
       "en": "Feng will pay you well for any Solheim data you dredge up from the Eye's old systems. What he does with it is anyone's guess.",
       "ko_orig": "펭은 당신이 눈의 옛날 시스템에서 파낸 솔하임 데이터라면 무엇이든 좋게 쳐 줄 것입니다. 그걸로 뭘 하려는 지는, 뭐, 상상에 맡깁시다.",
-      "proposed": "펭은 당신이 아이의 오래된 시스템에서 끌어올린 솔하임 데이터라면 무엇이든 후하게 쳐줄 겁니다. 그걸로 뭘 하려는지는 아무도 모릅니다.",
+      "proposed": "펭은 당신이 엘린의 눈의 오래된 시스템에서 끌어올린 솔하임 데이터라면 무엇이든 후하게 쳐줄 겁니다. 그걸로 뭘 하려는지는 아무도 모릅니다.",
       "alternatives": [
         "펭은 당신이 눈의 오래된 시스템에서 파낸 솔하임 데이터라면 무엇이든 좋게 쳐줄 것입니다. 그걸로 뭘 하려는지는, 뭐, 상상에 맡깁시다."
       ],
@@ -57,7 +57,7 @@
         "terminology",
         "awkward"
       ],
-      "reason": "띄어쓰기 오류('쳐 줄'→'쳐줄', '하려는 지는'→'하려는지는')를 교정하고, 용어집 기준('아이') 및 자연스러운 문체로 윤문함."
+      "reason": "띄어쓰기 오류('쳐 줄'→'쳐줄', '하려는 지는'→'하려는지는')를 교정하고, 용어집 기준('엘린의 눈') 및 자연스러운 문체로 윤문함."
     },
     {
       "uid": "table:CS-TextTable:DELIVERDATA_COMPLETE",

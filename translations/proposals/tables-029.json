@@ -7,16 +7,16 @@
       "uid": "table:CS-TextTable:SELLSHIPMIND_DESC",
       "en": "Paz says she has a contract who'll take shipminds, but she reminds you any shipmind from the eye fetches a lower price. 150 Cryo.",
       "ko_orig": "쉽마인드 수요가 있긴 하지만, 눈에서 난 것은 평가가 절하된다고 파즈가 미리 일러둡니다. 150 크리오밖에 못 준다고요.",
-      "proposed": "쉽마인드 수요가 있긴 하지만, 아이에서 나온 것은 평가가 절하된다고 파즈가 미리 일러둡니다. 150 크리오밖에 못 준다고요.",
+      "proposed": "쉽마인드 수요가 있긴 하지만, 엘린의 눈에서 나온 것은 평가가 절하된다고 파즈가 미리 일러둡니다. 150 크리오밖에 못 준다고요.",
       "alternatives": [
-        "파즈는 쉽마인드를 살 거래처가 있지만, 아이에서 나온 것은 값이 낮게 쳐진다고 미리 일러둡니다. 150 크리오입니다."
+        "파즈는 쉽마인드를 살 거래처가 있지만, 엘린의 눈에서 나온 것은 값이 낮게 쳐진다고 미리 일러둡니다. 150 크리오입니다."
       ],
       "confidence": "medium",
       "categories": [
         "terminology",
         "consistency"
       ],
-      "reason": "용어집 기준 'the Eye'는 '아이'로 통일(기존 '눈' 혼용)."
+      "reason": "용어집 기준 'the Eye'는 '엘린의 눈'로 통일(기존 '눈' 혼용)."
     },
     {
       "uid": "table:CS-TextTable:EXPORTMATSUTAKE_NEU",
@@ -139,24 +139,24 @@
       "uid": "table:CS-TextTable:SHIPMINDSUPPLY_DESC",
       "en": "Sophisticated tech is rare on the Eye, so the Shipyard is happy to pay for shipmind fragments they can dismantle and reuse.",
       "ko_orig": "고도의 기계는 눈에서 찾기 힘든 물건이죠. 조선소는 쉽마인드 조각을 살 수 있다면 얼마든지 대가를 지불할 겁니다.",
-      "proposed": "고도의 기술은 아이에서 찾기 힘든 물건이죠. 조선소는 해체해서 재사용할 수 있는 쉽마인드 조각이라면 기꺼이 대가를 지불할 겁니다.",
+      "proposed": "고도의 기술은 엘린의 눈에서 찾기 힘든 물건이죠. 조선소는 해체해서 재사용할 수 있는 쉽마인드 조각이라면 기꺼이 대가를 지불할 겁니다.",
       "alternatives": [
-        "고도의 기계는 아이에서 찾기 힘든 물건이죠. 조선소는 쉽마인드 조각을 살 수 있다면 얼마든지 대가를 지불할 겁니다."
+        "고도의 기계는 엘린의 눈에서 찾기 힘든 물건이죠. 조선소는 쉽마인드 조각을 살 수 있다면 얼마든지 대가를 지불할 겁니다."
       ],
       "confidence": "medium",
       "categories": [
         "terminology",
         "consistency"
       ],
-      "reason": "용어집 기준 'the Eye'를 '아이'로 통일하고, 누락된 'dismantle and reuse'의 의미를 복원했습니다."
+      "reason": "용어집 기준 'the Eye'를 '엘린의 눈'로 통일하고, 누락된 'dismantle and reuse'의 의미를 복원했습니다."
     },
     {
       "uid": "table:CS-TextTable:TRACKINGYATAGAN_DESC",
       "en": "A slate in the office advertises that Havenage are looking for informants on gang activity in the Eye. They'll pay.",
       "ko_orig": "사무실에 있는 슬레이트는 해븐에이지가 눈에 있는 갱의 활동을 추적할 수 있는 정보를 수집한다고, 무엇이든 보상한다고 광고하고 있네요.",
-      "proposed": "사무실에 있는 슬레이트에는 해븐에이지가 아이 내 갱단 활동에 관한 제보자를 찾고 있으며, 보상을 지급한다고 적혀 있습니다.",
+      "proposed": "사무실에 있는 슬레이트에는 해븐에이지가 엘린의 눈 내 갱단 활동에 관한 제보자를 찾고 있으며, 보상을 지급한다고 적혀 있습니다.",
       "alternatives": [
-        "사무실에 있는 슬레이트는 해븐에이지가 아이 내 갱단의 활동을 추적할 정보를 수집하며, 보상도 지급한다고 광고하고 있습니다."
+        "사무실에 있는 슬레이트는 해븐에이지가 엘린의 눈 내 갱단의 활동을 추적할 정보를 수집하며, 보상도 지급한다고 광고하고 있습니다."
       ],
       "confidence": "medium",
       "categories": [
@@ -164,7 +164,7 @@
         "consistency",
         "awkward"
       ],
-      "reason": "용어집 기준 'the Eye'를 '아이'로 통일하고, 중복 연결된 문장을 자연스럽게 다듬었습니다."
+      "reason": "용어집 기준 'the Eye'를 '엘린의 눈'로 통일하고, 중복 연결된 문장을 자연스럽게 다듬었습니다."
     },
     {
       "uid": "table:CS-TextTable:TRACKINGYATAGAN_NEU",

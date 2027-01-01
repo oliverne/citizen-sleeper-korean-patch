@@ -21,16 +21,16 @@
       "uid": "table:CS-TextTable:C_LOCALKNOWLEDGE_DESC",
       "en": "The Bright Market is the busiest part of the Eye's lower rim, you can find anything and everything here.",
       "ko_orig": "브라이트 시장은 눈 하부 테두리의 거래 구역입니다. 여기엔 정말 무엇이든지 다 있다고 하네요.",
-      "proposed": "브라이트 시장은 아이 하부 테두리에서 가장 붐비는 구역입니다. 여기엔 정말 무엇이든 다 있다고 하네요.",
+      "proposed": "브라이트 시장은 엘린의 눈 하부 테두리에서 가장 붐비는 구역입니다. 여기엔 정말 무엇이든 다 있다고 하네요.",
       "alternatives": [
-        "브라이트 시장은 아이 하부 림에서 가장 붐비는 구역입니다. 여기엔 정말 무엇이든 다 있다고 하네요."
+        "브라이트 시장은 엘린의 눈 하부 림에서 가장 붐비는 구역입니다. 여기엔 정말 무엇이든 다 있다고 하네요."
       ],
       "confidence": "medium",
       "categories": [
         "mistranslation",
         "terminology"
       ],
-      "reason": "'the busiest part'가 '거래 구역'으로 의역/누락되었고, 'the Eye'를 용어집 기준('아이')으로 통일."
+      "reason": "'the busiest part'가 '거래 구역'으로 의역/누락되었고, 'the Eye'를 용어집 기준('엘린의 눈')으로 통일."
     },
     {
       "uid": "table:CS-TextTable:C_OVERLOOKREGULAR_DESC",

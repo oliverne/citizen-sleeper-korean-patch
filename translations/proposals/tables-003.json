@@ -188,16 +188,14 @@
       "uid": "table:CS-TextTable:THE EYE_NAME",
       "en": "THE EYE",
       "ko_orig": "눈",
-      "proposed": "아이",
-      "alternatives": [
-        "더 아이"
-      ],
+      "proposed": "엘린의 눈",
+      "alternatives": [],
       "confidence": "high",
       "categories": [
         "terminology",
         "consistency"
       ],
-      "reason": "용어집 확정 표기(\"Erlin's Eye / The Eye\" -> \"엘린의 눈 / 아이\")와 불일치함."
+      "reason": "사용자 확정 용어 반영 (The Eye → 엘린의 눈 통일)"
     },
     {
       "uid": "table:CS-TextTable:DRAGOSSYARD_DESC",

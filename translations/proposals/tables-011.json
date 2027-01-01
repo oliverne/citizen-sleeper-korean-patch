@@ -185,14 +185,14 @@
       "uid": "table:CS-TextTable:ASKFORDIRECTIONS_NEU",
       "en": "A man corners you with endless stories about the Eye. He asks for a donation and, desperate to escape, you hand him some cryo.",
       "ko_orig": "한 남자가 눈에 대해 끝도 없는 이야기를 늘어놓으며 당신을 질리게 합니다. 마침내 그가 강의료를 달라고 하자, 당신은 도망치기 위해 크리오를 좀 주고 맙니다.",
-      "proposed": "한 남자가 아이에 대해 끝도 없는 이야기를 늘어놓으며 당신을 붙잡습니다. 그가 기부금을 요구하자, 빨리 빠져나가려고 크리오를 조금 건넵니다.",
+      "proposed": "한 남자가 엘린의 눈에 대해 끝도 없는 이야기를 늘어놓으며 당신을 붙잡습니다. 그가 기부금을 요구하자, 빨리 빠져나가려고 크리오를 조금 건넵니다.",
       "alternatives": [],
       "confidence": "high",
       "categories": [
         "terminology",
         "mistranslation"
       ],
-      "reason": "확정 고유명사 the Eye -> 아이를 눈으로 직역했고, donation(기부금)을 강의료로 오역했습니다."
+      "reason": "확정 고유명사 the Eye -> 엘린의 눈을 눈으로 직역했고, donation(기부금)을 강의료로 오역했습니다."
     },
     {
       "uid": "table:CS-TextTable:ASKFORDIRECTIONS_NEG",
