@@ -235,6 +235,45 @@
         "typo"
       ],
       "reason": "'잘 짜여져 있던'의 이중 피동과 '시간도 다 날리고'의 어색한 보조사('도') 및 반복 표현('날려버리고'/'날리고')을 다듬었습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DUSTHOUSETENDING_POS",
+      "en": "You start to get a sense of how Step and Greenway plants might work together, feed each other, form new symbiotic relationships.",
+      "ko_orig": "당신은 직관적으로, 걸음과 그린웨이의 식물들이 함께 공존하고 공생할 수 있는 환경을 만들어냅니다.",
+      "proposed": "당신은 직관적으로, 엠버의 걸음과 그린웨이의 식물들이 함께 공존하고 공생할 수 있는 환경을 만들어냅니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (위성 고유명사 '엠버의 XX' 통일)"
+    },
+    {
+      "uid": "table:CS-TextTable:HARVESTAUTOMATION_DESC",
+      "en": "Dusthouse efficiency could be massively improved with an automated harvesting system. But the Step techs need some help.",
+      "ko_orig": "수확 자동화 시스템을 달 수 있다면, 사막실의 생산력이 비약적으로 상승하겠죠? 걸음의 기술자들을 도와줘봅시다.",
+      "proposed": "수확 자동화 시스템을 달 수 있다면, 사막실의 생산력이 비약적으로 상승하겠죠? 엠버의 걸음 기술자들을 도와줘봅시다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (위성 고유명사 '엠버의 XX' 통일)"
+    },
+    {
+      "uid": "table:CS-TextTable:HARVESTAUTOMATION_NEU",
+      "en": "You work with the Step techs to debug the existing automation and make it more robust.",
+      "ko_orig": "당신은 걸음의 기술자들과 함께 시스템을 돌려보면서 디버깅을 하고, 구조를 더 견고하게 바꿔냅니다.",
+      "proposed": "당신은 엠버의 걸음 기술자들과 함께 시스템을 돌려보면서 디버깅을 하고, 구조를 더 견고하게 바꿔냅니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (위성 고유명사 '엠버의 XX' 통일)"
     }
   ]
 }

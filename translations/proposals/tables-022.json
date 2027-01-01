@@ -37,16 +37,18 @@
       "uid": "table:CS-TextTable:DUSTHOUSESHIELDING_COMPLETE",
       "en": "The dusthouses are fully shielded, and within their amber interiors the ecosystem of Step prospers.",
       "ko_orig": "사막실과 그 생태계 시스템들은 이제 완벽하게 보호되어 있습니다.",
-      "proposed": "사막실은 이제 완벽히 차폐되었고, 호박빛으로 물든 내부에서 걸음의 생태계가 번영하고 있습니다.",
+      "proposed": "사막실은 이제 완벽히 차폐되었고, 호박빛으로 물든 내부에서 엠버의 걸음 생태계가 번영하고 있습니다.",
       "alternatives": [
         "사막실의 차폐 작업이 완전히 끝났습니다. 호박빛 내부에서 걸음의 생태계가 번성하고 있습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
-        "style"
+        "style",
+        "terminology",
+        "consistency"
       ],
-      "reason": "원문의 'amber interiors(호박빛 내부)'와 'prospers(번영한다)'가 생략되어 문맥적 묘사가 크게 줄어들었습니다."
+      "reason": "원문의 'amber interiors(호박빛 내부)'와 'prospers(번영한다)'가 생략되어 문맥적 묘사가 크게 줄어들었습니다. 사용자 확정 용어 반영 (위성 고유명사 '엠버의 XX' 통일)"
     },
     {
       "uid": "table:CS-TextTable:STEPSILKCARE_POS",
@@ -123,15 +125,17 @@
       "uid": "table:CS-TextTable:CREWSOCIALISING_NEG",
       "en": "You get persuaded into a traditional Song dice game and end up losing a stack of chits. You can hear the crews laughing.",
       "ko_orig": "노래의 전통이라는 주사위 게임에 참여했다가, 당신은 칫을 왕창 잃습니다. 떠나는 당신의 뒤에서 선원들이 껄껄꺼리며 웃습니다.",
-      "proposed": "노래의 전통이라는 주사위 게임에 참여했다가, 당신은 칫을 왕창 잃습니다. 떠나는 당신의 뒤에서 선원들이 껄껄거리며 웃습니다.",
+      "proposed": "엠버의 노래 전통이라는 주사위 게임에 참여했다가, 당신은 칫을 왕창 잃습니다. 떠나는 당신의 뒤에서 선원들이 껄껄거리며 웃습니다.",
       "alternatives": [
         "노래의 전통 주사위 게임에 말려들었다가 칫을 왕창 잃고 맙니다. 선원들의 웃음소리가 들려옵니다."
       ],
       "confidence": "high",
       "categories": [
-        "typo"
+        "typo",
+        "terminology",
+        "consistency"
       ],
-      "reason": "'껄껄꺼리며'는 '껄껄거리며'의 명백한 오탈자입니다."
+      "reason": "'껄껄꺼리며'는 '껄껄거리며'의 명백한 오탈자입니다. 사용자 확정 용어 반영 (위성 고유명사 '엠버의 XX' 통일)"
     },
     {
       "uid": "table:CS-TextTable:CREWSOCIALISING_NEU",
@@ -289,6 +293,19 @@
         "typo"
       ],
       "reason": "'운좋게도' 띄어쓰기 교정 및 'cut through a hidden support strut and the bulkhead shudders'를 모순적인 표현('지지대만 차 있는 빈 공간') 없이 정확히 옮겼습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:DUSTHOUSESHIELDING_NEG",
+      "en": "A cycle's work in the dusthouses can be more exhausting than any work you've known. Is this what Step is like?",
+      "ko_orig": "한 사이클 내내 사막실에서 모래바람과 열기를 견디고 있으려니, 이것보다 힘든 일은 해본 적이 없다는 생각마저 듭니다. 걸음의 사람들은 어떻게 여기에 적응한 거죠?",
+      "proposed": "한 사이클 내내 사막실에서 모래바람과 열기를 견디고 있으려니, 이것보다 힘든 일은 해본 적이 없다는 생각마저 듭니다. 엠버의 걸음 사람들은 어떻게 여기에 적응한 거죠?",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (위성 고유명사 '엠버의 XX' 통일)"
     }
   ]
 }

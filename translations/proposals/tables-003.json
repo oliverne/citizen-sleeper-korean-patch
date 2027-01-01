@@ -99,12 +99,13 @@
         "걸음의 난민",
         "불씨의 걸음 난민"
       ],
-      "confidence": "low",
+      "confidence": "high",
       "categories": [
         "terminology",
-        "awkward"
+        "awkward",
+        "consistency"
       ],
-      "reason": "원문 고유명사 \"Ember's Step\"이 \"걸음\"으로만 축약되어 단독 표기 시 의미가 불분명함. 다만 본문(CS-Main)에서 이미 \"걸음\"으로 통일되어 있다면 기존 표기 유지를 검토해야 함."
+      "reason": "원문 고유명사 \"Ember's Step\"이 \"걸음\"으로만 축약되어 단독 표기 시 의미가 불분명함. 다만 본문(CS-Main)에서 이미 \"걸음\"으로 통일되어 있다면 기존 표기 유지를 검토해야 함. 사용자 확정 용어 반영 (위성 고유명사 '엠버의 XX' 통일)"
     },
     {
       "uid": "table:CS-TextTable:AKI_DESC_LONG",
@@ -115,12 +116,13 @@
         "걸음의 경계심 많은 난민.",
         "걸음의 방어적인 난민."
       ],
-      "confidence": "low",
+      "confidence": "high",
       "categories": [
         "terminology",
-        "awkward"
+        "awkward",
+        "consistency"
       ],
-      "reason": "\"Ember's Step\" 축약 표기 검토가 필요하며, \"Guarded\"도 \"방어적인\"보다 \"경계심 많은\"이 인물 묘사로 자연스러움. 본문 표기와 일치 여부 확인 필요."
+      "reason": "\"Ember's Step\" 축약 표기 검토가 필요하며, \"Guarded\"도 \"방어적인\"보다 \"경계심 많은\"이 인물 묘사로 자연스러움. 본문 표기와 일치 여부 확인 필요. 사용자 확정 용어 반영 (위성 고유명사 '엠버의 XX' 통일)"
     },
     {
       "uid": "table:CS-TextTable:PETR_DESC",
@@ -131,28 +133,31 @@
         "노래의 난민",
         "불씨의 노래 난민"
       ],
-      "confidence": "low",
+      "confidence": "high",
       "categories": [
         "terminology",
-        "awkward"
+        "awkward",
+        "consistency"
       ],
-      "reason": "원문 고유명사 \"Ember's Song\"이 \"노래\"로만 축약되어 단독 표기 시 의미가 불분명함. 본문(CS-Main) 표기와 일치 여부 확인 필요."
+      "reason": "원문 고유명사 \"Ember's Song\"이 \"노래\"로만 축약되어 단독 표기 시 의미가 불분명함. 본문(CS-Main) 표기와 일치 여부 확인 필요. 사용자 확정 용어 반영 (위성 고유명사 '엠버의 XX' 통일)"
     },
     {
       "uid": "table:CS-TextTable:PETR_DESC_LONG",
       "en": "Steely Ember's Song refugee.",
       "ko_orig": "노래의 차가운 난민.",
-      "proposed": "노래의 냉철한 난민.",
+      "proposed": "냉철한 엠버의 노래 난민.",
       "alternatives": [
         "노래의 단호한 난민.",
         "냉철한 엠버의 노래 난민."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
-        "mistranslation"
+        "mistranslation",
+        "terminology",
+        "consistency"
       ],
-      "reason": "\"Steely\"는 단순히 \"차가운\"보다 강인하고 냉철한·단호한 뉘앙스임. (\"노래\" 고유명사 표기는 본문 기준에 맞춰 유지 가능)"
+      "reason": "\"Steely\"는 단순히 \"차가운\"보다 강인하고 냉철한·단호한 뉘앙스임. (\"노래\" 고유명사 표기는 본문 기준에 맞춰 유지 가능) 사용자 확정 용어 반영 (위성 고유명사 '엠버의 XX' 통일)"
     },
     {
       "uid": "table:CS-TextTable:KEMP_DESC_LONG",

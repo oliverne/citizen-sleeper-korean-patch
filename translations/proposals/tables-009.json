@@ -68,13 +68,15 @@
       "uid": "table:CS-TextTable:C_DUSTHOUSEDECAY_DESC",
       "en": "The dusthouses are locked in a process of decline. If they cease to function, these fragments of Step's ecosystem will be lost.",
       "ko_orig": "점점 무너져가는 사막실이 봉쇄됐습니다. 걸음 생태계의 마지막 조각을 이렇게 잃는 걸까요.",
-      "proposed": "사막실이 점점 쇠퇴해 가는 과정에서 벗어나지 못하고 있습니다. 기능을 멈추면 걸음 생태계의 이 조각들도 영영 사라질 겁니다.",
+      "proposed": "사막실이 점점 쇠퇴해 가는 과정에서 벗어나지 못하고 있습니다. 기능을 멈추면 엠버의 걸음 생태계의 이 조각들도 영영 사라질 겁니다.",
       "alternatives": [],
       "confidence": "high",
       "categories": [
-        "mistranslation"
+        "mistranslation",
+        "terminology",
+        "consistency"
       ],
-      "reason": "'locked in a process of decline'(쇠퇴 과정에서 벗어나지 못함)을 '봉쇄됐습니다'로 오역한 부분 교정"
+      "reason": "'locked in a process of decline'(쇠퇴 과정에서 벗어나지 못함)을 '봉쇄됐습니다'로 오역한 부분 교정 사용자 확정 용어 반영 (위성 고유명사 '엠버의 XX' 통일)"
     },
     {
       "uid": "table:CS-TextTable:C_UNWELCOMEAID_DESC",
@@ -201,6 +203,45 @@
         "typo"
       ],
       "reason": "띄어쓰기 및 구어체 오류 교정 ('당신보고', '와보라고', '있나보군요')"
+    },
+    {
+      "uid": "table:CS-TextTable:C_AXISSUPPLY_DESC",
+      "en": "As Petr said, the Singers will only trust you if you act independently of Hearth. Fulfilling supply requests is a good start.",
+      "ko_orig": "페터가 말한 것처럼, 노래꾼들의 믿음을 사려면 불꽃과는 무관하게 스스로 도움을 제공해야 할 겁니다. 일단 보급부터 시작해볼까요?",
+      "proposed": "페터가 말한 것처럼, 노래꾼들의 믿음을 사려면 엠버의 불꽃과는 무관하게 스스로 도움을 제공해야 할 겁니다. 일단 보급부터 시작해볼까요?",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (위성 고유명사 '엠버의 XX' 통일)"
+    },
+    {
+      "uid": "table:CS-TextTable:C_HEARTHSURVIVAL_DESC",
+      "en": "Whether Eshe got her supplies through the cordon or not, Pilgrim Seed and the Hearth refugees on it desperately need help.",
+      "ko_orig": "에쉬가 어떤 노력을 기울였건, 필그림 시드에 있는 불꽃의 난민들은 여전히 절실하게 도움을 바라고 있습니다.",
+      "proposed": "에쉬가 어떤 노력을 기울였건, 필그림 시드에 있는 엠버의 불꽃 난민들은 여전히 절실하게 도움을 바라고 있습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (위성 고유명사 '엠버의 XX' 통일)"
+    },
+    {
+      "uid": "table:CS-TextTable:C_DOCKDISMANTLING_DESC",
+      "en": "The ships from Ember's Song will act as scouts and security for the evacuees. That means dismantling the docking axis.",
+      "ko_orig": "노래의 우주선들은 피난민들을 위해 정찰 및 경비 임무를 수행해줄 겁니다. 그 말은, 도킹 액시스를 해체해야 한다는 거죠.",
+      "proposed": "엠버의 노래 우주선들은 피난민들을 위해 정찰 및 경비 임무를 수행해줄 겁니다. 그 말은, 도킹 액시스를 해체해야 한다는 거죠.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (위성 고유명사 '엠버의 XX' 통일)"
     }
   ]
 }

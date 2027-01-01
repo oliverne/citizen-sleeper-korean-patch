@@ -9,6 +9,9 @@
 | 원문 (EN) | v1.0 기준 표기 (KO) | 비고 |
 |---|---|---|
 | Erlin's Eye / The Eye | 엘린의 눈 | 사용자 확정 (단독 `The Eye`도 `아이` 음차 대신 `엘린의 눈`으로 통일) |
+| Ember's Step / Step | 엠버의 걸음 | 사용자 확정 (단독 `Step`/`걸음`도 `엠버의 걸음`으로 통일) |
+| Ember's Hearth / Hearth | 엠버의 불꽃 | 사용자 확정 (단독 `Hearth`/`불꽃`도 `엠버의 불꽃`으로 통일) |
+| Ember's Song / Song | 엠버의 노래 | 사용자 확정 (단독 `Song`/`노래`도 `엠버의 노래`로 통일, `Singers`는 `노래꾼들` 유지) |
 | Sleeper | 슬리퍼 | v1.0 실사용 611/651건 |
 | Essen-Arp | 에센 아르프 | 기업명 |
 | Stabilizer | 안정제 | 필수 생존 소모품 (46/46) |
