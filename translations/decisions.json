@@ -1,4 +1,419 @@
 {
   "version": 1,
-  "decisions": {}
+  "decisions": {
+    "scene:level0:fd4f66851e58": {
+      "decision": "accept",
+      "text": "메인 / 새 게임",
+      "note": "",
+      "decided_at": "2027-01-01T14:21:10Z"
+    },
+    "scene:level0:2422097fadce": {
+      "decision": "accept",
+      "text": "메인 / 언어",
+      "note": "",
+      "decided_at": "2027-01-01T14:21:19Z"
+    },
+    "scene:level0:ecbbb1a1b7f1": {
+      "decision": "accept",
+      "text": "메인 /",
+      "note": "",
+      "decided_at": "2027-01-01T14:21:41Z"
+    },
+    "scene:level0:09fa41e300fa": {
+      "decision": "alt",
+      "text": "기술",
+      "note": "",
+      "decided_at": "2027-01-01T14:29:39Z"
+    },
+    "scene:level1:18142cac61b1": {
+      "decision": "accept",
+      "text": "미드라인 보안",
+      "note": "",
+      "decided_at": "2027-01-01T14:22:05Z"
+    },
+    "scene:level1:d773771f5097": {
+      "decision": "accept",
+      "text": "하드웨어 해킹",
+      "note": "",
+      "decided_at": "2027-01-01T14:22:11Z"
+    },
+    "scene:level1:4e37922191da": {
+      "decision": "accept",
+      "text": "종자 제어 센터",
+      "note": "",
+      "decided_at": "2027-01-01T14:22:26Z"
+    },
+    "scene:level1:643c80c32029": {
+      "decision": "custom",
+      "text": "수동 인양 작업",
+      "note": "",
+      "decided_at": "2027-01-01T14:23:00Z"
+    },
+    "scene:level1:123a44c9261a": {
+      "decision": "accept",
+      "text": "술집 근무",
+      "note": "",
+      "decided_at": "2027-01-01T14:23:42Z"
+    },
+    "scene:level1:4063359ad1c3": {
+      "decision": "accept",
+      "text": "한가한 교대 시간에 술집을 맡은 당신은 손님 한 명과 제법 긴 대화를 나눕니다. 알고 보니 그 손님은 주인의 친구였습니다.",
+      "note": "",
+      "decided_at": "2027-01-01T14:23:46Z"
+    },
+    "scene:level1:21b90c46c480": {
+      "decision": "custom",
+      "text": "앰버가 낡은 부두에 정박되어 있지만 문은 굳게 닫혀 있습니다. 앞에 메모가 붙어 있네요. \"슬리퍼. 이따 돌아올게. 기다려.\"",
+      "note": "",
+      "decided_at": "2027-01-01T14:24:57Z"
+    },
+    "scene:level1:2afa49ce49c1": {
+      "decision": "custom",
+      "text": "보통 위험",
+      "note": "",
+      "decided_at": "2027-01-01T14:25:29Z"
+    },
+    "scene:level1:bd4ee426fa76": {
+      "decision": "accept",
+      "text": "절차 완료",
+      "note": "",
+      "decided_at": "2027-01-01T14:25:40Z"
+    },
+    "scene:level1:9601986603c5": {
+      "decision": "accept",
+      "text": "드라이브",
+      "note": "",
+      "decided_at": "2027-01-01T14:25:45Z"
+    },
+    "scene:level1:09fa41e300fa": {
+      "decision": "accept",
+      "text": "엔지니어",
+      "note": "",
+      "decided_at": "2027-01-01T14:25:48Z"
+    },
+    "scene:level1:108523ba7a0f": {
+      "decision": "accept",
+      "text": "환경음 음량",
+      "note": "",
+      "decided_at": "2027-01-01T14:25:57Z"
+    },
+    "table:CS-TextTable UI:CSUI_SKILL_LIST_INTUIT_PERK_2_NAME": {
+      "decision": "accept",
+      "text": "즉각 응보",
+      "note": "",
+      "decided_at": "2027-01-01T14:26:05Z"
+    },
+    "table:CS-TextTable UI:CSUI_UPGRADE_TRACKER_UPGRADE_POINT_3": {
+      "decision": "accept",
+      "text": "포인트 3",
+      "note": "",
+      "decided_at": "2027-01-01T14:26:17Z"
+    },
+    "table:CS-TextTable UI:CSUI_ACTION_RATING_RISKY": {
+      "decision": "custom",
+      "text": "보통 위험",
+      "note": "",
+      "decided_at": "2027-01-01T14:26:27Z"
+    },
+    "table:CS-TextTable UI:CSUI_GHOST_TRACKER_HUNTER": {
+      "decision": "custom",
+      "text": "헌터",
+      "note": "",
+      "decided_at": "2027-01-01T14:26:44Z"
+    },
+    "table:CS-TextTable UI:CSUI_GHOST_TRACKER_GARDENER": {
+      "decision": "reject",
+      "text": "",
+      "note": "",
+      "decided_at": "2027-01-01T14:26:56Z"
+    },
+    "table:CS-TextTable UI:CSUI_MAIN": {
+      "decision": "accept",
+      "text": "메인 /",
+      "note": "",
+      "decided_at": "2027-01-01T14:27:03Z"
+    },
+    "table:CS-TextTable UI:CSUI_MAIN_NEW_GAME": {
+      "decision": "accept",
+      "text": "메인 / 새 게임",
+      "note": "",
+      "decided_at": "2027-01-01T14:27:05Z"
+    },
+    "table:CS-TextTable UI:CSUI_MAIN_CONTINUE": {
+      "decision": "accept",
+      "text": "메인 / 이어하기",
+      "note": "",
+      "decided_at": "2027-01-01T14:27:08Z"
+    },
+    "table:CS-TextTable UI:CSUI_MAIN_LANGUAGE": {
+      "decision": "accept",
+      "text": "메인 / 언어",
+      "note": "",
+      "decided_at": "2027-01-01T14:27:10Z"
+    },
+    "table:CS-TextTable UI:CSUI_SKILL_LIST_ENGINEER_TITLE": {
+      "decision": "custom",
+      "text": "기술",
+      "note": "",
+      "decided_at": "2027-01-01T14:27:28Z"
+    },
+    "table:CS-TextTable UI:CSUI_DRIVEUI_BUTTON_DRIVE": {
+      "decision": "accept",
+      "text": "드라이브",
+      "note": "",
+      "decided_at": "2027-01-01T14:27:46Z"
+    },
+    "table:CS-TextTable UI:CSUI_ACTION_RELATIONSHIP_CRITICAL": {
+      "decision": "accept",
+      "text": "핵심 행동",
+      "note": "",
+      "decided_at": "2027-01-01T14:27:57Z"
+    },
+    "table:CS-TextTable UI:CSUI_ACTION_RELATIONSHIP_COMPLETE_SEQUENCE": {
+      "decision": "accept",
+      "text": "절차 완료",
+      "note": "",
+      "decided_at": "2027-01-01T14:28:03Z"
+    },
+    "table:CS-TextTable UI:CSUI_ACTION_HACKING_COMPLETE_SEQUENCE": {
+      "decision": "accept",
+      "text": "절차 완료",
+      "note": "",
+      "decided_at": "2027-01-01T14:28:05Z"
+    },
+    "table:CS-TextTable UI:CSUI_DICE_UI_LOW_FLUX": {
+      "decision": "custom",
+      "text": "플럭스 부족",
+      "note": "",
+      "decided_at": "2027-01-01T14:28:31Z"
+    },
+    "table:CS-TextTable UI:CSUI_OPTIONS_AMBIENT_LEVEL": {
+      "decision": "accept",
+      "text": "환경음 음량",
+      "note": "",
+      "decided_at": "2027-01-01T14:28:35Z"
+    },
+    "table:CS-TextTable UI:CSUI_NOTIFICATIONS_PERK_EFFECT_INTERFACE_2": {
+      "decision": "accept",
+      "text": "+ 데이터 아이템 1개 추출",
+      "note": "",
+      "decided_at": "2027-01-01T14:28:49Z"
+    },
+    "table:CS-TextTable UI:CSUI_TUTORIAL_CLOCKS_DESC": {
+      "decision": "accept",
+      "text": "행동을 수행하면 진행도 시계가 채워지는 경우가 많습니다.\n\n시계는 관련 행동 아래에 표시되며, 당신의 행동이 세계에 끼치는 영향을 추적합니다. 시계가 가득 차면 좋은 일이든 나쁜 일이든 어떤 사건이 벌어집니다.\n\n드라고스의 빚처럼 일부 시계는 '사이클 시계'입니다. 이런 시계는 매 사이클 자동으로 진행되며, 아무 행동을 하지 않아도 완료될 수 있습니다.\n\n진행 중인 사이클 시계는 해당 장소의 아이콘에 표시됩니다.",
+      "note": "",
+      "decided_at": "2027-01-01T14:29:13Z"
+    },
+    "scene:level0:5bba82e1213d": {
+      "decision": "accept",
+      "text": "채굴공",
+      "note": "",
+      "decided_at": "2027-01-01T14:29:54Z"
+    },
+    "scene:level0:246fbdb7fa20": {
+      "decision": "accept",
+      "text": "특전 // 효율적인 채굴공",
+      "note": "",
+      "decided_at": "2027-01-01T14:30:01Z"
+    },
+    "scene:level0:543f5d2ff082": {
+      "decision": "accept",
+      "text": "채굴공은 주로 진공 상태와 같은 가혹한 환경에서 자원을 채취합니다. 이 작업에 배정된 슬리퍼는 자신감과 자립심이 강하며 지구력이 뛰어난 경우가 많습니다.",
+      "note": "",
+      "decided_at": "2027-01-01T14:30:05Z"
+    },
+    "scene:level0:2f94a803d04d": {
+      "decision": "accept",
+      "text": "정비공",
+      "note": "",
+      "decided_at": "2027-01-01T14:30:11Z"
+    },
+    "scene:level0:a09bd65c3aa3": {
+      "decision": "accept",
+      "text": "정비공은 산업 자원 채굴에 쓰이는 자동화 설비를 수리하고 개조합니다. 정비공으로 배정된 슬리퍼는 대개 성실하고 신중하며 체계적으로 일합니다.",
+      "note": "",
+      "decided_at": "2027-01-01T14:30:14Z"
+    },
+    "scene:level0:c25992686c21": {
+      "decision": "accept",
+      "text": "오퍼레이터",
+      "note": "",
+      "decided_at": "2027-01-01T14:30:18Z"
+    },
+    "scene:level0:1fdb23a6c3c1": {
+      "decision": "accept",
+      "text": "오퍼레이터는 드론과 정밀 원격 기계를 다뤄 먼 곳에서 복잡한 작업을 수행합니다. 오퍼레이터로 배정된 슬리퍼는 대체로 사고력이 뛰어나고 정밀한 작업에 능숙합니다.",
+      "note": "",
+      "decided_at": "2027-01-01T14:30:21Z"
+    },
+    "scene:level1:e4cb007cf29b": {
+      "decision": "accept",
+      "text": "JUMP OVER THE AGE 제작\\n\\n기획·디자인·각본 \\nGARETH DAMIAN MARTIN\\n\\n\\n캐릭터 아트\\nGUILLAUME SINGELIN\\n\\n음악·사운드\\nAMOS RODDY\\n\\n추가 프로그래밍\\nDAN COLLIER\\nCHRIS PAYNE\\n\\n편집 지원\\nYUSSEF COLE\\n\\n\\n배급: FELLOW TRAVELLER\\n\\n\\n운영\\n\\nChris Wright, 대표이사\\nStephen Gray, 재무이사\\nFiona Murray, 재무 담당\\nSpencer Hayes, 신작 발굴\\nChristopher Wulf, 사업 개발\\n\\n\\n마케팅\\n\\nMarla Fitzsimmons, 마케팅 총괄\\nBen Pollock, 수석 제품 관리자\\nLisa Villaume, 제품 관리자\\nBen Kosmina, 채널 마케팅\\nAme Searle\\nSuzanne Wallace\\n\\n\\n제작\\n\\nDes Gayle, 제작 총괄\\nLouis Li, 프로듀서\\n\\n\\nTreasure Hunters\\n\\nAdam Vian\\nAndy Sum\\nScott Reismanis\\nTom Vian\\n\\n\\nDouble Jump Communications\\n\\nTravis Plane\\nFelicia McEntire\\nMitchell Stewart \\nClaire Corbel \\n\\n\\nEvolve Originals\\n\\nRyan Seville\\nBrendan McElroy\\nEmily Kolm\\n\\n\\nIndium Play QA \\n\\nBojan Madzarov \\nMarija Ordeva \\nDena Aleksoska\\n\\n\\n현지화: Riotloc\\n\\n현지화 총괄\\nAndrei Semenkovich\\n\\n프랑스어\\nEric Holweck\\nBerangere Holweck\\nJonathan Pierre\\nPierre Quelquejeu\\nSamantha Germaneau\\n\\n일본어\\nKimitaka Ogawa\\n\\n중국어(간체)\\nYiling Tang\\nYuqi Zhou\\nMikko Su\\nAlbert Wei\\n\\n\\n\\n\\n다이애나와 아나이스에게",
+      "note": "",
+      "decided_at": "2027-01-01T14:30:25Z"
+    },
+    "scene:level1:813b7f51d7a4": {
+      "decision": "accept",
+      "text": "킬러 처치 완료",
+      "note": "",
+      "decided_at": "2027-01-01T14:30:31Z"
+    },
+    "scene:level1:a675b4d90f5e": {
+      "decision": "accept",
+      "text": "해븐에이지 요주의 인물",
+      "note": "",
+      "decided_at": "2027-01-01T14:30:38Z"
+    },
+    "scene:level1:03717dd791f7": {
+      "decision": "accept",
+      "text": "선원인 척하기",
+      "note": "",
+      "decided_at": "2027-01-01T14:30:50Z"
+    },
+    "scene:level1:bf352f7d9f9b": {
+      "decision": "accept",
+      "text": "당신이 항의해 보았지만 문지기를 맡게 되었고, 만취한 스페이서 둘의 싸움판 한가운데에 휘말리고 맙니다. 에단이 당신을 끌어냅니다.",
+      "note": "",
+      "decided_at": "2027-01-01T14:30:57Z"
+    },
+    "scene:level1:efb23fea7e47": {
+      "decision": "accept",
+      "text": "특성: 자가 수리",
+      "note": "",
+      "decided_at": "2027-01-01T14:31:04Z"
+    },
+    "scene:level1:3bf4b4f4ceaa": {
+      "decision": "accept",
+      "text": "버섯 마니아",
+      "note": "",
+      "decided_at": "2027-01-01T14:31:06Z"
+    },
+    "scene:level1:fde2cf7bcbf7": {
+      "decision": "accept",
+      "text": "데이터 취합",
+      "note": "",
+      "decided_at": "2027-01-01T14:31:11Z"
+    },
+    "scene:level1:ebc898913b39": {
+      "decision": "accept",
+      "text": "고철 하역",
+      "note": "",
+      "decided_at": "2027-01-01T14:31:17Z"
+    },
+    "scene:level1:a670d35f1453": {
+      "decision": "accept",
+      "text": "컨테이너 하역",
+      "note": "",
+      "decided_at": "2027-01-01T14:31:19Z"
+    },
+    "scene:level1:5c9908a690f4": {
+      "decision": "accept",
+      "text": "시티즌 슬리퍼에서는 자신과 세계에 관해 알아가면서 새로운 목표를 발견합니다.\n\n목표는 선택한 길에 따라 어떤 일을 해야 할지 안내합니다.\n\n목표를 '추적'하면 달성에 도움이 되는 장소에 노란색 표시가 나타납니다.",
+      "note": "",
+      "decided_at": "2027-01-01T14:31:26Z"
+    },
+    "scene:level1:6167f0120025": {
+      "decision": "reject",
+      "text": "",
+      "note": "",
+      "decided_at": "2027-01-01T14:32:10Z"
+    },
+    "scene:level1:6896226e9996": {
+      "decision": "accept",
+      "text": "에피소드: 플럭스는 시티즌 슬리퍼의 세 가지 추가 에피소드 중 첫 번째 이야기로, 엘린의 눈에 도착한 난민 선단을 다룹니다.\n\n현재 플럭스, 레퓨지, 퍼지 세 에피소드를 모두 즐길 수 있습니다.\n\n'꾀꼬리버섯 공급' 행동을 완료하면 에피소드가 시작됩니다. 게임 후반부에 진행하도록 설계된 콘텐츠이니 주의하세요.",
+      "note": "",
+      "decided_at": "2027-01-01T14:32:15Z"
+    },
+    "scene:level1:c70f897e41ff": {
+      "decision": "accept",
+      "text": "효율적인 채굴공",
+      "note": "",
+      "decided_at": "2027-01-01T14:32:18Z"
+    },
+    "scene:level1:eaa8329a6f3d": {
+      "decision": "accept",
+      "text": "특전 '효율적인 채굴공'",
+      "note": "",
+      "decided_at": "2027-01-01T14:32:21Z"
+    },
+    "table:CS-TextTable UI:CSUI_DICE_UI_ERLIN_WAXING": {
+      "decision": "reject",
+      "text": "",
+      "note": "",
+      "decided_at": "2027-01-01T14:32:25Z"
+    },
+    "table:CS-TextTable UI:CSUI_CREDITS": {
+      "decision": "accept",
+      "text": "JUMP OVER THE AGE 제작\n\n기획·디자인·각본 \nGARETH DAMIAN MARTIN\n\n\n캐릭터 아트\nGUILLAUME SINGELIN\n\n음악·사운드\nAMOS RODDY\n\n추가 프로그래밍\nDAN COLLIER\nCHRIS PAYNE\n\n편집 지원\nYUSSEF COLE\n\n\n배급: FELLOW TRAVELLER\n\n\n운영\n\nChris Wright, 대표이사\nStephen Gray, 재무이사\nFiona Murray, 재무 담당\nSpencer Hayes, 신작 발굴\nChristopher Wulf, 사업 개발\n\n\n마케팅\n\nMarla Fitzsimmons, 마케팅 총괄\nBen Pollock, 수석 제품 관리자\nLisa Villaume, 제품 관리자\nBen Kosmina, 채널 마케팅\nAme Searle\nSuzanne Wallace\n\n\n제작\n\nDes Gayle, 제작 총괄\nLouis Li, 프로듀서\n\n\nTreasure Hunters\n\nAdam Vian\nAndy Sum\nScott Reismanis\nTom Vian\n\n\nDouble Jump Communications\n\nTravis Plane\nFelicia McEntire\nMitchell Stewart \nClaire Corbel \n\n\nEvolve Originals\n\nRyan Seville\nBrendan McElroy\nEmily Kolm\n\n\nIndium Play QA \n\nBojan Madzarov \nMarija Ordeva \nDena Aleksoska\n\n\n현지화: Riotloc\n\n현지화 총괄\nAndrei Semenkovich\n\n프랑스어\nEric Holweck\nBerangere Holweck\nJonathan Pierre\nPierre Quelquejeu\nSamantha Germaneau\n\n일본어\nKimitaka Ogawa\n\n중국어(간체)\nYiling Tang\nYuqi Zhou\nMikko Su\nAlbert Wei\n\n\n\n\n다이애나와 아나이스에게",
+      "note": "",
+      "decided_at": "2027-01-01T14:32:30Z"
+    },
+    "table:CS-TextTable UI:CSUI_EXTRACTOR_NAME": {
+      "decision": "accept",
+      "text": "채굴공",
+      "note": "",
+      "decided_at": "2027-01-01T14:32:32Z"
+    },
+    "table:CS-TextTable UI:CSUI_EXTRACTOR_DESC": {
+      "decision": "accept",
+      "text": "채굴공은 주로 진공 상태와 같은 가혹한 환경에서 자원을 채취합니다. 이 작업에 배정된 슬리퍼는 자신감과 자립심이 강하며 지구력이 뛰어난 경우가 많습니다.",
+      "note": "",
+      "decided_at": "2027-01-01T14:32:33Z"
+    },
+    "table:CS-TextTable UI:CSUI_OPERATOR_DESC": {
+      "decision": "accept",
+      "text": "오퍼레이터는 드론과 정밀 원격 기계를 다뤄 먼 곳에서 복잡한 작업을 수행합니다. 오퍼레이터로 배정된 슬리퍼는 대체로 사고력이 뛰어나고 정밀한 작업에 능숙합니다.",
+      "note": "",
+      "decided_at": "2027-01-01T14:32:35Z"
+    },
+    "table:CS-TextTable UI:CSUI_OPERATOR_NAME": {
+      "decision": "accept",
+      "text": "오퍼레이터",
+      "note": "",
+      "decided_at": "2027-01-01T14:32:37Z"
+    },
+    "table:CS-TextTable UI:CSUI_MACHINIST_PERK_NAME": {
+      "decision": "accept",
+      "text": "특전 // 효율적인 채굴공",
+      "note": "",
+      "decided_at": "2027-01-01T14:32:39Z"
+    },
+    "table:CS-TextTable UI:CSUI_MACHINIST_DESC": {
+      "decision": "accept",
+      "text": "정비공은 산업 자원 채굴에 쓰이는 자동화 설비를 수리하고 개조합니다. 정비공으로 배정된 슬리퍼는 대개 성실하고 신중하며 체계적으로 일합니다.",
+      "note": "",
+      "decided_at": "2027-01-01T14:32:43Z"
+    },
+    "table:CS-TextTable UI:CSUI_MACHINIST_NAME": {
+      "decision": "accept",
+      "text": "정비공",
+      "note": "",
+      "decided_at": "2027-01-01T14:32:45Z"
+    },
+    "table:CS-TextTable UI:CSUI_EPISODE_FLUX2": {
+      "decision": "accept",
+      "text": "에피소드: 플럭스는 시티즌 슬리퍼의 세 가지 추가 에피소드 중 첫 번째 이야기로, 엘린의 눈에 도착한 난민 선단을 다룹니다.\n\n현재 플럭스, 레퓨지, 퍼지 세 에피소드를 모두 즐길 수 있습니다.\n\n'꾀꼬리버섯 공급' 행동을 완료하면 에피소드가 시작됩니다. 게임 후반부에 진행하도록 설계된 콘텐츠이니 주의하세요.",
+      "note": "",
+      "decided_at": "2027-01-01T14:32:49Z"
+    },
+    "scene:level1:01aedf4dbbb7": {
+      "decision": "accept",
+      "text": "길 묻기",
+      "note": "",
+      "decided_at": "2027-01-01T14:32:58Z"
+    },
+    "table:CS-TextTable UI:CSUI_SKILL_LIST_ENGINEER_PERK_1_NAME": {
+      "decision": "accept",
+      "text": "효율적인 채굴공",
+      "note": "",
+      "decided_at": "2027-01-01T14:33:00Z"
+    },
+    "table:CS-TextTable UI:CSUI_NOTIFICATIONS_PERK_OUTCOMETYPE_ENGINEER": {
+      "decision": "accept",
+      "text": "특전 '효율적인 채굴공'",
+      "note": "",
+      "decided_at": "2027-01-01T14:33:02Z"
+    }
+  }
 }

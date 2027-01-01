@@ -15,13 +15,16 @@
 | Cryo / Cryos | 크리오 | 화폐 단위 |
 | Chits | 칫 | 데이터/토큰성 재화 (71/80) |
 | Cycle | 사이클 | 하루(턴) 단위 (219/268) |
-| Drive | 드라이브 | 목표/임무 시스템 (`목표`와 혼용 시 통일 검토) |
+| Drive | 드라이브 | 사용자 확정 (`목표`와 혼용 시 통일 검토) |
 | Energy | 에너지 | 생존 게이지 (153/168) |
 | Condition | 컨디션 / 상태 | UI 게이지·시스템 라벨 일관성 확인 |
 | Glitch | 글리치 / 오류 | 문맥상 자연스러운 표기 선택 |
+| Low Flux | 플럭스 부족 | 사용자 확정 |
+| Risky | 보통 위험 | 사용자 확정 (SAFE=안전, DANGER=고위험) |
+| Hunter / Killer / Gardener | 헌터 / 킬러 / 가드너 | 사용자 확정 (음차 통일) |
 | Machinist / Operator / Extractor | 정비공 / 오퍼레이터 / 채굴공 | 사용자 확정 (시작 직업 3종 및 특전 통일) |
 | Girolle | 꾀꼬리버섯 | 사용자 확정 (본문·UI 통일, 술은 꾀꼬리버섯주) |
-| Engineer / Interface / Endure / Intuit / Engage | 엔지니어 / 인터페이스 / 인내 / 직감 / 교섭 | 5대 능력치 라벨 통일 |
+| Engineer / Interface / Endure / Intuit / Engage | 기술 / 인터페이스 / 인내 / 직감 / 교섭 | 사용자 확정 (5대 능력치 라벨 통일) |
 
 ## 2. 문체 및 어투 기준
 
