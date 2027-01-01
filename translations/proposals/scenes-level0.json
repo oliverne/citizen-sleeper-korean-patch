@@ -1,0 +1,115 @@
+{
+  "batch_id": "scenes-level0",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T10:15:48Z",
+  "items": [
+    {
+      "uid": "scene:level0:fd4f66851e58",
+      "en": "MAIN / NEW GAME",
+      "ko_orig": "메인 메뉴 / 새 게임",
+      "proposed": "메인 / 새 게임",
+      "alternatives": [
+        "메인 메뉴 / 새 게임"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "ui_length"
+      ],
+      "reason": "ui.json의 CSUI_MAIN_NEW_GAME 통일안과 맞춥니다."
+    },
+    {
+      "uid": "scene:level0:2422097fadce",
+      "en": "MAIN / LANGUAGE",
+      "ko_orig": "메인 메뉴 / 언어",
+      "proposed": "메인 / 언어",
+      "alternatives": [
+        "메인 메뉴 / 언어"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "ui_length"
+      ],
+      "reason": "ui.json의 CSUI_MAIN_LANGUAGE 통일안과 맞춥니다."
+    },
+    {
+      "uid": "scene:level0:ecbbb1a1b7f1",
+      "en": "MAIN /",
+      "ko_orig": "메인 메뉴 /",
+      "proposed": "메인 /",
+      "alternatives": [
+        "메인 메뉴 /",
+        "홈 /"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "ui_length"
+      ],
+      "reason": "ui.json의 CSUI_MAIN 통일안과 맞춥니다."
+    },
+    {
+      "uid": "scene:level0:09fa41e300fa",
+      "en": "ENGINEER",
+      "ko_orig": "기술",
+      "proposed": "엔지니어",
+      "alternatives": [
+        "기술",
+        "공학",
+        "정비"
+      ],
+      "confidence": "low",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "ui.json의 CSUI_SKILL_LIST_ENGINEER_TITLE와 동일하게 선택이 필요합니다."
+    },
+    {
+      "uid": "scene:level0:5bba82e1213d",
+      "en": "EXTRACTOR",
+      "ko_orig": "채굴자",
+      "proposed": "추출자",
+      "alternatives": [
+        "채굴자",
+        "자원 채굴자"
+      ],
+      "confidence": "low",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "v1.0 스토리 본문에서는 '추출자'가 쓰이는 곳도 있고, UI/level0에서는 '채굴자'가 쓰입니다. 통일 방향 선택이 필요합니다."
+    },
+    {
+      "uid": "scene:level0:246fbdb7fa20",
+      "en": "PERK // EFFICIENT EXTRACTOR",
+      "ko_orig": "특전 // 효율적인 채굴자",
+      "proposed": "특전 // 효율적인 추출자",
+      "alternatives": [
+        "특전 // 효율적인 채굴자"
+      ],
+      "confidence": "low",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "EXTRACTOR 표기 결정에 맞춰 함께 통일할 항목입니다."
+    },
+    {
+      "uid": "scene:level0:543f5d2ff082",
+      "en": "EXTRACTORS work on resource extraction, often in hard vacuum environments. Sleepers assigned to Extractor work are often confident, self-sufficient and have a high level of endurance.",
+      "ko_orig": "채굴자는 주로 진공 상태와 같은 가혹한 환경에서 자원을 채취합니다. 이 작업에 배정된 슬리퍼는 자신감과 자립심이 강하며 지구력이 뛰어난 경우가 많습니다.",
+      "proposed": "추출자는 주로 진공 상태와 같은 가혹한 환경에서 자원을 채취합니다. 이 작업에 배정된 슬리퍼는 자신감과 자립심이 강하며 지구력이 뛰어난 경우가 많습니다.",
+      "alternatives": [
+        "채굴자는 주로 진공 상태와 같은 가혹한 환경에서 자원을 채취합니다. 이 작업에 배정된 슬리퍼는 자신감과 자립심이 강하며 지구력이 뛰어난 경우가 많습니다."
+      ],
+      "confidence": "low",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "EXTRACTOR 표기 결정에 맞춰 함께 통일할 항목입니다."
+    }
+  ]
+}

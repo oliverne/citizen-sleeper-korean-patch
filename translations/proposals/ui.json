@@ -1,0 +1,337 @@
+{
+  "batch_id": "ui",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T10:15:48Z",
+  "items": [
+    {
+      "uid": "table:CS-TextTable UI:CSUI_DICE_UI_ERLIN_WAXING",
+      "en": "ERLIN WAXING",
+      "ko_orig": "엘린 증가",
+      "proposed": "엘린 상현",
+      "alternatives": [
+        "엘린 차오름",
+        "엘린의 차오름",
+        "엘린 증가"
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "천문 용어 'WAXING'은 위성이 차오르는 현상을 뜻합니다. '증가'는 명백한 오역입니다."
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_CREDITS",
+      "en": "A JUMP OVER THE AGE GAME\n\nCREATED, DESIGNED AND WRITTEN BY \nGARETH DAMIAN MARTIN\n\n\nCHARACTER ART\nGUILLAUME SINGELIN\n\nMUSIC AND SOUND\nAMOS RODDY\n\nADDITIONAL PROGRAMMING\nDAN COLLIER\nCHRIS PAYNE\n\nEDITORIAL SUPPORT\nYUSSEF COLE\n\n\nPUBLISHED BY FELLOW TRAVELLER\n\n\nOperations\n\nChris Wright, Managing Director\nStephen Gray, Finance Director\nFiona Murray, Finance Manager\nSpencer Hayes, Scout\nChristopher Wulf, Biz Dev\n\n\nMarketing\n\nMarla Fitzsimmons, Head of Marketing\nBen Pollock, Lead Product Manager\nLisa Villaume, Product Manager\nBen Kosmina, Channel Marketing Executive\nAme Searle\nSuzanne Wallace\n\n\nProduction\n\nDes Gayle, Head of Production\nLouis Li, Producer\n\n\nTreasure Hunters\n\nAdam Vian\nAndy Sum\nScott Reismanis\nTom Vian\n\n\nDouble Jump Communications\n\nTravis Plane\nFelicia McEntire\nMitchell Stewart \nClaire Corbel \n\n\nEvolve Originals\n\nRyan Seville\nBrendan McElroy\nEmily Kolm\n\n\nIndium Play QA \n\nBojan Madzarov \nMarija Ordeva \nDena Aleksoska\n\n\nLocalization by Riotloc\n\nLocalization coordination\nAndrei Semenkovich\n\nFrench\nEric Holweck\nBérangère Holweck\nJonathan Pierre\nPierre Quelquejeu\nSamantha Germaneau\n\nJapanese\nKimitaka Ogawa\n\nChinese Simplified\nYiling Tang\nYuqi Zhou\nMikko Su\nAlbert Wei\n\n\n\n\nFOR DIANA AND ANAÏS",
+      "ko_orig": "JUMP OVER THE AGE 제작\n\n기획·디자인·각본 \nGARETH DAMIAN MARTIN\n\n\n캐릭터 아트\nGUILLAUME SINGELIN\n\n음악·사운드\nAMOS RODDY\n\n추가 프로그래밍\nDAN COLLIER\nCHRIS PAYNE\n\n편집 지원\nYUSSEF COLE\n\n\n배급: FELLOW TRAVELLER\n\n\n운영\n\nChris Wright, 대표이사\nStephen Gray, 재무이사\nFiona Murray, 재무 담당\nSpencer Hayes, 신작 발굴\nChristopher Wulf, 사업 개발\n\n\n마케팅\n\nMarla Fitzsimmons, Head of 마케팅\nBen Pollock, 수석 제품 관리자\nLisa Villaume, 제품 관리자\nBen Kosmina, 채널 마케팅\nAme Searle\nSuzanne Wallace\n\n\n제작\n\nDes Gayle, Head of 제작\nLouis Li, 프로듀서\n\n\nTreasure Hunters\n\nAdam Vian\nAndy Sum\nScott Reismanis\nTom Vian\n\n\nDouble Jump Communications\n\nTravis Plane\nFelicia McEntire\nMitchell Stewart \nClaire Corbel \n\n\nEvolve Originals\n\nRyan Seville\nBrendan McElroy\nEmily Kolm\n\n\nIndium Play QA \n\nBojan Madzarov \nMarija Ordeva \nDena Aleksoska\n\n\n현지화: Riotloc\n\n현지화 총괄\nAndrei Semenkovich\n\n프랑스어\nEric Holweck\nBerangere Holweck\nJonathan Pierre\nPierre Quelquejeu\nSamantha Germaneau\n\n일본어\nKimitaka Ogawa\n\n중국어(간체)\nYiling Tang\nYuqi Zhou\nMikko Su\nAlbert Wei\n\n\n\n\n다이애나와 아나이스에게",
+      "proposed": "JUMP OVER THE AGE 제작\n\n기획·디자인·각본 \nGARETH DAMIAN MARTIN\n\n\n캐릭터 아트\nGUILLAUME SINGELIN\n\n음악·사운드\nAMOS RODDY\n\n추가 프로그래밍\nDAN COLLIER\nCHRIS PAYNE\n\n편집 지원\nYUSSEF COLE\n\n\n배급: FELLOW TRAVELLER\n\n\n운영\n\nChris Wright, 대표이사\nStephen Gray, 재무이사\nFiona Murray, 재무 담당\nSpencer Hayes, 신작 발굴\nChristopher Wulf, 사업 개발\n\n\n마케팅\n\nMarla Fitzsimmons, 마케팅 총괄\nBen Pollock, 수석 제품 관리자\nLisa Villaume, 제품 관리자\nBen Kosmina, 채널 마케팅\nAme Searle\nSuzanne Wallace\n\n\n제작\n\nDes Gayle, 제작 총괄\nLouis Li, 프로듀서\n\n\nTreasure Hunters\n\nAdam Vian\nAndy Sum\nScott Reismanis\nTom Vian\n\n\nDouble Jump Communications\n\nTravis Plane\nFelicia McEntire\nMitchell Stewart \nClaire Corbel \n\n\nEvolve Originals\n\nRyan Seville\nBrendan McElroy\nEmily Kolm\n\n\nIndium Play QA \n\nBojan Madzarov \nMarija Ordeva \nDena Aleksoska\n\n\n현지화: Riotloc\n\n현지화 총괄\nAndrei Semenkovich\n\n프랑스어\nEric Holweck\nBerangere Holweck\nJonathan Pierre\nPierre Quelquejeu\nSamantha Germaneau\n\n일본어\nKimitaka Ogawa\n\n중국어(간체)\nYiling Tang\nYuqi Zhou\nMikko Su\nAlbert Wei\n\n\n\n\n다이애나와 아나이스에게",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "크레딧 내 'Head of 마케팅', 'Head of 제작' 영한 혼용 미번역을 '마케팅 총괄', '제작 총괄'로 통일했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_SKILL_LIST_INTUIT_PERK_2_NAME",
+      "en": "INSTANT KARMA",
+      "ko_orig": "즉각적인 업보",
+      "proposed": "즉각 응보",
+      "alternatives": [
+        "인과응보",
+        "즉시 업보",
+        "즉각적인 업보"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'INSTANT KARMA'의 직역('즉각적인 업보')보다 UI 특전 이름으로 간결하고 자연스러운 표현입니다."
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_UPGRADE_TRACKER_UPGRADE_POINT_3",
+      "en": "3 POINTS",
+      "ko_orig": "포인트 3",
+      "proposed": "포인트 3",
+      "alternatives": [
+        "강화 포인트 3",
+        "3포인트"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "ui_length"
+      ],
+      "reason": "인접 키(1/2 UPGRADE POINT)는 '강화 포인트 N' 형식입니다. UI 공간이 허락하면 통일을 권장합니다."
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_ACTION_RATING_RISKY",
+      "en": "RISKY",
+      "ko_orig": "위험 감수",
+      "proposed": "위험",
+      "alternatives": [
+        "위험 감수",
+        "보통 위험"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "ui_length"
+      ],
+      "reason": "SAFE(안전)/RISKY(위험)/DANGER(고위험) 3단계 배지 라벨로 '위험'이 더 직관적이고 간결합니다."
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_GHOST_TRACKER_HUNTER",
+      "en": "HUNTER",
+      "ko_orig": "헌터",
+      "proposed": "추적자",
+      "alternatives": [
+        "헌터",
+        "사냥꾼"
+      ],
+      "confidence": "low",
+      "categories": [
+        "terminology",
+        "style"
+      ],
+      "reason": "HUNTER/KILLER/GARDENER 3대 프로토콜명을 음차(헌터/킬러/가드너)로 유지할지, 의역할지 취향 선택이 필요합니다."
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_GHOST_TRACKER_GARDENER",
+      "en": "GARDENER",
+      "ko_orig": "가드너",
+      "proposed": "정원사",
+      "alternatives": [
+        "가드너",
+        "관리자"
+      ],
+      "confidence": "low",
+      "categories": [
+        "terminology",
+        "style"
+      ],
+      "reason": "HUNTER/KILLER/GARDENER 3대 프로토콜명을 음차로 통일할지 의역할지 선택이 필요합니다."
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_MAIN",
+      "en": "MAIN /",
+      "ko_orig": "메인 메뉴 /",
+      "proposed": "메인 /",
+      "alternatives": [
+        "메인 메뉴 /",
+        "홈 /"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "ui_length",
+        "style"
+      ],
+      "reason": "상단 경로 헤더에서 '메인 /'이 더 간결하고 깔끔합니다. 기존 '메인 메뉴 /'도 자연스럽습니다."
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_MAIN_NEW_GAME",
+      "en": "MAIN / NEW GAME",
+      "ko_orig": "메인 메뉴 / 새 게임",
+      "proposed": "메인 / 새 게임",
+      "alternatives": [
+        "메인 메뉴 / 새 게임"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "ui_length"
+      ],
+      "reason": "CSUI_MAIN을 '메인 /'으로 줄일 경우 함께 통일할 항목입니다."
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_MAIN_CONTINUE",
+      "en": "MAIN / CONTINUE",
+      "ko_orig": "메인 메뉴 / 이어하기",
+      "proposed": "메인 / 이어하기",
+      "alternatives": [
+        "메인 메뉴 / 이어하기"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "ui_length"
+      ],
+      "reason": "CSUI_MAIN을 '메인 /'으로 줄일 경우 함께 통일할 항목입니다."
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_MAIN_LANGUAGE",
+      "en": "MAIN / LANGUAGE",
+      "ko_orig": "메인 메뉴 / 언어",
+      "proposed": "메인 / 언어",
+      "alternatives": [
+        "메인 메뉴 / 언어"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "ui_length"
+      ],
+      "reason": "CSUI_MAIN을 '메인 /'으로 줄일 경우 함께 통일할 항목입니다."
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_SKILL_LIST_ENGINEER_TITLE",
+      "en": "ENGINEER",
+      "ko_orig": "기술",
+      "proposed": "엔지니어",
+      "alternatives": [
+        "기술",
+        "공학",
+        "정비"
+      ],
+      "confidence": "low",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "5대 능력치 중 유일하게 EN('ENGINEER')의 원어가 직업명 형태입니다. 기존 '기술'이 무난하나 '정비'/'엔지니어'와 비교 선택할 수 있습니다."
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_DRIVEUI_BUTTON_DRIVE",
+      "en": "DRIVE",
+      "ko_orig": "목표",
+      "proposed": "드라이브",
+      "alternatives": [
+        "목표",
+        "과업"
+      ],
+      "confidence": "low",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "v1.0 스토리에서는 '드라이브'(30건)와 '목표'(35건)가 혼용됩니다. UI 전체를 '목표'로 유지할지 '드라이브'로 통일할지 결정이 필요합니다."
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_ACTION_RELATIONSHIP_CRITICAL",
+      "en": "CRITICAL ACTION",
+      "ko_orig": "일회성 행동",
+      "proposed": "핵심 행동",
+      "alternatives": [
+        "일회성 행동",
+        "중요 행동"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "'CRITICAL ACTION'은 튜토리얼 설명상 1회만 수행 가능한 중요 행동입니다. '일회성 행동'은 의미는 통하나 원문 뉘앙스는 '핵심 행동'에 가깝습니다."
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_ACTION_RELATIONSHIP_COMPLETE_SEQUENCE",
+      "en": "COMPLETE SEQUENCE",
+      "ko_orig": "순서 완료",
+      "proposed": "절차 완료",
+      "alternatives": [
+        "순서 완료",
+        "연계 완료",
+        "작업 완료"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "'COMPLETE SEQUENCE' 직역('순서 완료')이 UI 문구로 다소 어색합니다."
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_ACTION_HACKING_COMPLETE_SEQUENCE",
+      "en": "COMPLETE SEQUENCE",
+      "ko_orig": "순서 완료",
+      "proposed": "절차 완료",
+      "alternatives": [
+        "순서 완료",
+        "연계 완료",
+        "작업 완료"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "consistency"
+      ],
+      "reason": "CSUI_ACTION_RELATIONSHIP_COMPLETE_SEQUENCE와 동일 표현을 통일합니다."
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_DICE_UI_LOW_FLUX",
+      "en": "LOW FLUX",
+      "ko_orig": "낮은 흐름",
+      "proposed": "저흐름",
+      "alternatives": [
+        "낮은 흐름",
+        "저조한 흐름",
+        "플럭스 부족"
+      ],
+      "confidence": "low",
+      "categories": [
+        "terminology",
+        "style"
+      ],
+      "reason": "'LOW FLUX'가 상태 배지 UI인지 문맥에 따라 '낮은 흐름'과 '플럭스 부족' 중 선택이 필요합니다."
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_OPTIONS_AMBIENT_LEVEL",
+      "en": "AMBIENT SFX LEVEL",
+      "ko_orig": "환경 효과음 음량",
+      "proposed": "환경음 음량",
+      "alternatives": [
+        "환경 효과음 음량",
+        "배경음 음량"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "ui_length"
+      ],
+      "reason": "'AMBIENT SFX LEVEL'은 '환경음 음량'이 더 간결하고 한국어 게임 설정에서 흔히 쓰이는 표현입니다."
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_EPISODE_FLUX2",
+      "en": "EPISODE: FLUX is the first of three episodic updates to Citizen Sleeper, telling the story of the refugee flotilla which has arrived at the Eye. \n\nAll three episodes, FLUX, REFUGE and PURGE are now available.\n\nCompleting the SUPPLY GIROLLES action will begin the episode, but be aware that it is intended for late-game play.",
+      "ko_orig": "에피소드: 플럭스는 시티즌 슬리퍼의 세 가지 추가 에피소드 중 첫 번째 이야기로, 엘린의 눈에 도착한 난민 선단을 다룹니다.\n\n현재 플럭스, 레퓨지, 퍼지 세 에피소드를 모두 즐길 수 있습니다.\n\n'지롤 버섯 공급' 행동을 완료하면 에피소드가 시작됩니다. 게임 후반부에 진행하도록 설계된 콘텐츠이니 주의하세요.",
+      "proposed": "에피소드: 플럭스는 시티즌 슬리퍼의 세 가지 추가 에피소드 중 첫 번째 이야기로, 엘린의 눈에 도착한 난민 선단을 다룹니다.\n\n현재 플럭스, 레퓨지, 퍼지 세 에피소드를 모두 즐길 수 있습니다.\n\n'꾀꼬리버섯 공급' 행동을 완료하면 에피소드가 시작됩니다. 게임 후반부에 진행하도록 설계된 콘텐츠이니 주의하세요.",
+      "alternatives": [
+        "에피소드: 플럭스는 시티즌 슬리퍼의 세 가지 추가 에피소드 중 첫 번째 이야기로, 엘린의 눈에 도착한 난민 선단을 다룹니다.\n\n현재 플럭스, 레퓨지, 퍼지 세 에피소드를 모두 즐길 수 있습니다.\n\n'지롤 버섯 공급' 행동을 완료하면 에피소드가 시작됩니다. 게임 후반부에 진행하도록 설계된 콘텐츠이니 주의하세요."
+      ],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "level1 실제 행동명 'SUPPLY GIROLLES'는 '꾀꼬리버섯 공급'으로 번역되어 있어, 안내 문구의 '지롤 버섯 공급'과 불일치합니다."
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_NOTIFICATIONS_PERK_EFFECT_INTERFACE_2",
+      "en": "+ 1 DATA ITEMS EXTRACTED",
+      "ko_orig": "+ 데이터 아이템 1개 추가 추출",
+      "proposed": "+ 데이터 아이템 1개 추출",
+      "alternatives": [
+        "+ 데이터 아이템 1개 추가 추출"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 '+ 1 DATA ITEMS EXTRACTED'에는 '추가(extra/additional)' 의미가 없습니다. 실제 게임 효과(2배 보상) 기준이면 기존 표현도 이해되므로 검토 권장."
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_TUTORIAL_CLOCKS_DESC",
+      "en": "ACTIONS often progress CLOCKS.\n\nCLOCKS are displayed below the actions that fill them, and they track your actions and how they affect the world. Filling a CLOCK means something, good or bad, is about to happen.\n\nSome CLOCKS, such as the one tracking Dragos’s debt, are CYCLE CLOCKS. These clocks tick themselves once each cycle, and can complete without player input.\n\nAny active CYCLE CLOCKS will be displayed on the icon for that location.",
+      "ko_orig": "행동을 수행하면 진행도 시계가 채워지는 경우가 많습니다.\n\n시계는 관련 행동 아래에 표시되며, 당신의 행동이 세계에 끼치는 영향을 추적합니다. 시계가 가득 차면 좋은 일이든 나쁜 일이든 어떤 사건이 벌어집니다.\n\n드라고스의 빚처럼 일부 시계는 '사이클 시계'입니다. 이런 시계는 매 사이클 자동으로 진행되며, 아무 행동을 하지 않아도 완료될 수 있습니다.\n\n진행 중인 사이클 시계는 해당 장소의 아이콘에 표시됩니다.",
+      "proposed": "행동을 수행하면 진행도 시계가 채워지는 경우가 많습니다.\n\n시계는 관련 행동 아래에 표시되며, 당신의 행동이 세계에 끼치는 영향을 추적합니다. 시계가 가득 차면 좋은 일이든 나쁜 일이든 어떤 사건이 벌어집니다.\n\n드라고스의 빚처럼 일부 시계는 '사이클 시계'입니다. 이런 시계는 매 사이클 자동으로 진행되며, 아무 행동을 하지 않아도 완료될 수 있습니다.\n\n진행 중인 사이클 시계는 해당 장소의 아이콘에 표시됩니다.",
+      "alternatives": [
+        "행동을 수행하면 진행도 시계가 채워지는 경우가 많습니다.\n\n시계는 관련 행동 아래에 표시되며, 당신의 행동이 세계에 끼치는 영향을 추적합니다. 시계가 가득 차면 좋은 일이든 나쁜 일이든 어떤 사건이 벌어집니다.\n\n드라고스의 빚처럼 일부 시계는 '사이클 시계'입니다. 이런 시계는 매 사이클 자동으로 진행되며, 플레이어가 개입하지 않아도 완료될 수 있습니다.\n\n진행 중인 사이클 시계는 해당 장소의 아이콘에 표시됩니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style"
+      ],
+      "reason": "'without player input'은 '아무 행동을 하지 않아도'도 자연스럽지만, '개입하지 않아도'로 더 정확하게 다듬었습니다."
+    }
+  ]
+}

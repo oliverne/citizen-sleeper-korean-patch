@@ -1,0 +1,405 @@
+{
+  "batch_id": "scenes-level1",
+  "model": "gemini-neon",
+  "generated_at": "2027-01-01T10:15:48Z",
+  "items": [
+    {
+      "uid": "scene:level1:e4cb007cf29b",
+      "en": "A JUMP OVER THE AGE GAME\\n\\nCREATED, DESIGNED AND WRITTEN BY \\nGARETH DAMIAN MARTIN\\n\\n\\nCHARACTER ART\\nGUILLAUME SINGELIN\\n\\nMUSIC AND SOUND\\nAMOS RODDY\\n\\nADDITIONAL PROGRAMMING\\nDAN COLLIER\\nCHRIS PAYNE\\n\\nEDITORIAL SUPPORT\\nYUSSEF COLE\\n\\n\\nPUBLISHED BY FELLOW TRAVELLER\\n\\n\\nOperations\\n\\nChris Wright, Managing Director\\nStephen Gray, Finance Director\\nFiona Murray, Finance Manager\\nSpencer Hayes, Scout\\nChristopher Wulf, Biz Dev\\n\\n\\nMarketing\\n\\nMarla Fitzsimmons, Head of Marketing\\nBen Pollock, Lead Product Manager\\nLisa Villaume, Product Manager\\nBen Kosmina, Channel Marketing Executive\\nAme Searle\\nSuzanne Wallace\\n\\n\\nProduction\\n\\nDes Gayle, Head of Production\\nLouis Li, Producer\\n\\n\\nTreasure Hunters\\n\\nAdam Vian\\nAndy Sum\\nScott Reismanis\\nTom Vian\\n\\n\\nDouble Jump Communications\\n\\nTravis Plane\\nFelicia McEntire\\nMitchell Stewart \\nClaire Corbel \\n\\n\\nEvolve Originals\\n\\nRyan Seville\\nBrendan McElroy\\nEmily Kolm\\n\\n\\nIndium Play QA \\n\\nBojan Madzarov \\nMarija Ordeva \\nDena Aleksoska\\n\\n\\nLocalization by Riotloc\\n\\nLocalization coordination\\nAndrei Semenkovich\\n\\nFrench\\nEric Holweck\\nBérangère Holweck\\nJonathan Pierre\\nPierre Quelquejeu\\nSamantha Germaneau\\n\\nJapanese\\nKimitaka Ogawa\\n\\nChinese Simplified\\nYiling Tang\\nYuqi Zhou\\nMikko Su\\nAlbert Wei\\n\\n\\n\\n\\nFOR DIANA AND ANAÏS",
+      "ko_orig": "JUMP OVER THE AGE 제작\\n\\n기획·디자인·각본 \\nGARETH DAMIAN MARTIN\\n\\n\\n캐릭터 아트\\nGUILLAUME SINGELIN\\n\\n음악·사운드\\nAMOS RODDY\\n\\n추가 프로그래밍\\nDAN COLLIER\\nCHRIS PAYNE\\n\\n편집 지원\\nYUSSEF COLE\\n\\n\\n배급: FELLOW TRAVELLER\\n\\n\\n운영\\n\\nChris Wright, 대표이사\\nStephen Gray, 재무이사\\nFiona Murray, 재무 담당\\nSpencer Hayes, 신작 발굴\\nChristopher Wulf, 사업 개발\\n\\n\\n마케팅\\n\\nMarla Fitzsimmons, Head of 마케팅\\nBen Pollock, 수석 제품 관리자\\nLisa Villaume, 제품 관리자\\nBen Kosmina, 채널 마케팅\\nAme Searle\\nSuzanne Wallace\\n\\n\\n제작\\n\\nDes Gayle, Head of 제작\\nLouis Li, 프로듀서\\n\\n\\nTreasure Hunters\\n\\nAdam Vian\\nAndy Sum\\nScott Reismanis\\nTom Vian\\n\\n\\nDouble Jump Communications\\n\\nTravis Plane\\nFelicia McEntire\\nMitchell Stewart \\nClaire Corbel \\n\\n\\nEvolve Originals\\n\\nRyan Seville\\nBrendan McElroy\\nEmily Kolm\\n\\n\\nIndium Play QA \\n\\nBojan Madzarov \\nMarija Ordeva \\nDena Aleksoska\\n\\n\\n현지화: Riotloc\\n\\n현지화 총괄\\nAndrei Semenkovich\\n\\n프랑스어\\nEric Holweck\\nBerangere Holweck\\nJonathan Pierre\\nPierre Quelquejeu\\nSamantha Germaneau\\n\\n일본어\\nKimitaka Ogawa\\n\\n중국어(간체)\\nYiling Tang\\nYuqi Zhou\\nMikko Su\\nAlbert Wei\\n\\n\\n\\n\\n다이애나와 아나이스에게",
+      "proposed": "JUMP OVER THE AGE 제작\\n\\n기획·디자인·각본 \\nGARETH DAMIAN MARTIN\\n\\n\\n캐릭터 아트\\nGUILLAUME SINGELIN\\n\\n음악·사운드\\nAMOS RODDY\\n\\n추가 프로그래밍\\nDAN COLLIER\\nCHRIS PAYNE\\n\\n편집 지원\\nYUSSEF COLE\\n\\n\\n배급: FELLOW TRAVELLER\\n\\n\\n운영\\n\\nChris Wright, 대표이사\\nStephen Gray, 재무이사\\nFiona Murray, 재무 담당\\nSpencer Hayes, 신작 발굴\\nChristopher Wulf, 사업 개발\\n\\n\\n마케팅\\n\\nMarla Fitzsimmons, 마케팅 총괄\\nBen Pollock, 수석 제품 관리자\\nLisa Villaume, 제품 관리자\\nBen Kosmina, 채널 마케팅\\nAme Searle\\nSuzanne Wallace\\n\\n\\n제작\\n\\nDes Gayle, 제작 총괄\\nLouis Li, 프로듀서\\n\\n\\nTreasure Hunters\\n\\nAdam Vian\\nAndy Sum\\nScott Reismanis\\nTom Vian\\n\\n\\nDouble Jump Communications\\n\\nTravis Plane\\nFelicia McEntire\\nMitchell Stewart \\nClaire Corbel \\n\\n\\nEvolve Originals\\n\\nRyan Seville\\nBrendan McElroy\\nEmily Kolm\\n\\n\\nIndium Play QA \\n\\nBojan Madzarov \\nMarija Ordeva \\nDena Aleksoska\\n\\n\\n현지화: Riotloc\\n\\n현지화 총괄\\nAndrei Semenkovich\\n\\n프랑스어\\nEric Holweck\\nBerangere Holweck\\nJonathan Pierre\\nPierre Quelquejeu\\nSamantha Germaneau\\n\\n일본어\\nKimitaka Ogawa\\n\\n중국어(간체)\\nYiling Tang\\nYuqi Zhou\\nMikko Su\\nAlbert Wei\\n\\n\\n\\n\\n다이애나와 아나이스에게",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "consistency"
+      ],
+      "reason": "크레딧 내 'Head of 마케팅', 'Head of 제작' 영한 혼용 미번역을 '마케팅 총괄', '제작 총괄'로 통일했습니다."
+    },
+    {
+      "uid": "scene:level1:01aedf4dbbb7",
+      "en": "ASK FOR DIRECTIONS",
+      "ko_orig": "뭣 좀 묻겠습니다",
+      "proposed": "길 묻기",
+      "alternatives": [
+        "방향 묻기",
+        "안내 요청"
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "style"
+      ],
+      "reason": "행동 버튼명 'ASK FOR DIRECTIONS'가 대화체('뭣 좀 묻겠습니다')로 번역되어 다른 명사형 행동명과 어조가 크게 어긋납니다."
+    },
+    {
+      "uid": "scene:level1:813b7f51d7a4",
+      "en": "KILLER IS DEAD",
+      "ko_orig": "킬러 죽이기",
+      "proposed": "킬러 처치 완료",
+      "alternatives": [
+        "킬러 사망",
+        "죽은 킬러",
+        "킬러 죽이기"
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'KILLER IS DEAD'는 상태/완료 표기인데 '킬러 죽이기'(진행 중 행동명)로 오역되었습니다."
+    },
+    {
+      "uid": "scene:level1:18142cac61b1",
+      "en": "MIDLINE SECURITY",
+      "ko_orig": "미드라인 시큐리티",
+      "proposed": "미드라인 보안",
+      "alternatives": [
+        "미드라인 시큐리티",
+        "미드라인 경비"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "terminology"
+      ],
+      "reason": "불필요한 영문 음차('시큐리티')를 자연스러운 한국어('보안')로 다듬었습니다."
+    },
+    {
+      "uid": "scene:level1:a675b4d90f5e",
+      "en": "HAVENAGE WATCHLIST",
+      "ko_orig": "해븐에이지 요주의인물",
+      "proposed": "해븐에이지 요주의 인물",
+      "alternatives": [
+        "해븐에이지 감시 목록",
+        "해븐에이지 요주의인물"
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'요주의인물'은 띄어쓰기 오류입니다('요주의 인물')."
+    },
+    {
+      "uid": "scene:level1:03717dd791f7",
+      "en": "BLEND IN WITH A CREW",
+      "ko_orig": "선원인 척 하기",
+      "proposed": "선원인 척하기",
+      "alternatives": [
+        "선원 무리에 섞이기",
+        "선원인 척 하기"
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "'척하다' 보조용언 구성으로 붙여 쓰기('척하기')가 표준입니다."
+    },
+    {
+      "uid": "scene:level1:bf352f7d9f9b",
+      "en": "You get put on the door, despite your protests, and end up in the middle of a fight between two drunk spacers. Ethan drags you out.",
+      "ko_orig": "당신을 사이에 두고 고성이 오가고, 말리려고 노력해보지만, 만취한 스페이서 둘의 싸움판 한가운데에 휘말리고 맙니다. 에단이 당신을 질질 끌어 빼냅니다.",
+      "proposed": "당신이 항의해 보았지만 문지기를 맡게 되었고, 만취한 스페이서 둘의 싸움판 한가운데에 휘말리고 맙니다. 에단이 당신을 끌어냅니다.",
+      "alternatives": [
+        "항의했지만 결국 문지기를 맡게 되었고, 만취한 스페이서 둘의 싸움에 휘말립니다. 에단이 당신을 끌어냅니다."
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "awkward"
+      ],
+      "reason": "원문 'You get put on the door, despite your protests'의 '문지기를 맡게 되다'와 '항의'가 누락되고 '말리려고 노력해보지만'으로 오역되었습니다."
+    },
+    {
+      "uid": "scene:level1:efb23fea7e47",
+      "en": "PERK: SELF REPAIR",
+      "ko_orig": "특성 : 자가 수리",
+      "proposed": "특성: 자가 수리",
+      "alternatives": [
+        "특전: 자가 수리",
+        "특성 : 자가 수리"
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "consistency"
+      ],
+      "reason": "인접 항목 'PERK: SUNBATHE'는 '특성: 일광욕'(콜론 앞 공백 없음)입니다. 쌍점 앞 공백을 제거해 통일합니다."
+    },
+    {
+      "uid": "scene:level1:d773771f5097",
+      "en": "SLICE HARDWARE",
+      "ko_orig": "직접적인 파괴",
+      "proposed": "하드웨어 해킹",
+      "alternatives": [
+        "하드웨어 절단",
+        "직접적인 파괴"
+      ],
+      "confidence": "low",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "'SLICE HARDWARE'는 사이버펑크/SF 맥락상 '하드웨어 해킹' 또는 물리적 '절단'을 뜻합니다. 기존 '직접적인 파괴'는 뉘앙스가 다소 거칩니다."
+    },
+    {
+      "uid": "scene:level1:4e37922191da",
+      "en": "SEED CONTROL CENTER",
+      "ko_orig": "포자 심기",
+      "proposed": "종자 제어 센터",
+      "alternatives": [
+        "포자 제어 센터",
+        "포자 심기"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'SEED CONTROL CENTER'는 시설명인데 행동명처럼 '포자 심기'로 번역되었습니다."
+    },
+    {
+      "uid": "scene:level1:3bf4b4f4ceaa",
+      "en": "FUNGUS FAN",
+      "ko_orig": "버섯 매니아",
+      "proposed": "버섯 마니아",
+      "alternatives": [
+        "버섯 애호가",
+        "버섯 매니아"
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo"
+      ],
+      "reason": "외래어 표기법상 '매니아'는 '마니아'가 표준입니다."
+    },
+    {
+      "uid": "scene:level1:643c80c32029",
+      "en": "MANUAL SALVAGE",
+      "ko_orig": "인양물 처리",
+      "proposed": "수동 인양",
+      "alternatives": [
+        "수동 인양 작업",
+        "인양물 처리"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "'MANUAL SALVAGE'에서 'MANUAL(수동/직접)'의 뉘앙스가 빠졌습니다."
+    },
+    {
+      "uid": "scene:level1:123a44c9261a",
+      "en": "BAR SHIFT",
+      "ko_orig": "바 근무",
+      "proposed": "술집 근무",
+      "alternatives": [
+        "바 근무",
+        "주점 근무"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency"
+      ],
+      "reason": "ui.json의 장소명 'BAR'는 '술집'으로 번역되어 있어 통일을 권장합니다."
+    },
+    {
+      "uid": "scene:level1:4063359ad1c3",
+      "en": "You get put on bar in a quite shift, and manage more than a snatched conversation with a customer. Turns out they are a friend of the owner.",
+      "ko_orig": "한가한 시간대에 바를 맡은 당신은 손님 한 명과 제법 긴 대화를 나눕니다. 알고 보니 그 손님은 주인의 친구였습니다.",
+      "proposed": "한가한 교대 시간에 술집을 맡은 당신은 손님 한 명과 제법 긴 대화를 나눕니다. 알고 보니 그 손님은 주인의 친구였습니다.",
+      "alternatives": [
+        "한가한 시간대에 바를 맡은 당신은 손님 한 명과 제법 긴 대화를 나눕니다. 알고 보니 그 손님은 주인의 친구였습니다."
+      ],
+      "confidence": "medium",
+      "categories": [
+        "consistency",
+        "style"
+      ],
+      "reason": "'바'를 '술집'으로 통일하고 'shift'의 교대 뉘앙스를 살렸습니다."
+    },
+    {
+      "uid": "scene:level1:fde2cf7bcbf7",
+      "en": "DATA COMPILING",
+      "ko_orig": "데이터 컴파일링",
+      "proposed": "데이터 취합",
+      "alternatives": [
+        "데이터 컴파일",
+        "데이터 컴파일링"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style"
+      ],
+      "reason": "어색한 영어 동명사 음차('컴파일링')를 자연스러운 한국어로 다듬었습니다."
+    },
+    {
+      "uid": "scene:level1:ebc898913b39",
+      "en": "OFFLOADING SCRAP",
+      "ko_orig": "고철 하륙",
+      "proposed": "고철 하역",
+      "alternatives": [
+        "고철 내리기",
+        "고철 하륙"
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "화물(고철)을 내리는 뜻은 '하역'이 맞습니다('하륙'은 사람이 육지에 내리는 뜻/어색한 표현)."
+    },
+    {
+      "uid": "scene:level1:a670d35f1453",
+      "en": "UNLOAD CONTAINERS",
+      "ko_orig": "컨테이너 하륙",
+      "proposed": "컨테이너 하역",
+      "alternatives": [
+        "컨테이너 내리기",
+        "컨테이너 하륙"
+      ],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "awkward"
+      ],
+      "reason": "화물(컨테이너)을 내리는 뜻은 '하역'이 맞습니다."
+    },
+    {
+      "uid": "scene:level1:21b90c46c480",
+      "en": "Amber is docked here, at a rickety old jetty, but she's sealed up. A note says, \"Sleeper, stay. I'll be ready soon.\"",
+      "ko_orig": "앰버가 여기 정박되어 있지만 문은 굳게 닫혀 있습니다. 앞에 메모가 붙어 있네요. \"슬리퍼. 이따 돌아올게. 기다려.\"",
+      "proposed": "앰버가 낡고 흔들리는 부두에 정박되어 있지만 문은 굳게 닫혀 있습니다. 메모가 붙어 있네요. \"슬리퍼, 기다려 줘. 곧 준비될 거야.\"",
+      "alternatives": [
+        "앰버가 낡은 부두에 정박되어 있지만 문은 굳게 닫혀 있습니다. 앞에 메모가 붙어 있네요. \"슬리퍼. 이따 돌아올게. 기다려.\""
+      ],
+      "confidence": "medium",
+      "categories": [
+        "mistranslation"
+      ],
+      "reason": "원문 \"Sleeper, stay. I'll be ready soon.\"에 없는 \"이따 돌아올게\"가 덧붙어 있고 \"rickety old jetty\"가 생략되었습니다."
+    },
+    {
+      "uid": "scene:level1:5c9908a690f4",
+      "en": "In Citizen Sleeper, you will unlock DRIVES as you discover more about yourself and the world. \n\nDrives guide you in pursuing specific objectives, depending on which path you wish to take. \n\nYou can TRACK drives, and any tracked drive will place a YELLOW MARKER on locations that will help you pursue your goal.  ",
+      "ko_orig": "시티즌 슬리퍼에서는 자신과 세계에 관해 알아가면서 새로운 목표를 발견합니다.\n\n목표는 선택한 길에 따라 어떤 일을 해야 할지 안내합니다.\n\n목표를 '추적'하면 달성에 도움이 되는 장소에 노란색 표시가 나타납니다.  ",
+      "proposed": "시티즌 슬리퍼에서는 자신과 세계에 관해 알아가면서 새로운 목표를 발견합니다.\n\n목표는 선택한 길에 따라 어떤 일을 해야 할지 안내합니다.\n\n목표를 '추적'하면 달성에 도움이 되는 장소에 노란색 표시가 나타납니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "typo",
+        "consistency"
+      ],
+      "reason": "ui.json 동일 문구 대비 끝부분에 불필요한 공백 2칸이 붙어 있어 제거합니다."
+    },
+    {
+      "uid": "scene:level1:6167f0120025",
+      "en": "ERLIN WAXING",
+      "ko_orig": "엘린 증가",
+      "proposed": "엘린 상현",
+      "alternatives": [
+        "엘린 차오름",
+        "엘린의 차오름",
+        "엘린 증가"
+      ],
+      "confidence": "high",
+      "categories": [
+        "mistranslation",
+        "terminology"
+      ],
+      "reason": "ui.json의 CSUI_DICE_UI_ERLIN_WAXING와 동일 항목입니다."
+    },
+    {
+      "uid": "scene:level1:2afa49ce49c1",
+      "en": "RISKY",
+      "ko_orig": "위험 감수",
+      "proposed": "위험",
+      "alternatives": [
+        "위험 감수",
+        "보통 위험"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "ui_length"
+      ],
+      "reason": "ui.json의 CSUI_ACTION_RATING_RISKY와 동일 항목입니다."
+    },
+    {
+      "uid": "scene:level1:bd4ee426fa76",
+      "en": "COMPLETE SEQUENCE",
+      "ko_orig": "순서 완료",
+      "proposed": "절차 완료",
+      "alternatives": [
+        "순서 완료",
+        "연계 완료",
+        "작업 완료"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "awkward",
+        "style"
+      ],
+      "reason": "ui.json의 COMPLETE SEQUENCE와 동일 항목입니다."
+    },
+    {
+      "uid": "scene:level1:9601986603c5",
+      "en": "DRIVE",
+      "ko_orig": "목표",
+      "proposed": "드라이브",
+      "alternatives": [
+        "목표",
+        "과업"
+      ],
+      "confidence": "low",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "ui.json의 CSUI_DRIVEUI_BUTTON_DRIVE와 동일 항목입니다."
+    },
+    {
+      "uid": "scene:level1:09fa41e300fa",
+      "en": "ENGINEER",
+      "ko_orig": "기술",
+      "proposed": "엔지니어",
+      "alternatives": [
+        "기술",
+        "공학",
+        "정비"
+      ],
+      "confidence": "low",
+      "categories": [
+        "terminology"
+      ],
+      "reason": "ui.json의 ENGINEER와 동일 항목입니다."
+    },
+    {
+      "uid": "scene:level1:108523ba7a0f",
+      "en": "AMBIENT SFX LEVEL",
+      "ko_orig": "환경 효과음 음량",
+      "proposed": "환경음 음량",
+      "alternatives": [
+        "환경 효과음 음량",
+        "배경음 음량"
+      ],
+      "confidence": "medium",
+      "categories": [
+        "style",
+        "ui_length"
+      ],
+      "reason": "ui.json의 CSUI_OPTIONS_AMBIENT_LEVEL과 동일 항목입니다."
+    },
+    {
+      "uid": "scene:level1:6896226e9996",
+      "en": "EPISODE: FLUX is the first of three episodic updates to Citizen Sleeper, telling the story of the refugee flotilla which has arrived at the Eye. \n\nAll three episodes, FLUX, REFUGE and PURGE are now available.\n\nCompleting the SUPPLY GIROLLES action will begin the episode, but be aware that it is intended for late-game play.",
+      "ko_orig": "에피소드: 플럭스는 시티즌 슬리퍼의 세 가지 추가 에피소드 중 첫 번째 이야기로, 엘린의 눈에 도착한 난민 선단을 다룹니다.\n\n현재 플럭스, 레퓨지, 퍼지 세 에피소드를 모두 즐길 수 있습니다.\n\n'지롤 버섯 공급' 행동을 완료하면 에피소드가 시작됩니다. 게임 후반부에 진행하도록 설계된 콘텐츠이니 주의하세요.",
+      "proposed": "에피소드: 플럭스는 시티즌 슬리퍼의 세 가지 추가 에피소드 중 첫 번째 이야기로, 엘린의 눈에 도착한 난민 선단을 다룹니다.\n\n현재 플럭스, 레퓨지, 퍼지 세 에피소드를 모두 즐길 수 있습니다.\n\n'꾀꼬리버섯 공급' 행동을 완료하면 에피소드가 시작됩니다. 게임 후반부에 진행하도록 설계된 콘텐츠이니 주의하세요.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "consistency",
+        "terminology"
+      ],
+      "reason": "ui.json의 CSUI_EPISODE_FLUX2와 동일하게 '꾀꼬리버섯 공급'으로 맞춥니다."
+    }
+  ]
+}
