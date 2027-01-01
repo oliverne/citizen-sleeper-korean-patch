@@ -26,7 +26,7 @@
       "alternatives": [
         "증류기에 코일을 끼우는 게 꽤 까다롭지만, 어떻게든 요령을 찾아냅니다. 완성된 게 제대로 작동하길 바랄 뿐이죠."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -55,7 +55,7 @@
       "alternatives": [
         "안키타가 전부 떼어내길 원합니다. 무기, 대응 장치, 어뢰까지요. 앰버를 속속들이 몰랐다면 위험한 작업이었을 겁니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -84,7 +84,7 @@
       "alternatives": [
         "다 됐습니다. 일은 끝났고, 안키타는 떠나고 싶어 합니다. 이제 결정할 때입니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -152,7 +152,7 @@
       "alternatives": [
         "센서는 잊어버리죠. 방금 나타난 경비대가 더 걱정입니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "style"
@@ -191,7 +191,7 @@
       "ko_orig": "실수로 레버를 잘못 당겨서 용수와 함께 아직 준비가 덜 된 알개가 콸콸 빠져나갑니다. 농부 하나가 황급히 달려와 도와주지만 이미 늦었네요...",
       "proposed": "실수로 레버를 잘못 당겨서 용수와 함께 아직 준비가 덜 된 알개가 콸콸 빠져나갑니다. 작업자 하나가 황급히 달려와 도와주지만 이미 늦었네요...",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency"
       ],
@@ -205,7 +205,7 @@
       "alternatives": [
         "- 조류 성장도"
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "consistency"
       ],
@@ -219,7 +219,7 @@
       "alternatives": [
         "- 조류 성장도"
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "consistency"
       ],
@@ -233,7 +233,7 @@
       "alternatives": [
         "- 조류 성장도"
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "consistency"
       ],
@@ -297,7 +297,7 @@
       "alternatives": [
         "쉬는 시간 동안 선원들과 배급을 나눠 먹다 보니, 경계선 근무자 전부가 격리 조치에 동의하는 건 아니라는 느낌이 듭니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],

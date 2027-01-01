@@ -11,7 +11,7 @@
       "alternatives": [
         "구역 일부를 개방하면 남은 작물을 살릴 확률은 높아지지만, 그 과정에서 일부를 잃게 됩니다. 문제는, 얼마나 잃을 것인가입니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "mistranslation"
@@ -41,7 +41,7 @@
       "alternatives": [
         "돛대도 원위치로 되돌려야 하고, 시스템도 재부팅이 필요합니다. 하지만 신중하게 작업하면 그 과정에서 엉킨 돛 일부를 안전하게 풀어낼 수 있습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -56,7 +56,7 @@
       "alternatives": [
         "콘솔 전체에 붉은 경고등이 번쩍이는 가운데 돛대가 돛을 찢어버립니다. 한 사이클 분량의 작업이 순식간에 물거품이 되었습니다. 젠장."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -86,7 +86,7 @@
       "alternatives": [
         "당신은 기록적인 속도로 M2 변환기 배선을 다시 연결한 뒤, 모리츠와 최근 일거리에 대해 소소한 이야기를 나눕니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -101,7 +101,7 @@
       "alternatives": [
         "당신이 추진 장치 수리를 망쳐 놓자 모리츠의 기분이 언짢아집니다. 둘 다 투덜거리며 장치를 통째로 분해하고 다시 조립합니다. 진이 빠지는군요."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"

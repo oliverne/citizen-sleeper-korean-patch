@@ -11,7 +11,7 @@
       "alternatives": [
         "가드너가 준 게 뭔지 알아내는 방법은 심어보는 것뿐입니다. 리코는 그 가능성에 무척 들떠 있습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -26,7 +26,7 @@
       "alternatives": [
         "터미널의 타이머가 데이터를 빼내기까지 남은 사이클을 보여줍니다. 힘내요, 펭."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "terminology",
         "mistranslation"
@@ -41,7 +41,7 @@
       "alternatives": [
         "펭의 메인 터미널에 그가 시설 안으로 얼마나 깊이 들어갔는지 나타납니다. 깊을수록 좋습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -55,7 +55,7 @@
       "alternatives": [
         "안쪽의 보안 레이어 S는 더 까다롭습니다. 노드 하나로는 포트를 찾아낼 수 없을 듯합니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -69,7 +69,7 @@
       "alternatives": [
         "포트가 열리려면 S 레이어 노드 두 개를 모두 추출해야 합니다. 시간이 충분할까요?"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -120,7 +120,7 @@
       "alternatives": [
         "버섯 요리를 완전히 익혔다고는 할 수 없겠지만, 꾀꼬리버섯 두 줌을 볶은 것만 해도 유통기한 지난 배급식보다는 훨씬 낫습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "mistranslation",
@@ -136,7 +136,7 @@
       "alternatives": [
         "송이버섯은 좀 더 섬세하게 다뤄야 합니다. 풍미를 유지하려면 얇게 썰어 가볍게 볶는 법을 익혔습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "mistranslation"
@@ -151,7 +151,7 @@
       "alternatives": [
         "송이버섯을 요리하면 탈라가 항상 냄새에 이끌려 다가옵니다. 탈라가 만든 꾀꼬리버섯주를 곁들여 함께 먹습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -166,7 +166,7 @@
       "alternatives": [
         "안키타가 바깥쪽 에어락에서 고철을 건네받습니다. 무척 지쳐 보입니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"

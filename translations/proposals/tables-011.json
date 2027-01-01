@@ -9,7 +9,7 @@
       "ko_orig": "당신은 주변의 군중들에게 주의를 기울이며 브라이트의 보도를 걸어갑니다. 모든 것을 습득하려 노력하면서요.",
       "proposed": "당신은 주변 인파에 주의를 기울이며 밝은 보도를 걸어갑니다. 숙련된 눈으로 모든 것을 눈에 담습니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -22,7 +22,7 @@
       "ko_orig": "당신은 사람들에 휩쓸려 길을 잃고 방향감각을 되찾으려 노력합니다. 당신은 아무 골목에나 탈진한 채로 주저앉습니다. 여기가 대체 어디죠?",
       "proposed": "인파에 휩쓸려 길을 잃고 방향 감각을 유지하려 애씁니다. 탈진한 채 골목에 주저앉습니다. 어디로 가야 할지 막막합니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -48,7 +48,7 @@
       "ko_orig": "화물선의 선원들은 쓰레기 거래소에다 자기 짐들을 내리려고 몸이 근질근질한 상태입니다. 누구든 자신들을 도와준다면, 그들은 기꺼이 보수를 지불할 겁니다.",
       "proposed": "화물선 선원들은 오트 거래소로 화물을 빨리 옮기려 합니다. 누구든 도와준다면 기꺼이 보수를 지불할 겁니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "terminology"
@@ -61,7 +61,7 @@
       "ko_orig": "예정보다 앞당겨 일을 마치도록 도와준 당신에게, 선원 하나가 따뜻할 때 같이 먹자며 식사 자리로 당신을 초대합니다.",
       "proposed": "예정보다 일찍 하역을 마치자, 선원 하나가 고마움의 표시로 배에 올라 따뜻한 식사를 함께하자고 초대합니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -74,7 +74,7 @@
       "ko_orig": "강판들과 부서진 구조물들을 나르는 게 쉽지는 않지만, 고개를 숙이고 묵묵히 당신은 근무를 끝마칩니다. ",
       "proposed": "선체 판과 부서진 구조물을 다루는 일은 고되지만, 묵묵히 일하다 보니 어느새 근무가 끝납니다. ",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -124,7 +124,7 @@
       "ko_orig": "당신은 조금 손해를 봤다가, 에어 필터를 무더기로 건져 다시 환수해냅니다. 흑자일 때 물러나는 게 좋겠네요.",
       "proposed": "조금 손해를 봤다가 밀봉된 공기 필터 묶음으로 만회합니다. 흑자일 때 물러나는 게 좋겠네요.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -161,7 +161,7 @@
       "ko_orig": "당신은 조금 손해를 봤다가, 에어 필터를 무더기로 건져 다시 환수해냅니다. 흑자일 때 물러나는 게 좋겠네요.",
       "proposed": "조금 손해를 봤다가 밀봉된 공기 필터 묶음으로 만회합니다. 흑자일 때 물러나는 게 좋겠네요.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -202,7 +202,7 @@
       "alternatives": [
         "막다른 골목으로 끌려가 뒤에서 습격당합니다. 정신을 차리고 일어나 보니 불한당들도 크리오도 사라지고 없습니다."
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "terminology",
         "typo"
@@ -215,7 +215,7 @@
       "ko_orig": "그녀가 장담한 대로 탈라는 좋은 사람인 듯합니다. 당신에게 일자리를 줄 수 있어 기뻐보이고요. 보수는 그리 많지 않지만, 우리에게는 팁이 있죠.",
       "proposed": "탈라는 약속을 지키는 사람이라, 기꺼이 근무를 한두 번 맡겨줍니다. 보수는 그리 많지 않지만 팁이 큰 도움이 됩니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -252,7 +252,7 @@
       "ko_orig": "그녀가 장담한 대로 탈라는 좋은 사람인 듯합니다. 당신에게 일자리를 줄 수 있어 기뻐보이고요. 보수는 그리 많지 않지만, 우리에게는 팁이 있죠.",
       "proposed": "탈라는 약속을 지키는 사람이라, 기꺼이 근무를 한두 번 맡겨줍니다. 보수는 그리 많지 않지만 팁이 큰 도움이 됩니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -289,7 +289,7 @@
       "ko_orig": "이 난파선에서 도통 무엇 하나도 알아내기가 불가능합니다. 드라고스는 당신을 의심스러운 눈초리로 쳐다보기 시작했습니다.",
       "proposed": "살펴보는 중에도 배가 인양되고 있어 아무것도 파악할 수 없습니다. 드라고스가 못마땅한 눈초리로 쳐다봅니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],

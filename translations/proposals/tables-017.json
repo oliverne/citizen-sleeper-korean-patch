@@ -43,7 +43,7 @@
       "alternatives": [
         "미드라인의 화물 시스템은 통계와 미가공 코드, 매니페스트가 뒤엉킨 악몽이나 다름없습니다. 당신은 겨우 할당량을 채웁니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -70,7 +70,7 @@
       "alternatives": [
         "지금은 미드라인에서 오퍼레이터를 구하지 않는다는군요. 보안을 강화하기 전까지는요."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "terminology"
@@ -85,7 +85,7 @@
       "alternatives": [
         "배송지를 다시 설정하다가 알람을 작동시키고 맙니다. 제어 부스에서 빠져나가기도 전에 경비에게 붙잡혔습니다. 이제 다시는 돌아올 수 없을 겁니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "style",
         "awkward"
@@ -113,7 +113,7 @@
       "alternatives": [
         "당신은 짧은 샤프트 아래로 굴러떨어져 냄새나는 진창에 처박히고 맙니다. 좌절감에 소리쳐 보지만, 강철 벽에 부딪혀 메아리칠 뿐입니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -128,7 +128,7 @@
       "alternatives": [
         "아래쪽에서 제멋대로 각도를 이룬 파편과 문자열이 데이터 폭발처럼 뿜어져 나옵니다. 이제 내려갈 길을 찾을 때입니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -143,7 +143,7 @@
       "alternatives": [
         "눈을 감자마자 헌터가 코앞에 있었습니다. 얽혀 드는 스레드를 헤치고 간신히 빠져나왔습니다. 다시는 하지 말죠."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "mistranslation"
@@ -158,7 +158,7 @@
       "alternatives": [
         "당신은 친근하면서도 확고한 태도를 보였고, 상인들은 결국 한발 물러섭니다. 당신에게만 가격을 낮춰 주겠다고 합니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -201,7 +201,7 @@
       "alternatives": [
         "당신은 블리스와 함께 깔끔하게 일을 해냅니다. 손상을 전혀 입히지 않을 수는 없었지만, 최대한 줄였습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -231,7 +231,7 @@
       "alternatives": [
         "산소가 풍부한 공기 때문에 토치에서 불꽃이 튀어 작물 한 무리에 불이 붙고 맙니다. 이래서는 이곳을 구할 수 없습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"

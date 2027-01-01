@@ -11,7 +11,7 @@
       "alternatives": [
         "브랜치는 부서지기 쉽고 다루기 어렵지만, 루프 형태에 가깝게 옮기는 데 성공합니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -26,7 +26,7 @@
       "alternatives": [
         "작업 중 어떤 기척이 느껴집니다. 이어서 킬러의 칼날 같은 머리가 손을 스쳐 베고 지나갑니다. 당신은 손을 가슴에 끌어안고 화들짝 물러납니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "mistranslation"
@@ -57,7 +57,7 @@
       "alternatives": [
         "하드웨어 끊기"
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "mistranslation",
         "consistency"
@@ -271,7 +271,7 @@
       "alternatives": [
         "통로 벽에 붙어 있는 저건 뭐죠?"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"

@@ -88,7 +88,7 @@
       "ko_orig": "특성 : 자가 수리",
       "proposed": "특성: 자가 수리",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "style"
@@ -155,7 +155,7 @@
       "ko_orig": "둥둥 떠다니는 검은 형태들에 의해, 그린웨이는 통째로 잠기고 말았습니다. 무슨 일이 일어나고 있는 걸까요?",
       "proposed": "그린웨이 전체가 일렁이는 기류의 어두운 구름에 휩싸여 봉쇄되었습니다. 이곳에서 무슨 일이 일어나고 있는 걸까요?",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"

@@ -11,7 +11,7 @@
       "alternatives": [
         "감칠맛과 진한 향이 나는 송이버섯은 리코가 가장 선호하는 연구 대상입니다. '환경 민감도'가 어떻다나요?"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -41,7 +41,7 @@
       "alternatives": [
         "에쉬가 보급품을 가져오라고 했으니, 향긋한 엘린의 눈에서 자란 꾀꼬리버섯이야말로 그녀의 마음을 사로잡기에 딱 알맞겠군요."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "terminology",
         "mistranslation"
@@ -70,7 +70,7 @@
       "alternatives": [
         "\"아름다워요!\" 당신이 황금빛 버섯을 건네자 리코가 활짝 웃습니다. 버섯에 이렇게 신나 하는 사람은 처음 봅니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -85,7 +85,7 @@
       "alternatives": [
         "네오벤드가 도크 밖으로 몰래 나가고 싶어합니다. 그러려면 전이할 준비가 된 완전한 쉽마인드를 구해와야 합니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -100,7 +100,7 @@
       "alternatives": [
         "상부 칸을 밀어 열고 쉽마인드를 꽂아넣자, 서보가 긍정하듯 윙 돌아갑니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -169,7 +169,7 @@
       "alternatives": [
         "당신은 쉽마인드를 꽂고 기다립니다. 그리고 또 기다립니다. 아무것도 변하지 않습니다... 뭔가 잘못된 걸까요?"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"

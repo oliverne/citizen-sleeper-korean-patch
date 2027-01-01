@@ -41,7 +41,7 @@
       "alternatives": [
         "이 데이터는 붕괴 당시 숨겨 둔 은닉 데이터의 일부입니다. 누가, 무슨 목적으로 숨긴 걸까요?"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -71,7 +71,7 @@
       "alternatives": [
         "선단 격리 문제를 두고 논의 중인 해븐에이지 의원 중 한 명의 개인 터미널입니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -87,7 +87,7 @@
         "플럭스화된 노드",
         "플럭스 변이 노드"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "terminology",
         "consistency"
@@ -118,7 +118,7 @@
         "플럭스화된 노드",
         "플럭스 변이 노드"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "terminology",
         "consistency"
@@ -133,7 +133,7 @@
       "alternatives": [
         "이 노드는 안팎이 뒤집힌 채, 왜곡된 데이터가 표면에서 꿈틀거립니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -164,7 +164,7 @@
         "플럭스화된 노드",
         "플럭스 변이 노드"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "terminology",
         "consistency"
@@ -179,7 +179,7 @@
       "alternatives": [
         "이 노드는 동시에 두 곳에 있습니다. 뒤를 돌아볼 때마다 그곳에 있습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -210,7 +210,7 @@
         "플럭스화된 노드",
         "플럭스 변이 노드"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "terminology",
         "consistency"
@@ -313,7 +313,7 @@
       "alternatives": [
         "이 데이터는 모든 침입을 추적하고 있는 듯합니다. 피크가 접근할 때 매우 조심해야 할 겁니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -342,7 +342,7 @@
       "alternatives": [
         "피크가 매듭지어 엉킨 실타래를 풀듯 이 데이터를 들춰냅니다. 한 겹마다 그 아래 또 다른 층이 드러납니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -387,7 +387,7 @@
       "alternatives": [
         "피크가 태블릿으로 데이터를 받아 즉시 해독 작업을 시작합니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -402,7 +402,7 @@
       "alternatives": [
         "피크가 태블릿으로 데이터를 받아 즉시 해독 작업을 시작합니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"

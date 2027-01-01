@@ -55,7 +55,7 @@
       "alternatives": [
         "++ 협상 진입"
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "mistranslation",
         "terminology"
@@ -70,7 +70,7 @@
       "alternatives": [
         "+ 협상 진입"
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "mistranslation",
         "terminology"
@@ -99,7 +99,7 @@
       "alternatives": [
         "당신은 펭의 구역을 혼자 뒤져보다가 흐름에 대해 적은 메모를 찾습니다. 펭이 뭘 하고 있던 걸까요?"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "terminology",
         "consistency"
@@ -115,7 +115,7 @@
         "++ 만나기 힘든 사람",
         "++ 까다로운 남자"
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "typo",
         "consistency"
@@ -131,7 +131,7 @@
         "+ 만나기 힘든 사람",
         "+ 까다로운 남자"
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "typo",
         "consistency"
@@ -229,7 +229,7 @@
       "alternatives": [
         "당신은 실수로 기존 코드를 통째로 날려버리고, 그걸 복구하는 데에만 시간을 다 쏟고 맙니다. 진전이 전혀 없군요."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "typo"

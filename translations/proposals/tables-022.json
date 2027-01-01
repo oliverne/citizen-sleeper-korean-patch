@@ -26,7 +26,7 @@
       "alternatives": [
         "당신은 사막실 안에서 내벽에 차곡차곡 철판을 덧댑니다. 탁탁 부딪히는 모래 소리가 어느새 편안한 배경음이 됩니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -215,7 +215,7 @@
       "alternatives": [
         "솔의 우주선조차 도움이 필요한 상황입니다. 하지만 어떤 일을 먼저, 누구를 먼저 도와야 할지 가려내기가 쉽지 않습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -229,7 +229,7 @@
       "alternatives": [
         "이리저리 끌려다니며 시간을 쓰다 보니 겨우 한두 가지 일만 끝냈습니다. 일의 규모가 버겁습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "awkward"
@@ -244,7 +244,7 @@
       "alternatives": [
         "피크는 쉬지 않고 플럭스 데이터를 분석하며 그림자 프로토콜에 맞설 대응책을 시험하고 있습니다. 당신의 도움이 필요합니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "terminology",
         "consistency"

@@ -22,7 +22,7 @@
       "ko_orig": "녹슨 바닥 위로 수도 없이 겹겹이 깔린 뿌리덮개가 계속 나옵니다. 당신은 그 중에서 가냘픈, 작디 작은 새의 유골을 발견합니다.",
       "proposed": "녹슨 금속 위에서 썩어 버린 멀치 층이 겹겹이 벗겨지고, 그 안에서 창백하고 가냘픈 새의 두개골을 발견합니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "typo"
@@ -131,7 +131,7 @@
       "ko_orig": "당신은 특히 잘 자란 것들을 신중하게 골라 뽑습니다. 그 중에 몽둥이 모양 버섯의 향이 특히 환상적이네요.",
       "proposed": "당신은 잘 자란 버섯 갓들을 신중하게 골라 뽑습니다. 그중에서도 몽둥이 모양 버섯의 향이 특히 환상적이네요.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "awkward"
@@ -146,7 +146,7 @@
       "alternatives": [
         "당신은 크고 잘 자란 버섯들을 고릅니다. 풍부하고 다채로운 향이 여태껏 당신이 엘린의 눈에서 먹었던 최고의 식사들을 떠오르게 합니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "terminology",
         "consistency"
@@ -171,7 +171,7 @@
       "ko_orig": "+ 2 무작위 희귀한 버섯",
       "proposed": "+ 2 무작위 희귀 버섯",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "ui_length",
         "style"
@@ -211,7 +211,7 @@
       "alternatives": [
         "엘린의 눈에서도 거주 구역에서 완전히 벗어난 이곳은 사방이 고철 천지입니다. 안전하게, 그러면서도 쓸 만한 걸 찾는 게 관건입니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "terminology",
         "typo"
@@ -224,7 +224,7 @@
       "ko_orig": "낡은 도크에서 당신은 녹슬어 잠긴 라커를 찾아냅니다. 문을 부수자, 상태가 괜찮은 부품들이 들어 있습니다.",
       "proposed": "낡은 도크에서 당신은 녹슬어 잠긴 라커를 찾아냅니다. 문을 부수자, 안에 완벽한 상태의 부품들이 들어 있습니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -238,7 +238,7 @@
       "alternatives": [
         "문을 부수자, 무수한 별과 싸늘한 우주가 당신을 반깁니다. 당신은 간신히 엘린의 눈을 붙잡고 버팁니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "terminology"

@@ -11,7 +11,7 @@
       "alternatives": [
         "당신은 매니페스트를 무수히 연결하고 비교해가면서, 그 안에서 자연스럽게 흐름을 그립니다. 혼돈 속에 묘한 아름다움이 숨어 있군요."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -40,7 +40,7 @@
         "스페이서 교류",
         "스페이서 친목"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -138,7 +138,7 @@
       "ko_orig": "비상 배출 시스템을 쓰려면 다시 재부팅하고 라인들을 조정해야 합니다. 계약 기간이 다 가기 전에 그걸 할 시간은 없겠는데요.",
       "proposed": "비상 배출 시스템을 쓰려면 재부팅하고 라인들을 다시 조정해야 합니다. 계약 기간이 다 가기 전에 그걸 할 시간은 없겠는데요.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -152,7 +152,7 @@
       "alternatives": [
         "당신은 썩어 가는 식물과 무성한 덤불이 뒤엉킨 그린웨이의 통로들 사이에서 완전히 길을 잃고 맙니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],

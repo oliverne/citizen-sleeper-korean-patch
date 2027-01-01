@@ -26,7 +26,7 @@
       "alternatives": [
         "열심히 일하지만 실수를 몇 번 한 걸 당신도 알고 있습니다. 검사 팀이 감점을 기록할 게 분명합니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -41,7 +41,7 @@
       "alternatives": [
         "끔찍한 근무였습니다. 결국 검사 팀이 지켜보는 가운데 선체 한 구역 전체를 다시 작업해야 했습니다. 또 이러면 쫓겨나겠군요."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -56,7 +56,7 @@
       "alternatives": [
         "당신 이름 옆의 감점이 너무 쌓여 조선소에서 돌려보내졌습니다. 답답하군요."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -149,7 +149,7 @@
       "alternatives": [
         "도무지 감을 못 잡은 채 계속 덤비다가, 금세 칫을 몽땅 잃고 맙니다. 이만 떠날 시간입니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "style",
         "consistency"
@@ -222,7 +222,7 @@
       "alternatives": [
         "당신은 어쩌다 꼬인 케이블 사이에 발목까지 파묻혀 배선을 거듭합니다. 어찌어찌 시스템은 설치됐지만, 정말 힘들었습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"

@@ -26,7 +26,7 @@
       "alternatives": [
         "우주선 안으로 파고든 당신은 체계적으로 부품을 분리하고 절단합니다. 우주선이 한 조각씩 분해되기 시작합니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -40,7 +40,7 @@
       "alternatives": [
         "선체가 꽤 버티지만, 당신은 근무 시간이 끝나기 전까지 간신히 작업을 마칩니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "mistranslation"
@@ -69,7 +69,7 @@
       "alternatives": [
         "우주선 근처에서 서성이다 발각된 당신은 가까스로 전력 질주해 도망칩니다. 멈춰 섰을 때는 숨이 가쁘고 몸이 떨립니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "mistranslation"
@@ -156,7 +156,7 @@
       "alternatives": [
         "무게를 버티지 못한 당신은 선체 강판을 떨어뜨려 통로를 막아 버립니다. 잡역부들이 고래고래 소리치는 동안 절름거리며 물러납니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -183,7 +183,7 @@
       "alternatives": [
         "연줄은 없지만 기술은 있습니다. 조선공들이 그 실력을 눈여겨봐 준다면, 한자리 차지할 수 있을지도 모릅니다..."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "awkward"
@@ -198,7 +198,7 @@
       "alternatives": [
         "선체 강판을 이중 밀봉할 줄 안다는 사실에 감탄한 조선공이 당신의 견습을 허락합니다. 교대 시간이 되자 그는 팁을 슬쩍 건네줍니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -225,7 +225,7 @@
       "alternatives": [
         "조선공들은 당신을 전혀 상대하려 하지 않습니다. 공구 상자에 걸려 넘어져 상자에 세게 부딪힌 뒤 웃음거리만 되어 쫓겨납니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "mistranslation"

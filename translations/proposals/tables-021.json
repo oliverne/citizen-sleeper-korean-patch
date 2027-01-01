@@ -24,7 +24,7 @@
       "alternatives": [
         "적당한 선원들을 확보했습니다. 그들은 보급 임무 중 브라이어를 경계선 너머로 호송하기로 동의했습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -60,7 +60,7 @@
       "ko_orig": "실수로 당신은 비료를 너무 많이 줘버려서, 물을 몽땅 빼버려야 했습니다. 당신과 에쉬는 지쳐서 널브러집니다.",
       "proposed": "실수로 비료를 너무 많이 주는 바람에 물을 몽땅 빼내야 했습니다. 당신과 에쉬는 지쳐서 널브러집니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -100,7 +100,7 @@
       "ko_orig": "시스템들을 휩쓸고 간 파도는, 문자 몇 개로 표현할 수 없는 손상을 남기고 말았습니다. 온 사방에 사소한 고장이 수천 개가 넘는군요...",
       "proposed": "파도는 무엇보다 시스템, 특히 우주선의 시스템에 큰 타격을 입혔습니다. 사방에 손볼 자잘한 고장이 수천 건은 되겠군요.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -112,7 +112,7 @@
       "ko_orig": "당신을 사막실 안으로 들여보내줄 것 같지는 절대 않습니다만, 여기 보조 시스템들만 해도 당신의 손길이 보살필 수 있는 게 얼마나 많은데요.",
       "proposed": "선원들이 사막실 안으로 들여보내 주지는 않겠지만, 손길이 필요한 보조 시스템은 얼마든지 있습니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -126,7 +126,7 @@
       "alternatives": [
         "플럭스 현상으로 망가진 셔터 제어 시스템을 손봅니다. 진전은 느리지만, 선원들도 수리한 흔적을 알아챌 겁니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "terminology",
         "consistency"
@@ -154,7 +154,7 @@
       "alternatives": [
         "아키가 플럭스와 서서히 진행되는 노후화로부터 사막실을 보호할 방안을 고안했습니다. 그걸 실행에 옮기려면 당신의 도움이 필요합니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "terminology",
         "consistency"

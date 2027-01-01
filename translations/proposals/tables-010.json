@@ -33,7 +33,7 @@
       "ko_orig": "일은 힘들지만 당신의 마음속에 자리잡은 걱정들을 잠시나마 잊는 데에는 도움이 됩니다. 오래지 않아 당신은 처리장의 한쪽을 깨끗하게 치워냅니다. ",
       "proposed": "일은 힘들지만 마음속에 자리 잡은 걱정들을 잠시나마 잊는 데는 도움이 됩니다. 오래지 않아 당신은 처리장의 상당 부분을 깨끗하게 치워냅니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "mistranslation"
@@ -46,7 +46,7 @@
       "ko_orig": "일을 끝내자 드라고스가 당신보고 사무실로 와보라고 손짓합니다. 이야기할 게 있나보군요.",
       "proposed": "교대 근무를 끝내자 드라고스가 처리장 한쪽의 사무실로 와보라고 손짓합니다. 이야기할 게 있나 보군요.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "typo"
@@ -71,7 +71,7 @@
       "ko_orig": "통로가 참 복잡하게도 되어 있네요. 하지만 직감 덕분인지, 아니면 순전히 행운인지 당신은 새로운 장소들을 쏙쏙 골라 찾아냅니다.",
       "proposed": "로툰다의 통로는 어지러울 만큼 복잡하지만, 직감 덕분인지 순전한 행운인지 당신은 우연히 새로운 장소를 찾아냅니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -84,7 +84,7 @@
       "ko_orig": "어디로 가는지도 제대로 모른 채로 당신은, 그저 분주히 움직이는 사람들과 화물들에 떠밀리느라 시간을 잔뜩 씁니다. 지치기만 하는군요. 그만 합시다.",
       "proposed": "당신은 어디로 가는지도 모른 채 화물과 인파에 떠밀리기만 하다 지쳐서 포기하고 맙니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "typo"
@@ -109,7 +109,7 @@
       "ko_orig": "몇 년이나 개조를 반복하는 바람에 앰버는 꽤 나약한 환자 꼴이 되었군요. 어디를 손볼 때마다 두 걸음 앞으로 갔다가 한 걸음 뒤로 걷는 꼴입니다.",
       "proposed": "몇 년이나 개조를 반복하는 바람에 앰버는 꽤 약한 환자 신세가 되었군요. 어디를 손볼 때마다 두 걸음 나아갔다가 한 걸음 물러나는 꼴입니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -145,7 +145,7 @@
       "ko_orig": "길을 잃고 헤매다가, 마침내 도착했다고 생각했더니 왠지 거기는 출발점이네요. 당신은 완전히 지쳐 배달을 몽땅 포기하고 돌아갑니다. 민지가 노발대발하는군요.",
       "proposed": "미로 같은 통로에서 길을 잃고 헤매다 결국 지쳐서 주문을 다 배달하지 못한 채 돌아옵니다. 민지가 노발대발하는군요.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -157,7 +157,7 @@
       "ko_orig": "주머니 속에서 신호음이 들립니다. 목표를 포착한 겁니다. 리퍼웜, 네 차례란다.",
       "proposed": "주머니 속의 진동이 목표를 찾았음을 알립니다. 이제 리퍼웜을 꽂아 넣을 차례입니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -170,7 +170,7 @@
       "ko_orig": "로우엔드의 이름도 없는 아파트들로 국수를 배달하고 팁을 달라고 요청하는 건 두둑한 배짱과 대담무쌍함을 요구합니다.",
       "proposed": "로우엔드의 이름 모를 주거 구역까지 국수를 배달하고 팁을 요구하려면 두둑한 배짱과 어느 정도의 대담함이 필요합니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -194,7 +194,7 @@
       "ko_orig": "길을 잃고 헤매다가, 마침내 도착했다고 생각했더니 왠지 거기는 출발점이네요. 당신은 완전히 지쳐 배달을 몽땅 포기하고 돌아갑니다. 민지가 노발대발하는군요.",
       "proposed": "미로 같은 통로에서 길을 잃고 헤매다 결국 지쳐서 주문을 다 배달하지 못한 채 돌아옵니다. 민지가 노발대발하는군요.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -206,7 +206,7 @@
       "ko_orig": "민지가 켈프 스택을 수리하는 동안 배달을 중단하지만, 사람들은 여전히 주문을 보냅니다.",
       "proposed": "민지가 켈프 스택을 수리하는 동안 배달을 중단했지만, 사람들은 여전히 주문을 넣으려 합니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -219,7 +219,7 @@
       "ko_orig": "안키타가, 창고에 고장난 수리용 드론 두 개를 가지고 있습니다. 이걸 재배선하는 데 성공한다면, 앰버그리스를 고치는 데 쓸 수 있을 겁니다.",
       "proposed": "안키타가 창고에 고장 난 수리용 드론 두 대를 가지고 있습니다. 재배선에 성공한다면 앰버그리스를 고치는 데 쓸 수 있을 겁니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "awkward"
@@ -245,7 +245,7 @@
       "ko_orig": "드론 하나는 전원이 꺼지기 전 두 시간 정도 작동했습니다만, 다른 하나는 불이 붙더니 순식간에 자기 자신과 당신까지 구워버립니다. 안키타가 화를 내네요.",
       "proposed": "드론 하나는 합선되기 전까지 두 시간 정도 버텼지만, 다른 하나는 곧바로 불이 붙어 자기 자신과 당신까지 구워버렸습니다. 안키타가 짜증 난 표정을 짓네요.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -273,7 +273,7 @@
       "alternatives": [
         "+ 사이클당 선체 복원"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "ui_length"
@@ -286,7 +286,7 @@
       "ko_orig": "해븐에이지 보안 부서는 도면을 가지고 있을 것이 분명합니다. 그걸 훔쳐낸다면 이 장소에 대해 알아내는 굉장히 빠른 방법이 될 테지만... 당연히 굉장히 위험하겠죠.",
       "proposed": "해븐에이지 보안 부서는 도면을 가지고 있을 겁니다. 그걸 훔치는 게 이곳을 파악하는 가장 빠른 방법이겠지만... 가장 위험한 방법이기도 하겠죠.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"

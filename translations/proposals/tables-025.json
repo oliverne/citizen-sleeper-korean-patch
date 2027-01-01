@@ -51,7 +51,7 @@
       "alternatives": [
         "펭은 당신이 눈의 오래된 시스템에서 파낸 솔하임 데이터라면 무엇이든 좋게 쳐줄 것입니다. 그걸로 뭘 하려는지는, 뭐, 상상에 맡깁시다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "terminology",
@@ -65,7 +65,7 @@
       "ko_orig": "펭이 데이터 묶음으로부터 마침내 무언가 발견했습니다. 그는 당신에게 빨리 이걸 말해주고 싶어 흥분한 상태입니다.",
       "proposed": "펭이 마지막 데이터 묶음에서 무언가를 발견했습니다. 그는 당신에게 이걸 빨리 말해주고 싶어 매우 들뜬 상태입니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "mistranslation"
@@ -78,7 +78,7 @@
       "ko_orig": "데이터를 업로드하자 네오벤드가 고통인지 기쁨인지 모르게 윙 소리를 냅니다. 도대체 뭐라고 말해야 할지요.",
       "proposed": "자판기에 데이터를 업로드하자 네오벤드가 고통인지 기쁨인지 모를 윙 소리를 냅니다. 어느 쪽인지 분간하기 어렵습니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "mistranslation"
@@ -132,7 +132,7 @@
       "alternatives": [
         "잠금이 절그럭거리며 열리고, 금속 문이 어둠 속으로 스르륵 열립니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -147,7 +147,7 @@
       "alternatives": [
         "잠금이 절그럭거리며 열리고, 금속 문이 어둠 속으로 스르륵 열립니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -222,7 +222,7 @@
       "ko_orig": "리퍼웜이 에이전트 데이터에서 작은 둥지를 틉니다. 즐거운 시간 보내, 꼬마 친구.",
       "proposed": "리퍼웜이 에이전트 데이터 사이에 작은 둥지를 틉니다. 즐거운 시간 보내세요, 꼬마 친구.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "style"
@@ -235,7 +235,7 @@
       "ko_orig": "리퍼웜이 에이전트 데이터에서 작은 둥지를 틉니다. 즐거운 시간 보내, 꼬마 친구.",
       "proposed": "리퍼웜이 에이전트 데이터 사이에 작은 둥지를 틉니다. 즐거운 시간 보내세요, 꼬마 친구.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "style"

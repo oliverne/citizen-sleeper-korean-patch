@@ -11,7 +11,7 @@
       "alternatives": [
         "파즈는 쉽마인드를 살 거래처가 있지만, 엘린의 눈에서 나온 것은 값이 낮게 쳐진다고 미리 일러둡니다. 150 크리오입니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "terminology",
         "consistency"
@@ -143,7 +143,7 @@
       "alternatives": [
         "고도의 기계는 엘린의 눈에서 찾기 힘든 물건이죠. 조선소는 쉽마인드 조각을 살 수 있다면 얼마든지 대가를 지불할 겁니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "terminology",
         "consistency"
@@ -158,7 +158,7 @@
       "alternatives": [
         "사무실에 있는 슬레이트는 해븐에이지가 엘린의 눈 내 갱단의 활동을 추적할 정보를 수집하며, 보상도 지급한다고 광고하고 있습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "terminology",
         "consistency",
@@ -189,7 +189,7 @@
       "alternatives": [
         "해븐에이지의 동향에 대한 정보를 야타간 집행자가 로우엔드 주민들에게서 사들인다는 이야기를 들었습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "awkward"
@@ -232,7 +232,7 @@
       "alternatives": [
         "이 반쯤 짓다 만 아파트는 기억 속에서 잊힌 것 같습니다. 누구도 마무리 지으려 하지 않겠죠. 고철만 충분히 있다면 밀폐할 수 있을지도 모릅니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "consistency",
