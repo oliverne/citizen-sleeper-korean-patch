@@ -27,7 +27,7 @@
       "alternatives": [
         "플럭스 사태가 만들어낸 공포는 온갖 소문으로 번졌고, 그 소문에 많은 이들이 집을 떠났습니다. 물론 두 번째 붕괴가 올 거라는 이야기는 들은 척도 하지 않은 채 엘린의 눈에 버티고 남은 사람들도 있지만요. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -57,7 +57,7 @@
       "alternatives": [
         "에쉬는 승선 경사로에 한쪽 발을 올린 채 피크와 다투고 있습니다. 주변의 피난민들도 끼어들고 싶은 듯 두 사람을 눈치 보며 바라보지만 에쉬의 힘과 위압적인 태도에 눌려 주저합니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency"
       ],
@@ -71,7 +71,7 @@
       "alternatives": [
         "\"그저 이 항성계에 우리 회사가 발붙일 자리를 지키겠다는 이유 하나로, 아무도 원하지 않고 아무도 필요로 하지 않는 걸 유지하느라 일하고.\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],

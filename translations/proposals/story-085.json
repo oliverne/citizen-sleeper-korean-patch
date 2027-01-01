@@ -41,7 +41,7 @@
       "alternatives": [
         "\"나도 잘 모르겠어.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -70,7 +70,7 @@
       "alternatives": [
         "\"그냥 말하고 싶은 건, 나도 이해할 것 같다는 거야.\" 분명 오래 생각한 듯 피크가 다시 말을 꺼냅니다. \"탈출해야 한다는 갈망, 그 모든 것에서 벗어나고 싶은 마음 말이야.\" 피크가 자조하듯 웃습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -84,7 +84,7 @@
       "alternatives": [
         "\"그래.\" 피크가 당신 쪽으로 몸을 돌립니다. \"네가 왜 슬리퍼가 됐는지 알 것 같아. 그리고 네가 왜 거기서 도망쳤는지도.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency"
       ],
@@ -113,7 +113,7 @@
       "alternatives": [
         "\"다시 한번 말하지만, 센서 작업 정말 대단했어. 네가 만든 그 맹점... 분명 엄청난 이점이 되어줄 거야.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -128,7 +128,7 @@
       "alternatives": [
         "\"그 일을 맡을 수 있었던 건 에쉬 어머니가 산사나무의 관리자였기 때문이야. 에쉬가 내 이름도 배정 명단에 올려 줬지.\" 피크가 활차 시동 장치를 찾습니다. \"에쉬는 늘 날 구해 줘.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency"
       ],
@@ -142,7 +142,7 @@
       "alternatives": [
         "피크가 활차를 끌고 도크를 빠져나와 통로로 향합니다. \"이제 거기서도 브라이어 없이 어떻게든 버티겠지. 선택지가 없으니까.\" 피크가 미소를 짓습니다. \"솔직히 우리가 떠난 걸 알았을 때 에쉬 어머니 표정이 어땠을지 보고 싶기도 하네.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -156,7 +156,7 @@
       "alternatives": [
         "\"그래, 나머진 이제 내가 할게.\" 피크가 얼굴에 달라붙은 머리를 넘깁니다. \"이번 사이클에 넌 이미 충분히 해줬으니까.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "terminology"
       ],

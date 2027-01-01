@@ -11,7 +11,7 @@
       "alternatives": [
         "등을 구부리고 앉은 채 먼 곳을 바라보는 에쉬에게 피크가 뭔가를 힘주어 설명하고 있습니다. 그러다 에쉬가 갑자기 당신을 발견합니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -26,7 +26,7 @@
       "alternatives": [
         "피크가 멈춰 서서 긴장감이 고조되는 두 사람 사이를 번갈아 바라봅니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -41,7 +41,7 @@
         "\"네가 더 잘 날았다면...\"",
         "\"네가 더 잘 도망쳤다면...\""
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "mistranslation"
       ],
@@ -55,7 +55,7 @@
       "alternatives": [
         "피크는 불안한 표정입니다. \"그래도 잘 풀렸어.\" 당신을 바라보며 호소합니다. \"흐름 때문에 경계선 시스템이 완전히 먹통이 됐어. 난민선단은 자유로워졌고 해븐에이지도 물러서고 있어.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency"
       ],
@@ -153,7 +153,7 @@
       "alternatives": [
         "문득 화물칸에 밀어 넣어 두었던, 노란 문양이 그려진 매끈한 상자들이 떠오릅니다. 에쉬가 그냥 보급품일 뿐이라고 했던 바로 그 상자들입니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -168,7 +168,7 @@
       "alternatives": [
         "\"경계선이 철거되지 않는다면, 뭔가 그걸 바꿀 수 있는 게 필요하다고 생각했어.\" 그녀가 당신을 반항적으로 바라봅니다. \"그 사람들이 그냥 얌전히 선량한 시민처럼 죽어야 했다고 말하려는 거야?\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -211,7 +211,7 @@
       "alternatives": [
         "\"슬리퍼.\" 에쉬가 끄덕입니다. \"방금 전엔 정말 잘해줬어.\" 그녀가 미소를 보입니다. \"너랑 피크를 못 기다려서 미안해, 하지만 경계선이 무너지는 걸 보니 바로 들어가야만 했어.\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -225,7 +225,7 @@
       "alternatives": [
         "\"솔직히는...\" 피크가 덧붙입니다. \"믿을 수가 없어. 흐름 때문에 경계선 시스템 전체가 먹통이 됐어. 난민선단은 자유로워졌고 해븐에이지는 물러서고 있어.\" 피크가 당신에게 웃어 보입니다. \"네가 우리에게 행운을 몰고 다니나 봐.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "typo"

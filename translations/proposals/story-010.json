@@ -40,7 +40,7 @@
       "alternatives": [
         "안키타가 중앙 드럼과 연결되는 탱크의 끝단에 다다르자, 당신에게 멈추라는 신호를 보냅니다. 당신은 조금씩 앞으로 기어가 끝단 너머를 내려다봅니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -84,7 +84,7 @@
         "\"저건 누구...\"",
         "\"누군지...\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "mistranslation"
@@ -142,7 +142,7 @@
       "alternatives": [
         "\"애쉬턴, 미친놈 같으니라고. 여기서 뭘 하는 거지?\" 그녀가 총구를 애쉬턴의 머리에 조준한 채로 일어섭니다. \"고작 괴상한 실험이나 하려고 내 쉽마인드를 뜯어 갔겠다?\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "awkward"

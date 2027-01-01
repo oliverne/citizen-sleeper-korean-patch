@@ -11,7 +11,7 @@
       "alternatives": [
         "그가 당신과 눈을 마주치더니, 당신의 머리를 똑바로 겨눌 때까지 천천히 총을 들어 올립니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "typo",
@@ -39,7 +39,7 @@
       "alternatives": [
         "\"하지만 계약은 파기됐잖아.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -53,7 +53,7 @@
       "alternatives": [
         "\"그만둬!\""
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "mistranslation",
         "typo"
@@ -97,7 +97,7 @@
       "alternatives": [
         "당신은 앞으로 뛰쳐나가고, 총성이 울리더니 총알이 등 뒤를 스쳐 지나갑니다. 총을 움켜쥔 당신은 죽어 버린 에단의 몸 뒤에 무릎을 꿇고 발사합니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "typo",
@@ -113,7 +113,7 @@
       "alternatives": [
         "누군가 뛰는 소리도, 그 무엇도 들리지 않습니다. 오직 당신의 숨소리만 들립니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"

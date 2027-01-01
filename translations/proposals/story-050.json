@@ -26,7 +26,7 @@
       "alternatives": [
         "\"앞에 있는 물체는 잘리고 끊겨, 뿌리도 가지도 없이 몸통만 남은 나무 같은 모습입니다.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -39,7 +39,7 @@
       "ko_orig": "그러더니 어디선가 다시 날아와서는 또 주위를 날아다니며 수색합니다.",
       "proposed": "그러더니 다른 곳에 다시 나타나, 무언가를 찾듯 다시 미끄러지며 수색합니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -92,7 +92,7 @@
       "ko_orig": "내비게이터도 그 사실을 알아챕니다. 구체들을 더 잘 조종하려 위치를 바꾸려 하지만 움직일 수 없습니다. 행성 모형을 끌어당기는 무언가가 내비게이터까지 붙잡아 둔 것입니다. 내비게이터가 갑자기 절박하고 다급한 눈길로 당신을 바라봅니다.",
       "proposed": "내비게이터도 그 사실을 알아챕니다. 구체들을 더 잘 다루기 위해 위치를 바꾸려 하지만 움직일 수 없습니다. 항성계를 끌어당기는 무언가가 내비게이터까지 붙잡아 둔 것입니다. 내비게이터가 갑자기 절박하고 다급한 눈길로 당신을 바라봅니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "awkward",
         "consistency"
@@ -105,7 +105,7 @@
       "ko_orig": "당신은 내비게이터의 옆에 서서 브랜치들이 마치 갈라진 번개처럼 번쩍이다가, 마침내 희미해지는 걸 함께 바라봅니다.",
       "proposed": "당신은 내비게이터의 옆에 서서 가지들이 마치 갈라진 번개처럼 번쩍이며 뒤틀리다가, 마침내 사그라지며 희미해지는 걸 함께 바라봅니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency"
       ],
@@ -117,7 +117,7 @@
       "ko_orig": "거기 있는 킬러는, 눈이 먼 채로, 시스템이 망가진 채로 마구 날뛰며 사방을 후려치고 있습니다. 그렇게 부딪칠 때마다 조각나다가, 마침내 칼날 모양의 머리밖에 남지 않게 되고, 그 머리마저 곧 산산조각나고 맙니다. ",
       "proposed": "시스템이 무너지자 킬러는 눈이 먼 채 사방에 깜박이며 나타나 마구 날뛰고 있습니다. 다시 나타날 때마다 몸의 일부가 사라지다가, 마침내 칼날 모양의 머리만 남고, 그마저 곧 산산조각 나고 맙니다. ",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "typo",
@@ -131,7 +131,7 @@
       "ko_orig": "당신은 내비게이터의 옆에 서서 메인프레임에 전원을 공급하던 브랜치들이, 이제는 서로 얽히고 얽혀 만든 완벽한 원형을 함께 바라봅니다.",
       "proposed": "당신은 내비게이터의 옆에 서서 한때 메인프레임에 양분을 대던 데이터 가지들이 엮여 두 사람을 둘러싼 완벽한 원형을 함께 바라봅니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "mistranslation"
@@ -196,7 +196,7 @@
       "ko_orig": "내비게이터가 루프를 보더니 몸을 부르르 떱니다. \"고통을 느낄 수 있다면, 분명히 저 되풀이되는 감옥이 선사해주긴 하겠지.\"",
       "proposed": "내비게이터가 루프를 보더니 몸을 부르르 떱니다. \"고통을 느낄 수 있다면, 저 되풀이되는 감옥이 분명 그 고통을 선사해 주긴 하겠지.\"",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "awkward"

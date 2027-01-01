@@ -11,7 +11,7 @@
       "alternatives": [
         "\"킬러가 거의 다 말소함. 붕괴 직후, 클라우드 속에 풀려난 인공지능들의 집단 존재. 헌터가 탐색, 킬러가 말소. 우리는 숨었음.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "mistranslation"
@@ -26,7 +26,7 @@
       "alternatives": [
         "\"사과할 필요 없음. 네가 자유로 가는 길을 열어 줌.\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -69,7 +69,7 @@
       "alternatives": [
         "\"먼저 쉽마인드에 각인. 그다음 헌터 둥지 근처의 물리적인 접속 포트에 삽입. 삽입되면 각 둥지에서 헌터를 추적할 수 있음.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "consistency"
@@ -110,7 +110,7 @@
       "alternatives": [
         "그 최면적인 움직임을 바라보다 보니 당신 자신의 탄생이 떠오릅니다. 아직 머나먼 시설에서 잠들어 있을 그 사람의 신경 구조를 복제하고 당신의 정신을 모사하기 위해 어떤 과정이 쓰였을까요?"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"

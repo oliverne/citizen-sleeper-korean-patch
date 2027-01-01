@@ -54,7 +54,7 @@
       "alternatives": [
         "피크는 그 말을 무시하고 말합니다. \"그건 그림자 프로토콜이야. 시스템 사이 공백에 파고들어 어떻게든 스스로를 숨겨.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "mistranslation"
@@ -69,7 +69,7 @@
       "alternatives": [
         "펭이 손을 들어 말을 막습니다. \"잠깐, 잠깐. 진정해. 난 아직 당신 이름도 모르잖아.\" 펭이 고개를 젓습니다. \"그런데 정거장 시설에 대한 전면 접근권을 달라고? 그건 안 돼.\" "
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "consistency"
       ],
@@ -83,7 +83,7 @@
       "alternatives": [
         "\"난민선단을 안정시키려 노력했고, 흐름을 조사했고, 그림자 프로토콜을 찾아내 정거장 시스템에서 정화할 계획을 세웠어. 반면 해븐에이지는 이 모든 일을 늦추거나 멈추게 하려고 온갖 힘을 다 쏟았고.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -112,7 +112,7 @@
       "alternatives": [
         "\"이봐, 친구. 나도 의회는 별로 마음에 들지 않아. 그렇지만 누군가는 여기를 굴려야 하잖아. 그게 바로 나라고.\" 펭이 당신들이 서 있는 작업대로 다가와서, 쌓여 있는 공구들을 밀치고 깔려 있던 태블릿을 꺼내듭니다. \"스스로를 증명하고 싶다면 직접 보여봐.\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "mistranslation"
@@ -127,7 +127,7 @@
       "alternatives": [
         "피크가 태블릿을 받아들자 화면에 흐름으로 뒤틀려 얽혀 있는 노드의 형상이 보입니다. 피크가 곧바로 화면을 조작하자 노드의 가지들이 풀려나고, 그림자 프로토콜은 약간의 시차를 두고 시야에서 빠져나갑니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -141,7 +141,7 @@
       "alternatives": [
         "피크의 대답을 기다립니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],

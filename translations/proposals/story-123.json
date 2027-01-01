@@ -37,7 +37,7 @@
       "alternatives": [
         "잠시 후 리코가 멈춰 서더니 같이 앉자고 손짓합니다. \"슬리퍼, 엘린의 눈에 무슨 일이 벌어지고 있다는 건 알아요.\" 그녀가 식물들을 바라봅니다. \"플럭스 현상이 닥쳤다는 건 모두 느꼈고, 이제 다들 앞으로 무슨 일이 벌어질지 이야기하고 있죠.\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "terminology"
       ],
@@ -76,7 +76,7 @@
       "alternatives": [
         "\"같이 떠나실 수도 있어요...\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -102,7 +102,7 @@
       "ko_orig": "리코가 미소를 짓습니다. \"우리는 모두 스스로를 이해해야 해요, 슬리퍼. 무엇이 우리를 이끄는 원동력인지 말이에요. 당신이 그걸 잘 파악해서 결정을 내렸을 거라고 생각해요. 하지만, 왜 그래야 하는지도 항상 반문해보는 게 좋아요.\" 그녀가 당신의 팔에 떨리는 손을 얹습니다. \"부디 그걸 소홀히 하지 말아요.\" ",
       "proposed": "리코가 미소를 짓습니다. \"우리는 모두 스스로를 이해해야 해요, 슬리퍼. 무엇이 우리를 이끄는 원동력인지 말이에요. 당신이 그걸 잘 파악해서 결정을 내릴 거라고 생각해요. 하지만, 왜 그래야 하는지도 항상 반문해 보는 게 좋아요.\" 그녀가 당신의 손에 떨리는 손을 얹습니다. \"부디 그걸 소홀히 하지 말아요.\" ",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "typo"
@@ -178,7 +178,7 @@
       "alternatives": [
         "정원은 일종의 유산으로, 앞으로 이곳을 돌보러 올 이들에게 물려지게 됩니다. 그 사람이 누구일지 궁금해집니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -191,7 +191,7 @@
       "ko_orig": "당신은 사막실의 로크를 지나 다시 차가운 풍경의 선내로 돌아갑니다. ",
       "proposed": "당신은 사막실의 로크를 지나 다시 서늘하고 고요한 선내로 돌아갑니다. ",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -241,7 +241,7 @@
       "ko_orig": "당신은 그들의 대화를 지켜보다 등을 돌려 걸어나옵니다. 무거운 책임감에도 불구하고 지금만큼은 가벼운 걸음으로요. 리코와 아키가 서로 대화를 나누며 보이고 있던 미소가, 당신의 입에도 저절로 피어납니다. ",
       "proposed": "당신은 그들의 대화를 지켜보다 등을 돌려 걸어 나옵니다. 무거운 책임감에도 불구하고 지금만큼은 가벼운 걸음으로요. 리코와 아키가 서로 나누던 미소가 당신의 입가에도 저절로 피어납니다. ",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "style"
@@ -267,7 +267,7 @@
       "ko_orig": "먼저 침묵을 깨는 건 그녀입니다. ",
       "proposed": "먼저 침묵을 깨는 건 그녀입니다. 그리고 그제야 이 순간이 끝났음을 깨닫습니다. ",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],

@@ -11,7 +11,7 @@
       "alternatives": [
         "하지만 지금 와서 후회할 시간은 없습니다. 이런 상황에서라면 아무리 적은 보급품이라도 큰 환영을 받을 겁니다. 당신은 브라이어를 지켜보며 그 생각에 집중한 채 불안하게 하역이 끝나기를 기다립니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -42,7 +42,7 @@
       "alternatives": [
         "그러다 문득 브라이어가 모습을 드러냅니다. 칠흑 같은 어둠 속 푸른빛을 띠며, 봉쇄선에서 멀어져 정거장을 향해 큰 호를 그리며 돌아옵니다. 완벽한 탈출입니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -116,7 +116,7 @@
       "alternatives": [
         "피크는 아무 말도 하지 않습니다. 브라이어가 테두리 가장자리에 있는 시설로 끌려가는 모습을 지켜보자, 속이 텅 비어 버리는 듯합니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -160,7 +160,7 @@
       "alternatives": [
         "\"이건 멍청한 짓이었어, 슬리퍼.\" 피크가 당신을 향해 고개를 돌립니다. 눈가가 젖어 있습니다. \"멍청한 계획이었어.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -174,7 +174,7 @@
       "alternatives": [
         "\"배도 있었고, 자유도 있었는데. 이제 우리한테 뭐가 남았지?\" 피크가 좌절하며 유리창을 쾅 내려칩니다. 깜짝 놀란 당신이 움찔합니다. \"난 절대 다시 갇히지 않을 거야. 절대로.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -188,7 +188,7 @@
       "alternatives": [
         "당신과 피크는 브라이어로 달려 들어가 텅 비어 버린 화물칸에 섭니다. 그 변화가 두 사람이 이뤄낸 성과를 떠올리게 합니다. 주위를 둘러보니 만족감이 더욱 커집니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "awkward"
@@ -217,7 +217,7 @@
       "alternatives": [
         "당신은 화물칸을 가로질러 두 사람 옆의 딱딱한 금속 바닥에 앉습니다. \"에쉬...\" 피크가 묻습니다. \"혹시 난민선단에 우리 의자까지 주고 온 거야?\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency"
       ],
@@ -231,7 +231,7 @@
       "alternatives": [
         "\"정박하자마자 사람들이 보급품을 내리려고 배로 몰려왔어. 물론 봉쇄선 안으로 들어간 직후에 내가 온다고 알리긴 했지. 그런데 정말 많은 사람이 있었어. 아이들과 가족들이 나를 보며 웃고 내게 악수를 청했어.\"  "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"

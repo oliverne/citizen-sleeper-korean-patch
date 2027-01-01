@@ -11,7 +11,7 @@
       "alternatives": [
         "에단이 한숨을 길게 내쉬며 손바닥으로 눈을 빠르게 문지릅니다. \"네 말이 맞아.\" 그가 조용히 말합니다. \"이젠 재미없군.\" 그가 권총집 쪽으로 손을 뻗습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "consistency"
@@ -26,7 +26,7 @@
       "alternatives": [
         "\"이봐!\" 그가 바를 쾅 내리칩니다. \"칫 받으라고!\" 바텐더가 그를 무시하자, 에단은 크게 한숨을 내쉬며 손바닥으로 눈두덩이를 문지릅니다. 그가 권총집 쪽으로 손을 뻗습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "consistency"
@@ -41,7 +41,7 @@
       "alternatives": [
         "바텐더가 당신을 경계하듯 바라봅니다. 당신은 몸을 낮추고 총을 집어 듭니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -55,7 +55,7 @@
       "alternatives": [
         "에단이 당신 쪽으로 고개를 살짝 돌리며 날카롭고 창백한 눈으로 당신을 응시합니다. 바텐더는 뒤로 물러납니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -69,7 +69,7 @@
       "alternatives": [
         "딸깍거리는 소리만 납니다. 이제 모두의 관심은 당신과 에단에게 쏠려 있습니다. 에단은 멍하니 당황한 표정으로 자신의 총을 바라봅니다. 뒤에서 바텐더가 손을 들어 보입니다. 총알 열 발이 반짝이고 있습니다. 에단이 엎어져서 자고 있을 때 빼냈군요."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "typo"
@@ -98,7 +98,7 @@
       "alternatives": [
         "\"그만하자. 로그나 마저 작성하고 현상금이나 청구해야겠어.\" 에단이 태블릿을 톡톡 두드리며 말합니다. \"놀이는 끝났어.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -127,7 +127,7 @@
       "alternatives": [
         "맞은 자리의 얼얼함이 가시며, 당신도 비틀거리며 일어납니다. 관자놀이를 문지르고 있는 에단의 얼굴이 창백합니다. 뭔가 딸깍이는 소리가 들립니다. 동전을 세는 듯한... 아뇨. 탄창에 총알을 넣는 듯한."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "style"
       ],
@@ -141,7 +141,7 @@
       "alternatives": [
         "\"다 죽여버릴 거야!\" 그가 악을 씁니다. 뒤로 비틀거리다 벽에 부딪히고는 문 쪽을 향해 휙 돌아섭니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -213,7 +213,7 @@
       "alternatives": [
         "빈 의자를 바라봅니다. 그가 앉아 있던 빈 의자를요. 미소를 짓습니다. 태블릿이 띵 소리를 내며 쫓던 목표물이 죽었다는 알림이 뜰 때의 에단을 상상해 봅니다. 소리를 지르고 욕하는 모습까지도요. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style",
@@ -230,7 +230,7 @@
         "\"보고 싶었어?\" 에단이 당신을 향해 비틀린 미소를 짓습니다.",
         "\"보고 싶었어?\" 에단이 당신을 향해 억지 미소를 보입니다."
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "awkward"
       ],

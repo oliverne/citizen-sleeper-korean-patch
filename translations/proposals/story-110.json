@@ -11,7 +11,7 @@
       "alternatives": [
         "피크가 휙 돌아봅니다. \"괜찮다고?\" 피크가 화를 냅니다. \"이걸 우리끼리 결정하고 시도해야 한다는 게, 정말 괜찮다고?\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -68,7 +68,7 @@
       "alternatives": [
         "\"하지만...\" 피크가 말을 멈춥니다. \"그 시스템들에 들어갈 방법도 필요해. 해븐에이지가 안전을 이유로 대부분을 잠가 놓았으니까. 그냥 걸어 들어갈 순 없을 거야.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -83,7 +83,7 @@
       "alternatives": [
         "두 사람은 계획에 대한 기대감과, 세부 사항은 너무 깊이 들여다보지 않으려는 마음에 떠밀려 함께 브라이어를 빠져나갑니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -97,7 +97,7 @@
       "alternatives": [
         "당신은 남아 있는 질문들을 머릿속 뒤편으로 밀어 둡니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],

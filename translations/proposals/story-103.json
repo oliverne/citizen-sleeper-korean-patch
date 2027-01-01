@@ -47,7 +47,7 @@
       "alternatives": [
         "\"사막실은 이미 망가지고 있는 중이야.\" 그녀가 뿌연 먼지 안을 바라봅니다. \"더 오래 갈 거라고 생각했지만, 마지막 흐름 이후로...\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "terminology"
@@ -62,7 +62,7 @@
       "alternatives": [
         "\"준비되면 사막실을 보강할 작업을 시작하자. 다음 흐름 현상이 오기 전에 대비해야 해.\" 아키의 눈에 아직 채 마르지 않은 눈물이 반짝입니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "terminology"
@@ -141,7 +141,7 @@
       "alternatives": [
         "\"사막실이 안정을 되찾고 나니, 우리 시야가 얼마나 좁았는지를 문득 알게 되었어.\" 아키가 당신을 바라봅니다. 뭔가 묘하게 달라진 모습입니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "style"

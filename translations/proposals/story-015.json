@@ -11,7 +11,7 @@
       "alternatives": [
         "매끈한 재킷을 걸친 남자가 입꼬리를 크게 올리며 비웃습니다. 당신은 이자가 골칫거리라는 걸 단번에 알아챕니다. \"여기까지 도망쳐 와 놓고 한곳에 가만히 있었다고?\" 그가 잔인하게 웃습니다. \"슬리퍼들은 원래 이래? 난 처음 잡아 보거든.\""
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "awkward",
         "mistranslation"
@@ -26,7 +26,7 @@
       "alternatives": [
         "남자가 고리 하나를 완벽한 원 두 개로 분리합니다. \"그 넓은 우주를 지나 문명권에 닿기가 얼마나 힘든데.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency"
       ],
@@ -40,7 +40,7 @@
       "alternatives": [
         "\"누구지?\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "style"
@@ -79,7 +79,7 @@
       "alternatives": [
         "에단이 시선을 돌려 수갑 고리를 바라보는 순간 기회를 포착합니다. 당신은 몸을 홱 돌려 그를 밀쳐 내고 복도로 전력 질주합니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -108,7 +108,7 @@
       "alternatives": [
         "에단이 쿡 찔러 걸음을 재촉합니다. \"우주선으로, 집으로 가자고.\" 그가 휘파람을 붑니다. \"여유롭게.\" 당신은 복도를 따라 비틀거리며 걷습니다. 손은 등 뒤로 묶여 있고, 머릿속이 쉴 새 없이 돌아갑니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -122,7 +122,7 @@
       "alternatives": [
         "\"에센 아르프에 계신 네 높으신 분들. 저녁 같이 먹게 빨리 집으로 오라더라.\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -136,7 +136,7 @@
       "alternatives": [
         "\"좀 더 잘 도망쳐 보지 그랬어? 브라이트 시장에서 추격전을 벌이거나, 아니면 로우엔드에서 버텨 보는 것도 재밌었겠네. 탐문하는 동안 들러 보고 싶은 곳이 꽤 있었는데 말이야.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "mistranslation"
@@ -180,7 +180,7 @@
         "이제 어떡하실 겁니까?",
         "이제 무엇을 하시겠습니까?"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "style",
         "consistency"
@@ -195,7 +195,7 @@
       "alternatives": [
         "\"난 우리가 거래를 했다고 생각했는데. 내 외상을 대신 내 주고, 난 널 쏘지 않는 걸로. 아니야? 내 기억이 틀렸나?\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -209,7 +209,7 @@
       "alternatives": [
         "에단이 귀찮다는 듯 홀스터에서 권총을 뽑아 당신에게 겨눕니다. \"크리오, 지금 당장, 가진 거 전부.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "terminology"

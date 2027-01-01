@@ -49,7 +49,7 @@
       "alternatives": [
         "\"퀴벨레가 그걸 어떻게 해낸 걸까, 궁금하지 않아? 바로 여기서 우리가 등장하는 거야. 인류가 우주의 근간으로 삼은 그 오래된 대행의 법칙이지.\" 페터가 짐짓 자부심 넘치는 척 가슴을 탁 칩니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -138,7 +138,7 @@
       "alternatives": [
         "그가 뱉듯이 말하고는 소매로 입가를 닦습니다. \"우린 아무것도 버리지 않았어. 몇은 남았고, 몇은 떠났어. 하지만 플럭스가 약해지든 끝나든, 우린 다시 돌아갈 거야. 더한 것도 이겨냈으니까.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "terminology",
         "mistranslation"
@@ -193,7 +193,7 @@
       "alternatives": [
         "페터가 한숨을 쉽니다. \"우린 수가 많고 필요한 것도 많아. 우주선들이 수리도 받고 물품도 요청하고 사람들을 만나려고 이 도킹 연결축으로 오지. 자네도 노래꾼들 못지않게 그런 일을 해 줄 수 있어.\""
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "terminology",
         "consistency"
@@ -258,7 +258,7 @@
       "ko_orig": "페터가 눈을 감습니다. 생각이 복잡해보입니다. 잠시라도 마음이 편안하지 않은 듯한 게 느껴집니다.",
       "proposed": "페터가 눈을 감습니다. 생각이 복잡해 보입니다. 머릿속이 잠시도 가만히 있지 못한 채 맹렬하게 돌아가는 게 느껴집니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "typo"

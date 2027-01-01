@@ -38,7 +38,7 @@
       "alternatives": [
         "그가 개조한 태블릿을 테이블 위에 올려놓습니다. \"내가 찾는 네트워크 신호를 가진 사람이 가까이 오면, 이게 바로 포착하도록 설정해 놨어.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -68,7 +68,7 @@
       "alternatives": [
         "펭이 태블릿을 옷 속에 감춥니다. \"민기 익스프레스에 가서 배달 일을 맡아 봐. 뭔가 걸리는지 보자고. 사람을 찾아서 데이터를 뽑아내면 바로 이리 가져와 줘. 난 연속 근무 중이라 여기서 찾기 쉬울 거야.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -83,7 +83,7 @@
       "alternatives": [
         "\"그 포트들에 리퍼웜을 하나씩 꽂아. 하딘의 암흑 네트워크에 저장된 건 뭐든 나한테 보내줄 테니까.\" 그가 미소를 짓습니다. \"무슨 재미난 계획을 꾸리고 있나 빨리 보고 싶어서 견디기 힘드네.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"

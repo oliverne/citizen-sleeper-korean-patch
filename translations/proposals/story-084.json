@@ -11,7 +11,7 @@
       "alternatives": [
         "\"내 생각엔 봉쇄선을 통과하려면 세 가지가 필요해.\" 피크가 창밖의 기묘한 구조물을 가리킵니다. \"속임수, 주의 분산, 그리고 속도야. 아무 문제 없이 통과하려면 셋 다 필요하지.\""
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "consistency",
         "terminology"
@@ -41,7 +41,7 @@
       "alternatives": [
         "\"그다음은 주의 분산이야. 관심을 다른 데로 돌려서 아무도 브라이어가 뭘 하는지 유심히 들여다보지 않게 하는 거고. 경계선의 검색 및 차단 시스템을 일시적으로 무력화시킨다면, 아마 그것 때문에 다들 정신이 없어지겠지.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "awkward"
@@ -72,7 +72,7 @@
         "\"좋아.\"",
         "\"괜찮은데.\""
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "style",
         "consistency"
@@ -87,7 +87,7 @@
       "alternatives": [
         "피크가 태블릿을 바라봅니다. \"열 사이클 남았어.\" 피크가 불안한 표정으로 창밖의 경계선 쪽으로 시선을 돌립니다. \"보급품을 모으고 이 계획을 준비하기까지 열 사이클. 촉박하네.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -117,7 +117,7 @@
       "alternatives": [
         "\"그럼 시작하자.\" 피크가 몸을 폅니다. \"브라이어를 개조하는 문제는 에쉬한테 말할게. 나머지는... 통제선을 최대한 샅샅이 살펴보고 빈틈을 찾아보자.\""
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "consistency",
         "terminology"
@@ -147,7 +147,7 @@
       "alternatives": [
         "피크가 벽에서 몸을 일으키고는 당신에게 손짓합니다. 당신들은 경계선이 훤히 보이는 보도로 나옵니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"

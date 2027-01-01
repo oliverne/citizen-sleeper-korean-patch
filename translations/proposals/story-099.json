@@ -11,7 +11,7 @@
       "alternatives": [
         "\"슬리퍼, 와서 이것 좀 봐!\" 클라이밍 브라이어의 화물창에 임시로 차린 해독 장치의 화면 앞에서 몰두하던 피크가 당신을 부릅니다. 안으로 말려들어간 뿌리처럼 얽히고설킨 데이터 다발이 서서히 풀리는 모습이 화면에 보입니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "mistranslation"
@@ -39,7 +39,7 @@
       "ko_orig": "\"정확히 말하면...\" 피크가 생각에 잠깁니다. \"가방에 담긴 쇠구슬들을 흔든 것보다는, 구슬 하나하나가 가방 안에서 가능한 모든 위치에 동시에 중첩되어 있다가 새로운 배치로 고정되는 것에 가까워.\" 멋쩍게 웃습니다. \"뭐, 기술적인 차이긴 하지만.\"",
       "proposed": "\"정확히 말하면...\" 피크가 생각에 잠깁니다. \"주머니에 담긴 쇠구슬들을 흔든 것보다는, 구슬 하나하나가 주머니 안에서 가능한 모든 위치에 동시에 중첩되어 있다가 새로운 배치로 고정되는 것에 가까워.\" 멋쩍게 웃습니다. \"뭐, 기술적인 차이긴 하지만.\"",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency"
       ],
@@ -68,7 +68,7 @@
       "alternatives": [
         "\"난 좀 더 알아봐야겠어. 뭐가 이 파동을, 흐름을 일으켰는지 짐작 가는 게 좀 있긴 하지만 조사할 시간이 필요해.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -96,7 +96,7 @@
       "alternatives": [
         "당신은 고개를 저어 그 생각을 떨쳐 버립니다. 다른 곳에서 해야 할 일이 있습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "style"
       ],

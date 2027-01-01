@@ -37,7 +37,7 @@
       "alternatives": [
         "더 이상 통제할 수 없습니다. 군중이 당신을 밀어붙입니다. 벽까지 몰린 보안 요원들의 얼굴에 공포가 서려 있습니다. 그중 하나가 애스터의 연설을 위해 끌어다 놓은 스크린에 뒷걸음질치며 부딪히자, 스크린이 바닥으로 쓰러져 산산조각 납니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -64,7 +64,7 @@
       "alternatives": [
         "시야가 점점 흐려지고, 당신은 사람들 사이를 비틀거리며 휩쓸리다가 군중 한쪽으로 튕겨 나와 벽에 세게 부딪힙니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -91,7 +91,7 @@
       "alternatives": [
         "가야 할 때입니다. 보안 경보가 울려 퍼지는 가운데 당신은 고개를 숙이고 절뚝거리며 빠져나옵니다. 곧 폭력이 터져 나오리라는 신호입니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "style"
@@ -182,7 +182,7 @@
       "alternatives": [
         "\"지난 몇 사이클 동안 네가 그립더라. 그 낙관주의도.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],

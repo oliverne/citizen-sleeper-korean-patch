@@ -37,7 +37,7 @@
         "\"네 말을 믿을 수 없어.\"",
         "\"믿지 않아.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -49,7 +49,7 @@
       "ko_orig": "라비아가 옆방으로 가자 당신도 말없이 뒤따릅니다. 라비아는 터미널 앞에 앉아 손에 든 봉을 접속 포트 하나에 갖다 댑니다.",
       "proposed": "라비아가 옆방으로 가자 당신도 말없이 뒤따릅니다. 라비아는 터미널 앞에 앉아 손에 든 곤봉을 접속 포트 하나에 갖다 댑니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency"
       ],
@@ -75,7 +75,7 @@
       "alternatives": [
         "\"지아, 잠깐만. 내가 초대했어.\" 라비아의 명령에 어깨를 붙잡은 손이 즉시 풀어집니다. 지아의 찌푸린 얼굴이 펴지며 사과하는 표정이 떠오릅니다. \"물론입니다, 라비아. 죄송합니다.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"

@@ -11,7 +11,7 @@
       "alternatives": [
         "\"잊었어? 해븐에이지에서 사이클 내내 저길 들락날락하니까 나도 들어갈 수 있을 거야. 날 아는 사람한테만 안 마주치면 돼.\" 그가 장난스럽게 찡그립니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -24,7 +24,7 @@
       "ko_orig": "펭이 주머니에서 리퍼웜 몇 개를 한 움큼 꺼내 건넵니다. \"간신히 건져 낸 마지막 꼬마 일꾼들이야. 헛되이 쓰지 마. 조금 손봐 뒀거든. 이번엔 침투한 시스템으로 데이터 스레드를 되먹임해서 아주 골치 아픈 순환 오류를 일으킬 거야.\"",
       "proposed": "펭이 주머니에서 리퍼웜을 한 움큼 꺼내 건넵니다. \"간신히 건져 낸 마지막 꼬마 일꾼들이야. 헛되이 쓰지 마. 조금 손봐 뒀거든. 이번엔 침투한 시스템으로 데이터 스레드를 되먹임해서 아주 골치 아픈 순환 오류를 일으킬 거야.\"",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -38,7 +38,7 @@
       "alternatives": [
         "\"여기 이 터미널에 추적기를 켜 둘게. 진행 상황을 보고 싶으면 이곳으로 돌아와 확인해.\" 그가 애정이 담긴 손길로 화면 위를 토닥입니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -52,7 +52,7 @@
       "alternatives": [
         "펭이 일어납니다. \"준비는 다 끝났어. 이제 너도 준비를 마치고 리퍼웜을 꽂으면 돼.\" 그가 기지개를 쭉 폅니다. \"너무 오래 기다리게 하진 말라고. 여기 숨어 있는 것도 질리잖아.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -79,7 +79,7 @@
       "alternatives": [
         "\"어떻게 되든 하딘이 이번엔 빠져나갈 수 없겠지.\" 그가 활짝 웃습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -92,7 +92,7 @@
       "ko_orig": "\"할 일이 아주 조금 남았거든. 어쨌든 첫 리퍼웜을 꽂는다면 난 바로 움직일 거야.\" 그가 작별의 미소를 보이고, 터미널로 돌아섭니다.",
       "proposed": "\"할 일이 아주 조금 남았거든. 첫 번째 리퍼웜을 꽂는 즉시 난 바로 움직일 거야.\" 그가 작별의 미소를 보이고 터미널로 돌아섭니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],

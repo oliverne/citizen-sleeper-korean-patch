@@ -11,7 +11,7 @@
       "alternatives": [
         "라비아가 당신의 눈을 바라봅니다. \"붕괴는 여기, 이 정거장에서만 일어난 일은 아니었어. 솔하임이 붕괴했을 때 성계 전체가 그 여파를 느꼈지. 개척지들은 버려졌고, 엠버와 신더의 위성은 하룻밤 사이에 갑자기 독립했어. 어떤 이들은 이득을 챙겼고, 어떤 이들은 질서를 붙잡으려 애썼고, 또 어떤 이들은 달아나 버렸어.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -71,7 +71,7 @@
       "alternatives": [
         "라비아가 한숨을 쉽니다. \"넌 그럴 권리가 있어. 난 단지 우리의 행동을 설명하고 싶었을 뿐이야. 야타간을 대신해서.\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -116,7 +116,7 @@
       "alternatives": [
         "라비아가 한숨을 쉽니다. \"그토록 우리 사이에서 시간을 보냈는데도, 아무것도 배운 게 없네.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],

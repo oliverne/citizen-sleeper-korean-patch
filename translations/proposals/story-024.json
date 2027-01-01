@@ -11,7 +11,7 @@
       "alternatives": [
         "\"어느 정도 확신해?\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "mistranslation"
@@ -26,7 +26,7 @@
       "alternatives": [
         "다시 몸을 일으켰을 때, 사빈은 창가 의자에 앉아 당신에게 등을 돌린 채 태블릿 불빛을 배경으로 삼고 있습니다. \"일어났나요?\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -40,7 +40,7 @@
       "alternatives": [
         "\"안정제는 진짜네요.\" 사빈이 침대 한쪽에 앉습니다. \"야타간이 도대체 어떻게 이걸 한 케이스나 얻은 건지는 모르겠지만, 어쨌든 손에 넣었어요.\" 사빈은 무언가 심란한 표정입니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "awkward"
@@ -55,7 +55,7 @@
       "alternatives": [
         "\"좀 더 쉬어야 해요. 다만 다른 곳에 가서요.\" 사빈이 문 쪽을 가리킵니다. \"다른 환자들도 있거든요. 미안해요.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -114,7 +114,7 @@
       "alternatives": [
         "당신이 손을 펼치자 안정제 병을 싸고 있던 얇은 필름이 풀어집니다. 필름에는 구멍과 기호들이 있고, 한쪽 끝에는 단단한 금속 띠로 된 핸들이 달려 있습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "style",
         "awkward"
@@ -129,7 +129,7 @@
       "alternatives": [
         "금속 핸들은 닳고 흠집이 많이 났지만, 숫자들이 음각되어 있는 건 보입니다. '207-F'. 그리고 나중에 거칠게 긁힌 글씨도 있습니다. '로우엔드.' "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -159,7 +159,7 @@
       "alternatives": [
         " 얇게 쌓인 먼지 위로 난 얼룩들은 최근에 누군가 드물게, 그것도 다급히 다녀갔음을 보여 줍니다. 자국은 급수기와 자동세척기를 지나 반쯤 열린 수납장으로 이어집니다. 선반 위에는 빈 알약 상자가 놓여 있습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -188,7 +188,7 @@
       "alternatives": [
         "벽에 붙은 침상 위로 담요가 구겨져 있습니다. 벽면 책상은 일렬로 놓인 유리병과 용기들로 반짝입니다. 정체 모를 시약과 합성물이 줄지어 담긴 휴대용 실험 가방도 열려 있습니다. 비교해 보면 이 방은 깨끗하고 정돈되어 있습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"

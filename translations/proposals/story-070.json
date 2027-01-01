@@ -57,7 +57,7 @@
       "alternatives": [
         "\"결국 딱 한 방이었네.\" 그녀가 휘파람을 붑니다. \"다른 일은 필요도 없었나 봐.\" 그녀가 웃음을 터뜨립니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "awkward"
@@ -72,7 +72,7 @@
       "alternatives": [
         " \"여기.\" 그녀가 빈 칫 한 무더기를 터미널에 넣고 크리오 일부를 옮겨 담습니다. \"네 몫이야.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "style",
         "awkward"
@@ -87,7 +87,7 @@
       "alternatives": [
         "\"널 처음 봤을 때, 난 진짜 포기하기 직전이었어. 누가 딱 한 번만 더 밀었으면 그대로 떨어져 버렸을 거야. 그치만, 이제 다시 활기가 도는 것 같아. 일들도 들어오고, 자금도 충분하지. 거기다 모리츠도 발걸음이 가벼워 보이네.\" 당신과 블리스는 기분 좋게 공구를 정리하는 모리츠를 함께 바라봅니다. \"다 네 덕분이야.\" 그녀가 당신의 팔을 툭 칩니다. \"널 마음에 들어 하더라.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "awkward",
@@ -118,7 +118,7 @@
       "alternatives": [
         "\"그냥 정산하고 빠지고 싶다면 그렇게 해. 그래도 일거리가 필요해지면 이곳에는 언제든 네 자리가 있어.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"

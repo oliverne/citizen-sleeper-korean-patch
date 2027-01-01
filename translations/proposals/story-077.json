@@ -26,7 +26,7 @@
       "alternatives": [
         "리코가 스캔 자료에 열중하는 동안, 당신은 탁자 위 왕관을 다시 바라봅니다. 그러다 문득 그것이 무엇을 닮았는지 깨닫습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -41,7 +41,7 @@
       "alternatives": [
         "무리와 폭풍은 더 이상 당신을 밀치거나 가로막지 않습니다. 대신 당신의 주위를 감싸며 흐르고, 당신이 움직이면 갈라지며 길을 열어 줍니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -56,7 +56,7 @@
       "alternatives": [
         "\"의견 충돌이 좀 있었거든...\" 가드너는 오래 이어 온 대화를 다시 꺼내듯 말합니다. \"저들이 널 위험한 존재로 봐서 그래. 특히 곰팡이들은 오래된 흙과 익숙한 것들, 넓고 안정적인 네트워크를 좋아해서 늘 신중하게 굴지.\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -71,7 +71,7 @@
       "alternatives": [
         "\"무슨 말인지 모르겠는데.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency"
       ],

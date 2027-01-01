@@ -26,7 +26,7 @@
       "alternatives": [
         "당신은 오한을 억누르며 대기열 앞쪽까지 발을 끌며 나아갑니다. 주의를 돌릴 만한 것을 찾으려 합니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -41,7 +41,7 @@
       "alternatives": [
         "그의 넓은 어깨는 금속 외골격으로 둘러싸여 있습니다. 눈 밑에는 수은 눈물처럼 거울 같은 임플란트 한 쌍이 달려 있습니다. 보조 감각 장치인지, 단순한 미용 표식인지 확신할 수 없습니다. 팔의 기하학적인 칼날 모양 타투도 낯설지만, 일단 기억해 둡니다. 그가 대기열 쪽으로 다시 시선을 돌리자 당신은 얼른 눈길을 피합니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -91,7 +91,7 @@
       "ko_orig": "사빈은 반대쪽 팔을 받아서, 강철로 된 얇은 장치를 당신의 피부에 대고 움직여봅니다. 당신의 팔뚝이 부르르 떨립니다.",
       "proposed": "사빈은 반대쪽 팔을 받아 얇은 금속 장치를 당신의 피부 위로 움직여 봅니다. 당신의 팔뚝이 부르르 떨립니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "consistency"
@@ -104,7 +104,7 @@
       "ko_orig": "\"미안해요.\" 사빈이 말하지만, 당신은 그 사과가 차가운 강철을 갑자기 갖다댄 것에 대한 것인지 아니면 그 밖의 모든 것에 대해서인지 분간이 가질 않습니다.",
       "proposed": "\"미안해요.\" 사빈이 말하지만, 당신은 그 사과가 차가운 금속을 갖다 댄 것에 대한 것인지 아니면 그 밖의 모든 것에 대한 것인지 분간이 가지 않습니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "awkward",
@@ -159,7 +159,7 @@
       "ko_orig": "\"야타간이 도대체 이걸 어떻게...\" 사빈이 말끝을 흐립니다. \"그치만 조심해야 할 것 같아요. 아무리 봐도 진품인 것 같긴 한데, 보이는 그대로라고 장담은 못 하겠네요.\"",
       "proposed": "\"야타간이 도대체 이걸 어떻게...\" 사빈이 말끝을 흐립니다. \"그렇지만 조심해야 할 것 같아요. 아무리 봐도 진품인 것 같긴 한데, 보이는 그대로라고 장담은 못 하겠네요.\"",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "style"
       ],

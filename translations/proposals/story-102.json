@@ -36,7 +36,7 @@
       "ko_orig": "\"유지시키려면 수많은 시스템이 필요하지.\" 아키가 말을 꺼냅니다. \"모래바람을 일으키고, 또 퇴적된 모래들을 순환시키려면.\" 당신은 모래바람이 휘몰아치는 걸 바라봅니다. \"시스템들이 무너지고 있어.\"",
       "proposed": "\"이 풍경을 유지하려면 수많은 시스템이 필요하지.\" 아키가 말을 꺼냅니다. \"바람을 모사하고, 먼지를 순환시키고, 아래에 모래와 흙을 쌓아 올리려면.\" 당신은 소용돌이치는 먼지를 바라봅니다. \"지금 그 시스템들이 무너지고 있어.\"",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -99,7 +99,7 @@
       "ko_orig": "\"내 호기심을 자극하지만… 지금은 너무 피곤하네.\" 아키가 몸을 부르르 떱니다. \"별 목적 없이 왔다면 하나 찾는 편이 좋을 거야. 그게 아니면 넌 떠나야 할 거니까.\"",
       "proposed": "\"내 호기심을 자극하지만... 지금은 너무 피곤하네.\" 아키가 몸을 부르르 떱니다. \"이 배에서 별 목적이 없다면 하나 찾는 편이 좋을 거야. 그게 아니면 떠나야 할 테니까.\"",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "style"
@@ -125,7 +125,7 @@
       "ko_orig": "아키가 고갯짓합니다. \"와서 봐.\" ",
       "proposed": "아키가 눈을 흘깁니다. \"와서 봐.\" ",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -163,7 +163,7 @@
       "ko_orig": "문득 모래 아래에서 무언가 밟힙니다. 꼭 밧줄이 둘둘 말려 있는 감촉인데요.",
       "proposed": "문득 모래 아래에서 무언가 단단한 것이 밟힙니다. 꼭 밧줄이 둘둘 말려 있는 감촉입니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "style"

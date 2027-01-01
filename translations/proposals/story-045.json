@@ -11,7 +11,7 @@
       "alternatives": [
         "\"지금쯤 그린웨이 에티엔네에서 꾀꼬리버섯주 챙겨서 돌아왔어야 하는데...\" 그녀가 탱크에 기댑니다. \"또 길을 잃었나 봐. 아니면 하이파 공동체에 가입했거나.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "awkward"
@@ -42,7 +42,7 @@
       "alternatives": [
         "그녀가 다시 탱크 쪽으로 돌아섭니다. \"이거, 끝내줄 거야.\" 그녀가 혼잣말을 합니다. 당신은 찌그러진 탱크와 텅 빈 방을 바라봅니다. 최소한 그녀에겐 비전이 있습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -57,7 +57,7 @@
       "alternatives": [
         "탈라가 미소 짓습니다. \"대부분은 로우엔드에 있는 식량 공장들이랑 그린웨이의 농장 스택에서 조달할 수 있을 거야.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "mistranslation"
@@ -115,7 +115,7 @@
       "alternatives": [
         "\"준비됐어.\" 그녀는 입이 귀에 걸릴 듯 웃고 있습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "style",
         "consistency"

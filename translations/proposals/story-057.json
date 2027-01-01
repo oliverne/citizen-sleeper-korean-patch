@@ -26,7 +26,7 @@
       "alternatives": [
         "\"안녕, 슬리퍼.\" 렘이 의심스럽게 바라봅니다. \"작업 배정을 기다리고 있었는데 말이야. 무슨 일 있는지 알아?\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -57,7 +57,7 @@
       "alternatives": [
         "당신은 앞쪽의 혼잡함은 피하면서도 상황을 볼 수 있는 중간쯤에 자리를 잡습니다. 뒤에서 말다툼 소리가 들리며 긴장이 고조됩니다. 아무래도 아주 나쁜 선택 같아 보입니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "style",
         "awkward"
@@ -116,7 +116,7 @@
       "alternatives": [
         "\"많이도 몰려나왔다, 그치?\" 렘이 미나를 가까이 끌어당기며 주위를 둘러봅니다. \"이 군중한테 인내심은 기대하기 힘들 것 같아.\" 뒤쪽에서 들리는 말다툼 소리가 당신과 렘의 주의를 끕니다. 그나마 렘이 좋게 말한 거지, 이곳은 당장이라도 폭발할 것 같습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "style",
         "awkward"
@@ -131,7 +131,7 @@
       "alternatives": [
         "렘이 불안하게 주위를 둘러봅니다. \"그랬으면 좋겠네.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"

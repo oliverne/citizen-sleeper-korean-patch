@@ -25,7 +25,7 @@
       "alternatives": [
         "렘이 당신 옆 벤치에 앉습니다. \"나랑 미나, 너까지 태우고 여길 떠나려면 그 배는 상태가 최상이어야 하니까.\""
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "consistency"
       ],
@@ -39,7 +39,7 @@
       "alternatives": [
         "그가 불안한 듯이 손을 비빕니다. \"'안 되면 어떡하지?'는 추첨 전까지 넣어두자고. 아직 몇 사이클 남았기도 하니까.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -69,7 +69,7 @@
       "alternatives": [
         "\"재단 말이야?\" 렘이 생각에 잠깁니다. \"나도 너보다 많이 아는 건 아닐걸. 사이디어리얼 호라이즌을 보낼 행성은 염두에 둔 모양이야. 기후가 온화하고 살 만한 곳이라고 들었어. 중심계의 부유층이 운영하는 단체라던데, 기존과 다른 방식으로 뭔가를 해 보려는 사람들이겠지.\""
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "consistency"
       ],

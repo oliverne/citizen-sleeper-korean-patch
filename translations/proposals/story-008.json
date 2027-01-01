@@ -9,7 +9,7 @@
       "ko_orig": "당신이 지나가면서 웅웅거리는 고통에 찬 신음 같은 것이 커졌다가 가라앉기를 반복합니다. 당신은 손을 내밀어 선체에 부드럽게 얹습니다. 당신도 앰버에 정이 들고 있는 모양입니다. 안키타가 당신을 흘긋 봅니다. \"왜 그래?\"",
       "proposed": "당신이 지나가자 웅웅거림과 신음 소리가 커졌다가 가라앉기를 반복합니다. 당신은 손을 내밀어 선체에 부드럽게 얹습니다. 어느새 앰버에 정이 들고 있는 모양입니다. 안키타가 당신을 흘긋 봅니다. \"무슨 일 있어, 슬리퍼?\"",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -73,7 +73,7 @@
       "ko_orig": "당신은 갤리를 빠져나와 메인 로크로 향합니다. 앰버가 우리에 갇힌 동물처럼 울부짖으며 낑낑댑니다. 당신은 앰버를 진정시키기 위해 그녀에게 다시 손을 얹습니다.",
       "proposed": "당신은 식당을 빠져나와 메인 로크로 향합니다. 그사이 앰버가 우리에 갇힌 동물처럼 으르렁거리며 삐걱거립니다. 당신은 앰버를 진정시키려고 손을 내밀어 얹습니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "awkward"
@@ -86,7 +86,7 @@
       "ko_orig": "당신이 봤을 때, 안키타가 앰버그리스 밖에 쌓아 놓은 강판 더미 위에 앉아 있었습니다.",
       "proposed": "당신이 다가가자 안키타가 앰버그리스 외부 에어록 밖 강판 더미 위에 앉아 있습니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "mistranslation"
@@ -111,7 +111,7 @@
       "ko_orig": "그녀는 당신이 한 말을 알아듣지 못한 것 같습니다. 그래도 그녀는 당신 쪽을 돌아봅니다. ",
       "proposed": "그녀는 당신의 말을 겨우 알아차린 듯합니다. 그래도 당신 쪽으로 고개를 돌립니다. ",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -123,7 +123,7 @@
       "ko_orig": "\"선체용이든 뭐든 상관없어. 급하니까. 급한 불을 끄는 것만 생각해.\"",
       "proposed": "\"선체용이든 뭐든 상관없어. 응급 수리니까. 전투 중일 때처럼 때우고 막고 다음으로 넘어가는 거야.\"",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -135,7 +135,7 @@
       "ko_orig": "\"전부 다 내가 할 테니까, 넌 토치에 손도 대지 마.\" 그녀가 조금 누그러집니다. \"이제 가.\"",
       "proposed": "\"전부 다 내가 할 테니까, 넌 토치에 손도 대지 마.\" 그녀가 조금 누그러집니다. \"어서 끝내 버리자.\"",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -147,7 +147,7 @@
       "ko_orig": "안키타가 식당의 벽을 칩니다. \"앰버, 슬리퍼가 널 위해 새로운 쉽마인드를 가져 왔어!\" 목소리가 복도를 따라 쩌렁쩌렁 울립니다. 인정해야겠군요. 안키타가 들떠있을 때 좁은 공간에 같이 있는 건 좀... 위협적인데요.",
       "proposed": "안키타가 식당 벽을 탕탕 칩니다. \"들었지, 앰버? 슬리퍼가 새 쉽마인드를 구해 왔어!\" 목소리가 복도를 따라 쩌렁쩌렁 울립니다. 인정해야겠군요. 안키타가 들떠 있을 때 좁은 공간에 같이 있는 건 좀... 위협적인데요.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "awkward"

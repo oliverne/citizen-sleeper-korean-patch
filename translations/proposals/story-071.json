@@ -11,7 +11,7 @@
       "alternatives": [
         "\"블리스가 괜찮으면 언제든 올라와서 도와줘도 된대. 근무 시간만큼 보수도 줄 거고...\" 그가 말끝을 흐립니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -41,7 +41,7 @@
       "alternatives": [
         "그가 발끝을 내려다봅니다. \"그 사람이 날 구해줬잖아, 알아? 난 그냥 보답하고 싶었어.\" 그가 당신을 바라봅니다. \"아직 기회는 있을지도 몰라.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -55,7 +55,7 @@
       "alternatives": [
         "\"마찬가지야.\" 그가 재킷에 두 손을 닦듯 비빕니다. \"어떻게 지냈어?\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "typo"
@@ -70,7 +70,7 @@
       "alternatives": [
         "\"그렇겠지.\" 그가 씨익 웃습니다. \"언제든 원하면 도크에 놀러 와.\" 그가 주위를 둘러봅니다. \"사실 그 일 때문에 온 거야.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -122,7 +122,7 @@
       "alternatives": [
         "그녀가 당신의 말을 무시합니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "typo"

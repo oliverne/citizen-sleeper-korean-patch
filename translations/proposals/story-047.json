@@ -39,7 +39,7 @@
       "alternatives": [
         "이윽고 하루를 마친 탈라가 바 쪽으로 돌아오고, 당신은 그녀가 증류하지 않은 좋은 꾀꼬리버섯주를 함께 나눕니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -99,7 +99,7 @@
       "alternatives": [
         "\"슬리퍼.\" 쉬이익 소리가 납니다. \"데이터, 매우 좋음.\" 자판기의 스크린에 미가공 코드가 엄청난 속도로 스크롤됩니다. \"헌터는 고립됨, 분리됨, 불안정함.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "typo"

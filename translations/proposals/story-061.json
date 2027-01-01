@@ -37,7 +37,7 @@
       "alternatives": [
         "눈물이 맺힌 채 당신을 깨운 미나가 렘의 피할 수 없는 죽음을 알릴 때조차, 이 떨림은 잦아들지 않을 겁니다. 당신이 아주 잠시만이라도 침묵의 시간을 간절히 바라더라도요. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -52,7 +52,7 @@
       "alternatives": [
         "하지만 지금은, 이 출발의 순간만큼은 여전히 새로운 소리이고 새로운 감각입니다. 그렇기에 미래의 약속으로 가득 차 있습니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -132,7 +132,7 @@
       "alternatives": [
         "\"우리?\" 그가 반사적으로 미나의 머리를 쓰다듬습니다. \"우리 걱정은 안 해도 돼.\" 그가 배에서 눈을 돌려 당신을 봅니다. \"이게 우리가 여태껏 겪은 일 중 최악이라고 생각한다면 틀렸어.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -210,7 +210,7 @@
       "alternatives": [
         "\"부탁하지.\" 아이들 한 무리가 꺅꺅거리며 당신을 밀치고 지나갑니다. 그가 그 아이들을 가리킵니다. \"녀석들 놀이를 방해하고 있기도 하니.\" 그가 여유롭게 너털웃음을 터뜨립니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],

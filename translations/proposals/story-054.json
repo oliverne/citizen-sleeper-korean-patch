@@ -12,7 +12,7 @@
         "그가 기지개를 폅니다. \"잘 모르겠...\" 그때 입구 쪽에서 경적 소리가 울리고, 높은 전광판에 숫자들이 밝게 떠오릅니다. 기다리던 사람들이 즉시 입구 검문소로 들어가려고 서로 밀고 당기기 시작합니다. ",
         "그가 기지개를 폅니다. \"잘 모르겠...\" 입구 쪽에서 삐 하고 경적 소리가 울립니다. 높은 스크린에 숫자들이 밝게 떠오르자, 사람들이 즉각 입구로 가려고 서로 밀고 당기기 시작합니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -43,7 +43,7 @@
       "alternatives": [
         "그가 군중 속으로 뒷걸음질 칩니다. \"미나, 빨리 올게. 알겠지? 얌전히 있어야 해.\" 조선소 입구가 닫히기 전에 어떻게든 들어가려고 난리가 난 사람들 사이로 렘이 사라집니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "typo"
@@ -58,7 +58,7 @@
       "alternatives": [
         "미나는 꼼짝도 하지 않고 시선을 고정합니다. 뺨에 난 두 줄기 눈물 자국이 아직 반짝입니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "consistency",
@@ -74,7 +74,7 @@
       "alternatives": [
         "미나가 뒤돌아 조선소 입구를 바라봅니다. 상황이 잘 풀리지 않는 것 같습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "style"
@@ -103,7 +103,7 @@
       "alternatives": [
         "음표처럼 생긴 아이콘을 눌러보지만 아무 소리도 나지 않습니다. 당신은 태블릿을 앞뒤로 뒤집어봅니다. 스피커가 없습니다. 미나가 당신을 한심하게 쳐다보는 것 같습니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -118,7 +118,7 @@
       "alternatives": [
         "\"아빠 친구가 만들어줬어.\" 미나가 태블릿 위로 손가락을 휙 놀리자 화면에 파란 선이 남습니다. \"봐.\" 미나가 당신 옆에 앉아 그림을 그리기 시작합니다. 당신도 옆에 앉아 어깨너머로 낙서하는 모습을 지켜봅니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -133,7 +133,7 @@
       "alternatives": [
         "미나가 당신의 그림을 빤히 바라봅니다. \"커어어어어어어다래.\" 미나가 생각에 잠긴 채 말합니다. \"난 파란색이 좋아.\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"

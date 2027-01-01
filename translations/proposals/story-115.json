@@ -38,7 +38,7 @@
       "alternatives": [
         "피크가 뭐라고 반박하려 하지만, 펭이 그걸 제지하고 손을 내밉니다. 그 손에는 펭의 사진이 박힌 전 시스템 출입용 해븐에이지 통행증이 있습니다. \"내 마음이 바뀌기 전에 빨리 받아.\"  "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -81,7 +81,7 @@
       "alternatives": [
         "\"얼마든지 도와줄게.\" 그가 굳은 미소를 짓습니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -107,7 +107,7 @@
       "alternatives": [
         "\"안 돼, 슬리퍼.\" 그가 시선을 피합니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -135,7 +135,7 @@
       "alternatives": [
         "당신은 출입증을 받아 피크와 함께 구역을 떠납니다. 밖으로 나오자 피크가 당신을 멈춰 세웁니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -149,7 +149,7 @@
       "alternatives": [
         "\"실례가 되지 않는다면 말일세.\" 캐스터가 일어나 손짓하고 당신을 테이블 쪽으로 이끕니다. \"평소 함께 두는 상대가 아직 안 와서 말이네. 대신 한 판 두지 않겠나?\" 테이블 너머로 활짝 웃습니다. \"난 캐스터라고 하네.\""
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "consistency"
       ],
@@ -163,7 +163,7 @@
       "alternatives": [
         "\"자네의 삶에서는 스스로를 보호하고 자제하려는 방어적인 모습이 보여. 하지만 이 타블라 테이블에서는...\" 그가 기물을 옮기기 위해 잠시 말을 멈춥니다. \"자네의 수는 도박적일 뿐이네.\""
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "consistency"
       ],

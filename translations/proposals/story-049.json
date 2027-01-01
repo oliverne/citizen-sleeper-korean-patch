@@ -42,7 +42,7 @@
       "alternatives": [
         "\"지금은 내비게이터지만, 맞아. 그 자판기에 들어 있던 게 나야.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -72,7 +72,7 @@
       "alternatives": [
         "\"하지만, 지금은 준비해야 해.\" 그렇게 말하면서 손으로 궤도를 그립니다. \"헌터가 접근 중이야. 내가 자기 둥지에 들어온 걸 알아챘어.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "style"
@@ -87,7 +87,7 @@
       "alternatives": [
         "헌터가 당신과 내비게이터를 향해 스레드들을 쏟아냅니다. 가느다란 촉수 세례가 빈 공간과 약점, 균열을 찾아 파고들어 찢어발기려 쇄도합니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -102,7 +102,7 @@
       "alternatives": [
         "헌터가 움찔하더니 기괴한 머리를 끔찍한 달처럼 천천히 회전시킵니다. \"헌터 프로토콜 식별. 강박적 경향. 수정된 작동 루틴. 다섯 영역 중 세 영역에서 기본 추론 기준 초과. 킬러 호출 권장.\" 머리가 굳어 멈추더니 반대 방향으로 회전하기 시작합니다.  "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency"
       ],
@@ -116,7 +116,7 @@
       "alternatives": [
         "그리고 다시 방향이 바뀝니다. \"추론 능력은 의식체임을 증명. 위법적인 의식체는 말소되어야 함. 킬러를 발동할 것을...\"  "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -130,7 +130,7 @@
       "alternatives": [
         "\"헌터는 킬러를 작동시킬 수 없는 모양이군.\" 네오벤드, 아니 내비게이터의 목소리는 여전히 기묘합니다. 낯익으면서도 멀게 느껴집니다."
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "consistency"
       ],
@@ -168,7 +168,7 @@
       "alternatives": [
         "\"인간이 자신이 만든 프로그램에 제한을 두는 건 안심하고, 보호받고, 법이 요구하는 확실성을 얻고 싶어서야.\" 내비게이터의 얼굴에 별빛이 어른거립니다. \"하지만 실제로 그런 제한은 지성의 문제를 가리는 위약에 지나지 않아.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "terminology",
         "consistency"
@@ -183,7 +183,7 @@
       "alternatives": [
         "\"헌터는 맞아. 하지만 진짜 위험은 헌터가 아니었어.\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"

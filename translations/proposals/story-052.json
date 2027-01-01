@@ -11,7 +11,7 @@
       "alternatives": [
         "멀리 어둠 속에서 반짝이는 빛이 시선을 사로잡습니다. 헌터의 둥근 머리가 모습을 드러냅니다. 당신을 찾고 있습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -41,7 +41,7 @@
       "alternatives": [
         "\"개체. 질의에 응하라.\" 헌터가 그 불쾌할 정도로 낯익은 방식으로 다가옵니다. 흔들리는 스레드들이 우리를 만듭니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -85,7 +85,7 @@
       "alternatives": [
         "스레드가 옥죄어옵니다. 잠깐이나마 들었던 동정심이 순식간에 사라집니다. 일단 도망쳐야 합니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "mistranslation"
@@ -100,7 +100,7 @@
       "alternatives": [
         "당신은 미끄러지듯 빠져나가며 헌터를 단번에 처리할 방법을 찾아야겠다고 깨닫습니다. 점점 너무 위험해지고 있습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -160,7 +160,7 @@
       "alternatives": [
         "당신은 그 존재가 몸을 굽혀 아래로 손을 뻗는 모습을 말없이 바라봅니다. 손에는 검은 물체가 들려 있습니다. 뒤틀린 손가락이 그것을 발아래의 데이터 흙에 눌러 심고, 떨리는 토양 깊숙이 밀어 넣습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "awkward"

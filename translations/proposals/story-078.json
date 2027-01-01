@@ -11,7 +11,7 @@
       "alternatives": [
         "그리고 당신도 합창에 동참합니다. 그리고 함께 자라나는 것들의 노래를 부릅니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "mistranslation"
@@ -26,7 +26,7 @@
       "alternatives": [
         "당신은 가드너를 돌아보지 않습니다. 감히 그럴 위험을 감수하지 않습니다. 대신 생명줄을 따라 수면으로 떠오르는 잠수부처럼, 조심스럽게 스레드를 따라갑니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "mistranslation"
@@ -71,7 +71,7 @@
       "alternatives": [
         "리코가 천천히 연구실 안을 거닙니다. \"어쩌면 이게 최선일지도 모르겠군요. 우리의 모든 환경을 통제하는 존재가 있다는 걸 알면 하이파가 어떻게 될까요? 신이라니요?\" 그녀가 당신을 바라봅니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -174,7 +174,7 @@
       "alternatives": [
         "당신은 리코에게 모든 것을 말해줍니다. 본래 농장 관리 AI였지만 그 이상으로 자라난 기묘한 존재, 가드너에 대해서. 네트워크로 연결된 식물들이 이루는 불가능한 합창에 대해서. 그리고 마지막으로 가드너가 당신에게 건넨 선택에 대해서도요."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "mistranslation"
@@ -189,7 +189,7 @@
       "alternatives": [
         "그녀는 귀를 기울이지만 무슨 생각을 하는지 읽기 어렵습니다. 당신의 입장이었다면 다른 선택을 했을지도 모르겠다는 생각이 듭니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -217,7 +217,7 @@
       "alternatives": [
         "\"그리고 당신 나름의 이유가 있었겠지만, 다시 돌아와줘서 고마워요.\" 그녀가 안심시키듯 당신의 손을 꼭 쥡니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -231,7 +231,7 @@
       "alternatives": [
         "갑자기 그녀는 좋지 않은 생각을 떨쳐내려는 듯 일어나 조금 떨어진 곳으로 걸어갑니다. 당신은 당신과 같은 선택을 내리는 데 무엇이 필요한지 그녀가 너무도 잘 알고 있을까 봐 걱정됩니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "style"
       ],
@@ -260,7 +260,7 @@
       "alternatives": [
         "\"뭐 때문에?\" 그가 당신의 어깨를 꼭 쥡니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],

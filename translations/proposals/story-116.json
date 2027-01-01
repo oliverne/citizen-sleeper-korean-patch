@@ -11,7 +11,7 @@
       "alternatives": [
         "캐스터가 끄덕입니다. \"내 말이 맞지 않나? 도박적인 수를 두면서도 태도는 방어적이야.\" 그가 미소 짓습니다. 당신은 기물을 옮깁니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -26,7 +26,7 @@
       "alternatives": [
         "물속에 있는 것처럼 움직임이 느려집니다. 다리를 들어 올리려 해도 겨우 발을 까딱이는 게 전부입니다. 정신과 팔다리 사이의 신호가 어째서인지 뒤엉킨 것 같습니다. 캐스터는 여전히 미소를 짓고 있습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -41,7 +41,7 @@
       "alternatives": [
         "마치 당신의 몸에서 벗어나 불투명한 유리 너머로 스스로를 바라보는 기분입니다. 양옆으로 빠르게 움직이는 눈동자도 멈추지 않고, 온몸에 무기력함이 깃듭니다. 캐스터는 여전히 미소를 짓고 있습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -84,7 +84,7 @@
       "alternatives": [
         "\"오랫동안 그 답은 '없음'이었지. H1 항성계에는 위험을 감수할 만한 가치가 없었으니까. 하지만 시장은 변하고, 수요는 달라지네. 세넷스탯은 그걸 분석하고, 따라가고, 대응하지.\" 그가 다시 안경을 씁니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "consistency"
@@ -159,7 +159,7 @@
       "alternatives": [
         "피크가 당신의 눈을 들여다보는 사이, 뒤편에서 캐스터가 손을 들어 올리고 검은 물체가 펼쳐지는 게 보입니다. 바로 그 찰나, 캐스터의 주의가 당신에게서 벗어나 피크에게로 쏠리는 게 느껴집니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -174,7 +174,7 @@
       "alternatives": [
         "그와 동시에 무기력함이 옅어지는 게 느껴집니다. 지금이 행동할 수 있는 유일한 순간이라는 걸 당신은 압니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"

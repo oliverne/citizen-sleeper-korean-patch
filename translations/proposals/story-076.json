@@ -11,7 +11,7 @@
       "alternatives": [
         "\"여기에 온 슬리퍼가 당신이 처음은 아니에요. 좀 더 일찍 말했어야 했을지도 모르겠네요.\" 리코의 목소리가 갑자기 가라앉고, 연구실 분위기도 단숨에 바뀝니다. \"그냥 내 생각엔...\" 그녀는 말을 멈추고, 어떻게 말해야 할지 굉장히 신중하게 고민합니다. \"당신이 우리를 믿어 주길 바랐을 뿐이에요.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -41,7 +41,7 @@
       "alternatives": [
         "\"이해해 줬으면 해요. 난 호기심에 가득 차 있었고, 내가 뭘 보고 있는지도 몰랐거든요. 그냥 떨어져 나온 손상된 물질을 조금만 가져갔어요. 손톱보다 더 작을 만큼요.\" 그녀가 목발 쪽으로 무게중심을 옮깁니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "typo"
@@ -82,7 +82,7 @@
       "alternatives": [
         "\"그리고 또, 그린웨이는 내게 더 이상 아무 말도 하지 않고요. 수십 년을 여기 있었지만 이런 반응은 한 번도 본 적이 없어요. 한참 전의 그 해독제를 빼면요.\" 그녀가 미소를 보입니다. \"그래서 거래를 하나 제안할게요.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -97,7 +97,7 @@
       "alternatives": [
         "\"몽둥이버섯을 가져오면, 안정제를 추출해서 공짜로 줄게요. 하지만 그린웨이가 무슨 말을 하는지 내게 들려줘야 해요. 그린웨이와 대화하고, 파고들어가서, 그 중심에 어떤 존재가 있는지 찾아내 말해 줘요. 난 할 수 있는 데까지 다 했어요. 나머지는 당신이 해 줘야 해요. 할 수 있나요?\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "mistranslation"
@@ -110,7 +110,7 @@
       "ko_orig": "리코는 당신이 답하지 않을 거란 걸 느낄 때까지 기다립니다. \"이해해요, 슬리퍼. 꼭 그래야 한다면 떠나요. 하지만 뭔가 찾아낸다면, 어떤 것이라도 알아낸다면 내 생각을 해줘요.\" 그녀가 힘겹게 미소를 짓습니다. \"여긴 언제든 당신을 반길 거예요.\"",
       "proposed": "리코는 당신이 답하지 않을 거란 걸 깨달을 때까지 기다립니다. \"이해해요, 슬리퍼. 꼭 그래야 한다면 떠나요. 하지만 뭔가 찾아낸다면, 어떤 것이라도 알아낸다면 내 생각을 해 줘요.\" 그녀가 힘겹게 미소를 짓습니다. \"여긴 언제든 당신을 반길 거예요.\"",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "awkward"
@@ -140,7 +140,7 @@
       "alternatives": [
         "나무줄기를 꼬아 엮은 매듭으로, 사람 머리 둘레만 한 고리 모양입니다. 한쪽은 단일 줄기이고, 다른 한쪽은 가지를 치며 엮인 그물망을 이루고 있습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "style",
         "awkward"
@@ -155,7 +155,7 @@
       "alternatives": [
         "그녀가 왕관을 작업대에 내려놓고 어두운 연구실 구석에 있는 분석 터미널로 몸을 끌어 이동합니다. 화면에서 나오는 황색 빛으로 얼굴이 물듭니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "typo"

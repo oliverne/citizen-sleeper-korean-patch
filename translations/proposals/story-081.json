@@ -50,7 +50,7 @@
       "alternatives": [
         "에쉬가 당신이 가져온 버섯이 담긴 상자 쪽으로 가서, 더 작은 용기에 그걸 조심스레 담습니다. \"보급품을 구해오는 것보다, 그걸 어떻게 경계선 너머 난민선까지 전해주느냐가 더 문제야.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -80,7 +80,7 @@
       "alternatives": [
         "에쉬가 코웃음을 칩니다. \"그럴듯한 변명거리 납셨네.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"

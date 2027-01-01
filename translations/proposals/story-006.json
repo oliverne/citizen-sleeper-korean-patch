@@ -12,7 +12,7 @@
         "\"그 사람들이 절 찾아온다면요?\"",
         "\"그자들이 절 찾아온다면요?\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "awkward"
@@ -27,7 +27,7 @@
       "alternatives": [
         "어둠 속에서 드라고스의 헤드셋이 반짝입니다. 문득 그의 눈을 직접 마주할 수 있다면 좋겠다는 생각이 듭니다. 그러면 그도 당신을 이해해 줄지도 모릅니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -42,7 +42,7 @@
       "alternatives": [
         "\"조선소에서 곧 올 거라고 말했네. 칫만 받으면 이 일도 마무리군.\" 그는 태블릿에 스타일러스로 무언가 적더니 곧 꺼 버립니다. \"물론 보너스 이야기는 해야지.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -57,7 +57,7 @@
       "alternatives": [
         "드라고스가 칫을 당신의 손에 쥐여 줍니다. \"나는 자네를 도왔고, 자네도 그만큼 내게 보답했지.\" 그는 몸을 펴고 목을 가다듬습니다. 그가 이 말을 미리 준비해 두었다는 걸 깨닫습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "awkward"
@@ -72,7 +72,7 @@
       "alternatives": [
         "\"컨테이너에는 원하는 만큼 머물러도 좋네만, 처리장 일은 이제 끝이야.\" 그는 터미널 쪽으로 몸을 돌립니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -86,7 +86,7 @@
       "alternatives": [
         "\"더는 묻지 말게, 슬리퍼. 다 자네를 위한 일이니까.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],

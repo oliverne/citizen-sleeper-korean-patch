@@ -25,7 +25,7 @@
       "alternatives": [
         "\"괜찮아.\" 렘이 부드럽게 말합니다. \"우린 너 같은 사람도 괜찮아.\" 그가 어색한 미소를 짓습니다. 미나가 렘의 뒤에 몸을 숨기고 경계하는 듯하자, 렘이 미나를 조심스레 안아 올립니다."
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "mistranslation",
         "awkward"
@@ -69,7 +69,7 @@
       "alternatives": [
         "\"왜 여기서 짓냐고?\" 그가 웃습니다. \"내가 뭘 알겠어, 미나나 나나 비슷할걸.\" 그가 생각에 잠긴 채 미나의 머리카락을 헝클입니다. \"내 생각엔 많은 기업이 대리 통치라는 개념에서 벗어나 중심계에 의존하지 않는 곳에 정착하는 걸 달갑게 여기지 않았나 봐. 그래서 셀리스가 기업 조선소에서 쫓겨나 어쩔 수 없이 지을 곳을 찾아다녔을 수도 있지. 나랑 미나처럼 갈 곳 없는 신세랄까...\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "style"
@@ -115,7 +115,7 @@
       "alternatives": [
         "\"슬리퍼, 기다려!\" 군중의 웅성거림을 뚫고 렘의 떨리는 목소리가 들립니다. 엉엉 울고 있는 미나를 안은 채 렘이 사람들을 헤치며 다가오는 모습이 보입니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"

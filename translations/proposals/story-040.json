@@ -40,7 +40,7 @@
       "alternatives": [
         "\"해븐에이지는 이제 힘을 잃었어요. 단합도 사라진 지 오래입니다. 이제는 아무도 엘린의 비전을 믿지 않으며, 그걸 실현할 힘도 없습니다.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -96,7 +96,7 @@
       "alternatives": [
         "펭이 준비해 둔 중계기로 영상을 쏘아 올리는 데에는 눈 깜빡할 시간밖에 안 걸립니다. 그리고 거미줄처럼 퍼지는 스레드를 타고, 영상이 암흑 속을 향해 엘린의 눈의 모든 네트워크 기기로 뻗어 나갑니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"

@@ -86,7 +86,7 @@
       "alternatives": [
         "\"엘린의 관심사는 풀때기가 아니라 사람이었으니까요. 그는 실용주의자였고, 그럴 만한 이유가 있었죠.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -101,7 +101,7 @@
       "alternatives": [
         "\"우리가 본 것은 재앙이었어요. 지금 보이는 모습과는 전혀 달랐죠.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -116,7 +116,7 @@
       "alternatives": [
         "\"그린웨이의 절반에서는 산소가 우주로 누출되고 있었고, 식물들은 꽁꽁 얼어붙어 있었죠. 다른 절반에서는 썩은 멀치가 늪처럼 모든 시스템의 작동을 막고 있었어요. 우린 죽어라 일했어요. 좋은 사람들을 잃었고, 치우고, 또 수리해도 영영 충분하지 않을 것만 같았죠.\""
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "consistency",
         "style"
@@ -131,7 +131,7 @@
       "alternatives": [
         "\"사이클이 많이, 또 많이 흐르고 난 다음에야 우리는 이곳이 가망 없다는 걸 다들 알았어요. 하지만 계속 일했죠. 대화는 점점 사라져 갔고요. 도저히 인정할 수 없었으니까요. 우린 다들 죽음을 바랐어요. 그린웨이가 죽는다면, 우리도 함께 죽겠다고요.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "mistranslation"
@@ -146,7 +146,7 @@
       "alternatives": [
         "\"그러게요.\" 리코가 미소를 짓습니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -161,7 +161,7 @@
       "alternatives": [
         "\"맛있고 영양가도 풍부했겠죠. 거의 유례가 없을 정도로요.\" 그녀의 목소리가 조금 벅차오릅니다. \"알고 보니, 그것들은 당신을 위해 자라난 거였어요.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -206,7 +206,7 @@
       "alternatives": [
         "\"나도 그게 알고 싶어요. 대체 어떤 존재가 여기를 통제하고 있는 걸까요?\" "
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "mistranslation"
       ],
@@ -235,7 +235,7 @@
       "alternatives": [
         "\"물론 식물학자로서, 그 시간이 터무니없이 짧긴 했지만 어쨌든 생태계의 자연적인 현상이라고 생각했죠. 하지만 지금 내가 생각하는 건, 그 해독제가 선물이 아니었을까 하는 거예요.\" 리코가 당신을 바라봅니다. \"끈기가 있다면, 당신도 선물을 받을지 모르죠, 슬리퍼.\""
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "mistranslation",
         "style"
@@ -250,7 +250,7 @@
       "alternatives": [
         "잠시 뒤에 당신은 리코에게 가만히 고개를 끄덕여 보입니다. 기억을 회상하고 있는 리코를 뒤로하고 당신은 떠납니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "typo"

@@ -11,7 +11,7 @@
       "alternatives": [
         "\"그냥 널 더 안 봐도 돼서 다행이었어.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -37,7 +37,7 @@
       "alternatives": [
         "에단이 기름진 머리를 손으로 쓸어 올립니다. \"방금 내가 들려준 정보로 보면, 넌 보호가 필요해 보이는군.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -51,7 +51,7 @@
       "alternatives": [
         "\"흠, 그런 종류의 사업가들인 것 같더군.\" 그가 얼굴을 찌푸립니다. \"갚고 싶긴 하지만...\" 그가 어깨를 으쓱하고는 외투 주머니를 뒤집어 칫 한 개조차 없다는 시늉을 합니다. 우스꽝스러운 연기 때문에 더욱 불쌍해 보입니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"

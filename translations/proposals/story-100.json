@@ -9,7 +9,7 @@
       "ko_orig": "\"그래.\" 피크가 고개를 떨어뜨립니다. \"누군가가 채널을 가동시켰어.\"",
       "proposed": "\"그래.\" 피크의 표정이 갑자기 어두워집니다. \"누군가가 채널을 가동하고 있어.\"",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -62,7 +62,7 @@
       "ko_orig": "중심계를 생각하자 소름이 돋습니다. 영원할 착취의 논리 아래 당신을, 당신의 고통을 만들어내고, 어쩌면 헬리온 시스템을 바라보고 있을지도 모를 그곳을요... 문득 어두운 골목에 숨어 있다가, 밝은 조명에 훤히 드러나는 듯한 느낌이 듭니다.",
       "proposed": "당신과 당신의 고통을 만들어 낸 논리와 착취의 체계, 그 중심계의 시선이 헬리온 항성계로 향하는 상상을 하자 소름이 돋습니다. 이 어두운 구석을 비추는 탐조등처럼 말입니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "mistranslation",
@@ -89,7 +89,7 @@
       "ko_orig": "피크가 당신을 바라봅니다. \"빨리 가서 그 노드들, 데이터를 구해와줘.\"",
       "proposed": "피크가 당신을 바라봅니다. \"빨리 가서 그 노드들의 데이터를 구해 와 줘.\"",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "typo"
@@ -102,7 +102,7 @@
       "ko_orig": "\"난 이 노드들이 왜 사방에서 나타날 수 있었던 건지 알아봐야겠어.\"",
       "proposed": "\"난 여기 있는 것들을 계속 살펴볼 테니까, 저것들이 왜 사방에서 튀어나오는지 알아내야겠어.\"",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -115,7 +115,7 @@
       "ko_orig": "\"슬리퍼, 내 말은, 빨리라는 거야.\"",
       "proposed": "\"서둘러, 슬리퍼. 진심이야.\"",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -140,7 +140,7 @@
       "ko_orig": "당신은 걸음을 서두릅니다. 공포에서 달아나고 싶은 열망으로요...  ",
       "proposed": "당신은 공포에서 달아나고 싶은 마음으로 걸음을 서두릅니다.  ",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "style",
         "awkward"
@@ -191,7 +191,7 @@
       "ko_orig": "\"슬리퍼가 도와주는 중.\" 피크가 미소를 지으며 말합니다. \"꽤 괜찮은 걸 가져와줬거든. 슬리퍼가 네가 밀수해왔던 무기 되찾는 것도 도울 수 있지 않을까?\"",
       "proposed": "\"슬리퍼가 도와주는 중.\" 피크가 미소를 지으며 말합니다. \"이번 사이클에 꽤 괜찮은 걸 가져와 줬거든. 슬리퍼가 네가 밀수해 왔던 무기 되찾는 것도 도울 수 있지 않을까?\"",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "typo"
@@ -204,7 +204,7 @@
       "ko_orig": "\"내 실수야, 피크. 그리고 난 그걸 바로잡고 싶을 뿐이야.\" 에쉬가 팔짱을 낍니다. \"경계선의 통제권을 잃은 해븐에이지가, 무기를 차고 다시 나타나는 건 정말 내가 상상하기 싫은...\" ",
       "proposed": "\"내 실수야, 피크. 내가 원하는 방식대로 바로잡을 거야.\" 에쉬가 팔짱을 낍니다. \"해븐에이지가 방금 경계선을 잃었는데, 그놈들한테 무기를 쥐여 준 책임까지 지고 싶지는 않거든...\" ",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -217,7 +217,7 @@
       "ko_orig": "\"그래.\" 에쉬가 대답합니다. \"그리고 누가 가져갔든 간에, 나한테 걸리면 수명이 반으로 줄어들 준비는...\" ",
       "proposed": "\"그래.\" 에쉬가 대답합니다. \"그리고 누가 가져갔든 간에, 급격히 짧아지는 남은 수명을 지금 실컷 누리는 게 좋을 거야.\" ",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -230,7 +230,7 @@
       "ko_orig": "\"내 실수야, 피크. 그리고 난 그걸 바로잡고 싶을 뿐이야.\" 에쉬가 팔짱을 낍니다. \"난민선단의 누군가가 그걸 가져간 건 확실하고, 난 그걸 그냥 되찾아서...\" ",
       "proposed": "\"내 실수야, 피크. 내가 원하는 방식대로 바로잡을 거야.\" 에쉬가 팔짱을 낍니다. \"난민선단 파벌 중 하나가 그걸 가져간 건 확실해. 누군지만 알아내면...\" ",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "consistency"

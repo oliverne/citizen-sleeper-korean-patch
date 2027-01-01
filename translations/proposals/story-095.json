@@ -26,7 +26,7 @@
       "alternatives": [
         "\"경계선이 철거되지 않는다면, 뭔가 그걸 바꿀 수 있는 게 필요하다고 생각했어.\" 그녀가 당신을 반항적으로 바라봅니다. \"그 사람들이 그냥 얌전히 선량한 시민처럼 죽어야 했다고 말할 거야?\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -40,7 +40,7 @@
       "alternatives": [
         "피크가 한숨을 쉽니다. \"난 그런 줄은 몰랐어. 그래서 에쉬가 찾아서 회수할 거야.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -67,7 +67,7 @@
       "alternatives": [
         "\"우리가 함께라면 흐름이 어디서 왔는지, 또 무엇인지에 대한 단서를 찾을 수 있을지도 몰라.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],

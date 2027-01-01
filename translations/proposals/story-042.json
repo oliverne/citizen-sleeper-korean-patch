@@ -25,7 +25,7 @@
       "alternatives": [
         "\"그리고 내가 돌아온 뒤로 기능을 하나 더 추가했어. 네 추적기는 에센 아르프에 위치만 보내는 게 아니야. 네 몸의 상태, 지금 컨디션에 대한 데이터도 전송하고 있거든.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -38,7 +38,7 @@
       "ko_orig": "\"빨리 연결해봐.\" 당신은 드라이브를 받아 손에 쥐고, 눈을 감은 뒤 당신의 접근 포트를 개방합니다. 방어 체계를 잠시 비활성화하고요.",
       "proposed": "\"빨리 연결해 봐.\" 당신은 드라이브를 받아 손에 쥐고, 눈을 감은 뒤 접근 포트를 개방합니다. 방어 체계를 잠시 비활성화하고요.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "style"
@@ -130,7 +130,7 @@
       "ko_orig": "\"기업의 도구. 아무도 자넬 환영한 적 없네.\" 그가 다가오고 있는 요원들을 향해 고개를 끄덕이자 그들은 멈춰 서서 대기합니다. 위험하게 느껴지는군요.",
       "proposed": "\"기업의 도구. 여기선 환영받지 못하네.\" 그가 보안요원들에게 고개를 끄덕이자 그들은 거리를 두고 대기합니다. 당신은 그들을 경계하며 지켜봅니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"

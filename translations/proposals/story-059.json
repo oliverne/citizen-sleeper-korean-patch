@@ -72,7 +72,7 @@
       "alternatives": [
         "언제 찍혔는지 기억나는 사진입니다. 자신에게 그런 기억이 있다는 사실조차 몰랐습니다. 서류에 서명하던 때, 슬리퍼 탱크로 걸어가던 길, 발밑의 차가운 금속 바닥이 떠오릅니다. 당신이 안으로 들어가도록 도왔던 에센 아르프 직원과 외과의처럼 깔끔하고 사무적인 미소까지요. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -87,7 +87,7 @@
       "alternatives": [
         "당신은 그들을 향해 소리칩니다. 왜 그랬는지는 자신도 모릅니다. 그들은 듣지 못한 것 같습니다. 경비원이 다시 앞으로 나오라고 재촉합니다. 대체 무엇을 하고 있는 걸까요? "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -102,7 +102,7 @@
       "alternatives": [
         "당신이 렘을 향해 소리치자 그가 군중을 헤치고 힘들게 다가옵니다. 당신이 고함을 지르는 바람에 사람들이 흥분해 통제선을 밀어붙이기 시작합니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "typo",
@@ -118,7 +118,7 @@
       "alternatives": [
         "렘이 미나를 데리고 겁에 질린 표정으로 도착합니다. \"슬리퍼, 뭐 하는 거야?\" 보안요원도 이제 당신이 아니라 군중을 향해 고함을 지르고 있습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "typo"
@@ -178,7 +178,7 @@
       "alternatives": [
         "바로 그것이 여기 엘린의 눈에서 당신이 만들어가고 싶은 미래라고 생각합니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"

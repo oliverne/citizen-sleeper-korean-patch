@@ -11,7 +11,7 @@
       "alternatives": [
         "\"자넬 보면 예전에 가르치던 학생 한 명이 떠올라. 작은 개척지에서 교육 과정에 들어온 아이였지. 다른 학생들처럼 유리한 조건을 가진 건 아니었지만 고집 하나는 대단했어. 지독할 만큼 말이야.\""
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "consistency"
       ],
@@ -25,7 +25,7 @@
       "alternatives": [
         "\"노래꾼들은 다 고집불통이야, 슬리퍼. 우린 쉽게 변하지 않아. 쉽게 용서하지도 않고, 쉽게 도움을 받지도 않지. 하지만 우린 버텨 낼 거야. 그거 하나만큼은 믿어도 돼.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -92,7 +92,7 @@
         "계획을 세울 때입니다.",
         "이제 계획을 짜 봅시다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "style"
       ],
@@ -106,7 +106,7 @@
       "alternatives": [
         "당신은 그 작은 드라이브를 바라봅니다. 어두운 비밀이 담긴 작은 함 같습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -119,7 +119,7 @@
       "ko_orig": "\"계속 시도해봐야 해.\"",
       "proposed": "\"계속 찾아봐야 해.\"",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -131,7 +131,7 @@
       "ko_orig": "피크가 드라이브를 꽉 쥡니다. \"그래, 하지만 도움이 필요해. 이건 이 정거장의 모두가 관련된 문제야.\" 피크가 한숨을 쉽니다. \"이 일에 뭔가 조치를 취할 수 있는 사람을 불러서, 함께 이야기를 해봐야 해.\"",
       "proposed": "피크가 드라이브를 꽉 쥡니다. \"도움이 필요해, 슬리퍼. 이건 이 정거장의 모두가 관련된 문제야.\" 피크가 한숨을 쉽니다. \"이 일에 뭔가 조치를 취할 수 있는 사람을 불러서, 함께 이야기를 해봐야 해.\"",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -157,7 +157,7 @@
       "alternatives": [
         "피크가 시선을 돌립니다. \"흐름이 다시 찾아오고 있어. 확실해. 그리고... 누구의 도움도 없이는 우리가 살아남을 수 있을지... 확신이 서지 않아.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"

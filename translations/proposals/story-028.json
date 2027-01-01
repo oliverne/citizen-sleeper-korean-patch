@@ -11,7 +11,7 @@
       "alternatives": [
         "당신의 부정에 사빈이 잠시 당황해 멈칫합니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -39,7 +39,7 @@
       "alternatives": [
         "\"한 번쯤 불리한 입장에 서 보니 어때요, 라비아?\" 사빈이 분노로 떨며 묻습니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "typo"
@@ -54,7 +54,7 @@
       "alternatives": [
         "\"네 채무는 야닉과의 일이야.\" 라비아가 더듬더듬 말합니다. \"멍청하게 굴지 마. 이 싸움이 결국 널 끝장내고 말 거야.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "consistency"
@@ -84,7 +84,7 @@
       "alternatives": [
         "두 사람이 여전히 숨을 고르며 당신을 바라봅니다. 당신이 곁에 있었다는 걸 까맣게 잊었던 모양입니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "awkward"
@@ -99,7 +99,7 @@
       "alternatives": [
         "두 사람이 여전히 숨을 고르며 당신을 바라봅니다. 당신이 곁에 있었다는 걸 까맣게 잊었던 모양입니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "awkward"
@@ -144,7 +144,7 @@
       "alternatives": [
         "사빈이 태블릿을 꺼냅니다. \"전부 이 안에 있어요. 수천 시간 동안의 사용 기록, 고장률과 오류 덤프까지요. 라비아, 그 임플란트들은 검증되지 않은 물건들이에요. 합선되거나 고장 나서 신체 전반에 연쇄 고장을 일으킬지도 모르고...\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "typo"
@@ -159,7 +159,7 @@
       "alternatives": [
         "두 사람이 여전히 숨을 고르며 당신을 바라봅니다. 당신이 곁에 있었다는 걸 까맣게 잊었던 모양입니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "awkward"

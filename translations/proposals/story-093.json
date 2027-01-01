@@ -11,7 +11,7 @@
       "alternatives": [
         "파도 같은 것이 당신을 덮칩니다. 대양 전체의 힘을 품고 내륙으로 쇄도하는, 하얀 파두가 선 거대한 파도처럼요."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "typo"
@@ -26,7 +26,7 @@
       "alternatives": [
         "그게 대체 뭐였죠? 당신은 변화의 흔적을 찾으며 주위를 둘러봅니다. 부서진 벽, 멀리서 들리는 고함 소리, 불길과 공포. 하지만 아무것도 변하지 않았습니다. 그 고요는 안개처럼 당신 주위에 내려앉아 있을 뿐입니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -41,7 +41,7 @@
       "alternatives": [
         "고요 속에는 부정이 있었습니다. 전자들이 속박을 벗어던지고 새로운 경로와 궤도를 탐색하게 할 만큼 절대적인 해리였습니다. 모든 것이 가능했지만 아무것도 이룰 수 없었습니다. 그저 한순간이었지만, 그 순간 시간은 기능을 멈췄습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -130,7 +130,7 @@
       "alternatives": [
         "피크가 눈을 크게 뜨고 당신을 바라봅니다. \"혹시 해븐에이지가 난민선단을 싹 쓸어버리려는 거면 어떡하지? 난민선들을 아예 침몰시키려고 말이야...\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],

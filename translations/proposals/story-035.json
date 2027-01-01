@@ -11,7 +11,7 @@
       "alternatives": [
         "펭이 발걸음을 늦추고, 어두운 설비 터널로 들어섭니다. 어둠 속 어딘가에서 파이프 물이 똑똑 떨어집니다. \"바로 그놈이야, 슬리퍼. 그 하딘 허스트가 맞아.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "typo"
@@ -26,7 +26,7 @@
       "alternatives": [
         "\"우리 리퍼웜이 그놈의 이름이 언급된 수십 년 치 기록을 추출해줬어. 솔하임이 붕괴하던 첫날부터 지금까지 이어지는 모든 문서의 흔적 말이야. 그놈은 그 모든 혼란을 버텨내고 해븐에이지가 연합에서 갈라져 나오던 초기에 슬쩍 스며들었어.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward",
@@ -57,7 +57,7 @@
       "alternatives": [
         "\"어떻게 아직 살아 있는 거지?\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -71,7 +71,7 @@
       "alternatives": [
         "당신과 펭은 복도 가운데서 마주 보고 섭니다. \"그래서 뭐, 슬리퍼? 올 거야, 말 거야?\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "typo"
@@ -132,7 +132,7 @@
       "alternatives": [
         "길을 훤히 알고 있는 모양인 펭의 뒤를 계속 따라가자, 오래지 않아 당신은 사이디어리얼 호라이즌의 한 측면에 고정된 거대한 건선거로 들어섭니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -161,7 +161,7 @@
       "alternatives": [
         "펭이 침을 뱉듯 내뱉습니다. \"하딘, 이 빌어먹을 놈. 이번 일은 빠져나갈 수 없을 거다.\" 보안요원 한 명이 무기를 뽑아 겨눕니다. 펭이 몸을 돌려 그를 똑바로 노려봅니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"

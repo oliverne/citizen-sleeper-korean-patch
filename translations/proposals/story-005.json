@@ -11,7 +11,7 @@
       "alternatives": [
         "\"잠시 뒤, 대부분의 강판을 깔끔하게 잘라 브라이트 시장 딜러들에게 넘길 준비가 끝났을 때 드라고스가 당신에게 다가옵니다. 그는 공허하고 유리 같은 눈으로 강판 더미를 바라봅니다. \""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -27,7 +27,7 @@
         "\"버텨 보죠.\"",
         "\"반격해 보죠.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -56,7 +56,7 @@
       "alternatives": [
         "\"어찌 됐든 이제 이곳에 당신을 위한 것은 없지만, 드라고스가 그리 쉽게 포기할 것 같지는 않습니다. 정거장에서 보낸 세월이 수십 년인데, 불운 한 번으로 그의 이야기가 끝날 리는 없겠죠. \""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -71,7 +71,7 @@
       "alternatives": [
         "\"드라고스가 어디로 갔는지 알려 줄 단서가 나오기를 바라며 처리장을 한 바퀴 돌아봅니다. 하지만 아무것도 없습니다. 슬픔을 떨쳐 내려 애쓰며 처리장을 마지막으로 한 번 바라본 뒤 빠져나오자, 텅 빈 통로의 갑작스러운 한기가 당신을 맞습니다. \""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -86,7 +86,7 @@
       "alternatives": [
         "\"하지만 당신이 주목하는 것은 그 붉은 장미가 아닙니다. 처음 보면 놓치기 쉬운, 작고 옅은 흔적입니다. 엄지손가락만 한 그 자국은 우주선의 주 외부 에어록을 제어하는 서보 장치 바로 위에 교묘하게 남겨져 있습니다.  \""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -116,7 +116,7 @@
       "alternatives": [
         "\"드라고스가 순간 얼어붙더니 갑자기 화를 냅니다. \\\"지금 뭐라고 했나?\\\" 그가 당신을 밀치고 터미널의 목록을 바라봅니다. 그리고 고개를 젓습니다. \\\"그래서 뭐 어쩌라고? 자네들 전부 도망치려던 거 아니었나? 그들이 아니라 자네가 살아서 빠져나온 게 운이 좋았던 거지.\\\" 그가 분개하며 팔짱을 낍니다.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "consistency"

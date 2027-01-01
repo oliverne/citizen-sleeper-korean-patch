@@ -11,7 +11,7 @@
       "alternatives": [
         "모리츠가 상자를 닫고 옮기기 시작합니다. \"그리 나쁘지 않아, 블리스. 그래도 한 걸음 나아간 거야.\" 그가 거들어 달라는 표정으로 당신을 바라봅니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -58,7 +58,7 @@
       "alternatives": [
         "모리츠가 입술을 움직여 \"고마워\"라고 말하고는 다시 상자를 옮기기 시작합니다. 당신도 슬슬 자리를 뜨는 게 좋겠군요. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -71,7 +71,7 @@
       "ko_orig": "당신이 화물칸에 다시 들어서자 모리츠는 여기저기 이어 붙인 새 터미널 앞에서 외장 부품을 고정하려 애쓰고 있습니다. \"블리스 찾는 거면 한발 늦었어.\" 그는 고개도 들지 않고 외칩니다. \"돌아오자마자 다시 나갔거든.\"",
       "proposed": "당신이 도크에 다시 들어서자 모리츠는 여기저기 이어 붙인 새 터미널 앞에서 외장 부품을 고정하려 애쓰고 있습니다. \"블리스 찾는 거면 한발 늦었어.\" 그는 고개도 들지 않고 외칩니다. \"돌아오자마자 다시 나갔거든.\"",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "terminology"
@@ -149,7 +149,7 @@
       "alternatives": [
         "\"알았어, 그런 거였군.\" 그가 고개를 떨어뜨립니다. \"슬리퍼, 블리스는 이걸 성공시켜야 해. 나도 마찬가지야. 네가 신경 안 써도 뭐, 괜찮아. 그치만 상관없다는 식으로 굴진 말아 줘.\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "typo"
@@ -187,7 +187,7 @@
       "ko_orig": "\"돌아가야겠어.\" 모리츠가 고개를 끄덕이고 사라집니다. \"도크에서 봐.\"",
       "proposed": "모리츠가 기지개를 켭니다. \"돌아가야겠어.\" 그가 고개를 끄덕이고 사라집니다. \"갈게. 도크에서 봐.\"",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -199,7 +199,7 @@
       "ko_orig": "에어로크 안의 당신들에겐 도취된 듯한 느낌이 맴돕니다. 당신과 블리스는 서로 멍청이처럼 마주보고 실실 웃습니다. 지치고, 앞은 흐릿하고, 온몸은 저리고 쑤셔오는 중에도 말입니다.",
       "proposed": "에어로크 안에는 도취된 듯한 분위기가 맴돕니다. 당신과 블리스는 바보처럼 서로 마주 보고 실실 웃습니다. 지치고, 눈앞이 흐릿하고, 온몸이 저리고 쑤시는데도 말입니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "typo"

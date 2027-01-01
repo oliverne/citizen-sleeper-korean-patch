@@ -11,7 +11,7 @@
       "alternatives": [
         "피크가 천천히 끄덕이더니 눈을 감습니다. 뭔가 말하려 하지만 입이 떨어지지 않는 듯합니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -25,7 +25,7 @@
       "alternatives": [
         "피크가 불안한 얼굴로 눈을 감습니다. 뭔가 말하려 하지만 입이 떨어지지 않는 듯합니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -39,7 +39,7 @@
       "alternatives": [
         "당신이 말을 꺼내기도 전에 피크가 등을 돌려 왔던 통로를 따라 입구 쪽으로 되돌아갑니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -147,7 +147,7 @@
       "alternatives": [
         "당신은 피크와 난민선단을 머릿속에 떠올리며 생각을 추스르고 경계선으로 향합니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],

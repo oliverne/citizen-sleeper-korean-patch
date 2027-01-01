@@ -12,7 +12,7 @@
         "\"브라이어로 와줘, 당장.\" 피크가 시선을 피하며 말합니다.",
         "\"브라이어로 와줘, 당장.\" 피크가 고개를 돌린 채 말합니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -27,7 +27,7 @@
       "alternatives": [
         "불안하고 혼란스러운 당신을 두고 피크는 모퉁이를 돌아 사라집니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "typo"
@@ -57,7 +57,7 @@
       "alternatives": [
         "그리고 뒤를 돌아보며 덧붙입니다. \"그녀는 무사히 해내야 해, 슬리퍼. 반드시.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -71,7 +71,7 @@
       "alternatives": [
         "하지만 이 드론은 좀 다릅니다, 적어도 행동만큼은요. 당신 주위에서 정신없이 날아다니고, 당신을 콕콕 찌르고, 쉴 새 없이 삑삑거립니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "awkward"
@@ -102,7 +102,7 @@
         "소름이 돋습니다. 이제 가야 합니다. ",
         "등골이 오싹해집니다. 가봐야 할 것 같습니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -117,7 +117,7 @@
       "alternatives": [
         "에쉬가 피크의 말을 자릅니다. \"누군가 당신을 지켜보는 걸 본 적 있어? 이런 드론이라든가? 브라이어까지 누가 따라오지는 않았어?\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "mistranslation"
@@ -144,7 +144,7 @@
       "alternatives": [
         "\"얼마 전 일이야.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],

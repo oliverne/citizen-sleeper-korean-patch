@@ -11,7 +11,7 @@
       "alternatives": [
         "\"내 고집일지도 모르지.\" 그가 미소를 짓습니다. \"아니면 어린 미나한테 좋은 교훈이 될지도 몰라서. 잘 모르겠어.\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -41,7 +41,7 @@
       "alternatives": [
         "\"난 나무 본 적 없어.\" 미나가 말합니다. \"그치만 에스더가 가르쳐 줬어.\" 미나가 선을 하나 쭉 그리고는, 두 갈래로 갈라지는 V자를 그립니다. 거기서 또 선을 나누고, 그렇게 나누고 나누길 계속 반복합니다. 어느덧 태블릿은 가지가 무성한 나무로 꽉 찹니다. 미나가 자랑스럽게 태블릿을 내려놓고 당신에게 펜을 건넵니다. \"이제 네 차례야.\" 미나가 말합니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "typo"
@@ -71,7 +71,7 @@
       "alternatives": [
         "\"그래. 어쨌든 뭐 필요한 거 있으면 언제든 말해.\" 그가 따스하게 웃어 보입니다. 당신의 갑작스러운 방문에 다소 혼란스러워 보입니다. \"좀 쉬어, 슬리퍼.\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "style"
@@ -101,7 +101,7 @@
       "alternatives": [
         "\"이 정거장에서 일 안 찾는 사람이 어디 있어? 들었으면 이리 들어와.\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -138,7 +138,7 @@
       "ko_orig": "외장을 들어 올리자 내부의 복잡한 배관이 드러납니다. 블리스가 어지럽게 뒤엉킨 덕트와 필터들을 보며 휘파람을 붑니다. \"그런데 다들 날 블리스라고 불러.\" 그녀가 별다른 설명도 없이 당신의 어깨를 두드립니다.",
       "proposed": "외장을 들어 올리자 내부의 복잡한 배관이 드러납니다. 그녀가 어지럽게 뒤엉킨 덕트와 필터들을 보며 휘파람을 붑니다. \"그런데 다들 날 블리스라고 불러.\" 블리스가 별다른 설명도 없이 당신의 어깨를 두드립니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency"
       ],
@@ -167,7 +167,7 @@
       "alternatives": [
         "\"말하자면 길어. 약속도 못 지키는 사람들 얘기지.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -182,7 +182,7 @@
       "alternatives": [
         "\"고마워. 하지만 나서기 전에 내 얘기부터 끝까지 들어 줘.\""
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "consistency",
         "style"

@@ -11,7 +11,7 @@
       "alternatives": [
         "블리스를 바라보니 이미 관리 콘솔 쪽으로 미끄러지듯 이동하고 있습니다. 거대한 도크를 가로지르며 살짝 한 바퀴 돕니다. 무중력 상태에서 그녀만큼 능숙하게 움직이는 사람은 본 적이 없습니다. 처음부터 그 안에서 태어난 것 같습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -26,7 +26,7 @@
       "alternatives": [
         "모리츠가 눈썹을 치켜올리면서도 가만히 있습니다. 괜히 휘말리기 싫은 모양입니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -41,7 +41,7 @@
       "alternatives": [
         "블리스가 당신을 부릅니다. \"이것 좀 봐, 잘 보라고.\" 그녀가 터미널 화면을 돌려 도크 계좌의 내역을 보여 줍니다. 엠버스 웨이크의 수리비가 작업이 끝나자마자 전액 입금된 기록이 있습니다. 그런데 바로 다음 항목을 보니 그 돈이 모두 정체불명의 계좌로 빠져나갔습니다."
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "consistency",
         "terminology"
@@ -66,7 +66,7 @@
       "ko_orig": "블리스가 렌치를 들어 터미널을 있는 힘껏 내려칩니다. 화면과 메모리, 외장 조각들이 반짝이는 호를 그리며 화물칸 사방으로 튀어 오르자 당신은 움찔하며 뒤로 물러납니다.",
       "proposed": "블리스가 렌치를 들어 터미널을 있는 힘껏 내려칩니다. 화면과 메모리, 외장 조각들이 반짝이는 호를 그리며 도크 사방으로 튀어 오르자 당신은 움찔하며 뒤로 물러납니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "terminology"
@@ -81,7 +81,7 @@
       "alternatives": [
         "다 끝낸 블리스는 렌치를 허리춤의 공구 벨트에 걸며 말합니다. \"백도어 또 심어 보든가, 개자식아.\" 선반 사이에 숨어 있던 모리츠가 둥실 떠 나옵니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -112,7 +112,7 @@
       "alternatives": [
         "\"사실 그렇지 않아.\" 그녀가 청소 패널을 응시합니다. \"아무리 애써도 이 개 같은 상황에서 벗어날 수가 없는 것 같아.\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -128,7 +128,7 @@
         "\"나도 끼겠어.\"",
         "\"나도 참여할게.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -142,7 +142,7 @@
       "alternatives": [
         "그녀가 시선을 피합니다. \"몇 사이클 뒤에 보자. 모리츠한테 알려 주라고 할게.\" 그녀는 청소를 마무리 짓기 위해 벽을 박차고 앞으로 갑니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "typo"
@@ -158,7 +158,7 @@
         "\"죄송해.\"",
         "\"미안.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "consistency"
@@ -173,7 +173,7 @@
       "alternatives": [
         "\"블리스의 전 동업자. 또 훼방을 놓고 있거든.\" 그가 얼굴을 찌푸립니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"

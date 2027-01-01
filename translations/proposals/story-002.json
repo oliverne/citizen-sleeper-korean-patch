@@ -25,7 +25,7 @@
       "alternatives": [
         "첫 번째 스레드는 정거장에서 멀어져 잉크처럼 검은 영역으로 향합니다. 저곳의 누군가가 스레드를 따라 당신을 추적하고 사냥하고 있습니다. 그들은 우주선 안에 있습니다. 우주선은 사이클마다 당신에게 더욱 가까이 다가옵니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -54,7 +54,7 @@
       "alternatives": [
         "당신이 정거장에 도착한 이래로 계속 당신을 짓누르던 무언가가 걷힌 기분입니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "consistency"
@@ -69,7 +69,7 @@
       "alternatives": [
         "당신은 무언가 소리를 내지만, 말은 되지 않습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "style",
         "consistency"
@@ -84,7 +84,7 @@
       "alternatives": [
         "\"좋아요.\" 흐릿하던 인물의 모습이 또렷해집니다. 상대는 당신 위로 몸을 숙이고 있습니다. \"당신 친구, 드라고스라고 했던가요? 그 사람이 당신을 데려왔어요. 정말 다행인 줄 아세요.\" 당신은 마치 상대가 다른 방에 있는 다른 사람에게 이야기하는 듯, 이상하게 동떨어진 기분을 느낍니다. \"일단 상태는 안정시켰어요. 자, 앉아 보시겠어요?\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "consistency"
@@ -99,7 +99,7 @@
       "alternatives": [
         "당신은 무언가 소리를 내지만, 말은 되지 않습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "style",
         "consistency"
@@ -114,7 +114,7 @@
       "alternatives": [
         "\"좋아요.\" 흐릿하던 사빈의 모습이 또렷해집니다. 사빈은 당신 위로 몸을 숙이고 있습니다. \"당신 친구, 드라고스라고 했던가요? 그 사람이 당신을 데려왔어요. 정말 다행인 줄 아세요.\" 당신은 마치 사빈이 다른 방에 있는 다른 사람에게 이야기하는 듯, 이상하게 동떨어진 기분을 느낍니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "consistency"
@@ -129,7 +129,7 @@
       "alternatives": [
         "\"내가 실험 대상이야?\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "consistency"
@@ -144,7 +144,7 @@
       "alternatives": [
         "당신은 무언가 소리를 내지만, 말은 되지 않습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "style",
         "consistency"

@@ -11,7 +11,7 @@
       "alternatives": [
         "폐허 깊숙한 곳에서 단서를 찾고 있을 펭을 생각하지 않으려 애씁니다. 그런데 이상한 일이 일어납니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -26,7 +26,7 @@
       "alternatives": [
         "시설에서 날아온 스레드 하나가 가느다란 빛의 균열처럼 클라우드를 가르며 나타납니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -53,7 +53,7 @@
       "alternatives": [
         "그가 팔짱을 낍니다. \"지금 자네 모습을 보면 부모님이 뭐라고 하시겠나? 그분들의 모든 노력을 내팽개친 게, 고작 그릇된 신념 때문이라니?\" 그가 미소를 짓습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -95,7 +95,7 @@
       "alternatives": [
         "\"여긴 불법 점거자와 무법자들로 가득한 폐허야. 백 사이클 뒤에도 여전히 돌아가고 있다면 다행이겠지.\" 하딘이 일어납니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -122,7 +122,7 @@
       "alternatives": [
         "이제 당신은 하딘의 눈에 자신이 정거장의 다른 주민과 다르지 않다는 걸 압니다. 누구의 몸이든 재산이나 도구, 비용, 감수할 만한 손실로 취급될 수 있습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -165,7 +165,7 @@
       "alternatives": [
         "펭은 여기저기 두들겨 맞은 모양이지만, 잘 살아 있습니다. 그깟 고통으로 그의 기세를 꺾기엔 턱도 없는 것 같고요."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "awkward"
@@ -180,7 +180,7 @@
       "alternatives": [
         "펭이 손을 휘휘 저으며 대수롭지 않게 넘깁니다. \"넌 정말 대단하게 해냈고, 녹화 영상을 내보내는 데도 성공했잖아. 그게 중요한 거야.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"

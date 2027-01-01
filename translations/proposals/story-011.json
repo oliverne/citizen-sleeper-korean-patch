@@ -71,7 +71,7 @@
       "alternatives": [
         "탱크의 끝단에 다다르자 유압 피스톤이 바람 빼는 듯한 메아리 소리가 들립니다. 당신은 중앙 드럼과 연결되는 가장자리로 재빨리 다가가 바깥을 내다봅니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -85,7 +85,7 @@
       "alternatives": [
         "드럼 아래로 떨어지는 희미한 원형 불빛 속에서 슬리퍼가 기괴한 자세로 쓰러져 있습니다. 상자들에 둘러싸인 채고, 옆 이끼섬 위에는 방수포 위에 놓인 원통형 물체가 있습니다. 슬리퍼의 머리와 연결되어 있습니다. 당신은 움찔합니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -157,7 +157,7 @@
       "alternatives": [
         "그 순간 유압 피스톤 같은 낮은 쉬익 소리가 들립니다. 뒤돌아보자, 뒤편 드럼 안으로 살며시 들어오는 안키타가 보입니다. 역시 그녀가 헤드셋을 추적한 겁니다. 문득 바보가 된 듯, 속았다는 기분이 듭니다. 그녀는 당신과 눈이 마주치자 고개를 젓습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -242,7 +242,7 @@
       "alternatives": [
         "안키타가 어깨 위의 상자를 고쳐 듭니다. \"준비한 게 있어...\" 그녀가 찡그립니다. \"이봐.\" 그녀가 한숨을 쉽니다. \"같이 가 줄래? 한결 나을 거야. 만약...\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],

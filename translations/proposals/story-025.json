@@ -11,7 +11,7 @@
       "alternatives": [
         "정거장 어딘가에서 걸려 온 통화가 분명합니다. \"짧게 해야만 해요. 야타간이 저를 감시하고 있을지도 몰라요.\" 사빈의 목소리는 아득하고 작습니다. 당신은 집중합니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -26,7 +26,7 @@
       "alternatives": [
         "몇 초 동안 잡음만 들리다가 사빈의 목소리가 다시 돌아옵니다. \"...요원들의 웨트웨어 인터페이스에 아예 내장되어 있는 것 같아요. 그런데 그게 전부가 아니에요. 이 데이터를 취합하는 시스템이 일종의 전송 프로토콜과 연결되어 있어요. 데이터가 송신되고 있다고요.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -86,7 +86,7 @@
       "alternatives": [
         "당신은 녹음기를 바로 옆 폐기물 슈트에 던져버립니다. 누굴 믿어야 좋을까요. 당신은 로우엔드를 조용히 빠져나갑니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -100,7 +100,7 @@
       "alternatives": [
         "당신은 집 안을 왔다 갔다 합니다. 집 안이 조용하니, 정거장이 더 소란스럽게 느껴집니다. 현관문을 열어 보지만 복도는 텅 비어 있습니다. 다시 문을 닫습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "style"
@@ -130,7 +130,7 @@
       "alternatives": [
         "그녀가 웃습니다. \"겁먹을 필요 없어. 그냥 우리 모두의 친구에 대해서 잠깐 얘기나 하고 싶은 거니까.\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],

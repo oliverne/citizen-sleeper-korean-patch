@@ -36,7 +36,7 @@
       "alternatives": [
         "\"참 다정한 모임이군.\" 헬렌과 비슷한 해븐에이지 작업복을 입은 남자가 어둠에서 걸어 나옵니다. \"그런데 헬렌 의원, 방금 하신 말씀은 참 선동적이야.\" "
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "consistency"
       ],
@@ -60,7 +60,7 @@
       "ko_orig": "\"침입자들과 결탁하여 해븐에이지를 상대로 음모를 꾸미다니.\" 그가 솔을 가리킵니다. \"모두들 실망하겠어.\" ",
       "proposed": "\"침입자와 결탁하여 해븐에이지를 상대로 음모를 꾸미다니.\" 그가 솔을 가리킵니다. \"모두들 실망하겠어.\" ",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -74,7 +74,7 @@
       "alternatives": [
         "헬렌이 켐프를 노려봅니다. \"그만 좀 하세요, 켐프. 이걸 봐요.\" 그녀가 태블릿을 쭉 뻗어 켐프에게 내밉니다. \"게임은 끝났어요. 점수 따기도, 로비도 이제 다 의미 없다고요. 당신이랑 당신네 강경파들도 이젠 멈춰야 해요. 이건 실제 상황이에요.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -125,7 +125,7 @@
       "ko_orig": "\"신중하게 구는 게 좋을걸, 헬렌. 이 상황을 더 심화시키는 건 자네에게도 좋을 바가 없을 테니.\" 켐프가 한숨을 쉽니다. \"자네는 이미 현행범이야. 해븐에이지에 맞서서 음모를 짜고, 우리에게 꼭 필요한 데이터를 개인적으로 숨겨놓고. 모든 게 명백하지.\" ",
       "proposed": "\"신중하게 구는 게 좋을걸, 헬렌. 이 상황을 더 악화시키는 건 자네에게도 유리하지 않을 테니.\" 켐프가 한숨을 쉽니다. \"여기서 잘못을 저지른 건 자네야. 의회에 맞서 음모를 꾸미고, 우리 일에 꼭 필요한 데이터를 독점하고. 모든 게 명백하지.\" ",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -137,7 +137,7 @@
       "ko_orig": "당신은 문이 있었던 쪽으로, 회색빛의 안개 때문에 지금은 보이지 않지만, 어쨌든 머리를 숙이고 달려갑니다. ",
       "proposed": "당신은 머리를 숙이고 회색빛 안개에 가려져 보이지 않는, 문이 있던 곳을 향해 달려갑니다. ",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -150,7 +150,7 @@
       "ko_orig": "방 안은 회색빛 안개로 가득 찼지만, 당신은 어찌저찌 켐프를 향해 제대로 달려들었습니다. 당신이 어깨로 강하게 밀치자 켐프는 뒤로 비틀거립니다. ",
       "proposed": "회색빛 안개 속에서 당신의 어깨가 어떻게든 켐프를 들이받습니다. 그가 뒤로 넘어지며 당신까지 함께 끌어당깁니다. ",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],

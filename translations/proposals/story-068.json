@@ -12,7 +12,7 @@
         "\"슬리퍼!\" 나오는 길에 모리츠가 기다리고 있다가 인사합니다. \"어떻게 지냈어?\"",
         "\"슬리퍼!\" 나가는 길에 모리츠가 기다리고 있다가 인사합니다. \"그동안 어떻게 지냈어?\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "mistranslation"
@@ -28,7 +28,7 @@
         "\"살아남는 중이야.\"",
         "\"그럭저럭 살아남았어.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "consistency"
@@ -74,7 +74,7 @@
       "alternatives": [
         "\"좋아, 좋아.\" 그가 목을 문지릅니다. \"그냥 확실히 해두려고.\" 그가 어깨를 돌립니다. \"위에서 봐.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -88,7 +88,7 @@
       "alternatives": [
         "\"알겠어, 네 마음대로 해. 몸조심하고.\" 그가 어깨를 돌립니다. \"위에서 봐.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -162,7 +162,7 @@
       "alternatives": [
         "모리츠가 마침내 잠금쇠를 풀자 뚜껑이 떠서 도크 안으로 둥실 흘러갑니다. 그와 함께 작은 갈색 덩어리 하나도 같이 떠오릅니다. 모리츠가 지나가는 걸 손을 뻗어 잡습니다. \"어, 이거...\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "style",
         "awkward"
@@ -178,7 +178,7 @@
         "\"젠장할 버섯.\"",
         "\"망할 버섯.\""
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "style",
         "consistency"
@@ -207,7 +207,7 @@
       "alternatives": [
         "\"누구한테, 모리츠? 이제 채소 가게라도 하자는 거야? 크리오가 필요하다고, 안 그러면 도크가 통째로 문 닫게 돼. 이파리 채소로 부품값을 낼 순 없잖아.\" 블리스가 채소를 모리츠의 얼굴 앞에서 흔듭니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -221,7 +221,7 @@
       "alternatives": [
         "블리스가 눈썹을 치켜올립니다. \"그래. 모리츠 말이 맞을 수도 있겠지. 하지만 당장 장날까지 어떻게 버티지?\" 그녀가 이마를 문지릅니다. \"여기도 참 꼴이 우스워지는군.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"

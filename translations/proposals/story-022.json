@@ -40,7 +40,7 @@
         "\"그는 거짓말을 하고 있어.\"",
         "\"놈은 거짓말하는 거야.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -98,7 +98,7 @@
       "alternatives": [
         "그러니 지금은... 당신은 그저 별들을 바라볼 뿐입니다.  "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "style"
@@ -113,7 +113,7 @@
       "alternatives": [
         "별들은 한없이 회전합니다. 도저히 현실이라고는 믿어지지 않는, 복잡한 궤도와 항적들로요. 머나먼 거리 때문에 하찮아 보일 만큼 작아진 그 거대한 천체들을요.  "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "typo"

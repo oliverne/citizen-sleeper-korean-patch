@@ -11,7 +11,7 @@
       "alternatives": [
         "라비아가 필사적으로 야닉과 몸싸움을 벌인 끝에 그를 바닥에 내동댕이칩니다. 야닉은 꼼짝도 하지 않습니다. \"아무것도 없어?\" 그녀가 소리칩니다. \"중계기는?\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -26,7 +26,7 @@
         "\"이게. 무슨. 빌어먹을.\"",
         "\"대체. 뭐. 야.\""
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "awkward"
       ],
@@ -95,7 +95,7 @@
       "ko_orig": "야닉의 반짝이는 안경, 어색한 동작, 말투가 다시 떠오릅니다. 당신은 받침대를 다시 바라봅니다. 프레임에 문구가 인쇄되어 있습니다. \"독점 기술. 에센 아르프 소유.\" ",
       "proposed": "야닉의 반짝이는 안경, 어색한 동작, 말투가 다시 떠오릅니다. 당신은 보관대를 다시 바라봅니다. 프레임에 문구가 인쇄되어 있습니다. \"독점 기술. 에센 아르프 소유.\" ",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency"
       ],
@@ -135,7 +135,7 @@
       "ko_orig": "당신은 장착대 안쪽으로 손을 넣어 만져 봅니다. 그러자 에센 아르프와 연결된 회선을 제어하는 것으로 보이는 구슬만 한 송신기가 손끝에 걸립니다. 찾았습니다.",
       "proposed": "당신은 보관대 안쪽으로 손을 넣어 만져 봅니다. 그러자 에센 아르프와 연결된 회선을 제어하는 것으로 보이는 구슬만 한 송신기가 손끝에 걸립니다. 찾았습니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency"
       ],
@@ -147,7 +147,7 @@
       "ko_orig": "당신은 잠시 멈췄다가 송신기를 꽉 쥐어 장착대에서 부러뜨립니다. 송신기가 찌그러지며 불꽃이 튀더니 작동을 멈춥니다. ",
       "proposed": "당신은 잠시 멈췄다가 송신기를 꽉 쥐어 보관대에서 부러뜨립니다. 송신기가 찌그러지며 불꽃이 튀더니 작동을 멈춥니다. ",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency"
       ],
@@ -161,7 +161,7 @@
       "alternatives": [
         "그리고 보행로로 나서자, 야닉이 꼼짝 않고 쓰러져 있고 집행자들이 어리둥절한 표정으로 그 주위에 모여 서 있습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],

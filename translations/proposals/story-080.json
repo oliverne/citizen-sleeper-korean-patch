@@ -11,7 +11,7 @@
       "alternatives": [
         "고양이는 조금 자리를 잡고 부서진 크래커를 쪼아 먹기 시작합니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -26,7 +26,7 @@
       "alternatives": [
         "동물이랑 이렇게 가까이 있어 본 기억이 없습니다. 당신 안의 무언가가 깨어납니다. 자신과는 전혀 다르지만 어쩐지 연결되어 있고, 나란하며, 심지어 서로 엮여 있는 생명에 대한 자각입니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -65,7 +65,7 @@
       "alternatives": [
         "\"대신 사과할게.\" 두 번째 스페이서가 미안하다는 듯 미소 짓습니다. \"저 애는 임무 중이거든, 그리고 임무 중일 때면...\" 그들은 어깨를 으쓱입니다. "
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "consistency",
         "awkward"
@@ -92,7 +92,7 @@
       "alternatives": [
         "에쉬의 얼굴이 딱딱하게 굳습니다. \"싫어하고 싶다면 마음대로 하라지.\" 그녀가 허리춤에 손을 얹습니다. \"지금도 딱히 환영받는 것 같진 않으니까. 그 빌어먹을 봉쇄선이 설치되기 전에 통과한 게 다행이라고.\""
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "mistranslation",
         "awkward",
@@ -106,7 +106,7 @@
       "ko_orig": "\"경계선?\"",
       "proposed": "\"봉쇄선?\"",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "consistency"
       ],
@@ -189,7 +189,7 @@
       "ko_orig": "에쉬가 당신을 가리킵니다. \"보여, 피크? 이런 식으로 곤란해진다고!\"",
       "proposed": "에쉬가 당신을 가리킵니다. \"거 봐, 피크? 캐묻잖아!\"",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "mistranslation"

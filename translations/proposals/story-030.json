@@ -11,7 +11,7 @@
       "alternatives": [
         "\"제가 지금 깨달은 건, 우리가 원한다면 야타간을 다른 무언가로 만들 수 있다는 거예요. 에센 아르프에서, 중심계에서 여기 왔을 때 제 눈엔 그냥 갱단으로밖에 안 보였어요. 야닉이 저를 꽉 쥐고 통제하기도 했고요…\" 사빈이 몸을 부르르 떱니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -41,7 +41,7 @@
       "alternatives": [
         "\"쭉 말하려고 했던 게 있어요…\" 사빈이 불안한 목소리로 운을 뗍니다. \"제가 어디 출신인지 밝히지 않았던 것, 정말 미안하게 생각해요. 저번에 사과했던 건 알지만, 다시 한 번 사과하고 싶어서요.\" 사빈이 잠시 멈춘 뒤 덧붙입니다. \"제대로요.\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "mistranslation"
@@ -56,7 +56,7 @@
       "alternatives": [
         "\"슬리퍼 프로그램의 정보를 누출한 건 당신 같은... 사람들을 돕기 위해서였어요.\" 사빈이 이를 악뭅니다. \"하지만 여기서 수많은 사이클을 보내며 짓밟히고 이리저리 치이고, 살아남는 데에만 집중하느라 모두 다 잊어버렸죠.\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "typo"
@@ -71,7 +71,7 @@
       "alternatives": [
         "\"그래서 당신이 나타났을 때,\" 사빈이 한숨을 쉽니다. \"충격을 받았어요.\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -100,7 +100,7 @@
       "alternatives": [
         "하지만 에센 아르프는 더 이상 당신의 주인이 아닙니다. 이곳, 이 사람들이 당신의 주인이니까요. 매 사이클마다 당신을 일으켜 세우고 숨 쉬게 해 주는 건 바로 이들이니까요. "
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "awkward",
         "style"
@@ -115,7 +115,7 @@
       "alternatives": [
         "당신은 병을 집어넣고 로우엔드를 걸어갑니다. 당신의 감각은 모든 풍경과 냄새, 소리를 향해 열려 있습니다. 그 모든 것을 온몸으로 받아들입니다. 살아 있습니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward",
@@ -131,7 +131,7 @@
       "alternatives": [
         "당신은 사무실 바닥에서 깨어납니다. 몸은 비상 모드에 들어가 있고, 팔 기능에 심각한 손상이 감지됩니다.  "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -146,7 +146,7 @@
       "alternatives": [
         "\"보통은 치명적이지.\" 야닉이 말합니다. \"인간에겐 말일세.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "mistranslation"
@@ -161,7 +161,7 @@
       "alternatives": [
         "몸을 돌리자 야닉이 당신을 내려다보고 서 있습니다. 그가 연기가 피어오르는 책상 서랍을 바라봅니다. \"합선됐군.\" 야닉이 기묘한 금속성 웃음을 터뜨립니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -205,7 +205,7 @@
       "alternatives": [
         "\"라비.\" 이상하게 갈라진 목소리로 야닉이 말하더니, 그녀를 향해 뛰어듭니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"

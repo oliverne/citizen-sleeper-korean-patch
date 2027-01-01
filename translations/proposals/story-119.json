@@ -26,7 +26,7 @@
       "alternatives": [
         "\"피난민들이 너무 많이 몰려서 계획을 변경할 필요가 생겼네.\" 그가 어깨를 으쓱입니다. \"필그림 시드 혼자서는 부족해. 다른 우주선들의 도움이 필요하네.\""
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "consistency",
         "awkward"
@@ -41,7 +41,7 @@
       "alternatives": [
         "\"사람들을 태우고 머물 곳을 마련할 수는 있지. 하지만 그게 전부야. 자네가 엠버의 걸음 사람들을 안정시킨 뒤 사막실에서 길러 낸 식량을 보내 줬지. 더 많이 확보할 수 있다면...\" 솔이 혼자 고개를 끄덕입니다."
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "consistency"
       ],
@@ -98,7 +98,7 @@
       "alternatives": [
         "사람들은 끊임없이 몰려옵니다. 흐름 사태에 겁을 먹은 사람들이 정말 엘린의 눈이 무너질 거라고 믿게 된 걸까요? 해븐에이지와 의원들의 내분, 강경파에 진저리가 난 것일까요? 아니면 그냥 이곳이 아닌 다른 어딘가에서 새로운 미래를 시도하고 싶어서일까요? "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -186,7 +186,7 @@
       "alternatives": [
         "렘이 당신을 곁눈질로 슬쩍 바라봅니다. 당신의 말을 완전히 믿지 않는 눈치입니다. 당신은 렘이 예전에 기업의 군사 계약 직원으로 일했다는 사실을 떠올립니다. 아마 그는 내색하는 것보다 이 항성계의 역사에 대해 훨씬 잘 알고 있을 것입니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"

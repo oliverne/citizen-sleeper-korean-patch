@@ -26,7 +26,7 @@
       "alternatives": [
         "드라이브가 하나, 또 하나 돌아가며 목소리가 한층 풍부하고 다층적인 소리로 바뀝니다. \"이런 식으로 말하는 게 어떤 기분인지 잊고 있었는데.\" 드라이브가 휙 돌아갑니다. \"특유의 느낌이 있지. 물리적인 실감 같은 것 말이야.\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -56,7 +56,7 @@
       "alternatives": [
         "\"지금은 이곳 중앙 시스템이 안전한 안식처가 되어 주고 있어. 그림자는 아직 이 시설을 뚫지 못했지만, 어디까지나 일시적인 상태지.\" 덜커덕거리는 소리가 멈춥니다. \"내 예측은 좋은 결과를 가리키지 않아.\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -71,7 +71,7 @@
       "alternatives": [
         "당신은 내비게이터에게 피크의 계획을 설명합니다. 가드너가 그림자 프로토콜에 저항할 수 있다는 것도, 핵심 시스템들에 포자를 심어 확산시키면 그림자 프로토콜의 침공을 막을 수 있다는 것도요. 당신이 말하는 동안, 드라이브가 생각에 잠긴 듯이 윙윙거립니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -86,7 +86,7 @@
       "alternatives": [
         "\"근성이 대단하군, 슬리퍼. 성공 가능성이 이렇게 희박한데도 말이야. 어떤 결과가 나올지 궁금하네.\" 드라이브가 끼익거리며 모터가 한계에 다다릅니다. \"더는 오래 버티지 못하겠어.\"  "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -145,7 +145,7 @@
       "alternatives": [
         "\"자리를 얻은 사람들에겐 좋을지도 모르지.\" 솔이 얼굴을 찌푸립니다. \"하지만 이 상황은 누구에게도 좋은 게 아니네. 우린 이곳에 머물려고 했지, 계속 도망치려고 했던 게 아니야.\""
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "consistency"
       ],

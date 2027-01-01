@@ -23,7 +23,7 @@
       "alternatives": [
         "\"나중에 밖에서 우릴 찾아와. 거기서 이걸 다 준비하고 있을 테니까.\" 에쉬가 화물창 안으로 들어가 다른 상자를 싸기 시작합니다. \"피크, 와서 도와줘.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -52,7 +52,7 @@
       "alternatives": [
         "\"난민들 입맛에 해조류가 맞으면 좋겠네...\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "terminology",
         "mistranslation"
@@ -129,7 +129,7 @@
       "alternatives": [
         "침묵이 이어집니다. 어쨌든 대화는 여기까지군요. 에쉬는 화가 난 것 같지만, 당신에게가 아닙니다. 그런 생각을 입 밖으로 꺼낸 자기 자신에게 화가 난 듯합니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -141,7 +141,7 @@
       "ko_orig": "에쉬가 당신을 돌아봅니다. \"이걸 운반차로 좀 더 멀리 있는 도크까지 옮길 거야. 그런 다음 브라이어를 살짝 들여보내 조용히, 신속하게 실어 가는 거지.\"",
       "proposed": "에쉬가 당신을 돌아봅니다. \"이걸 활차로 좀 더 멀리 있는 도크까지 옮길 거야. 그런 다음 브라이어를 살짝 들여보내 조용히, 신속하게 실어 가는 거지.\"",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "terminology"
@@ -154,7 +154,7 @@
       "ko_orig": "\"조용하다는 말이 나와서 말인데.\" 에쉬는 당신을 흘끗 본 뒤 저수지 쪽 복도를 의미심장하게 바라봅니다. 그러고는 운반차의 시동을 걸어 움직입니다.",
       "proposed": "\"조용하다는 말이 나와서 말인데.\" 에쉬는 당신을 흘끗 본 뒤 저수지 쪽 복도를 의미심장하게 바라봅니다. 그러고는 활차의 시동을 걸어 움직입니다.",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "terminology"

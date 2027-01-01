@@ -11,7 +11,7 @@
       "alternatives": [
         "그녀가 조심스럽게 파이프를 비틀어 제치며 계속 작업합니다. \"찾았다!\" 블리스가 손을 유닛 안으로 깊숙이 집어넣더니, 새까맣게 그을린 뭉툭한 육면체를 끌어냅니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -26,7 +26,7 @@
       "alternatives": [
         "블리스가 유닛에 기대어 멀리로 시선을 돌립니다. \"나 좀 멍청해 보이겠지. 지나가는 사람 보고 동업자가 되는 게 어떻냐고 묻고 있잖아. 나쁜 의도는 없었어.\" 그녀가 씁쓸하게 웃습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "typo"
@@ -41,7 +41,7 @@
       "alternatives": [
         "블리스가 다시 작업하려고 유닛 쪽으로 몸을 숙입니다. \"음, 너무 부담 갖지 마. 칫을 구하든, 칫을 가진 사람을 찾든, 아니면 그냥 이 일은 다 잊어버리든 네 마음대로 해.\" 그녀가 외판을 다시 끼우는 걸 도와 달라는 시늉을 합니다. 두 사람은 함께 외판을 제자리에 맞춥니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "typo"
@@ -56,7 +56,7 @@
       "alternatives": [
         "당신은 작업장을 발로 밀어 내며 입구의 손잡이 쪽으로 몸을 날립니다. 손을 흔들고 밖으로 빠져나오는 순간, 다른 누군가가 안으로 들어갑니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency"
       ],
@@ -70,7 +70,7 @@
       "alternatives": [
         "\"거기.\" 당신이 떠나려는데 조용히 부르는 목소리가 들립니다. \"슬리퍼. 나야.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -84,7 +84,7 @@
       "alternatives": [
         "전달이 제대로 됐는지 확신이 없는 듯 모리츠가 잠시 가만히 서 있습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -143,7 +143,7 @@
       "alternatives": [
         "모리츠가 뒤돌아봅니다. \"슬리퍼.\" 그가 손에 든 렌치를 빙글 돌립니다. \"잘된 것 같네.\" 그가 경의를 표하듯 고개를 끄덕입니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"

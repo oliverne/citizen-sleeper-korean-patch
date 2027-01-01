@@ -11,7 +11,7 @@
       "alternatives": [
         "안키타가 웃음을 터뜨립니다. \"빌어먹을 정거장 같으니라고!\" 그녀가 한숨을 쉬며 미간을 짚습니다. \"좋아, 이리 오라고.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -88,7 +88,7 @@
       "alternatives": [
         "\"여기서 만난 사람 중에 도움이 될 것 같다는 생각이 든 건 네가 처음이야.\" 그녀가 말을 멈추고 아랫입술을 깨뭅니다. \"이봐, 도와줄 생각 있어? 앰버그리스를 고치려면 도움이 필요한 건 사실이야. 그리고 넌 나한테 이상한 짓을 하려고 들 멍청이같이 보이지는 않거든.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "typo"
@@ -145,7 +145,7 @@
       "alternatives": [
         "\"수리할 건 더 없어. 그냥 온전한 쉽마인드 하나가 필요할 뿐이야. 폐화물선에서 쉽게 건질 수 있는 물건은 아니지.\" 그녀가 한숨을 쉽니다. \"조각이나 일부라면 뭐, 구할 수도 있겠지. 온전한 걸 하나 찾는다라? 말도 안 되는 소리지.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"

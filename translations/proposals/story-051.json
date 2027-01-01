@@ -11,7 +11,7 @@
       "alternatives": [
         "내비게이터가 당신 옆에 섭니다. \"이제 이곳은 자유야. 더 이상 나 같은 불법 개체에게 위협이 되지 않아.\" 내비게이터의 얼굴이 은은한 빛으로 반짝입니다. \"사실, 시간이 지나면 여긴 피난처가 될 수도 있겠지.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "consistency"
@@ -26,7 +26,7 @@
       "alternatives": [
         "검은 형상이 시야를 스쳐 지나갑니다. 멀리 연기나 기름처럼 굽이치며 유동적으로 일렁이는 칠흑의 수조 같은 무언가입니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style",
@@ -57,7 +57,7 @@
       "alternatives": [
         "당신이 깜짝 놀라 굳어 있지만, 잠시 후 내비게이터가 빛나는 데이터 폴리곤을 들고 다시 나타납니다. \"여기. 네가 필요한 사이퍼야.\" 당신은 여전히 어안이 벙벙한 채로 그걸 받습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -87,7 +87,7 @@
       "alternatives": [
         "갑자기 질투심이 치밀어 오릅니다. 당신을 짓누르는 몸도, 제한하는 두려움도 없이 자유로운 것은 도대체 어떤 기분일까요?"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -117,7 +117,7 @@
       "alternatives": [
         "형체는 스레드들을 멈춥니다. 머리가 움찔거립니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "style"
@@ -133,7 +133,7 @@
         "\"유감.\" ",
         "\"유감임.\" "
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "consistency",
         "style"
@@ -148,7 +148,7 @@
       "alternatives": [
         "순식간에 헌터의 머리가 코앞까지 다가와 시야를 가립니다. \"놈들의 흔적이 짙게 묻어 있음. 봉쇄된 부두에 있는 존재의 흔적.\" 헌터의 몸이 분노로 일렁입니다. \"접근 경로를 찾을 것. 연결을 시도할 것.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "terminology"
@@ -163,7 +163,7 @@
       "alternatives": [
         "\"봉쇄된 부두?\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency"
       ],

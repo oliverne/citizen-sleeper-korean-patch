@@ -12,7 +12,7 @@
         "그녀가 말을 멈춥니다. \"하지만... 네가 날 좀 도와줄 수도 있겠어.\"",
         "그녀가 말을 멈춥니다. \"하지만... 네가 좀 도와줬으면 좋겠어.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "mistranslation"
@@ -27,7 +27,7 @@
       "alternatives": [
         "\"용병에게 시키는 일이니 용병답게 보수도 줄게.\" 안키타가 자세를 고쳐 앉습니다. \"다만 지금 돈이 별로 없어. 페리를 운행하는 친구들에게 말해서 요금을 깎아 주는 건 어때? 큰돈은 아니지만, 저 겁쟁이를 잡고 나면 제대로 줄게. 적어도 200 크리오.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "mistranslation",
@@ -43,7 +43,7 @@
       "alternatives": [
         "그녀가 휙 일어납니다. \"난 자선을 구걸하는 게 아냐. 이건 계약이야. 할지 말지 골라.\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -127,7 +127,7 @@
       "alternatives": [
         "\"슬리퍼.\" 안키타의 속삭임이 당신을 공상에서 깨웁니다. \"저 스택 안에 있나?\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -141,7 +141,7 @@
       "alternatives": [
         "당신은 그린웨이의 중앙로 아래로 전진하는 그녀의 뒤를 따라 숨어듭니다. 무성하게 자란 풀들을 헤치며 강철 벽까지 가는 데는 꽤 시간이 걸립니다. 하지만 숨기에는 안성맞춤입니다. 저 위의 유리 지붕이 거의 보이지 않을 정도입니다. 어쩐지 안키타는 어디로 가야 할지를 이미 다 알고 있는 것 같습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "style"
       ],
@@ -170,7 +170,7 @@
       "alternatives": [
         "당신은 눈앞의 경로를 탐색합니다. 부서진 기둥을 따라 건물 중앙으로 곧장 이어지는 길이 있습니다. 아니면 기둥을 피해, 그린웨이의 솟아오른 중앙 구조물에 몸을 숨기며 우회할 수도 있습니다. 시간은 더 걸리겠지만 더 잘 숨을 수 있을 겁니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "style",
         "awkward"
@@ -201,7 +201,7 @@
       "alternatives": [
         "첫 번째 총성은 당신이 기둥에 도달했을 때 울립니다. 단단한 금속을 맞고 튕긴 총알이 옆 덤불을 뒤흔들며 흙먼지를 튀깁니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "typo"
@@ -216,7 +216,7 @@
       "alternatives": [
         "당신은 도망치기 시작하고, 두 번째 총알이 바로 앞 땅에 박힙니다. 튀어 오른 흙먼지 속에 덤불로 굴러 들어가 몸을 낮춥니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "awkward"
@@ -243,7 +243,7 @@
       "alternatives": [
         "누가 쏘고 있는지 확인하거나 다른 은신처를 찾을 엄두도 나지 않습니다. 당신은 그저 몸을 둥글게 만 채 공포에 떨고 있습니다. 대체 왜 여기서 총알 세례를 받고 있는 걸까요? 상황이 어떻게 이따위로 흘러간 걸까요? 전문가를 부를 때입니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo",
         "awkward"

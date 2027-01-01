@@ -12,7 +12,7 @@
         "그저 컨테이너 안에 들어가 봉인합니다.",
         "컨테이너 안에 몸을 넣고 밀봉합니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -27,7 +27,7 @@
         "추위를 기다립니다.",
         "냉기를 기다립니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -41,7 +41,7 @@
       "alternatives": [
         "쉬려고 애써봅니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -55,7 +55,7 @@
       "alternatives": [
         "당신이 묶여 있던 그 개척지는 이제 과거의 이야기일 뿐입니다. 그 편린들을 파헤쳐봐야 아무 소용없습니다. 이 무너져가는 몸을 유지하기 위해, 당신은 앞으로 나아갈 길을 찾아야 합니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "style"
@@ -85,7 +85,7 @@
       "alternatives": [
         "중요하지 않은 것은 없습니다. 과거를 제대로 알아내지 못한다면 그 과거로부터 해방되는 것도 불가능할 겁니다. 에센 아르프가 당신에게 한 짓을 잊을 수는 없습니다. 제대로 나아가려면 이 모든 일을 명확하게 이해할 방법을 찾아내야 합니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -100,7 +100,7 @@
       "alternatives": [
         "스레드는 정보를 주고받는 통로가 되고, 이어 당신의 연장선이 됩니다. 생각이 그 길을 따라 흘러가 연결된 수백만 개의 노드 속으로 녹아드는 것을 느낍니다. 당신은 정거장을 봅니다... 아니, 정거장을 느낍니다. 매끈한 검은 액체 속에 질감처럼 펼쳐진 거미줄 같달까요."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -115,7 +115,7 @@
       "alternatives": [
         "갑자기, 모든 것이 끊깁니다. 당신은 부르르 떨면서 낯선, 당신이면서 당신이 아닌 이 몸으로 돌아옵니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],

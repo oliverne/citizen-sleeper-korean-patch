@@ -11,7 +11,7 @@
       "alternatives": [
         "에단이 익숙한 버릇대로 바닥에 침을 뱉습니다. \"주인 놈들은 우리처럼 비실대는 멍청이들을 클럽에서 부려 먹는 걸 좋아해. 인건비도 아끼고, 우리한테 명령질도 실컷 할 수 있거든.\" 에단이 사물함을 다시 걷어차고 욕을 내뱉습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -54,7 +54,7 @@
       "alternatives": [
         "\"위에 올라가서 저 개자식들을 한 놈도 남김없이 쏴 죽여 버릴 거야.\" 그가 손가락으로 총 모양을 만듭니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -95,7 +95,7 @@
       "alternatives": [
         "그는 당신 말을 무시합니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "typo"
@@ -111,7 +111,7 @@
         "\"멍청한 계획이네.\"",
         "\"멍청한 짓이야.\""
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "consistency"
       ],
@@ -125,7 +125,7 @@
       "alternatives": [
         "\"어느 쪽이든, 적어도 이 개 같은 곳에 다시 발을 들일 일은 없겠지.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation"
       ],
@@ -149,7 +149,7 @@
       "ko_orig": "\"네가 준비가 되면 알려달라고. 같이 움직이게. 일이 끝나면 브라이트 시장에서 만나고.\"",
       "proposed": "\"네가 준비되면 알려 달라고. 같이 움직이게. 일이 끝나면 브라이트 시장에서 만나고.\"",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "typo"
       ],
@@ -163,7 +163,7 @@
       "alternatives": [
         "\"하지만 너무 오래 끌지는 마. 그러다간 진짜 여기를 총으로 쑥대밭으로 만들어 버릴 테니까.\" 에단이 씩 웃습니다. \"내가 그러고도 남을 놈인 건 알잖아.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -177,7 +177,7 @@
       "alternatives": [
         "당신은 계단을 두 칸씩 뛰어 내려갑니다. 올라오는 문지기 옆을 거칠게 스쳐 지나갑니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "style"
       ],
@@ -191,7 +191,7 @@
       "alternatives": [
         "내려가자마자 에단의 모습이 보입니다. 처음엔 무슨 일이 일어난 건지 전혀 이해하지 못하지만, 곧 그것을 발견합니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -205,7 +205,7 @@
       "alternatives": [
         "그의 손에 들린, 불빛이 깜박이는 수류탄을요. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "awkward"
@@ -218,7 +218,7 @@
       "ko_orig": "천천히, 당신은 계단을 내려와서, 군중들을 뚫고, 에단과 거리를 둔 채 지나가려 합니다. ",
       "proposed": "당신은 속도를 늦추고 계단을 내려와 군중을 뚫고 갑니다. 에단과 거리를 둔 채 바 옆을 따라 몰래 빠져나갑니다. ",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -231,7 +231,7 @@
       "ko_orig": "클럽의 경비들이 군중들을 뚫고 에단에게 가까이 다가가는 게 보입니다. 에단도 그걸 봅니다. 에단은 당신을 보고는, 수류탄을 던집니다. ",
       "proposed": "그때 클럽 경비들이 군중을 뚫고 에단에게 다가가는 모습이 보입니다. 에단도 그들을 봅니다. 그는 당신을 한 번 쳐다보더니, 수류탄을 던집니다. ",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -258,7 +258,7 @@
       "alternatives": [
         "당신은 계단을 두 칸씩 뛰어 내려갑니다. 올라오는 문지기 옆을 거칠게 스쳐 지나갑니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "style"
       ],
@@ -270,7 +270,7 @@
       "ko_orig": "천천히, 당신은 계단을 내려와서, 군중들을 뚫고, 에단과 거리를 둔 채, 바를 빠져나옵니다. ",
       "proposed": "당신은 속도를 늦추고 계단을 내려와 군중을 뚫고 갑니다. 에단과 거리를 둔 채 바 옆을 따라 몰래 빠져나와 밖으로 나갑니다. ",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],

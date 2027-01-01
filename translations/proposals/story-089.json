@@ -11,7 +11,7 @@
       "alternatives": [
         "\"난민선단을 돕고 있다고 생각한다는 건 알아요. 하지만 이럴 수는 없어요. 지금 이 순간, 링의 반대편에서는 끝도 없는 토론 중 하나가 열리고 있어요. 난민들을 정거장에 들였을 때 발생할 수 있는 잠재적 위험을 평가하는 토론이요.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward",
@@ -27,7 +27,7 @@
       "alternatives": [
         "\"당신들이 경계선을 넘어 격리를 뚫다가 잡히면, 강경파 의원들의 논리만 더 강화될 거예요. XPR의 우주선을 훔친 범죄자들이 정거장의 보안을 위협한다?\" 그녀가 고개를 흔듭니다. \"그게 바로 그들이 바라는 일이에요.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "style"
@@ -88,7 +88,7 @@
       "alternatives": [
         "\"그들의 계획을 제가 폭로하는 순간, 작전을 벌이다 잡힌 것과 똑같은 결과가 생길 거예요. 어떻게 해도 엘린의 눈이 위험해진 것처럼 보이고 격리 조치가 정당화되겠죠. 강경파는 희생양을 얻을 테고요.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "terminology",
         "consistency"
@@ -146,7 +146,7 @@
       "alternatives": [
         "\"좋지 않아요, 슬리퍼. 저들이 붙잡히면 강경파는 자기네 입지를 강화할 기회를 절대 놓치지 않을 거예요.\" 그녀가 피크를 바라봅니다. \"이 유치한 정의감은 모든 걸 악화시킬 뿐이에요.\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -161,7 +161,7 @@
       "alternatives": [
         "\"그게 사실이라면, 그건 당신네 의회가 부패하고 낡아빠진 조직이라서 그래요.\" 피크의 분노가 넘실거립니다. \"우리를 비난할 게 아니라 당신네 조직부터 처리했어야죠.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -191,7 +191,7 @@
       "alternatives": [
         "\"난 구성원들을 위해 일할 의무가 있어요. 해븐에이지가 더는 그들을 위해 봉사하지 않는 조직으로 타락하는 걸 막아야 하죠. 그리고 저 사람들에게도...\" 헬렌이 난민선단을 가리킵니다. \"개인의 제멋대로인 선행이 낳는 혼란이 아니라 모두를 위해 작동하는 체계를 제공할 책임이 있어요.\" "
       ],
-      "confidence": "medium",
+      "confidence": "low",
       "categories": [
         "consistency"
       ],

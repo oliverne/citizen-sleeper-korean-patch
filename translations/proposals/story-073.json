@@ -25,7 +25,7 @@
       "alternatives": [
         "당신은 허브의 완만한 곡선을 따라 미끄러지듯 나아갑니다. 창밖으로는 아득히 먼 별들이 이따금 반짝입니다. 분명 아름답지만, 이제 당신은 그것들이 마음을 흩뜨리는 것뿐이라고 생각합니다. "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -86,7 +86,7 @@
       "alternatives": [
         "\"내가 고맙지. 지난 사이클들 동안 함께 일해줘서.\" 그가 떨리는 미소를 짓습니다. \"많이 배웠어.\" "
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "terminology"
@@ -125,7 +125,7 @@
       "alternatives": [
         "\"평화롭지 않나요?\" 초록빛에 시선을 빼앗긴 탓에, 당신은 얼룩덜룩한 햇살 속에 섞여 실험대 앞에 서 있던 여자를 미처 보지 못했습니다. \"내 안식처에 온 걸 환영해요.\" 그녀가 미소를 보입니다. \"이리 와서 이야기하죠.\" 그녀가 당신을 가까이 부릅니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -140,7 +140,7 @@
       "alternatives": [
         "\"여긴 어디인가요?\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward"
       ],
@@ -155,7 +155,7 @@
         "\"당신은 누구세요?\"",
         "\"누구시죠?\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "consistency",
         "style"

@@ -11,7 +11,7 @@
       "alternatives": [
         "당신의 질문에 에쉬가 잠시 멈칫하며 조금 놀랍니다. 터널 뒤쪽을 힐끗 돌아보지만, 이 휑한 통로에서는 더는 침묵을 지키는 척하기 어렵습니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -40,7 +40,7 @@
       "alternatives": [
         "\"우리 전초기지 산사나무는 크기 쉬운 곳이 아니었어. 관리단이 모든 걸 꽉 쥐고 있었으니까.\" 그녀가 눈을 굴립니다. \"자기들도 다른 사람들이랑 똑같이 망해 가는 시설에 갇혀 있으면서.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -55,7 +55,7 @@
       "alternatives": [
         "\"피크는 딱히 야무진 성격이 못 돼. 예전에는... 음. 스스로를 돌보고 맞설 수 있게 가르쳐 줄 사람이 필요했지. 그게 나였고.\" 그녀가 미소를 짓습니다. \"그 뒤로는 떼어낼 수가 없더라.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -68,7 +68,7 @@
       "ko_orig": "당신은 브라이어 안에 쌓아놓은 고철더미를 바라보다, 주변을 둘러봅니다. 아무도 없네요. 에쉬와 피크는 다른 곳에 가 있으려나요, 아니면 두 층 위의 선교에 있는 걸까요. ",
       "proposed": "당신은 브라이어 안에 쌓인 고철더미를 바라보다가 주변을 둘러봅니다. 화물칸은 텅 비어 있습니다. 에쉬와 피크는 정거장의 다른 곳에 있거나 두 층 위 선교에 있을 것입니다. ",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "style",
         "consistency"
@@ -81,7 +81,7 @@
       "ko_orig": "정성껏 돌본 흔적이 구석구석마다 남아 있습니다. 해진 곳에 강판을 덧댄 거나, 이음부를 새로 용접한 흔적, 천장을 가로지르는 와이어들을 잘 묶어서 정리해놓은 걸 보면요. 에쉬가 브라이어를 애지중지한다는 건 확실하네요. ",
       "proposed": "정성껏 돌본 흔적이 구석구석 남아 있습니다. 기존 마감에 자연스럽게 어우러지도록 다듬은 수선 자국과 전용 배선관을 따라 꼼꼼히 묶어 정리한 전선만 보아도 알 수 있습니다. 에쉬가 이 배를 아낀다는 사실은 분명합니다. ",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "style",
         "awkward"
@@ -170,7 +170,7 @@
         "\"여기 정말 넓구나.\"",
         "\"엄청 넓네.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "mistranslation"
@@ -209,7 +209,7 @@
       "alternatives": [
         "피크가 손짓하는 쪽으로 가까이 가보니, 창 너머 엘린의 눈의 망가진 테두리 위로 붉은 섬광등을 반짝이며 자리 잡은 해븐에이지의 봉쇄선이 보입니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "terminology",
         "typo"
@@ -237,7 +237,7 @@
       "alternatives": [
         "\"꽤 괜찮은 생각 같아. 하지만 브라이어처럼 큰 우주선에서 모두의 시선을 돌릴 만한 거대한 소동이라면 대체 어떤 걸 말하는 건데?\" 피크가 눈을 가늘게 뜨고 붉은 빛을 바라봅니다. \"아마 금방 들키고 붙잡히고 말 거야.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -250,7 +250,7 @@
       "ko_orig": "\"우리가 그러면 안 됐다고 말하려는 건 아냐.\" 창밖의 불빛은 하염없이 반짝입니다. \"그냥...\"",
       "proposed": "\"우리가 그러면 안 됐다고 말하려는 건 아냐.\" 피크가 창밖으로 멀리 도착한 배들의 반짝이는 불빛을 응시합니다. \"그냥...\"",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -263,7 +263,7 @@
       "ko_orig": "피크가 머리를 넘깁니다. \"이 이야기는 잊어버려. 계획에 집중해야지.\" 피크가 부드러운 미소를 보입니다. \"이유는 중요하지 않아. 다만 우리가 도울 수 있다는 사실만 남을 뿐이야.\"",
       "proposed": "피크가 머리를 넘깁니다. \"이 이야기는 잊어버려. 계획에 집중해야지.\" 피크가 부드러운 미소를 보입니다. \"이유는 중요하지 않아. 그들을 도울 사람은 바로 우리라는 것뿐이야.\"",
       "alternatives": [],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"

@@ -11,7 +11,7 @@
       "alternatives": [
         "솔이 손을 내밉니다. \"일어나서 얼굴 좀 보게.\" 그가 당신을 일으킵니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -57,7 +57,7 @@
       "alternatives": [
         "\"하지만 얼마 안 있어 패스리오가 더 큰 타격을 입었다는 소식이 들려왔지. 근거리 네트워크가 내려갔고 아무도 복구하지 못했다는 거야. 한동안 힘들었지만, 농지에서는 그런 일에 익숙했네.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "awkward"
@@ -96,7 +96,7 @@
       "alternatives": [
         "\"봇들은 밭에서 빙빙 돌기만 했고, 사람들은 나 같은 리프터 슈트를 잘라내야만 나올 수 있었네. 도시는... 직접 보진 못했고, 다른 사람들에게 전해 듣기만 했네.\" 솔이 몸을 부르르 떱니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "mistranslation"
@@ -153,7 +153,7 @@
       "alternatives": [
         "솔이 미소를 짓습니다. \"누구랑 이야기하느냐에 따라 다르겠지. 날 정치인으로 착각하지는 말게, 슬리퍼. 그건 다른 사람들 몫이니까.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -223,7 +223,7 @@
       "alternatives": [
         "\"하지만 흐름이 그걸 끝장냈지. 증발기가 고장 나자 비도 그쳤고, 수확도 끊겼어.\" 솔이 잠시 말을 멈춥니다."
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "mistranslation",
         "style"
@@ -265,7 +265,7 @@
       "alternatives": [
         "솔이 일어나 슈트 안에서 몸을 풀고는 지팡이를 쥡니다. \"계속 그렇게 해 주게, 슬리퍼.\" 솔은 미소를 지으며 자리를 뜹니다. \"자네 덕분에 이곳을 위한 새 계획을 세워야겠다는 생각이 드는군.\""
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "categories": [
         "awkward",
         "mistranslation"
