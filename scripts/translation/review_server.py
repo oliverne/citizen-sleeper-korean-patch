@@ -274,6 +274,7 @@ HTML_PAGE = r"""<!doctype html>
   <div class="toolbar">
     <div class="tabs" id="tabs">
       <button data-filter="ambiguous" class="active">애매함 (Medium/Low)</button>
+      <button data-filter="low">Low</button>
       <button data-filter="mistranslation">오역 (mistranslation)</button>
       <button data-filter="pending">미결정</button>
       <button data-filter="high">High</button>
@@ -359,6 +360,7 @@ function filteredItems() {
       (dec && dec.decision !== "reject" && findMissingGlyphs(dec.text).length > 0);
     if (state.batch && item.batch_id !== state.batch) return false;
     if (state.filter === "ambiguous" && item.confidence === "high") return false;
+    if (state.filter === "low" && item.confidence !== "low") return false;
     if (state.filter === "mistranslation" && !(item.categories || []).includes("mistranslation")) return false;
     if (state.filter === "pending" && dec) return false;
     if (state.filter === "high" && item.confidence !== "high") return false;
@@ -381,6 +383,7 @@ function renderStats() {
     `미결정 <strong>${s.pending || 0}</strong> · ` +
     `High <strong>${s.high || 0}</strong> · ` +
     `애매함 <strong>${s.ambiguous || 0}</strong> · ` +
+    `Low 미결정 <strong>${s.low_pending || 0}</strong> · ` +
     `미결정 오역 <strong>${s.mistranslation_pending || 0}</strong> · ` +
     `승인 <strong>${s.accepted || 0}</strong> · ` +
     `거절 <strong>${s.rejected || 0}</strong> · ` +
@@ -596,6 +599,7 @@ class ReviewState:
             "pending": 0,
             "high": 0,
             "ambiguous": 0,
+            "low_pending": 0,
             "mistranslation_pending": 0,
             "accepted": 0,
             "rejected": 0,
@@ -608,6 +612,8 @@ class ReviewState:
             dec = decisions.get(item["uid"])
             if not dec:
                 stats["pending"] += 1
+                if item.get("confidence") == "low":
+                    stats["low_pending"] += 1
                 if "mistranslation" in (item.get("categories") or []):
                     stats["mistranslation_pending"] += 1
             elif dec.get("decision") == "reject":
