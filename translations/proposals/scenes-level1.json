@@ -405,27 +405,27 @@
       "uid": "scene:level1:c70f897e41ff",
       "en": "EFFICIENT EXTRACTOR",
       "ko_orig": "효율적인 채굴자",
-      "proposed": "효율적인 채굴공",
+      "proposed": "효율적인 회수",
       "alternatives": [],
       "confidence": "high",
       "categories": [
         "terminology",
         "consistency"
       ],
-      "reason": "사용자 확정 용어 반영 (정비공 / 오퍼레이터 / 채굴공)"
+      "reason": "정비공 특전 'EFFICIENT EXTRACTOR' 문맥 교정 (효율적인 채굴공 → 효율적인 회수)"
     },
     {
       "uid": "scene:level1:eaa8329a6f3d",
       "en": "PERK \"EFFICIENT EXTRACTOR\"",
       "ko_orig": "특전 '효율적인 채굴자'",
-      "proposed": "특전 '효율적인 채굴공'",
+      "proposed": "특전 '효율적인 회수'",
       "alternatives": [],
       "confidence": "high",
       "categories": [
         "terminology",
         "consistency"
       ],
-      "reason": "사용자 확정 용어 반영 (정비공 / 오퍼레이터 / 채굴공)"
+      "reason": "정비공 특전 'EFFICIENT EXTRACTOR' 문맥 교정 (효율적인 채굴공 → 효율적인 회수)"
     }
   ]
 }

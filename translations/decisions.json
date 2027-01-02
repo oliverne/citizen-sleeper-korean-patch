@@ -213,9 +213,9 @@
     },
     "scene:level0:246fbdb7fa20": {
       "decision": "accept",
-      "text": "특전 // 효율적인 채굴공",
-      "note": "",
-      "decided_at": "2027-01-01T14:30:01Z"
+      "text": "특전 // 효율적인 회수",
+      "note": "정비공 특전 'EFFICIENT EXTRACTOR' 문맥 교정 (효율적인 채굴공 → 효율적인 회수)",
+      "decided_at": "2027-01-02T05:25:33Z"
     },
     "scene:level0:543f5d2ff082": {
       "decision": "accept",
@@ -327,15 +327,15 @@
     },
     "scene:level1:c70f897e41ff": {
       "decision": "accept",
-      "text": "효율적인 채굴공",
-      "note": "",
-      "decided_at": "2027-01-01T14:32:18Z"
+      "text": "효율적인 회수",
+      "note": "정비공 특전 'EFFICIENT EXTRACTOR' 문맥 교정 (효율적인 채굴공 → 효율적인 회수)",
+      "decided_at": "2027-01-02T05:25:33Z"
     },
     "scene:level1:eaa8329a6f3d": {
       "decision": "accept",
-      "text": "특전 '효율적인 채굴공'",
-      "note": "",
-      "decided_at": "2027-01-01T14:32:21Z"
+      "text": "특전 '효율적인 회수'",
+      "note": "정비공 특전 'EFFICIENT EXTRACTOR' 문맥 교정 (효율적인 채굴공 → 효율적인 회수)",
+      "decided_at": "2027-01-02T05:25:33Z"
     },
     "table:CS-TextTable UI:CSUI_DICE_UI_ERLIN_WAXING": {
       "decision": "alt",
@@ -375,9 +375,9 @@
     },
     "table:CS-TextTable UI:CSUI_MACHINIST_PERK_NAME": {
       "decision": "accept",
-      "text": "특전 // 효율적인 채굴공",
-      "note": "",
-      "decided_at": "2027-01-01T14:32:39Z"
+      "text": "특전 // 효율적인 회수",
+      "note": "정비공 특전 'EFFICIENT EXTRACTOR' 문맥 교정 (효율적인 채굴공 → 효율적인 회수)",
+      "decided_at": "2027-01-02T05:25:33Z"
     },
     "table:CS-TextTable UI:CSUI_MACHINIST_DESC": {
       "decision": "accept",
@@ -405,15 +405,15 @@
     },
     "table:CS-TextTable UI:CSUI_SKILL_LIST_ENGINEER_PERK_1_NAME": {
       "decision": "accept",
-      "text": "효율적인 채굴공",
-      "note": "",
-      "decided_at": "2027-01-01T14:33:00Z"
+      "text": "효율적인 회수",
+      "note": "정비공 특전 'EFFICIENT EXTRACTOR' 문맥 교정 (효율적인 채굴공 → 효율적인 회수)",
+      "decided_at": "2027-01-02T05:25:33Z"
     },
     "table:CS-TextTable UI:CSUI_NOTIFICATIONS_PERK_OUTCOMETYPE_ENGINEER": {
       "decision": "accept",
-      "text": "특전 '효율적인 채굴공'",
-      "note": "",
-      "decided_at": "2027-01-01T14:33:02Z"
+      "text": "특전 '효율적인 회수'",
+      "note": "정비공 특전 'EFFICIENT EXTRACTOR' 문맥 교정 (효율적인 채굴공 → 효율적인 회수)",
+      "decided_at": "2027-01-02T05:25:33Z"
     },
     "table:CS-TextTable:CRYO_DESC": {
       "decision": "accept",
@@ -14280,6 +14280,18 @@
       "text": "",
       "note": "",
       "decided_at": "2027-01-02T05:15:32Z"
+    },
+    "table:CS-TextTable UI:CSUI_MACHINIST_PERK_DESC": {
+      "decision": "accept",
+      "text": "기술 행동 시 무작위 고철 아이템을 획득할 수 있습니다.",
+      "note": "캐릭터 생성 화면 1글자 줄바꿈('다.') 방지 및 ui.json 스킬 설명과 문구 통일",
+      "decided_at": "2027-01-02T05:25:33Z"
+    },
+    "scene:level0:ff9cac68ac9a": {
+      "decision": "accept",
+      "text": "기술 행동 시 무작위 고철 아이템을 획득할 수 있습니다.",
+      "note": "캐릭터 생성 화면 1글자 줄바꿈('다.') 방지 및 ui.json 스킬 설명과 문구 통일",
+      "decided_at": "2027-01-02T05:25:33Z"
     }
   }
 }

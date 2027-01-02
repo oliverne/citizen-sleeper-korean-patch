@@ -363,14 +363,14 @@
       "uid": "table:CS-TextTable UI:CSUI_MACHINIST_PERK_NAME",
       "en": "PERK // EFFICIENT EXTRACTOR",
       "ko_orig": "특전 // 효율적인 채굴자",
-      "proposed": "특전 // 효율적인 채굴공",
+      "proposed": "특전 // 효율적인 회수",
       "alternatives": [],
       "confidence": "high",
       "categories": [
         "terminology",
         "consistency"
       ],
-      "reason": "사용자 확정 용어 반영 (정비공 / 오퍼레이터 / 채굴공)"
+      "reason": "정비공 특전 'EFFICIENT EXTRACTOR' 문맥 교정 (효율적인 채굴공 → 효율적인 회수)"
     },
     {
       "uid": "table:CS-TextTable UI:CSUI_OPERATOR_NAME",
@@ -428,27 +428,40 @@
       "uid": "table:CS-TextTable UI:CSUI_SKILL_LIST_ENGINEER_PERK_1_NAME",
       "en": "EFFICIENT EXTRACTOR",
       "ko_orig": "효율적인 채굴자",
-      "proposed": "효율적인 채굴공",
+      "proposed": "효율적인 회수",
       "alternatives": [],
       "confidence": "high",
       "categories": [
         "terminology",
         "consistency"
       ],
-      "reason": "사용자 확정 용어 반영 (정비공 / 오퍼레이터 / 채굴공)"
+      "reason": "정비공 특전 'EFFICIENT EXTRACTOR' 문맥 교정 (효율적인 채굴공 → 효율적인 회수)"
     },
     {
       "uid": "table:CS-TextTable UI:CSUI_NOTIFICATIONS_PERK_OUTCOMETYPE_ENGINEER",
       "en": "PERK \"EFFICIENT EXTRACTOR\"",
       "ko_orig": "특전 '효율적인 채굴자'",
-      "proposed": "특전 '효율적인 채굴공'",
+      "proposed": "특전 '효율적인 회수'",
       "alternatives": [],
       "confidence": "high",
       "categories": [
         "terminology",
         "consistency"
       ],
-      "reason": "사용자 확정 용어 반영 (정비공 / 오퍼레이터 / 채굴공)"
+      "reason": "정비공 특전 'EFFICIENT EXTRACTOR' 문맥 교정 (효율적인 채굴공 → 효율적인 회수)"
+    },
+    {
+      "uid": "table:CS-TextTable UI:CSUI_MACHINIST_PERK_DESC",
+      "en": "Chance to gain RANDOM SCRAP ITEM on ENGINEER actions.",
+      "ko_orig": "기술 행동을 할 때 무작위 고철 아이템을 획득할 수 있습니다.",
+      "proposed": "기술 행동 시 무작위 고철 아이템을 획득할 수 있습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "ui_length",
+        "consistency"
+      ],
+      "reason": "캐릭터 생성 화면 1글자 줄바꿈('다.') 방지 및 ui.json 스킬 설명과 문구 통일"
     }
   ]
 }

@@ -25,7 +25,7 @@
 | Low Flux | 플럭스 부족 | 사용자 확정 |
 | Risky | 보통 위험 | 사용자 확정 (SAFE=안전, DANGER=고위험) |
 | Hunter / Killer / Gardener | 헌터 / 킬러 / 가드너 | 사용자 확정 (음차 통일) |
-| Machinist / Operator / Extractor | 정비공 / 오퍼레이터 / 채굴공 | 사용자 확정 (시작 직업 3종 및 특전 통일) |
+| Machinist / Operator / Extractor | 정비공 / 오퍼레이터 / 채굴공 | 사용자 확정 (시작 직업 3종 통일; 단, 정비공 특전 `EFFICIENT EXTRACTOR`는 `효율적인 회수`) |
 | Girolle | 꾀꼬리버섯 | 사용자 확정 (본문·UI 통일, 술은 꾀꼬리버섯주) |
 | Algae | 해조류 | 사용자 확정 (`ALGAE GROWTH` = `해조류 성장도`) |
 | Spacer | 스페이서 | 사용자 확정 |
