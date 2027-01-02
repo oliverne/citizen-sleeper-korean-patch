@@ -1,6 +1,6 @@
 # 시티즌 슬리퍼 한국어 패치 (macOS)
 
-Steam 게임 **Citizen Sleeper**의 기존 Windows용 한글 패치(`v1.0`)를 **macOS**에 맞게 이식한 비공식 한국어 패치입니다.
+Steam 게임 **Citizen Sleeper**의 기존 Windows용 한글 패치(`v1.0`)를 **macOS**에 맞게 이식하고, **전체 10,618건 전수 번역 검수·윤문(`v0.2.0`, 2,374건 반영)**을 적용한 비공식 한국어 패치입니다.
 파이프라인과 저장소 운영 구조는 [twilight-struggle-kr-patch](https://github.com/oliverne/twilight-struggle-kr-patch)를 참고했습니다.
 
 - **안내 페이지**: https://oliverne.github.io/citizen-sleeper-korean-patch/
@@ -85,27 +85,32 @@ cp -p "$GAME_DATA/sharedassets0.assets" "$GAME_DATA/sharedassets0.assets.resS" \
 .venv/bin/python scripts/analyze_macos_compat.py
 
 # 5. macOS 패치 에셋 빌드 및 전수 검증
+# (원본 v1.0 그대로 빌드)
 .venv/bin/python scripts/build_macos_patch.py
 .venv/bin/python scripts/verify_macos_patch.py
+# (번역 검수·윤문 결정본 translations/decisions.json 반영 빌드)
+.venv/bin/python scripts/translation/apply_and_build.py --build
 
 # 6. 배포 zip 패키징 (dist/citizen-sleeper-kr-<버전>-macos.zip)
-./scripts/package-release.sh v0.1.0
+./scripts/package-release.sh v0.2.0
 ```
 
 ## 저장소 구조
 
 ```text
-scripts/   # 추출, 호환성 분석, 빌드, 검증, 설치·제거, 배포 패키징 스크립트
-sources/   # 원본 패치 exe, 추출물(win-patch-v1.0/), 1.3.6 참고 에셋 (git 제외)
-original/  # macOS 원본 게임 에셋 백업 (git 제외)
-patched/   # macOS 패치 산출물 (대형 에셋 git 제외)
-dist/      # 배포 zip 및 SHA256SUMS 산출물 (git 제외)
-docs/      # PLAN.md, PROGRESS.md, phases/
+scripts/      # 추출, 호환성 분석, 빌드, 검증, 번역 검수, 설치·제거, 배포 패키징 스크립트
+translations/ # 용어집(glossary.md), AI 수정 제안(proposals/), 최종 승인 결정(decisions.json)
+site/         # GitHub Pages 안내 페이지 (HTML/CSS/JS)
+sources/      # 원본 패치 exe, 추출물(win-patch-v1.0/), 1.3.6 참고 에셋 (git 제외)
+original/     # macOS 원본 게임 에셋 백업 (git 제외)
+patched/      # macOS 패치 산출물 (대형 에셋 git 제외)
+dist/         # 배포 zip 및 SHA256SUMS 산출물 (git 제외)
+docs/         # PLAN.md, PROGRESS.md, TRANSLATION_WORKFLOW.md, phases/
 ```
 
 ## 출처 및 감사의 말
 
-- 이 패치의 한국어 번역과 SDF 폰트 아틀라스 데이터는 기존 커뮤니티 Windows용 `시티즌 슬리퍼(Citizen Sleeper) 한글패치 v1.0`(`base_build: 24320660`)을 바탕으로 macOS Unity `2021.3.33f1` 환경에 맞게 변환해 적용했습니다. 원패치 제작자분께 감사드립니다.
+- 이 패치의 한국어 번역과 SDF 폰트 아틀라스 데이터는 기존 커뮤니티 Windows용 `시티즌 슬리퍼(Citizen Sleeper) 한글패치 v1.0`(`base_build: 24320660`)을 바탕으로 macOS Unity `2021.3.33f1` 환경에 맞게 변환했으며, `v0.2.0`에서 전수 검수(오역·누락 교정, 용어 통일, 한국어 윤문)를 추가로 반영했습니다. 원패치 제작자분께 감사드립니다.
 
 ## 라이선스
 
