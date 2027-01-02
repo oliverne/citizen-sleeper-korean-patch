@@ -32,6 +32,7 @@
 | Grove | 숲 | 사용자 확정 (`GROVE SPORES` = `숲의 포자`) |
 | Cordon | 봉쇄선 | 사용자 확정 (`경계선` 대신 `봉쇄선` 일괄 통일, `Cordon Security` = `봉쇄선 경비대`) |
 | Engineer / Interface / Endure / Intuit / Engage | 기술 / 인터페이스 / 인내 / 직감 / 교섭 | 사용자 확정 (5대 능력치 라벨 통일) |
+| Scrapyard / Dragos's Yard | 고철 처리장 / 처리장 | UI('드라고스의 처리장', '처리장 정리') 기준으로 통일 |
 
 ## 2. 문체 및 어투 기준
 
