@@ -1,6 +1,6 @@
 # 시티즌 슬리퍼 한국어 패치 (macOS)
 
-Steam 게임 **Citizen Sleeper**의 기존 Windows용 한글 패치(`v1.0`)를 **macOS**에 맞게 이식하고, **전체 10,618건 전수 번역 검수·윤문(`v0.2.0`, 2,374건 반영)**을 적용한 비공식 한국어 패치입니다.
+Steam 게임 **Citizen Sleeper**의 기존 Windows용 한글 패치(`v1.0`)를 **macOS**에 맞게 이식하고, **전체 10,618건 전수 번역 검수·윤문(`v0.2.1`, 2,453건 반영)**을 적용한 비공식 한국어 패치입니다.
 파이프라인과 저장소 운영 구조는 [twilight-struggle-kr-patch](https://github.com/oliverne/twilight-struggle-kr-patch)를 참고했습니다.
 
 - **안내 페이지**: https://oliverne.github.io/citizen-sleeper-korean-patch/
@@ -92,7 +92,7 @@ cp -p "$GAME_DATA/sharedassets0.assets" "$GAME_DATA/sharedassets0.assets.resS" \
 .venv/bin/python scripts/translation/apply_and_build.py --build
 
 # 6. 배포 zip 패키징 (dist/citizen-sleeper-kr-<버전>-macos.zip)
-./scripts/package-release.sh v0.2.0
+./scripts/package-release.sh v0.2.1
 ```
 
 ## 저장소 구조
