@@ -116,6 +116,19 @@
         "mistranslation"
       ],
       "reason": "'I really did.'는 앞 절의 'I thought'(그렇게 생각했다)를 강조하는 표현인데, '정말 그랬거든'으로 번역하면 실제로 일이 끝났다는 반대 의미가 됩니다."
+    },
+    {
+      "uid": "story:root/2/HeleneSolPurge/0/23",
+      "en": "\"Hello to you too.\"",
+      "ko_orig": "\"그래요, 저도 반갑네요.\"",
+      "proposed": "\"그래요, 나도 반갑네요.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "style",
+        "consistency"
+      ],
+      "reason": "사용자 확정 어투 반영 (헬렌 1인칭 '나' 및 해요체 통일)"
     }
   ]
 }

@@ -84,16 +84,17 @@
       "uid": "story:root/2/TheOfferHelene/0/24/c-0/0",
       "en": "\"If I expose the plan, it's the same as if it goes ahead and they are caught. Every way I look at it the Eye looks compromised, the quarantine justified. The hardliners get their scapegoat.\"",
       "ko_orig": "\"그들의 계획을 제가 폭로하는 순간, 작전을 벌이다 잡힌 것과 똑같은 결과가 생길 거예요. 어떻게 해도 정거장의 보안이 뚫렸다는 사실만 부각되고 검역 조치가 정당해지겠죠. 강경파는 희생양을 얻을 테고요.\"",
-      "proposed": "\"그들의 계획을 제가 폭로하는 순간, 작전을 벌이다 잡힌 것과 똑같은 결과가 생길 거예요. 어떻게 봐도 엘린의 눈이 뚫린 것처럼 보이고, 격리 조치가 정당화되겠죠. 강경파는 희생양을 얻을 테고요.\"",
+      "proposed": "\"그들의 계획을 내가 폭로하는 순간, 작전을 벌이다 잡힌 것과 똑같은 결과가 생길 거예요. 어떻게 봐도 엘린의 눈이 뚫린 것처럼 보이고, 격리 조치가 정당화되겠죠. 강경파는 희생양을 얻을 테고요.\"",
       "alternatives": [
-        "\"그들의 계획을 제가 폭로하는 순간, 작전을 벌이다 잡힌 것과 똑같은 결과가 생길 거예요. 어떻게 해도 엘린의 눈이 위험해진 것처럼 보이고 격리 조치가 정당화되겠죠. 강경파는 희생양을 얻을 테고요.\""
+        "\"그들의 계획을 내가 폭로하는 순간, 작전을 벌이다 잡힌 것과 똑같은 결과가 생길 거예요. 어떻게 해도 엘린의 눈이 위험해진 것처럼 보이고 격리 조치가 정당화되겠죠. 강경파는 희생양을 얻을 테고요.\""
       ],
       "confidence": "high",
       "categories": [
         "terminology",
-        "consistency"
+        "consistency",
+        "style"
       ],
-      "reason": "원문의 `the Eye`가 누락되어 확정 용어 `엘린의 눈`을 반영했고, 앞선 선택지(`격리 조치`)와 용어가 어긋나는 `검역 조치`를 `격리 조치`로 통일했습니다."
+      "reason": "원문의 `the Eye`가 누락되어 확정 용어 `엘린의 눈`을 반영했고, 앞선 선택지(`격리 조치`)와 용어가 어긋나는 `검역 조치`를 `격리 조치`로 통일했습니다. 사용자 확정 어투 반영 (헬렌 1인칭 '나' 및 해요체 통일)"
     },
     {
       "uid": "story:root/2/TheOfferHelene/0/24/c-2/0",
@@ -191,11 +192,25 @@
       "alternatives": [
         "\"난 구성원들을 위해 일할 의무가 있어요. 해븐에이지가 더는 그들을 위해 봉사하지 않는 조직으로 타락하는 걸 막아야 하죠. 그리고 저 사람들에게도...\" 헬렌이 난민선단을 가리킵니다. \"개인의 제멋대로인 선행이 낳는 혼란이 아니라 모두를 위해 작동하는 체계를 제공할 책임이 있어요.\" "
       ],
-      "confidence": "low",
+      "confidence": "high",
       "categories": [
+        "consistency",
+        "style"
+      ],
+      "reason": "바로 직전 대사(`PeakeBackup/4`)에서는 `내 동료들은 직접 나를 뽑아줬어요. 나는 결코 그럴 수 없어요.`로 `나`를 사용했는데 이어지는 대사에서 갑자기 `저는`으로 바뀌어 일관성이 흔들립니다(후행 공백 보존). 사용자 확정 어투 반영 (헬렌 1인칭 '나' 및 해요체 통일)"
+    },
+    {
+      "uid": "story:root/2/TheOfferHelene/0/2",
+      "en": "\"I know the Eye means something to you, I know there's a reason you are still here. Help me protect it.\" Helene fixes you with a strong look. \"Persuade those spacers that this is the wrong move, that they will get caught and the flotilla will be locked down. That Havenage will be delivered into those with the worst instincts.\"",
+      "ko_orig": "\"엘린의 눈이 당신에게도 소중하다는 걸 알아요. 아직도 이곳에 남아 있는 데는 이유가 있겠죠. 제가 이곳을 지킬 수 있도록 도와주세요.\" 헬렌이 진지하게 바라봅니다. \"그 스페이서들을 설득해 주세요. 지금 작전은 잘못됐고, 붙잡히면 난민선단은 더 단단히 봉쇄될 거라고요. 그리고 해븐에이지는 가장 위험한 사람들의 손에 넘어갈 거라고요.\"",
+      "proposed": "\"엘린의 눈이 당신에게도 소중하다는 걸 알아요. 아직도 이곳에 남아 있는 데는 이유가 있겠죠. 내가 이곳을 지킬 수 있도록 도와주세요.\" 헬렌이 진지하게 바라봅니다. \"그 스페이서들을 설득해 주세요. 지금 작전은 잘못됐고, 붙잡히면 난민선단은 더 단단히 봉쇄될 거라고요. 그리고 해븐에이지는 가장 위험한 사람들의 손에 넘어갈 거라고요.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "style",
         "consistency"
       ],
-      "reason": "바로 직전 대사(`PeakeBackup/4`)에서는 `내 동료들은 직접 나를 뽑아줬어요. 나는 결코 그럴 수 없어요.`로 `나`를 사용했는데 이어지는 대사에서 갑자기 `저는`으로 바뀌어 일관성이 흔들립니다(후행 공백 보존)."
+      "reason": "사용자 확정 어투 반영 (헬렌 1인칭 '나' 및 해요체 통일)"
     }
   ]
 }

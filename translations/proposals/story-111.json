@@ -156,6 +156,19 @@
         "mistranslation"
       ],
       "reason": "'in the rush alone'(그 대피 소동/혼란만으로도)의 'alone'을 '혼자서 달아나려다'로 오역한 부분 교정."
+    },
+    {
+      "uid": "story:root/2/HeleneRetort/0/0",
+      "en": "\"I'm not Havenage.\" Helene blurts out, then corrects herself. \"What I mean to say is no one person represents Havenage, that's the idea. I did not support the cordon, and I did not support your quarantine.\"",
+      "ko_orig": "\"제가 곧 해븐에이지인 건 아니에요.\" 헬렌이 불쑥 말했다가 스스로 고칩니다. \"제 뜻은 해븐에이지를 대표하는 개인은 아무도 없다는 거예요. 그게 우리 원칙이죠. 전 봉쇄선 설치에도, 여러분의 격리에도 찬성하지 않았어요.\"",
+      "proposed": "\"내가 곧 해븐에이지인 건 아니에요.\" 헬렌이 불쑥 말했다가 스스로 고칩니다. \"내 뜻은 해븐에이지를 대표하는 개인은 아무도 없다는 거예요. 그게 우리 원칙이죠. 난 봉쇄선 설치에도, 여러분의 격리에도 찬성하지 않았어요.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "style",
+        "consistency"
+      ],
+      "reason": "사용자 확정 어투 반영 (헬렌 1인칭 '나' 및 해요체 통일)"
     }
   ]
 }

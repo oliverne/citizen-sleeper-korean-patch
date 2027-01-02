@@ -178,6 +178,19 @@
         "mistranslation"
       ],
       "reason": "원문 \"Are you sure this person can help us?\"는 능력·신뢰를 의심하는 질문인데, 기존 번역 `우릴 도와줄 사람이 정말 확실한 거야?`는 대상 식별을 묻는 것처럼 오역됨."
+    },
+    {
+      "uid": "story:root/2/HeleneBlock/0/0",
+      "en": "\"But...\" she pauses. \"I won't block it either. If people want to leave, Havenage will let them. That is what I will propose to the council.\" She sighs, \"If they let me speak.\"",
+      "ko_orig": "\"하지만...\" 헬렌이 잠시 멈춥니다. \"대피를 막지도 않을 거예요. 떠나고 싶은 사람이 있다면 해븐에이지가 허락하도록 의회에 제안하겠어요.\" 한숨을 쉽니다. \"제게 발언 기회를 준다면요.\"",
+      "proposed": "\"하지만...\" 헬렌이 잠시 멈춥니다. \"대피를 막지도 않을 거예요. 떠나고 싶은 사람이 있다면 해븐에이지가 허락하도록 의회에 제안하겠어요.\" 한숨을 쉽니다. \"내게 발언 기회를 준다면요.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "style",
+        "consistency"
+      ],
+      "reason": "사용자 확정 어투 반영 (헬렌 1인칭 '나' 및 해요체 통일)"
     }
   ]
 }
