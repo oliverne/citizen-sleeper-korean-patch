@@ -192,6 +192,32 @@
         "typo"
       ],
       "reason": "원문 \"into the Eye\" 누락 보완 및 확정 용어(\"엘린의 눈\") 적용, \"가냘퍼보입니다\" 띄어쓰기 교정."
+    },
+    {
+      "uid": "story:root/2/PeakeNoteScene/2",
+      "en": "It reads: \"Sleeper. There's something you need to see. Meet me at the Cordon as soon as you can, just keep heading around the ring until you hit the flotilla. I'll be waiting. Peake.\"",
+      "ko_orig": "이렇게 쓰여 있네요. \"슬리퍼, 네가 봐야 할 게 있어. 경계선에서 가능하면 최대한 빨리 만나. 난민선단이 보일 때까지 쭉 걸어오면 돼. 기다릴게. 피크가.\"",
+      "proposed": "이렇게 쓰여 있네요. \"슬리퍼, 네가 봐야 할 게 있어. 봉쇄선에서 가능하면 최대한 빨리 만나. 난민선단이 보일 때까지 쭉 걸어오면 돼. 기다릴게. 피크가.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
+    },
+    {
+      "uid": "story:root/2/PeakeConcern/0/8",
+      "en": "\"I have set up a data relay at the Cordon, it's neutral ground. Take the data and send it out to Havenage and the flotilla. Once they receive it they will come, we can be sure of that.\"",
+      "ko_orig": "\"경계선에 데이터 중계기를 설치해 뒀어. 중립 지대지. 이 데이터를 가져가서 해븐에이지와 난민선단 양쪽에 전송해 줘. 그들이 받기만 하면 분명히 올 거야.\"",
+      "proposed": "\"봉쇄선에 데이터 중계기를 설치해 뒀어. 중립 지대지. 이 데이터를 가져가서 해븐에이지와 난민선단 양쪽에 전송해 줘. 그들이 받기만 하면 분명히 올 거야.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
     }
   ]
 }

@@ -37,9 +37,9 @@
       "uid": "story:root/2/HeleneScene1/0/13",
       "en": "After a long climb you come out onto an observation platform. The cordon and the vast, ramshackle refugee ships beyond fill your vision. The scale seems impossible and immediately you feel small and naive for even thinking you could affect this situation. ",
       "ko_orig": "한참을 오른 끝에야 당신은 전망 플랫폼에 도착합니다. 경계선 너머, 낡은 난민선들이 끝도 없이 펼쳐진 풍경이 당신을 압도합니다. 이 모습을 보니, 당신은 이 상황을 해결할 수 있다고 생각한 당신이 한없이 나약하고 순진한 바보인 것처럼 느껴집니다. ",
-      "proposed": "한참을 오른 끝에 당신은 전망 플랫폼에 도착합니다. 경계선과 그 너머로 낡아빠진 거대한 난민선들이 시야를 가득 채웁니다. 도저히 가늠하기 힘든 그 규모 앞에서, 이 상황에 영향을 미칠 수 있으리라 여긴 자신이 한없이 작고 순진하게 느껴집니다. ",
+      "proposed": "한참을 오른 끝에 당신은 전망 플랫폼에 도착합니다. 봉쇄선과 그 너머로 낡아빠진 거대한 난민선들이 시야를 가득 채웁니다. 도저히 가늠하기 힘든 그 규모 앞에서, 이 상황에 영향을 미칠 수 있으리라 여긴 자신이 한없이 작고 순진하게 느껴집니다. ",
       "alternatives": [
-        "한참을 오른 끝에 당신은 전망 플랫폼에 도착합니다. 경계선과 그 너머에 끝없이 펼쳐진 낡은 난민선들이 시야를 가득 채웁니다. 믿기 힘든 규모 앞에서, 이 상황에 손댈 수 있으리라 여긴 자신이 한없이 작고 순진하게 느껴집니다. "
+        "한참을 오른 끝에 당신은 전망 플랫폼에 도착합니다. 봉쇄선과 그 너머에 끝없이 펼쳐진 낡은 난민선들이 시야를 가득 채웁니다. 믿기 힘든 규모 앞에서, 이 상황에 손댈 수 있으리라 여긴 자신이 한없이 작고 순진하게 느껴집니다. "
       ],
       "confidence": "high",
       "categories": [
@@ -215,6 +215,45 @@
         "style"
       ],
       "reason": "'급속도로 나빠집니다'와 '피로, 그리고 굳은 표정을 비춥니다'가 다소 어색한 번역투이며 'pale glow'를 '푸른 빛'으로 임의 의역한 부분을 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/DroneDone/4",
+      "en": "To the cordon then.",
+      "ko_orig": "뭐, 경계선으로 갑시다.",
+      "proposed": "뭐, 봉쇄선으로 갑시다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
+    },
+    {
+      "uid": "story:root/2/HeleneScene1/0/4",
+      "en": "As you enter the passage that leads through the cordon a flash of movement catches your eye. The drone. ",
+      "ko_orig": "경계선으로 향하는 길로 들어서자, 당신의 눈에 저번에 봤던 그 드론이 보입니다. ",
+      "proposed": "봉쇄선으로 향하는 길로 들어서자, 당신의 눈에 저번에 봤던 그 드론이 보입니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
+    },
+    {
+      "uid": "story:root/2/FlotillaPlea/0/4",
+      "en": "\"Sleeper, I didn't bring you here to explain how Havenage works. I came to talk about your plan to cross the cordon, breach the quarantine and supply the flotilla.\" She looks directly at you.",
+      "ko_orig": "\"슬리퍼, 나는 해븐에이지에 대해서 설명하려고 당신을 부른 게 아니에요. 경계선을 건너려는, 격리를 돌파하고 난민선단에 보급품을 전달하려는 당신들의 계획에 대해서 이야기하고 싶어서예요.\" 그녀가 당신을 정면으로 쳐다봅니다.",
+      "proposed": "\"슬리퍼, 나는 해븐에이지에 대해서 설명하려고 당신을 부른 게 아니에요. 봉쇄선을 건너려는, 격리를 돌파하고 난민선단에 보급품을 전달하려는 당신들의 계획에 대해서 이야기하고 싶어서예요.\" 그녀가 당신을 정면으로 쳐다봅니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
     }
   ]
 }

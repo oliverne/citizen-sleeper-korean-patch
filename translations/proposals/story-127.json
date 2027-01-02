@@ -170,6 +170,19 @@
         "awkward"
       ],
       "reason": "맞춤법 오류('내딛어야'→'내디뎌야') 및 띄어쓰기 오류('짊어져줄', '없어보일', '말해주는') 교정과 원문 의미 정돈."
+    },
+    {
+      "uid": "story:root/2/EyeEndLate/0",
+      "en": "Their support will be essential, because moments after you leave the Cordon the second flux event will hit. The Eye will lurch into darkness, and those old enough to remember the first will think this is a second collapse. ",
+      "ko_orig": "그들의 도움이 꼭 필요할 겁니다. 당신이 경계선을 떠난 직후 두 번째 흐름 현상이 덮칠 테니까요. 엘린의 눈은 어둠에 잠기고 첫 번째 붕괴를 기억하는 사람들은 두 번째 붕괴가 왔다고 생각할 겁니다. ",
+      "proposed": "그들의 도움이 꼭 필요할 겁니다. 당신이 봉쇄선을 떠난 직후 두 번째 흐름 현상이 덮칠 테니까요. 엘린의 눈은 어둠에 잠기고 첫 번째 붕괴를 기억하는 사람들은 두 번째 붕괴가 왔다고 생각할 겁니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
     }
   ]
 }

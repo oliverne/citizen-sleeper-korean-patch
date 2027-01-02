@@ -210,6 +210,32 @@
         "awkward"
       ],
       "reason": "원문은 '어쩌면 마지막'과 '다음 일을 모름'의 두 문장인데 기존 번역은 둘 중 하나를 묻는 선택 의문문('~할까요, 아니면 ~할까요')으로 왜곡했습니다."
+    },
+    {
+      "uid": "story:root/2/DroneMessage/0/0",
+      "en": "The drone buzzes closer, and a voice gurgles out of its speaker, distorted and strange. \"Sleeper, come to the cordon. We need to speak.\"",
+      "ko_orig": "드론이 삑삑거리더니, 스피커에서 지직거리며 목소리가 흘러나옵니다. \"슬리퍼. 경계선으로 와요. 대화를 좀 하죠.\"",
+      "proposed": "드론이 삑삑거리더니, 스피커에서 지직거리며 목소리가 흘러나옵니다. \"슬리퍼. 봉쇄선으로 와요. 대화를 좀 하죠.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
+    },
+    {
+      "uid": "story:root/2/RecordingRepeats/0/0",
+      "en": "The drone clicks and whirrs and the recording starts playing again. \"Sleeper, come to the cordon. We need to speak.\"",
+      "ko_orig": "드론이 딸깍거리는 소리를 내고, 녹음이 처음부터 반복됩니다. \"슬리퍼. 경계선으로 와요. 대화를 좀 하죠.\"",
+      "proposed": "드론이 딸깍거리는 소리를 내고, 녹음이 처음부터 반복됩니다. \"슬리퍼. 봉쇄선으로 와요. 대화를 좀 하죠.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
     }
   ]
 }

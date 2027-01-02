@@ -23,9 +23,9 @@
       "uid": "story:root/2/HeleneOffer/0/4",
       "en": "\"If you are caught crossing the cordon, and breaching the quarantine, it will only strengthen the hardline councilors' case. Criminals who stole a ship from XPR undermining the security of the station?\" She shakes her head. \"It's exactly what they want.\"",
       "ko_orig": "\"당신들이 경계선을 뚫다가 잡히는 날에는, 그저 강경파들의 논리를 강화시키는 일만 벌어질 뿐이에요. XPR의 우주선을 훔친 자가 정거장의 보안을 뚫으려고 시도하는 중범죄를 저지른다라...\" 그녀가 고개를 흔듭니다. \"그게 바로 그들이 원하는 류의 일이에요.\"",
-      "proposed": "\"당신들이 경계선을 넘어 격리를 뚫다가 잡히는 날에는, 강경파 의원들의 주장만 더 힘을 얻게 될 거예요. XPR에서 우주선을 훔친 범죄자들이 정거장의 보안을 위협한다?\" 그녀가 고개를 흔듭니다. \"그게 바로 그들이 원하는 일이에요.\"",
+      "proposed": "\"당신들이 봉쇄선을 넘어 격리를 뚫다가 잡히는 날에는, 강경파 의원들의 주장만 더 힘을 얻게 될 거예요. XPR에서 우주선을 훔친 범죄자들이 정거장의 보안을 위협한다?\" 그녀가 고개를 흔듭니다. \"그게 바로 그들이 원하는 일이에요.\"",
       "alternatives": [
-        "\"당신들이 경계선을 넘어 격리를 뚫다가 잡히면, 강경파 의원들의 논리만 더 강화될 거예요. XPR의 우주선을 훔친 범죄자들이 정거장의 보안을 위협한다?\" 그녀가 고개를 흔듭니다. \"그게 바로 그들이 바라는 일이에요.\""
+        "\"당신들이 봉쇄선을 넘어 격리를 뚫다가 잡히면, 강경파 의원들의 논리만 더 강화될 거예요. XPR의 우주선을 훔친 범죄자들이 정거장의 보안을 위협한다?\" 그녀가 고개를 흔듭니다. \"그게 바로 그들이 바라는 일이에요.\""
       ],
       "confidence": "high",
       "categories": [
@@ -114,9 +114,9 @@
       "uid": "story:root/2/StickWithPeake/2",
       "en": "\"There was no ambush!\" Helene argues back. \"We are on the same side, I want what's best for the flotilla, and what she,\" Helene points towards the cordon, \"is doing will only bring more harm.\" ",
       "ko_orig": "\"잠복 같은 게 아니었다니까요!\" 헬렌이 다시 소리칩니다. \"우린 같은 편이에요. 난 난민선단을 위한 최선을 생각하고 있는 것뿐이라고요. 그리고 그녀는.\" 헬렌이 경계선 쪽을 가리킵니다. \"그녀가 하려는 건 이 상황을 악화시키는 것뿐이고요.\" ",
-      "proposed": "\"기습 같은 게 아니었다니까요!\" 헬렌이 다시 소리칩니다. \"우린 같은 편이에요. 난 난민선단을 위한 최선을 생각하고 있는 것뿐이라고요. 그리고 그녀가...\" 헬렌이 경계선 쪽을 가리킵니다. \"그녀가 하려는 건 이 상황을 악화시키는 것뿐이고요.\" ",
+      "proposed": "\"기습 같은 게 아니었다니까요!\" 헬렌이 다시 소리칩니다. \"우린 같은 편이에요. 난 난민선단을 위한 최선을 생각하고 있는 것뿐이라고요. 그리고 그녀가...\" 헬렌이 봉쇄선 쪽을 가리킵니다. \"그녀가 하려는 건 이 상황을 악화시키는 것뿐이고요.\" ",
       "alternatives": [
-        "\"기습 같은 게 아니었다니까요!\" 헬렌이 다시 소리칩니다. \"우린 같은 편이에요. 난 난민선단을 위한 최선을 생각하고 있는 것뿐이라고요. 그리고 그녀가...\" 헬렌이 경계선 쪽을 가리킵니다. \"그녀가 하려는 건 상황을 악화시키는 것뿐이고요.\" "
+        "\"기습 같은 게 아니었다니까요!\" 헬렌이 다시 소리칩니다. \"우린 같은 편이에요. 난 난민선단을 위한 최선을 생각하고 있는 것뿐이라고요. 그리고 그녀가...\" 헬렌이 봉쇄선 쪽을 가리킵니다. \"그녀가 하려는 건 상황을 악화시키는 것뿐이고요.\" "
       ],
       "confidence": "high",
       "categories": [
@@ -211,6 +211,19 @@
         "consistency"
       ],
       "reason": "사용자 확정 어투 반영 (헬렌 1인칭 '나' 및 해요체 통일)"
+    },
+    {
+      "uid": "story:root/2/HeistByHelene/0/12",
+      "en": "You arrive, frantic and anxious, at the cordon. The drone is nowhere to be seen. ",
+      "ko_orig": "황급히 경계선 쪽으로 달려왔지만, 드론은 아무 데도 보이질 않습니다. ",
+      "proposed": "황급히 봉쇄선 쪽으로 달려왔지만, 드론은 아무 데도 보이질 않습니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
     }
   ]
 }

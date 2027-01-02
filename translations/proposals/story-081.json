@@ -154,6 +154,32 @@
         "consistency"
       ],
       "reason": "확정 용어집에 따라 'algae'를 '해조류'로 통일하고, 직전 대사와 용어를 맞추어 '농장 구역'을 '배양 시설'로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/EsheLeans/0/14/c-0/0",
+      "en": "\"You tell me, it's your station administration that set up the cordon.\" ",
+      "ko_orig": "\"네가 우리한테 설명해봐. 네가 사는 정거장의 관리단이 저 경계선을 설치한 거잖아.\" ",
+      "proposed": "\"네가 우리한테 설명해봐. 네가 사는 정거장의 관리단이 저 봉쇄선을 설치한 거잖아.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
+    },
+    {
+      "uid": "story:root/2/PeakePlan/8",
+      "en": "Peake glances between the two of you. \"I swear to...\" They sigh. \"I need to... think this one through. Meet me at the cordon in a couple of cycles, Sleeper. Maybe we can figure something out.\" ",
+      "ko_orig": "피크가 당신 둘을 번갈아봅니다. \"맹세컨대...\" 피크가 한숨을 쉽니다. \"그… 생각 좀 해봐야겠어. 슬리퍼, 두 사이클 뒤에 경계선 앞에서 만나자. 방법을 강구해볼 수 있을 거야.\" ",
+      "proposed": "피크가 당신 둘을 번갈아봅니다. \"맹세컨대...\" 피크가 한숨을 쉽니다. \"그… 생각 좀 해봐야겠어. 슬리퍼, 두 사이클 뒤에 봉쇄선 앞에서 만나자. 방법을 강구해볼 수 있을 거야.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
     }
   ]
 }

@@ -159,7 +159,7 @@
       "uid": "story:root/2/TugMoment/0",
       "en": "You watch as the Briar and its tug escort arc down towards the edge of the cordon, demarcated by the red lights of the perimeter system. So far so good, the Briar will just look like another refugee ship being escorted into the cordon, at least... at a glance.",
       "ko_orig": "브라이어는 터그를 따라 붉은 빛이 죽 늘어선 경계선을 향해 천천히 나아갑니다. 아직까진 다 괜찮아보입니다. 언뜻 보기에는 브라이어는 그냥 예인선에 호송되어가는 또 다른 난민선처럼 보입니다. 그러니까 어디까지나 언뜻이긴 합니다만...",
-      "proposed": "브라이어는 예인선을 따라 붉은 빛이 죽 늘어선 경계선을 향해 천천히 나아갑니다. 아직까진 다 괜찮아 보입니다. 언뜻 보기에는 브라이어도 예인선에 호송되어 가는 또 다른 난민선처럼 보입니다. 그러니까 어디까지나 언뜻이긴 합니다만...",
+      "proposed": "브라이어는 예인선을 따라 붉은 빛이 죽 늘어선 봉쇄선을 향해 천천히 나아갑니다. 아직까진 다 괜찮아 보입니다. 언뜻 보기에는 브라이어도 예인선에 호송되어 가는 또 다른 난민선처럼 보입니다. 그러니까 어디까지나 언뜻이긴 합니다만...",
       "alternatives": [],
       "confidence": "high",
       "categories": [
@@ -172,9 +172,9 @@
       "uid": "story:root/2/BlindSpotThere/0",
       "en": "Peake grips the rail as Eshe reaches the edge of the cordon, that invisible net of sensors splayed between ships and drones. \"Now let's hope the blind spot triggered.\"",
       "ko_orig": "에쉬가 경계선에 다다르자 피크가 난간을 잡은 손에 힘을 줍니다. 보이지는 않지만, 저기에는 무수한 센서들로 이루어진 그물망이 펼쳐져 있습니다. \"맹점이 부디 적절하게 먹혀들기를 바랄 때야...\"",
-      "proposed": "에쉬가 경계선에 다다르자 피크가 난간을 잡은 손에 힘을 줍니다. 보이지는 않지만, 저기에는 무수한 센서들로 이루어진 그물망이 펼쳐져 있습니다. \"이제 사각지대가 제대로 작동하길 바라는 수밖에...\"",
+      "proposed": "에쉬가 봉쇄선에 다다르자 피크가 난간을 잡은 손에 힘을 줍니다. 보이지는 않지만, 저기에는 무수한 센서들로 이루어진 그물망이 펼쳐져 있습니다. \"이제 사각지대가 제대로 작동하길 바라는 수밖에...\"",
       "alternatives": [
-        "에쉬가 경계선에 다다르자 피크가 난간을 잡은 손에 힘을 줍니다. 보이지는 않지만, 저기에는 무수한 센서들로 이루어진 그물망이 펼쳐져 있습니다. \"이제 맹점이 제대로 작동하길 바라는 수밖에...\""
+        "에쉬가 봉쇄선에 다다르자 피크가 난간을 잡은 손에 힘을 줍니다. 보이지는 않지만, 저기에는 무수한 센서들로 이루어진 그물망이 펼쳐져 있습니다. \"이제 맹점이 제대로 작동하길 바라는 수밖에...\""
       ],
       "confidence": "low",
       "categories": [
@@ -186,9 +186,9 @@
       "uid": "story:root/2/BlindSpotThere2/0",
       "en": "Peake grips the rail as the Briar races towards the edge of the cordon, that invisible net of sensors splayed between ships and drones. \"Now let's hope the blind spot triggered.\"",
       "ko_orig": "에쉬가 경계선에 다다르자 피크가 난간을 잡은 손에 힘을 줍니다. 보이지는 않지만, 저기에는 무수한 센서들로 이루어진 그물망이 펼쳐져 있습니다. \"맹점이 부디 적절하게 먹혀들기를 바랄 때야...\"",
-      "proposed": "브라이어가 경계선을 향해 질주하자 피크가 난간을 잡은 손에 힘을 줍니다. 보이지는 않지만, 저기에는 무수한 센서들로 이루어진 그물망이 펼쳐져 있습니다. \"이제 사각지대가 제대로 작동하길 바라는 수밖에...\"",
+      "proposed": "브라이어가 봉쇄선을 향해 질주하자 피크가 난간을 잡은 손에 힘을 줍니다. 보이지는 않지만, 저기에는 무수한 센서들로 이루어진 그물망이 펼쳐져 있습니다. \"이제 사각지대가 제대로 작동하길 바라는 수밖에...\"",
       "alternatives": [
-        "브라이어가 경계선을 향해 질주하자 피크가 난간을 잡은 손에 힘을 줍니다. 보이지는 않지만, 저기에는 무수한 센서들로 이루어진 그물망이 펼쳐져 있습니다. \"이제 맹점이 제대로 작동하길 바라는 수밖에...\""
+        "브라이어가 봉쇄선을 향해 질주하자 피크가 난간을 잡은 손에 힘을 줍니다. 보이지는 않지만, 저기에는 무수한 센서들로 이루어진 그물망이 펼쳐져 있습니다. \"이제 맹점이 제대로 작동하길 바라는 수밖에...\""
       ],
       "confidence": "low",
       "categories": [
@@ -233,6 +233,97 @@
         "mistranslation"
       ],
       "reason": "원문 'The calm fading, as new worries settle in.'을 어색하게 옮긴 문장을 원의에 맞게 자연스럽게 다듬었습니다."
+    },
+    {
+      "uid": "story:root/2/HeistByPeake/0/12",
+      "en": "You arrive, frantic and anxious, at the cordon. Peake is nowhere to be seen. ",
+      "ko_orig": "황급히 경계선 쪽으로 달려왔지만, 피크는 아무 데도 보이질 않습니다. ",
+      "proposed": "황급히 봉쇄선 쪽으로 달려왔지만, 피크는 아무 데도 보이질 않습니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
+    },
+    {
+      "uid": "story:root/2/NoTugWithEshe/2",
+      "en": "\"She's exposed.\" Peake says nervously. \"They will see her coming if they look.\" You watch the cordon and the buzzing tugs for any sign of movement, any response.",
+      "ko_orig": "\"너무 훤히 노출되어 있어.\" 피크가 걱정스레 말합니다. \"다가가는 걸 누구라도 눈치챌 거야.\" 경계선 부근에 있는 예인선들에서 어떤 반응을 취할지, 당신은 유심히 지켜봅니다.",
+      "proposed": "\"너무 훤히 노출되어 있어.\" 피크가 걱정스레 말합니다. \"다가가는 걸 누구라도 눈치챌 거야.\" 봉쇄선 부근에 있는 예인선들에서 어떤 반응을 취할지, 당신은 유심히 지켜봅니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
+    },
+    {
+      "uid": "story:root/2/NoTugWithEshe/12",
+      "en": "As if responding to Peake's urging the Briar speeds up, diving for the cordon edge now, like a hawk descending. You tense up.",
+      "ko_orig": "피크의 간절함에 응답하기라도 하듯, 브라이어가 속도를 내더니 경계선을 향해 뛰어듭니다. 마치 먹이를 낚아채기 위해 강하하는 매처럼요. 당신도 바짝 긴장합니다.",
+      "proposed": "피크의 간절함에 응답하기라도 하듯, 브라이어가 속도를 내더니 봉쇄선을 향해 뛰어듭니다. 마치 먹이를 낚아채기 위해 강하하는 매처럼요. 당신도 바짝 긴장합니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
+    },
+    {
+      "uid": "story:root/2/BlindSpotThere/8",
+      "en": "Without noise, without ceremony, the Briar slides through the cordon. You await the flickering of alarm lights, the swarming of drones, but nothing. Just another cycle, just another ship. Eshe is in.",
+      "ko_orig": "아무 소란도, 통과했다는 어떤 신호도 없이 브라이어는 그저 경계선을 자연스럽게 지납니다. 당신은 경보들이 울릴 거라고, 드론들이 달려들 거라고 생각하며 초조해하지만 다행히도 아무 일도 일어나지 않습니다. 그냥 평소 같은 사이클에, 평소 다니던 우주선들처럼, 에쉬는 해냈습니다.",
+      "proposed": "아무 소란도, 통과했다는 어떤 신호도 없이 브라이어는 그저 봉쇄선을 자연스럽게 지납니다. 당신은 경보들이 울릴 거라고, 드론들이 달려들 거라고 생각하며 초조해하지만 다행히도 아무 일도 일어나지 않습니다. 그냥 평소 같은 사이클에, 평소 다니던 우주선들처럼, 에쉬는 해냈습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
+    },
+    {
+      "uid": "story:root/2/BlindSpotGone/0",
+      "en": "Peake grips the rail as Eshe reaches the edge of the cordon, that invisible net of sensors splayed between ships and drones. Can she pass through?",
+      "ko_orig": "에쉬가 경계선에 다다르자 피크가 난간을 잡은 손에 힘을 줍니다. 보이지는 않지만, 저기에는 무수한 센서들로 이루어진 그물망이 펼쳐져 있습니다. 무사히 지나갈 수 있을까요?",
+      "proposed": "에쉬가 봉쇄선에 다다르자 피크가 난간을 잡은 손에 힘을 줍니다. 보이지는 않지만, 저기에는 무수한 센서들로 이루어진 그물망이 펼쳐져 있습니다. 무사히 지나갈 수 있을까요?",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
+    },
+    {
+      "uid": "story:root/2/BlindSpotThere2/8",
+      "en": "The Briar slides through the cordon as if it was nothing, rapidly slipping into the mess of ships in the flotilla. You look back to the pursuing tugs and see them slow, confused by the cordon's acceptance of the Briar, and struggling to track their target. Eshe is in.",
+      "ko_orig": "마치 아무 일도 없었던 것처럼, 브라이어는 그냥 경계선을 자연스럽게 통과해 무수히 많은 난민선들 틈으로 파고듭니다. 뒤쫓던 예인선들은 일단 천천히 멈추는 모양입니다. 브라이어가 왜 경계선을 통과한 건지, 계속 뒤쫓는 게 맞는 건지 혼란스럽겠죠. 에쉬는 해냈습니다.",
+      "proposed": "마치 아무 일도 없었던 것처럼, 브라이어는 그냥 봉쇄선을 자연스럽게 통과해 무수히 많은 난민선들 틈으로 파고듭니다. 뒤쫓던 예인선들은 일단 천천히 멈추는 모양입니다. 브라이어가 왜 봉쇄선을 통과한 건지, 계속 뒤쫓는 게 맞는 건지 혼란스럽겠죠. 에쉬는 해냈습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
+    },
+    {
+      "uid": "story:root/2/BlindSpotGone2/0",
+      "en": "Peake grips the rail as the Briar races towards the edge of the cordon, that invisible net of sensors splayed between ships and drones. Can she pass through?",
+      "ko_orig": "에쉬가 경계선에 다다르자 피크가 난간을 잡은 손에 힘을 줍니다. 보이지는 않지만, 저기에는 무수한 센서들로 이루어진 그물망이 펼쳐져 있습니다. 무사히 지나갈 수 있을까요?",
+      "proposed": "에쉬가 봉쇄선에 다다르자 피크가 난간을 잡은 손에 힘을 줍니다. 보이지는 않지만, 저기에는 무수한 센서들로 이루어진 그물망이 펼쳐져 있습니다. 무사히 지나갈 수 있을까요?",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
     }
   ]
 }

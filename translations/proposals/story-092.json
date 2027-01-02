@@ -48,9 +48,9 @@
       "uid": "story:root/2/FlotillaWorries/0/0",
       "en": "\"I'm worried, Sleeper, about what is happening in there, but after recent events cordon security are keeping the place locked down tighter than ever. No one can get in.\"",
       "ko_orig": "\"그 쪽에서 무슨 일이 일어나고 있을지가 걱정돼요, 슬리퍼. 하지만 지난 사건 이후로 보안 부서에서 격리를 더 튼튼하게 강화하고 있어요. 그 누구도 오갈 수 없을 정도로요.\"",
-      "proposed": "\"그쪽에서 무슨 일이 일어나고 있을지가 걱정돼요, 슬리퍼. 하지만 지난 사건 이후로 경계선 경비대에서 격리를 더 튼튼하게 강화하고 있어요. 그 누구도 들어갈 수 없을 정도로요.\"",
+      "proposed": "\"그쪽에서 무슨 일이 일어나고 있을지가 걱정돼요, 슬리퍼. 하지만 지난 사건 이후로 봉쇄선 경비대에서 격리를 더 튼튼하게 강화하고 있어요. 그 누구도 들어갈 수 없을 정도로요.\"",
       "alternatives": [
-        "\"그쪽에서 무슨 일이 일어나고 있을지가 걱정돼요, 슬리퍼. 하지만 지난 사건 이후로 경계선 경비대에서 격리를 더욱 강화하고 있어요. 그 누구도 들어갈 수 없을 정도로요.\""
+        "\"그쪽에서 무슨 일이 일어나고 있을지가 걱정돼요, 슬리퍼. 하지만 지난 사건 이후로 봉쇄선 경비대에서 격리를 더욱 강화하고 있어요. 그 누구도 들어갈 수 없을 정도로요.\""
       ],
       "confidence": "high",
       "categories": [
@@ -126,7 +126,7 @@
       "uid": "story:root/2/HeleneScene2/0/16/c-0/0",
       "en": "\"How many times do I have to tell you, I don't control Havenage!\" Helene pinches the bridge of her nose. \"Cordon Security has her for now, and she and her ship will be held in the quarantine until it is lifted.\"",
       "ko_orig": "\"몇 번을 말해야 하죠? 제가 해븐에이지를 통제하는 게 아니라고요!\" 헬렌이 콧등을 꾹 누릅니다. \"지금 경계선 경비대가 그 사람을 붙잡고 있어요. 격리가 풀릴 때까지 그 사람도 우주선도 격리 구역을 벗어날 수 없어요.\"",
-      "proposed": "\"몇 번을 말해야 하죠? 내가 해븐에이지를 통제하는 게 아니라고요!\" 헬렌이 콧등을 꾹 누릅니다. \"지금 경계선 경비대가 그 사람을 붙잡고 있어요. 격리가 풀릴 때까지 그 사람도 우주선도 격리 구역을 벗어날 수 없어요.\"",
+      "proposed": "\"몇 번을 말해야 하죠? 내가 해븐에이지를 통제하는 게 아니라고요!\" 헬렌이 콧등을 꾹 누릅니다. \"지금 봉쇄선 경비대가 그 사람을 붙잡고 있어요. 격리가 풀릴 때까지 그 사람도 우주선도 격리 구역을 벗어날 수 없어요.\"",
       "alternatives": [],
       "confidence": "high",
       "categories": [
@@ -147,6 +147,19 @@
         "consistency"
       ],
       "reason": "사용자 확정 어투 반영 (헬렌 1인칭 '나' 및 해요체 통일)"
+    },
+    {
+      "uid": "story:root/2/HeleneScene2/0/16/c-1/0",
+      "en": "\"I don't know, Sleeper, I don't know.\" Helene pinches the bridge of her nose. \"Cordon Security has your friend, and she and her ship will be held in the quarantine until it is lifted.\"",
+      "ko_orig": "\"나도 몰라요, 슬리퍼. 정말 모르겠어요.\" 헬렌이 콧등을 꾹 누릅니다. \"경계선 경비대가 당신 친구를 붙잡고 있어요. 격리가 해제되기 전까지는 그 사람도 우주선도 모두 격리 구역에 묶여 있을 거예요.\"",
+      "proposed": "\"나도 몰라요, 슬리퍼. 정말 모르겠어요.\" 헬렌이 콧등을 꾹 누릅니다. \"봉쇄선 경비대가 당신 친구를 붙잡고 있어요. 격리가 해제되기 전까지는 그 사람도 우주선도 모두 격리 구역에 묶여 있을 거예요.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
     }
   ]
 }

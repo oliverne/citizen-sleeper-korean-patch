@@ -202,6 +202,19 @@
         "consistency"
       ],
       "reason": "같은 페터 씬 내 'axis' 표기를 '접안축'(PetrHelp/0/0 기준)으로 통일했습니다."
+    },
+    {
+      "uid": "story:root/2/PetrHelp/0/14/c-0/0",
+      "en": "\"To leave this damned place of course, we've been prepping ever since the Cordon collapsed.\"",
+      "ko_orig": "\"이 빌어먹을 곳을 뜨는 거지, 뭐겠어. 우린 경계선이 무너졌을 때부터 준비해왔어.\"",
+      "proposed": "\"이 빌어먹을 곳을 뜨는 거지, 뭐겠어. 우린 봉쇄선이 무너졌을 때부터 준비해왔어.\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
     }
   ]
 }

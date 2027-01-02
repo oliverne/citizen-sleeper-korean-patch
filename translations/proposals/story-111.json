@@ -169,6 +169,32 @@
         "consistency"
       ],
       "reason": "사용자 확정 어투 반영 (헬렌 1인칭 '나' 및 해요체 통일)"
+    },
+    {
+      "uid": "story:root/2/SolEntryJoke/0/5",
+      "en": "Sol holds out a hand to her. \"Sol.\" He nods. \"I believe we have spoken remotely, while the cordon was still up.\" ",
+      "ko_orig": "솔이 그녀에게 손을 내밉니다. \"솔이오.\" 그가 고개를 끄덕입니다. \"이미 통화는 많이 한 걸로 기억하오. 경계선이 아직 건재할 때.\" ",
+      "proposed": "솔이 그녀에게 손을 내밉니다. \"솔이오.\" 그가 고개를 끄덕입니다. \"이미 통화는 많이 한 걸로 기억하오. 봉쇄선이 아직 건재할 때.\" ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
+    },
+    {
+      "uid": "story:root/2/EvacHelene2/0",
+      "en": "She stares out at the ships beyond the cordon, their vast bulks pin pricked by the flares of welding torches and blinking dock lights. \"Is that our only chance?\"",
+      "ko_orig": "그녀가 경계선 너머 난민선들을 바라봅니다. 정박등이, 토치가 용접하면서 내는 불꽃이 점점이 어둠 속에서 피어오릅니다. \"그게 우리 유일한 기회인 건가요?\"",
+      "proposed": "그녀가 봉쇄선 너머 난민선들을 바라봅니다. 정박등이, 토치가 용접하면서 내는 불꽃이 점점이 어둠 속에서 피어오릅니다. \"그게 우리 유일한 기회인 건가요?\"",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
     }
   ]
 }

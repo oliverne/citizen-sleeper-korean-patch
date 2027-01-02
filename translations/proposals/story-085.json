@@ -94,9 +94,9 @@
       "uid": "story:root/2/PeakeOutHack/2",
       "en": "After a while you come to the entrance to the cordon, where handfuls of workers and crews filter in and out through two huge loading-bay doors.",
       "ko_orig": "잠시 뒤에 당신들은 경계선의 입구에 도착합니다. 무수한 작업자들과 선원들이 두 개의 거대한 철문을 통해 오가고 있는 곳에요.",
-      "proposed": "잠시 뒤에 당신들은 경계선의 입구에 도착합니다. 작업자들과 선원들이 두 개의 거대한 철문을 통해 몇 명씩 오가고 있는 곳입니다.",
+      "proposed": "잠시 뒤에 당신들은 봉쇄선의 입구에 도착합니다. 작업자들과 선원들이 두 개의 거대한 철문을 통해 몇 명씩 오가고 있는 곳입니다.",
       "alternatives": [
-        "잠시 뒤에 당신들은 경계선의 입구에 도착합니다. 소수의 작업자들과 선원들이 두 개의 거대한 하역장 문을 통해 드나들고 있는 곳입니다."
+        "잠시 뒤에 당신들은 봉쇄선의 입구에 도착합니다. 소수의 작업자들과 선원들이 두 개의 거대한 하역장 문을 통해 드나들고 있는 곳입니다."
       ],
       "confidence": "high",
       "categories": [
@@ -161,6 +161,19 @@
         "terminology"
       ],
       "reason": "원문 \"this cycle\"이 누락되어 확정 용어 \"사이클\"을 보완했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeContinuesPraise/0/0",
+      "en": "You and Peake quietly slip into the main walkway and work your way back to the public areas of the cordon. Havenage has had to quickly respond to the flotilla's arrival, and that means a lot of contractors and spacers walking through these corridors. You blend in easily enough.",
+      "ko_orig": "당신과 피크는 조용히 대로로 빠져나와서, 경계선의 공공 구역으로 향합니다. 해븐에이지가 난민선단의 도착에 재빠른 대응을 한 덕분에, 여기에는 수많은 스페이서들과 일거리를 찾으려는 프리랜서들이 몰려들었거든요. 당신들은 그 사람들 사이에 가볍게 섞여듭니다.",
+      "proposed": "당신과 피크는 조용히 대로로 빠져나와서, 봉쇄선의 공공 구역으로 향합니다. 해븐에이지가 난민선단의 도착에 재빠른 대응을 한 덕분에, 여기에는 수많은 스페이서들과 일거리를 찾으려는 프리랜서들이 몰려들었거든요. 당신들은 그 사람들 사이에 가볍게 섞여듭니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
     }
   ]
 }

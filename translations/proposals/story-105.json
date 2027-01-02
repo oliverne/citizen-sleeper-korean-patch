@@ -276,6 +276,19 @@
         "typo"
       ],
       "reason": "'그런가봐' -> '그런가 봐' 띄어쓰기 교정."
+    },
+    {
+      "uid": "story:root/2/PetrArgumentScene2/0/4",
+      "en": "As you cross the axis, looking for a shuttle to take you back to the ruined cordon, you spot Petr, standing at the edge of the central hub.",
+      "ko_orig": "다시 경계선 쪽으로 데려가줄 셔틀을 찾으면서 액시스를 거닐고 있는데, 중앙 허브의 난간에 기댄 페터가 보입니다.",
+      "proposed": "다시 봉쇄선 쪽으로 데려가줄 셔틀을 찾으면서 액시스를 거닐고 있는데, 중앙 허브의 난간에 기댄 페터가 보입니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
     }
   ]
 }

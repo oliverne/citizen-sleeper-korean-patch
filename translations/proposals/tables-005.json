@@ -217,6 +217,58 @@
         "consistency"
       ],
       "reason": "원문 및 다른 *_DESC_LONG 항목들과의 일관성을 위해 누락된 마침표를 추가했습니다."
+    },
+    {
+      "uid": "table:CS-TextTable:THECORDON_NAME",
+      "en": "THE CORDON",
+      "ko_orig": "경계선",
+      "proposed": "봉쇄선",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
+    },
+    {
+      "uid": "table:CS-TextTable:CORDONOPERATIONS_NAME",
+      "en": "CORDON OPERATIONS",
+      "ko_orig": "경계선 본부",
+      "proposed": "봉쇄선 본부",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
+    },
+    {
+      "uid": "table:CS-TextTable:HAVENAGEHANGAR_DESC",
+      "en": "Cordon dock",
+      "ko_orig": "경계선의 도크",
+      "proposed": "봉쇄선의 도크",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
+    },
+    {
+      "uid": "table:CS-TextTable:THE CORDON_NAME",
+      "en": "THE CORDON",
+      "ko_orig": "경계선",
+      "proposed": "봉쇄선",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
     }
   ]
 }

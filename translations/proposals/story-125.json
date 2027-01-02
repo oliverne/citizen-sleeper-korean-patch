@@ -143,15 +143,41 @@
       "uid": "story:root/2/CastorAccept/12",
       "en": "You try to steady your thoughts as you head towards the cordon, Peake and the flotilla in the forefront of your mind. ",
       "ko_orig": "당신은 걸음을 옮기며, 우선은 피크와 난민선단을 생각하려 노력합니다. ",
-      "proposed": "당신은 피크와 난민선단을 떠올리며 생각을 추스른 채 경계선으로 향합니다. ",
+      "proposed": "당신은 피크와 난민선단을 떠올리며 생각을 추스른 채 봉쇄선으로 향합니다. ",
       "alternatives": [
-        "당신은 피크와 난민선단을 머릿속에 떠올리며 생각을 추스르고 경계선으로 향합니다. "
+        "당신은 피크와 난민선단을 머릿속에 떠올리며 생각을 추스르고 봉쇄선으로 향합니다. "
       ],
       "confidence": "high",
       "categories": [
         "mistranslation"
       ],
       "reason": "원문의 'steady your thoughts'(생각을 추스르다)와 'head towards the cordon'(경계선으로 향하다) 의미가 누락되어 단순화되었습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeGoneBaby/0/5",
+      "en": "You work your way back through the corridors, retracing your steps. You imagine Peake, panicked, running towards the Cordon, realizing that their greatest fear has come to pass. You wonder if they will be able to persuade Eshe to stay. ",
+      "ko_orig": "당신은 왔던 복도를 되짚어 돌아갑니다. 가장 두려워했던 일이 현실이 되었다는 걸 깨닫고, 공포에 질린 채 경계선으로 달려가는 피크의 모습을 상상합니다. 피크는 에쉬를 설득해 남게 할 수 있을까요? ",
+      "proposed": "당신은 왔던 복도를 되짚어 돌아갑니다. 가장 두려워했던 일이 현실이 되었다는 걸 깨닫고, 공포에 질린 채 봉쇄선으로 달려가는 피크의 모습을 상상합니다. 피크는 에쉬를 설득해 남게 할 수 있을까요? ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
+    },
+    {
+      "uid": "story:root/2/CastorEnd/6",
+      "en": "You head towards the cordon, Peake and the flotilla in the forefront of your mind. ",
+      "ko_orig": "당신은 경계선으로 향합니다. 피크와 난민선단만을 생각하면서요. ",
+      "proposed": "당신은 봉쇄선으로 향합니다. 피크와 난민선단만을 생각하면서요. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
     }
   ]
 }

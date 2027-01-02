@@ -7,10 +7,10 @@
       "uid": "story:root/2/PeakeRefugeScene5/0/4",
       "en": "You arrive into chaos at the Cordon. ",
       "ko_orig": "경계선은 혼돈에 가득 차 있습니다. ",
-      "proposed": "경계선은 혼돈으로 가득 차 있습니다. ",
+      "proposed": "봉쇄선은 혼돈으로 가득 차 있습니다. ",
       "alternatives": [
-        "경계선은 혼란에 빠져 있습니다. ",
-        "경계선은 아수라장이 되어 있습니다. "
+        "봉쇄선은 혼란에 빠져 있습니다. ",
+        "봉쇄선은 아수라장이 되어 있습니다. "
       ],
       "confidence": "high",
       "categories": [
@@ -140,15 +140,28 @@
       "uid": "story:root/2/SolOffer33/0/3",
       "en": "\"Pilgrim Seed will need a little time to make our way out of the Cordon, but I'm heading back now to get her started. Thankfully the Step ships are sticking with us, so we'll be plenty well-supplied for the journey to the belt.\" He pauses. \"Anyway, I didn't plod all the way over here to tell you that.\" ",
       "ko_orig": "\"필그림 시드가 경계선을 빠져나가려면 시간이 조금 필요하네. 난 출발 준비를 하러 돌아가는 길이야. 다행히 걸음 출신 배들은 우리와 함께하기로 해서 스타워드 벨트까지 갈 물자는 넉넉할 걸세.\" 솔이 잠시 말을 멈춥니다. \"하지만 이런 소식을 전하려고 여기까지 걸어온 건 아니지.\" ",
-      "proposed": "\"필그림 시드가 경계선을 빠져나가려면 시간이 조금 필요하네. 난 출발 준비를 하러 돌아가는 길이야. 다행히 엠버의 걸음 출신 배들은 우리와 함께하기로 해서 스타워드 벨트까지 갈 물자는 넉넉할 걸세.\" 솔이 잠시 말을 멈춥니다. \"하지만 이런 소식을 전하려고 여기까지 걸어온 건 아니지.\" ",
+      "proposed": "\"필그림 시드가 봉쇄선을 빠져나가려면 시간이 조금 필요하네. 난 출발 준비를 하러 돌아가는 길이야. 다행히 엠버의 걸음 출신 배들은 우리와 함께하기로 해서 스타워드 벨트까지 갈 물자는 넉넉할 걸세.\" 솔이 잠시 말을 멈춥니다. \"하지만 이런 소식을 전하려고 여기까지 걸어온 건 아니지.\" ",
       "alternatives": [
-        "\"필그림 시드가 경계선을 빠져나가려면 시간이 조금 필요하네. 난 출발 준비를 하러 돌아가는 길이야. 다행히 엠버의 걸음 배들은 우리와 함께하기로 해서 스타워드 벨트까지 갈 물자는 넉넉할 걸세.\" 솔이 잠시 말을 멈춥니다. \"하지만 이런 소식을 전하려고 여기까지 걸어온 건 아니지.\" "
+        "\"필그림 시드가 봉쇄선을 빠져나가려면 시간이 조금 필요하네. 난 출발 준비를 하러 돌아가는 길이야. 다행히 엠버의 걸음 배들은 우리와 함께하기로 해서 스타워드 벨트까지 갈 물자는 넉넉할 걸세.\" 솔이 잠시 말을 멈춥니다. \"하지만 이런 소식을 전하려고 여기까지 걸어온 건 아니지.\" "
       ],
       "confidence": "high",
       "categories": [
         "terminology"
       ],
       "reason": "확정 용어집 위반: 단독 'Step'도 '걸음'이 아닌 '엠버의 걸음'으로 통일."
+    },
+    {
+      "uid": "story:root/2/PeakeRefugeScene5/0/79",
+      "en": "The crowds are dispersing now, as they get onto the shuttles or say their goodbyes and move back into the main part of the Cordon. You push past the last of them to reach Peake. ",
+      "ko_orig": "사람들은 이제 흩어집니다. 셔틀에 탈 사람들은 탔고, 작별 인사를 마칠 사람들은 마쳤습니다. 경계선으로 다시 돌아가는 사람들의 흐름을 거슬러 당신은 피크에게로 갑니다. ",
+      "proposed": "사람들은 이제 흩어집니다. 셔틀에 탈 사람들은 탔고, 작별 인사를 마칠 사람들은 마쳤습니다. 봉쇄선으로 다시 돌아가는 사람들의 흐름을 거슬러 당신은 피크에게로 갑니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
     }
   ]
 }

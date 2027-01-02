@@ -44,7 +44,7 @@
       "uid": "table:CS-TextTable:C_BLINDSPOT_DESC",
       "en": "Creating a blind spot in the cordon's perimeter will give the Briar a better chance of evading detection when Eshe makes her run.",
       "ko_orig": "경계선의 센서들에 맹점을 만듦으로써 브라이어가 탐지되지 않을 수 있는 기회를 만들 수 있을 겁니다.",
-      "proposed": "경계선 센서들에 맹점을 만들어 두면, 에쉬가 돌파할 때 브라이어가 탐지를 피할 가능성이 높아질 겁니다.",
+      "proposed": "봉쇄선 센서들에 맹점을 만들어 두면, 에쉬가 돌파할 때 브라이어가 탐지를 피할 가능성이 높아질 겁니다.",
       "alternatives": [],
       "confidence": "medium",
       "categories": [
@@ -242,6 +242,71 @@
         "consistency"
       ],
       "reason": "사용자 확정 용어 반영 (위성 고유명사 '엠버의 XX' 통일)"
+    },
+    {
+      "uid": "table:CS-TextTable:C_MEETINGPEAKE_DESC",
+      "en": "Peake asked you to meet them at the cordon. You hope they have a plan to cross, because this place seems imposing.",
+      "ko_orig": "피크가 경계선에서 만나자고 당신을 불렀습니다. 여길 건널 방법이 있으면 좋겠는데요. 꽤 삼엄해 보이는군요.",
+      "proposed": "피크가 봉쇄선에서 만나자고 당신을 불렀습니다. 여길 건널 방법이 있으면 좋겠는데요. 꽤 삼엄해 보이는군요.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
+    },
+    {
+      "uid": "table:CS-TextTable:C_CORDONINTEL_NAME",
+      "en": "CORDON INTEL",
+      "ko_orig": "경계선 파악",
+      "proposed": "봉쇄선 파악",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
+    },
+    {
+      "uid": "table:CS-TextTable:C_TUGESCORT_DESC",
+      "en": "A crew willing to escort the Briar through the quarantine will give the ship a better chance of passing the cordon without any trouble.",
+      "ko_orig": "예인선 중 하나가 우리 뜻을 이해하고 동참해준다면, 브라이어가 아무 문제도 없이 경계선을 지날 수도 있을 겁니다.",
+      "proposed": "예인선 중 하나가 우리 뜻을 이해하고 동참해준다면, 브라이어가 아무 문제도 없이 봉쇄선을 지날 수도 있을 겁니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
+    },
+    {
+      "uid": "table:CS-TextTable:C_HAVENAGESUSPICION_DESC",
+      "en": "All across the cordon, Havenage security are keeping a close eye on things. Gain their attention and you'll struggle to maintain access.",
+      "ko_orig": "경계선 전방위를 따라, 해븐에이지의 보안요원들이 두 눈을 크게 뜨고 모든 걸 주시하고 있습니다. 관심을 끌게 되면 일이 엄청 복잡해질 겁니다.",
+      "proposed": "봉쇄선 전방위를 따라, 해븐에이지의 보안요원들이 두 눈을 크게 뜨고 모든 걸 주시하고 있습니다. 관심을 끌게 되면 일이 엄청 복잡해질 겁니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
+    },
+    {
+      "uid": "table:CS-TextTable:C_CORDONSWEEP_NAME",
+      "en": "CORDON SWEEP",
+      "ko_orig": "경계선 소탕",
+      "proposed": "봉쇄선 소탕",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
     }
   ]
 }

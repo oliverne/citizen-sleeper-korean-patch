@@ -7,7 +7,7 @@
       "uid": "story:root/2/PeakeMakesAPlan/0/0",
       "en": "\"The way I see it, there are three parts to making it through that cordon.\" They gesture out the window at the strange structure. \"Deception, distraction and speed. We'll need all of them for a clean passage through.\"",
       "ko_orig": "\"내 생각엔 통제선을 통과하려면 세 가지가 필요해.\" 피크가 창밖의 기묘한 구조물을 가리킵니다. \"속임수, 주의 분산, 그리고 속도야. 아무 문제 없이 통과하려면 셋 다 필요하지.\"",
-      "proposed": "\"내 생각엔 경계선을 통과하려면 세 가지가 필요해.\" 피크가 창밖의 기묘한 구조물을 가리킵니다. \"속임수, 주의 분산, 그리고 속도야. 아무 문제 없이 통과하려면 셋 다 필요하지.\"",
+      "proposed": "\"내 생각엔 봉쇄선을 통과하려면 세 가지가 필요해.\" 피크가 창밖의 기묘한 구조물을 가리킵니다. \"속임수, 주의 분산, 그리고 속도야. 아무 문제 없이 통과하려면 셋 다 필요하지.\"",
       "alternatives": [
         "\"내 생각엔 봉쇄선을 통과하려면 세 가지가 필요해.\" 피크가 창밖의 기묘한 구조물을 가리킵니다. \"속임수, 주의 분산, 그리고 속도야. 아무 문제 없이 통과하려면 셋 다 필요하지.\""
       ],
@@ -22,9 +22,9 @@
       "uid": "story:root/2/PeakeMakesAPlan/0/2",
       "en": "\"Deception means tricking the cordon security into thinking that we are meant to be there. Maybe a tug escort would work? Anything that makes the Briar look official.\"",
       "ko_orig": "\"먼저 속임수. 경계선에서 검색받을 때, 우리가 당연히 안으로 들어가야 하는 사람들이라고 생각하도록 공작하는 거야. 예인선한테 호송당하는 것처럼 꾸미는 게 좋은 생각인 것 같아. 뭐든 당위성이 있어보이기만 하면 상관없겠지만.\"",
-      "proposed": "\"먼저 속임수. 경계선에서 검색받을 때, 우리가 당연히 안으로 들어가야 하는 사람들이라고 생각하도록 공작하는 거야. 예인선한테 호송당하는 것처럼 꾸미는 게 좋은 생각인 것 같아. 브라이어가 공식적인 것처럼 보이기만 하면 뭐든 상관없겠지만.\"",
+      "proposed": "\"먼저 속임수. 봉쇄선에서 검색받을 때, 우리가 당연히 안으로 들어가야 하는 사람들이라고 생각하도록 공작하는 거야. 예인선한테 호송당하는 것처럼 꾸미는 게 좋은 생각인 것 같아. 브라이어가 공식적인 것처럼 보이기만 하면 뭐든 상관없겠지만.\"",
       "alternatives": [
-        "\"먼저 속임수. 경계선에서 검색받을 때, 우리가 당연히 안으로 들어가야 하는 사람들이라고 생각하도록 공작하는 거야. 예인선한테 호송당하는 것처럼 꾸미는 게 좋은 생각인 것 같아. 브라이어가 공식적으로 보이기만 하면 뭐든 상관없겠지만.\""
+        "\"먼저 속임수. 봉쇄선에서 검색받을 때, 우리가 당연히 안으로 들어가야 하는 사람들이라고 생각하도록 공작하는 거야. 예인선한테 호송당하는 것처럼 꾸미는 게 좋은 생각인 것 같아. 브라이어가 공식적으로 보이기만 하면 뭐든 상관없겠지만.\""
       ],
       "confidence": "high",
       "categories": [
@@ -37,9 +37,9 @@
       "uid": "story:root/2/PeakeMakesAPlan/0/4",
       "en": "\"Distraction, meanwhile, will be all about diverting attention so that no-one looks too hard at what the Briar is doing. If we can create a gap in the cordon's scanning and deterrent systems, that should keep them busy.\"",
       "ko_orig": "\"그 다음은 관심을 다른 데로 돌려서, 교란시켜서 아무도 브라이어가 뭘 하는지 유심히 들여다보지 않게 하는 거고. 경계선의 검색 및 차단 시스템을 일시적으로 무력화시킨다면, 아마 그것 때문에 다들 정신이 없어지겠지.\"",
-      "proposed": "\"그다음은 관심을 다른 데로 돌려서 아무도 브라이어가 뭘 하는지 유심히 들여다보지 않게 하는 거고. 경계선의 검색 및 차단 시스템을 일시적으로 무력화시킨다면, 아마 그것 때문에 다들 정신이 없어지겠지.\"",
+      "proposed": "\"그다음은 관심을 다른 데로 돌려서 아무도 브라이어가 뭘 하는지 유심히 들여다보지 않게 하는 거고. 봉쇄선의 검색 및 차단 시스템을 일시적으로 무력화시킨다면, 아마 그것 때문에 다들 정신이 없어지겠지.\"",
       "alternatives": [
-        "\"그다음은 주의 분산이야. 관심을 다른 데로 돌려서 아무도 브라이어가 뭘 하는지 유심히 들여다보지 않게 하는 거고. 경계선의 검색 및 차단 시스템을 일시적으로 무력화시킨다면, 아마 그것 때문에 다들 정신이 없어지겠지.\""
+        "\"그다음은 주의 분산이야. 관심을 다른 데로 돌려서 아무도 브라이어가 뭘 하는지 유심히 들여다보지 않게 하는 거고. 봉쇄선의 검색 및 차단 시스템을 일시적으로 무력화시킨다면, 아마 그것 때문에 다들 정신이 없어지겠지.\""
       ],
       "confidence": "high",
       "categories": [
@@ -83,9 +83,9 @@
       "uid": "story:root/2/PrepForEshesRun/0/0",
       "en": "Peake looks down at their slate. \"Ten cycles left.\" They glance out of the window at the cordon nervously. \"Ten cycles to gather the supplies and to prep this plan. It's tight.\"",
       "ko_orig": "피크가 태블릿을 바라봅니다. \"열 사이클 남았어.\" 피크가 불안한 표정으로 경계선 쪽으로 시선을 돌립니다. \"이 돌파 계획을 준비하고, 보급품을 모으기까지. 촉박하네.\"",
-      "proposed": "피크가 태블릿을 바라봅니다. \"열 사이클 남았어.\" 피크가 불안한 표정으로 창밖의 경계선 쪽으로 시선을 돌립니다. \"열 사이클 안에 보급품을 모으고 이 계획을 준비해야 해. 촉박하네.\"",
+      "proposed": "피크가 태블릿을 바라봅니다. \"열 사이클 남았어.\" 피크가 불안한 표정으로 창밖의 봉쇄선 쪽으로 시선을 돌립니다. \"열 사이클 안에 보급품을 모으고 이 계획을 준비해야 해. 촉박하네.\"",
       "alternatives": [
-        "피크가 태블릿을 바라봅니다. \"열 사이클 남았어.\" 피크가 불안한 표정으로 창밖의 경계선 쪽으로 시선을 돌립니다. \"보급품을 모으고 이 계획을 준비하기까지 열 사이클. 촉박하네.\""
+        "피크가 태블릿을 바라봅니다. \"열 사이클 남았어.\" 피크가 불안한 표정으로 창밖의 봉쇄선 쪽으로 시선을 돌립니다. \"보급품을 모으고 이 계획을 준비하기까지 열 사이클. 촉박하네.\""
       ],
       "confidence": "high",
       "categories": [
@@ -113,7 +113,7 @@
       "uid": "story:root/2/PeakeOutOUt/0",
       "en": "\"Let's get to it.\" Peake stretches. \"I'll tell Eshe about the improvements to the Briar, and the rest... let's explore the cordon as best we can and look for openings.\"",
       "ko_orig": "\"그럼 시작하자.\" 피크가 몸을 폅니다. \"브라이어를 개조하는 문제는 에쉬한테 말할게. 나머지는... 봉쇄선을 최대한 샅샅이 살펴보고 빈틈을 찾아보자.\"",
-      "proposed": "\"그럼 시작하자.\" 피크가 몸을 폅니다. \"브라이어를 개조하는 문제는 에쉬한테 말할게. 나머지는... 경계선을 최대한 샅샅이 살펴보고 빈틈을 찾아보자.\"",
+      "proposed": "\"그럼 시작하자.\" 피크가 몸을 폅니다. \"브라이어를 개조하는 문제는 에쉬한테 말할게. 나머지는... 봉쇄선을 최대한 샅샅이 살펴보고 빈틈을 찾아보자.\"",
       "alternatives": [
         "\"그럼 시작하자.\" 피크가 몸을 폅니다. \"브라이어를 개조하는 문제는 에쉬한테 말할게. 나머지는... 통제선을 최대한 샅샅이 살펴보고 빈틈을 찾아보자.\""
       ],
@@ -122,7 +122,7 @@
         "consistency",
         "terminology"
       ],
-      "reason": "같은 피크 대사 흐름에서 `cordon`이 주로 `경계선`으로 쓰였으나 여기만 `봉쇄선`으로 혼용되어 통일했습니다."
+      "reason": "같은 피크 대사 흐름에서 `cordon`이 주로 `경계선`으로 쓰였으나 여기만 `봉쇄선`으로 혼용되어 통일했습니다. 사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
     },
     {
       "uid": "story:root/2/PeakeTugCrewScene/0/6",
@@ -143,9 +143,9 @@
       "uid": "story:root/2/PeakeOut/0/0",
       "en": "Peake beckons for you to follow as they peel off the wall and head out into the walkway overlooking the cordon.",
       "ko_orig": "피크가 벽에서 몸을 일으키고는 당신에게 손짓합니다. 당신들은 경계선이 훤히 보이는 길거리로 나옵니다.",
-      "proposed": "피크가 벽에서 몸을 일으키고는 당신에게 손짓합니다. 당신들은 경계선이 훤히 보이는 통로로 나옵니다.",
+      "proposed": "피크가 벽에서 몸을 일으키고는 당신에게 손짓합니다. 당신들은 봉쇄선이 훤히 보이는 통로로 나옵니다.",
       "alternatives": [
-        "피크가 벽에서 몸을 일으키고는 당신에게 손짓합니다. 당신들은 경계선이 훤히 보이는 보도로 나옵니다."
+        "피크가 벽에서 몸을 일으키고는 당신에게 손짓합니다. 당신들은 봉쇄선이 훤히 보이는 보도로 나옵니다."
       ],
       "confidence": "high",
       "categories": [

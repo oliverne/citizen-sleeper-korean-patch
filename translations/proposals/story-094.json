@@ -51,9 +51,9 @@
       "uid": "story:root/2/PeakeSumUp/0/0",
       "en": "Peake looks nervous. \"It HAS worked out.\" They appeal to you. \"The flux event knocked the entire cordon system offline. The flotilla is free and Havenage are backing off.\"",
       "ko_orig": "피크는 불안한 표정입니다. \"그래도 잘 풀렸어.\" 당신을 바라보며 호소합니다. \"흐름 때문에 봉쇄선 시스템이 완전히 먹통이 됐어. 난민선단은 자유로워졌고 해븐에이지도 물러서고 있어.\"",
-      "proposed": "피크는 불안한 표정입니다. \"그래도 잘 풀렸어.\" 당신을 바라보며 호소합니다. \"흐름 때문에 경계선 시스템 전체가 먹통이 됐어. 난민선단은 자유로워졌고 해븐에이지도 물러서고 있어.\"",
+      "proposed": "피크는 불안한 표정입니다. \"그래도 잘 풀렸어.\" 당신을 바라보며 호소합니다. \"흐름 때문에 봉쇄선 시스템 전체가 먹통이 됐어. 난민선단은 자유로워졌고 해븐에이지도 물러서고 있어.\"",
       "alternatives": [
-        "피크는 불안한 표정입니다. \"그래도 잘 풀렸어.\" 당신을 바라보며 호소합니다. \"흐름 때문에 경계선 시스템이 완전히 먹통이 됐어. 난민선단은 자유로워졌고 해븐에이지도 물러서고 있어.\""
+        "피크는 불안한 표정입니다. \"그래도 잘 풀렸어.\" 당신을 바라보며 호소합니다. \"흐름 때문에 봉쇄선 시스템이 완전히 먹통이 됐어. 난민선단은 자유로워졌고 해븐에이지도 물러서고 있어.\""
       ],
       "confidence": "high",
       "categories": [
@@ -94,7 +94,7 @@
       "uid": "story:root/2/EsheSummary/0",
       "en": "\"The crisis continues,\" Eshe sighs, \"the cordon may be down, but this brings a whole other set of problems.\" ",
       "ko_orig": "\"위기는 끝나지 않았어.\" 에쉬가 한숨을 쉽니다, \"경계선은 무너졌지만, 대신 다른 온갖 문제가 터지고 있어.\" ",
-      "proposed": "\"위기는 끝나지 않았어.\" 에쉬가 한숨을 쉽니다. \"경계선은 무너졌지만, 대신 다른 온갖 문제가 터지고 있어.\" ",
+      "proposed": "\"위기는 끝나지 않았어.\" 에쉬가 한숨을 쉽니다. \"봉쇄선은 무너졌지만, 대신 다른 온갖 문제가 터지고 있어.\" ",
       "alternatives": [],
       "confidence": "high",
       "categories": [
@@ -164,9 +164,9 @@
       "uid": "story:root/2/EsheQuestioningWeapons/0/12/c-0/0",
       "en": "\"I was thinking that if the cordon wasn't going to be lifted the refugees would need something to change that.\" She stares at you defiantly. \"Would you rather they just stayed quiet and died like good citizens?\" ",
       "ko_orig": "\"경계선이 철거되지 않는다면, 뭔가 그걸 바꿀 수 있는 게 필요하다고 생각했어.\" 그녀가 당신을 저돌적으로 바라봅니다. \"그 사람들이, 그냥 얌전히 선량한 시민으로 죽어야 했다고 하기라도 할 거야?\" ",
-      "proposed": "\"경계선이 철거되지 않는다면, 뭔가 그걸 바꿀 수 있는 게 필요하다고 생각했어.\" 그녀가 당신을 도발적으로 바라봅니다. \"그 사람들이 그냥 얌전히 선량한 시민으로 죽어야 했다고 말하려는 거야?\" ",
+      "proposed": "\"봉쇄선이 철거되지 않는다면, 뭔가 그걸 바꿀 수 있는 게 필요하다고 생각했어.\" 그녀가 당신을 도발적으로 바라봅니다. \"그 사람들이 그냥 얌전히 선량한 시민으로 죽어야 했다고 말하려는 거야?\" ",
       "alternatives": [
-        "\"경계선이 철거되지 않는다면, 뭔가 그걸 바꿀 수 있는 게 필요하다고 생각했어.\" 그녀가 당신을 반항적으로 바라봅니다. \"그 사람들이 그냥 얌전히 선량한 시민처럼 죽어야 했다고 말하려는 거야?\" "
+        "\"봉쇄선이 철거되지 않는다면, 뭔가 그걸 바꿀 수 있는 게 필요하다고 생각했어.\" 그녀가 당신을 반항적으로 바라봅니다. \"그 사람들이 그냥 얌전히 선량한 시민처럼 죽어야 했다고 말하려는 거야?\" "
       ],
       "confidence": "high",
       "categories": [
@@ -178,9 +178,9 @@
       "uid": "story:root/2/PeakeonHavenage/2",
       "en": "\"I wouldn't put it past them to use them to take the cordon back by force.\" Eshe glares. \"They are scared and losing control. In my experience that's when institutions do dangerous things.\" ",
       "ko_orig": "\"경계선을 힘으로라도 복구하려고, 그걸 쓰지 않을 거라는 확신이 없어.\" 에쉬가 눈빛을 불태웁니다. \"공포에 질려 있고, 통제권을 잃는 중이니까. 내 경험에 따르면, 이런 상황에서 생존 본능이 가장 위험한 짓을 저질러 왔으니까.\" ",
-      "proposed": "\"경계선을 힘으로 되찾으려고 그걸 쓰더라도 놀랄 일은 아니야.\" 에쉬가 눈빛을 불태웁니다. \"공포에 질려 있고, 통제권을 잃는 중이니까. 내 경험상, 기관들은 바로 이런 상황에서 가장 위험한 짓을 저질러 왔거든.\" ",
+      "proposed": "\"봉쇄선을 힘으로 되찾으려고 그걸 쓰더라도 놀랄 일은 아니야.\" 에쉬가 눈빛을 불태웁니다. \"공포에 질려 있고, 통제권을 잃는 중이니까. 내 경험상, 기관들은 바로 이런 상황에서 가장 위험한 짓을 저질러 왔거든.\" ",
       "alternatives": [
-        "\"경계선을 힘으로 되찾으려고 그걸 쓴다고 해도 이상할 게 없어.\" 에쉬가 노려봅니다. \"공포에 질려 있고, 통제권을 잃고 있으니까. 내 경험상 기관이란 원래 그럴 때 가장 위험한 짓을 저지르는 법이야.\" "
+        "\"봉쇄선을 힘으로 되찾으려고 그걸 쓴다고 해도 이상할 게 없어.\" 에쉬가 노려봅니다. \"공포에 질려 있고, 통제권을 잃고 있으니까. 내 경험상 기관이란 원래 그럴 때 가장 위험한 짓을 저지르는 법이야.\" "
       ],
       "confidence": "high",
       "categories": [
@@ -207,9 +207,9 @@
       "uid": "story:root/2/MeetingEsheSaved/0/8",
       "en": "\"Sleeper.\" Eshe nods. \"Incredible work back there.\" She smiles. \"Sorry I couldn't wait for you and Peake, but the moment I saw the cordon go down I had to get in here.\" ",
       "ko_orig": "\"슬리퍼.\" 에쉬가 끄덕입니다. \"뒤에서 잘해줬어.\" 그녀가 미소를 보입니다. \"너랑 피크를 못 기다려서 미안해, 하지만 경계선이 무너지고 있는 걸 보니 기다릴 수가 없었어.\" ",
-      "proposed": "\"슬리퍼.\" 에쉬가 끄덕입니다. \"아까 거기서 정말 대단했어.\" 그녀가 미소를 보입니다. \"너랑 피크를 못 기다려서 미안해, 하지만 경계선이 무너지고 있는 걸 보니 기다릴 수가 없었어.\" ",
+      "proposed": "\"슬리퍼.\" 에쉬가 끄덕입니다. \"아까 거기서 정말 대단했어.\" 그녀가 미소를 보입니다. \"너랑 피크를 못 기다려서 미안해, 하지만 봉쇄선이 무너지고 있는 걸 보니 기다릴 수가 없었어.\" ",
       "alternatives": [
-        "\"슬리퍼.\" 에쉬가 끄덕입니다. \"방금 전엔 정말 잘해줬어.\" 그녀가 미소를 보입니다. \"너랑 피크를 못 기다려서 미안해, 하지만 경계선이 무너지는 걸 보니 바로 들어가야만 했어.\" "
+        "\"슬리퍼.\" 에쉬가 끄덕입니다. \"방금 전엔 정말 잘해줬어.\" 그녀가 미소를 보입니다. \"너랑 피크를 못 기다려서 미안해, 하지만 봉쇄선이 무너지는 걸 보니 바로 들어가야만 했어.\" "
       ],
       "confidence": "high",
       "categories": [
@@ -221,9 +221,9 @@
       "uid": "story:root/2/MeetingEsheSaved/0/13",
       "en": "\"To be honest...\" Peake adds, \"I can't believe it. The flux event knocked the entire cordon system offline. The flotilla is free and Havenage are backing off.\" Peake smiles at you. \"You must be our good luck charm.\"",
       "ko_orig": "\"솔직히는...\" 피크가 덧붙입니다. \"믿을 수가 없어. 흐름이 경계선의 모든 시스템을 비활성화시켰고, 난민선들은 자유가 된 반면 해븐에이지는 쫓겨났어.\" 피크가 당신에게 웃어보입니다. \"네가 우리 행운을 몰고 다니는 것 같네.\"",
-      "proposed": "\"솔직히는...\" 피크가 덧붙입니다. \"믿을 수가 없어. 흐름이 경계선의 모든 시스템을 비활성화시켰고, 난민선단은 자유가 된 반면 해븐에이지는 물러서고 있어.\" 피크가 당신에게 웃어 보입니다. \"네가 우리에게 행운을 몰고 다니는 것 같네.\"",
+      "proposed": "\"솔직히는...\" 피크가 덧붙입니다. \"믿을 수가 없어. 흐름이 봉쇄선의 모든 시스템을 비활성화시켰고, 난민선단은 자유가 된 반면 해븐에이지는 물러서고 있어.\" 피크가 당신에게 웃어 보입니다. \"네가 우리에게 행운을 몰고 다니는 것 같네.\"",
       "alternatives": [
-        "\"솔직히는...\" 피크가 덧붙입니다. \"믿을 수가 없어. 흐름 때문에 경계선 시스템 전체가 먹통이 됐어. 난민선단은 자유로워졌고 해븐에이지는 물러서고 있어.\" 피크가 당신에게 웃어 보입니다. \"네가 우리에게 행운을 몰고 다니나 봐.\""
+        "\"솔직히는...\" 피크가 덧붙입니다. \"믿을 수가 없어. 흐름 때문에 봉쇄선 시스템 전체가 먹통이 됐어. 난민선단은 자유로워졌고 해븐에이지는 물러서고 있어.\" 피크가 당신에게 웃어 보입니다. \"네가 우리에게 행운을 몰고 다니나 봐.\""
       ],
       "confidence": "high",
       "categories": [
@@ -260,6 +260,32 @@
         "typo"
       ],
       "reason": "확정 용어집에 따라 'the Eye'를 '눈' 대신 '엘린의 눈'으로 통일하고, 띄어쓰기('맞았나봐' -> '맞았나 봐')를 교정했습니다."
+    },
+    {
+      "uid": "story:root/2/PeakeFlux/6",
+      "en": "With that they rush away into the depths of the cordon, leaving you behind. Seems like you'll need to follow if you want to get any answers. ",
+      "ko_orig": "그 말을 끝으로, 당신을 뒤로 한 채 피크는 경계선 깊은 곳으로 달려가 사라집니다. 답을 얻기 위해서라면 당신도 그 뒤를 쫓아야겠군요... ",
+      "proposed": "그 말을 끝으로, 당신을 뒤로 한 채 피크는 봉쇄선 깊은 곳으로 달려가 사라집니다. 답을 얻기 위해서라면 당신도 그 뒤를 쫓아야겠군요... ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
+    },
+    {
+      "uid": "story:root/2/EsheSummary2/0",
+      "en": "\"Basically the crisis continues, the cordon may be down, but this brings a whole other set of problems.\" Eshe paces away. ",
+      "ko_orig": "\"근본적으로는, 위기는 끝나지 않았어. 경계선은 무너졌지만, 대신 다른 온갖 문제가 터지고 있어.\" 에쉬가 서성이며 말합니다. ",
+      "proposed": "\"근본적으로는, 위기는 끝나지 않았어. 봉쇄선은 무너졌지만, 대신 다른 온갖 문제가 터지고 있어.\" 에쉬가 서성이며 말합니다. ",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
     }
   ]
 }

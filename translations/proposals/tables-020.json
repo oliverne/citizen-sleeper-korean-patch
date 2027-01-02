@@ -246,7 +246,7 @@
       "uid": "table:CS-TextTable:INTERCEPTCOMMS_DESC",
       "en": "The cordon buzzes with radio transmissions and data packets. Intercepting them will help give you a sense of how things run here.",
       "ko_orig": "경계선 부근에선 쉴새없이 무선 신호와 데이터 패킷이 오가고 있습니다. 중간에서 좀 채가면 이곳의 운영 방식에 대해 아는 데에 도움이 되겠죠.",
-      "proposed": "경계선 부근에선 쉴 새 없이 무선 신호와 데이터 패킷이 오가고 있습니다. 중간에서 좀 채가면 이곳의 운영 방식에 대해 아는 데에 도움이 되겠죠.",
+      "proposed": "봉쇄선 부근에선 쉴 새 없이 무선 신호와 데이터 패킷이 오가고 있습니다. 중간에서 좀 채가면 이곳의 운영 방식에 대해 아는 데에 도움이 되겠죠.",
       "alternatives": [],
       "confidence": "high",
       "categories": [
@@ -258,9 +258,9 @@
       "uid": "table:CS-TextTable:INTERCEPTCOMMS_NEU",
       "en": "You gather snippets of data that point to a rift in the teams working on the cordon. The refugees have growing support within Havenage.",
       "ko_orig": "당신은 경계선 부근에서 작업 중인 팀 사이에 오가는 대화 조금을 채갑니다. 해븐에이지 안에도 난민들을 지지하는 사람들이 있긴 하네요.",
-      "proposed": "당신은 경계선 부근에서 작업 중인 팀들의 균열을 시사하는 데이터 조각들을 채갑니다. 해븐에이지 안에서도 난민들을 지지하는 사람들이 늘고 있네요.",
+      "proposed": "당신은 봉쇄선 부근에서 작업 중인 팀들의 균열을 시사하는 데이터 조각들을 채갑니다. 해븐에이지 안에서도 난민들을 지지하는 사람들이 늘고 있네요.",
       "alternatives": [
-        "경계선 팀 내부의 균열을 보여주는 데이터 조각들을 모았습니다. 해븐에이지 안에도 난민들을 지지하는 이들이 늘고 있군요."
+        "봉쇄선 팀 내부의 균열을 보여주는 데이터 조각들을 모았습니다. 해븐에이지 안에도 난민들을 지지하는 이들이 늘고 있군요."
       ],
       "confidence": "high",
       "categories": [
@@ -298,7 +298,7 @@
       "ko_orig": "당신은 쉬는 시간 동안 선원들과 도시락을 나눠 먹습니다. 느껴지는군요. 모두가 저 경계선에 동조하고 있는 건 아니라고요.",
       "proposed": "당신은 쉬는 시간 동안 선원들과 도시락을 나눠 먹습니다. 느껴지는군요. 모두가 저 격리 조치에 동조하고 있는 건 아니라고요.",
       "alternatives": [
-        "쉬는 시간 동안 선원들과 배급을 나눠 먹다 보니, 경계선 근무자 전부가 격리 조치에 동의하는 건 아니라는 느낌이 듭니다."
+        "쉬는 시간 동안 선원들과 배급을 나눠 먹다 보니, 봉쇄선 근무자 전부가 격리 조치에 동의하는 건 아니라는 느낌이 듭니다."
       ],
       "confidence": "high",
       "categories": [
@@ -310,7 +310,7 @@
       "uid": "table:CS-TextTable:BLENDINWITHACREW_NEU",
       "en": "You shadow a crew and get a sense of how the cordon operations are structured, and where the data and registries are kept.",
       "ko_orig": "당신은 선원들과 섞여서 일하는 척 하면서 데이터랑 기록부들이 보관된 위치, 경계선 본부의 구조에 대해서 알아가기 시작합니다.",
-      "proposed": "당신은 선원들과 섞여서 일하는 척하면서 데이터랑 기록부들이 보관된 위치, 경계선 본부의 구조에 대해서 알아가기 시작합니다.",
+      "proposed": "당신은 선원들과 섞여서 일하는 척하면서 데이터랑 기록부들이 보관된 위치, 봉쇄선 본부의 구조에 대해서 알아가기 시작합니다.",
       "alternatives": [],
       "confidence": "high",
       "categories": [
@@ -344,6 +344,97 @@
         "style"
       ],
       "reason": "'division rife among the tug crews'(분열이 만연함) 및 'supply shipment'(보급품 수송)의 핵심 의미가 기존 번역에서 흐려짐."
+    },
+    {
+      "uid": "table:CS-TextTable:INTERCEPTCOMMS_POS",
+      "en": "You tap into a broadcast detailing the order of operations for new crews assigned to the cordon. This is exactly what you need.",
+      "ko_orig": "당신은 신입에게 경계선에서의 임무를 하달하는 방송을 채갑니다. 바로 이게 당신이 원하던 거죠.",
+      "proposed": "당신은 신입에게 봉쇄선에서의 임무를 하달하는 방송을 채갑니다. 바로 이게 당신이 원하던 거죠.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
+    },
+    {
+      "uid": "table:CS-TextTable:INTERCEPTCOMMS_COMPLETE",
+      "en": "You have a good picture of the access protocols and the order of operations around the cordon. Time to plan an infiltration.",
+      "ko_orig": "이제 당신은 경계선 본부의 명령 방식과 접근 프로토콜에 대해서라면 전문입니다. 침투 계획을 세워봅시다.",
+      "proposed": "이제 당신은 봉쇄선 본부의 명령 방식과 접근 프로토콜에 대해서라면 전문입니다. 침투 계획을 세워봅시다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
+    },
+    {
+      "uid": "table:CS-TextTable:INTERCEPTCOMMS_POS_OUTCOME1",
+      "en": "++ CORDON INTEL",
+      "ko_orig": "++ 경계선 파악",
+      "proposed": "++ 봉쇄선 파악",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
+    },
+    {
+      "uid": "table:CS-TextTable:INTERCEPTCOMMS_NEU_OUTCOME1",
+      "en": "+ CORDON INTEL",
+      "ko_orig": "+ 경계선 파악",
+      "proposed": "+ 봉쇄선 파악",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
+    },
+    {
+      "uid": "table:CS-TextTable:BLENDINWITHACREW_COMPLETE",
+      "en": "You have a sense of how the tug operations at the cordon work now, time to make the most of your knowledge.",
+      "ko_orig": "이제 경계선에서 예인선들이 어떻게 운항되는지 완벽히 파악했습니다.",
+      "proposed": "이제 봉쇄선에서 예인선들이 어떻게 운항되는지 완벽히 파악했습니다.",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
+    },
+    {
+      "uid": "table:CS-TextTable:BLENDINWITHACREW_POS_OUTCOME1",
+      "en": "+ CORDON INTEL",
+      "ko_orig": "+ 경계선 파악",
+      "proposed": "+ 봉쇄선 파악",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
+    },
+    {
+      "uid": "table:CS-TextTable:BLENDINWITHACREW_NEU_OUTCOME1",
+      "en": "+ CORDON INTEL",
+      "ko_orig": "+ 경계선 파악",
+      "proposed": "+ 봉쇄선 파악",
+      "alternatives": [],
+      "confidence": "high",
+      "categories": [
+        "terminology",
+        "consistency"
+      ],
+      "reason": "사용자 확정 용어 반영 (cordon → 봉쇄선 통일)"
     }
   ]
 }
